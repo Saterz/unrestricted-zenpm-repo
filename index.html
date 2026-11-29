@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZenLabs Repo</title>
+<title>Unrestricted ZenPM Repo — Unofficial</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -81,11 +81,12 @@
 </head>
 <body>
 <div class="card">
-  <img src="favicon.svg" class="logo" alt="ZenPM logo">
-  <h1>ZenLabs Repository</h1>
+  <img src="favicon.svg" class="logo" alt="">
+  <h1>Unrestricted ZenPM Repo</h1>
   <p class="subtitle">
-    The official package repository for Zen Package Manager.
-    Browse and install packages for jailbroken Kindle and Kobo devices.
+    An unofficial package repository for Zen Package Manager on jailbroken Kindle and Kobo devices.
+    It discovers KOReader plugins and user patches without a minimum star count or recent-activity requirement.
+    Other eligibility rules still apply.
   </p>
   <button class="btn" id="addBtn" onclick="addToZenPM()">
     <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
@@ -117,7 +118,7 @@ async function addToZenPM() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        name: 'ZenLabs Repo',
+        name: 'Unrestricted ZenPM Repo',
         url: 'https://xzenlabs.github.io/repo/'
       })
     });

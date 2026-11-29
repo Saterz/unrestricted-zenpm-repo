@@ -21,9 +21,6 @@ CATEGORY_CACHE = os.path.join(os.path.dirname(__file__), "plugin_categories.json
 SCRAPE_BLACKLIST = os.path.join(os.path.dirname(__file__), "scrape_blacklist.json")
 SCRAPED_MARKER = "zenpm:auto-scraped"
 
-MIN_STARS = 5
-MAX_INACTIVE_DAYS = 730
-
 KIND_PLUGIN = "plugin"
 KIND_PATCH = "patch"
 KIND_ICON_PACK = "iconpack"
@@ -616,18 +613,6 @@ def save_category_cache(cache):
     with open(CATEGORY_CACHE, "w", encoding="utf-8") as fh:
         json.dump(dict(sorted(cache.items())), fh, indent=2)
         fh.write("\n")
-
-
-def is_inactive(repo):
-    pushed = repo.get("pushed_at")
-    if not pushed:
-        return False
-    try:
-        when = datetime.datetime.strptime(pushed, "%Y-%m-%dT%H:%M:%SZ")
-    except (ValueError, TypeError):
-        return False
-    age = datetime.datetime.utcnow() - when
-    return age.days > MAX_INACTIVE_DAYS
 
 
 def scraper_timestamp():

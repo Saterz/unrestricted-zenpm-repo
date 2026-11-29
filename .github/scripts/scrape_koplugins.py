@@ -10,47 +10,45 @@ import urllib.request
 import zipfile
 
 from scrape_common import (
-    KIND_PLUGIN,
     KIND_ICON_PACK,
+    KIND_PLUGIN,
     KOREADER_DIR,
-    MIN_STARS,
     VALID_CATEGORIES,
     build_meta,
-    cache_release_notes,
     cache_readme,
+    cache_release_notes,
     classify_category,
     discover,
     existing_meta_categories,
-    existing_repository_identities,
     existing_repo_refs,
+    existing_repository_identities,
     existing_scraped_meta,
     fetch_releases,
     fetch_repo,
-    is_inactive,
     load_blacklist,
     load_category_cache,
     looks_like_koreader_patch_repo,
     looks_like_zen_icon_pack_repo,
     make_id,
-    newest_prerelease,
     newest_alpha_release,
+    newest_prerelease,
     newest_stable_release,
     normalize_repo_ref,
     package_dir_name,
     pinned_name,
     repository_identity,
-    scraper_timestamp,
     save_category_cache,
+    scraper_timestamp,
     token,
     write_results,
 )
 
 PLUGIN_QUERIES = (
     "topic:zen-icon-pack fork:true",
-    f"topic:koplugin stars:>={MIN_STARS} fork:true",
-    f"topic:koreader-plugin stars:>={MIN_STARS} fork:true",
-    f"topic:koreader-plugins stars:>={MIN_STARS} fork:true",
-    f"koplugin in:name stars:>={MIN_STARS} fork:true",
+    "topic:koplugin fork:true",
+    "topic:koreader-plugin fork:true",
+    "topic:koreader-plugins fork:true",
+    "koplugin in:name fork:true",
 )
 
 EXTRA_PLUGIN_REPOS = {
@@ -62,7 +60,9 @@ EXTRA_PLUGIN_REPOS = {
 def fetch_icon_pack_colors(releases, preserved_fields=None):
     """Cache pack.json color flags until the release asset changes."""
     try:
-        cached_colors = json.loads((preserved_fields or {}).get("icon_pack_colors", "{}"))
+        cached_colors = json.loads(
+            (preserved_fields or {}).get("icon_pack_colors", "{}")
+        )
     except ValueError:
         cached_colors = {}
     if not isinstance(cached_colors, dict):
@@ -77,19 +77,27 @@ def fetch_icon_pack_colors(releases, preserved_fields=None):
                 continue
             revision = asset.get("digest") or asset.get("updated_at")
             cached = cached_colors.get(url)
-            if isinstance(cached, dict) and revision and cached.get("revision") == revision:
+            if (
+                isinstance(cached, dict)
+                and revision
+                and cached.get("revision") == revision
+            ):
                 colors[url] = cached
                 if isinstance(cached.get("color"), bool):
                     asset["color"] = cached["color"]
                 continue
             try:
-                request = urllib.request.Request(url, headers={"User-Agent": "zenpm-koreader-scraper"})
+                request = urllib.request.Request(
+                    url, headers={"User-Agent": "zenpm-koreader-scraper"}
+                )
                 with urllib.request.urlopen(request, timeout=30) as response:
                     data = response.read()
                 with zipfile.ZipFile(io.BytesIO(data)) as archive:
                     manifests = [
-                        info for info in archive.infolist()
-                        if len(info.filename.split("/")) == 2 and info.filename.endswith("/pack.json")
+                        info
+                        for info in archive.infolist()
+                        if len(info.filename.split("/")) == 2
+                        and info.filename.endswith("/pack.json")
                     ]
                     if len(manifests) != 1 or manifests[0].file_size > 65536:
                         raise ValueError("Expected one pack.json of at most 64 KiB")
@@ -97,9 +105,14 @@ def fetch_icon_pack_colors(releases, preserved_fields=None):
                     color = pack.get("color") if isinstance(pack, dict) else None
                 if isinstance(color, bool):
                     asset["color"] = color
-                colors[url] = {"revision": revision, "color": color if isinstance(color, bool) else None}
+                colors[url] = {
+                    "revision": revision,
+                    "color": color if isinstance(color, bool) else None,
+                }
             except (OSError, ValueError, zipfile.BadZipFile, RuntimeError) as exc:
-                print(f"Could not read icon pack color from {url}: {exc}", file=sys.stderr)
+                print(
+                    f"Could not read icon pack color from {url}: {exc}", file=sys.stderr
+                )
     return colors
 
 
@@ -120,25 +133,33 @@ def is_koplugin(repo):
 
 
 def is_eligible_koplugin(repo, exclude_forks):
-    extra = normalize_repo_ref(repo.get("full_name", "")) in EXTRA_PLUGIN_REPOS
     return (
-        (extra or looks_like_zen_icon_pack_repo(repo) or repo.get("stargazers_count", 0) >= MIN_STARS)
-        and not repo.get("archived")
+        not repo.get("archived")
         and (not exclude_forks or not repo.get("fork"))
-        and not is_inactive(repo)
         and is_koplugin(repo)
         and not looks_like_koreader_patch_repo(repo)
     )
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Scrape KOReader plugins and ZenOS icon packs.")
-    parser.add_argument("--dry-run", action="store_true",
-                        help="Print planned .meta files without writing.")
-    parser.add_argument("--exclude-forks", action="store_true",
-                        help="Exclude forked repositories (default: include).")
-    parser.add_argument("--package", metavar="ID",
-                        help="Refresh only an existing package ID (skips discovery).")
+    parser = argparse.ArgumentParser(
+        description="Scrape KOReader plugins and ZenOS icon packs."
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Print planned .meta files without writing.",
+    )
+    parser.add_argument(
+        "--exclude-forks",
+        action="store_true",
+        help="Exclude forked repositories (default: include).",
+    )
+    parser.add_argument(
+        "--package",
+        metavar="ID",
+        help="Refresh only an existing package ID (skips discovery).",
+    )
     args = parser.parse_args()
     package_id = (args.package or "").strip()
     if args.package is not None and not package_id:
@@ -146,8 +167,7 @@ def main():
     scraped_at = scraper_timestamp()
 
     if not token():
-        print("Warning: GITHUB_TOKEN not set — limited to 60 req/hr.",
-              file=sys.stderr)
+        print("Warning: GITHUB_TOKEN not set — limited to 60 req/hr.", file=sys.stderr)
 
     known_refs, known_ids = existing_repo_refs()
     known_repository_identities = existing_repository_identities()
@@ -165,8 +185,7 @@ def main():
                 discovered.setdefault(repo.get("full_name", ref), repo)
             else:
                 print(f"Could not discover required plugin {ref}", file=sys.stderr)
-        print(f"Discovered {len(discovered)} candidate plugin repos.",
-              file=sys.stderr)
+        print(f"Discovered {len(discovered)} candidate plugin repos.", file=sys.stderr)
 
     category_cache = load_category_cache()
     category_cache.update(existing_meta_categories())
@@ -182,8 +201,10 @@ def main():
     if package_id:
         records = [record for record in records if record["id"] == package_id]
         if not records:
-            print(f"Could not find scraped plugin package {package_id!r}.",
-                  file=sys.stderr)
+            print(
+                f"Could not find scraped plugin package {package_id!r}.",
+                file=sys.stderr,
+            )
             return 1
 
     updated = []
@@ -192,8 +213,10 @@ def main():
             continue
         repo = fetch_repo(record["ref"])
         if not repo:
-            print(f"Could not refresh {record['rel_path']}: repo not found",
-                  file=sys.stderr)
+            print(
+                f"Could not refresh {record['rel_path']}: repo not found",
+                file=sys.stderr,
+            )
             continue
 
         if record["category"] == "patches" and not looks_like_zen_icon_pack_repo(repo):
@@ -205,7 +228,11 @@ def main():
             or (record["category"] if record["category"] in VALID_CATEGORIES else "")
             or classify_category(repo)
         )
-        kind = KIND_ICON_PACK if looks_like_zen_icon_pack_repo(repo) or record["category"] == "iconpacks" else KIND_PLUGIN
+        kind = (
+            KIND_ICON_PACK
+            if looks_like_zen_icon_pack_repo(repo) or record["category"] == "iconpacks"
+            else KIND_PLUGIN
+        )
         if kind == KIND_ICON_PACK:
             category = "iconpacks"
         category_cache[repo_norm] = category
@@ -213,52 +240,92 @@ def main():
         full_name = repo.get("full_name", record["ref"])
         releases = fetch_releases(full_name)
         if releases is None:
-            print(f"Could not refresh {record['rel_path']}: releases unavailable",
-                  file=sys.stderr)
+            print(
+                f"Could not refresh {record['rel_path']}: releases unavailable",
+                file=sys.stderr,
+            )
             continue
         release = newest_stable_release(releases)
-        if kind == KIND_ICON_PACK and not any(asset.get("name", "").lower().endswith(".zip") for asset in (release or {}).get("assets", [])):
+        if kind == KIND_ICON_PACK and not any(
+            asset.get("name", "").lower().endswith(".zip")
+            for asset in (release or {}).get("assets", [])
+        ):
             verb = "Would remove" if args.dry_run else "Removing"
-            print(f"{verb} {record['rel_path']}: no stable release ZIP", file=sys.stderr)
+            print(
+                f"{verb} {record['rel_path']}: no stable release ZIP", file=sys.stderr
+            )
             if not args.dry_run:
-                for path in (record["path"], os.path.join(os.path.dirname(record["path"]), "versions.json")):
+                for path in (
+                    record["path"],
+                    os.path.join(os.path.dirname(record["path"]), "versions.json"),
+                ):
                     if os.path.isfile(path):
                         os.remove(path)
-            updated.append({"id": record["id"], "path": record["rel_path"], "removed": True})
+            updated.append(
+                {"id": record["id"], "path": record["rel_path"], "removed": True}
+            )
             continue
-        icon_pack_colors = fetch_icon_pack_colors(releases, record["fields"]) if kind == KIND_ICON_PACK else None
+        icon_pack_colors = (
+            fetch_icon_pack_colors(releases, record["fields"])
+            if kind == KIND_ICON_PACK
+            else None
+        )
         prerelease = newest_prerelease(releases)
         alpha = newest_alpha_release(releases) if record["id"] == "zen-ui" else None
         package_dir = os.path.dirname(record["path"])
-        release_notes_url, release_notes_hash, release_notes_changed, release_notes_resolved = cache_release_notes(
-            releases, package_dir, args.dry_run
-        )
+        (
+            release_notes_url,
+            release_notes_hash,
+            release_notes_changed,
+            release_notes_resolved,
+        ) = cache_release_notes(releases, package_dir, args.dry_run)
         if not release_notes_resolved:
-            print(f"Could not refresh {record['rel_path']}: release notes unavailable",
-                  file=sys.stderr)
+            print(
+                f"Could not refresh {record['rel_path']}: release notes unavailable",
+                file=sys.stderr,
+            )
             continue
-        prerelease_notes_url, prerelease_notes_hash, prerelease_notes_changed, prerelease_notes_resolved = cache_release_notes(
+        (
+            prerelease_notes_url,
+            prerelease_notes_hash,
+            prerelease_notes_changed,
+            prerelease_notes_resolved,
+        ) = cache_release_notes(
             releases, package_dir, args.dry_run, "PRERELEASE_NOTES.md", prerelease=True
         )
         if not prerelease_notes_resolved:
-            print(f"Could not refresh {record['rel_path']}: prerelease notes unavailable",
-                  file=sys.stderr)
+            print(
+                f"Could not refresh {record['rel_path']}: prerelease notes unavailable",
+                file=sys.stderr,
+            )
             continue
         readme_url, readme_hash, readme_changed, readme_resolved = cache_readme(
             repo.get("full_name", record["ref"]), package_dir, args.dry_run
         )
         if not readme_resolved:
-            print(f"Could not refresh {record['rel_path']}: README unavailable",
-                  file=sys.stderr)
+            print(
+                f"Could not refresh {record['rel_path']}: README unavailable",
+                file=sys.stderr,
+            )
             continue
         _meta_id, meta_text, summary = build_meta(
-            repo, release, known_ids, category, meta_id=record["id"],
-            kind=kind, name_override=pinned_name(record),
-            readme_url=readme_url, readme_hash=readme_hash,
-            release_notes_url=release_notes_url, release_notes_hash=release_notes_hash,
-            prerelease=prerelease, prerelease_notes_url=prerelease_notes_url,
+            repo,
+            release,
+            known_ids,
+            category,
+            meta_id=record["id"],
+            kind=kind,
+            name_override=pinned_name(record),
+            readme_url=readme_url,
+            readme_hash=readme_hash,
+            release_notes_url=release_notes_url,
+            release_notes_hash=release_notes_hash,
+            prerelease=prerelease,
+            prerelease_notes_url=prerelease_notes_url,
             prerelease_notes_hash=prerelease_notes_hash,
-            releases=releases, preserved_fields=record["fields"], scraped_at=scraped_at,
+            releases=releases,
+            preserved_fields=record["fields"],
+            scraped_at=scraped_at,
             alpha=alpha,
             icon_pack_colors=icon_pack_colors,
         )
@@ -267,8 +334,12 @@ def main():
             os.path.dirname(record["rel_path"]), "versions.json"
         )
 
-        if (meta_text == record["content"] and not readme_changed
-                and not release_notes_changed and not prerelease_notes_changed):
+        if (
+            meta_text == record["content"]
+            and not readme_changed
+            and not release_notes_changed
+            and not prerelease_notes_changed
+        ):
             continue
 
         if args.dry_run and meta_text != record["content"]:
@@ -301,23 +372,36 @@ def main():
             continue
         repo = item
         if is_koplugin(repo) and looks_like_koreader_patch_repo(repo):
-            print(f"Skipping unsupported mixed patch/plugin repository {full_name}",
-                  file=sys.stderr)
+            print(
+                f"Skipping unsupported mixed patch/plugin repository {full_name}",
+                file=sys.stderr,
+            )
             continue
         if not is_eligible_koplugin(repo, args.exclude_forks):
             continue
 
         extra = EXTRA_PLUGIN_REPOS.get(norm)
         kind = KIND_ICON_PACK if looks_like_zen_icon_pack_repo(repo) else KIND_PLUGIN
-        candidate_id = extra["id"] if extra else make_id(
-            repo.get("name", ""), known_ids if kind == KIND_ICON_PACK else set()
+        candidate_id = (
+            extra["id"]
+            if extra
+            else make_id(
+                repo.get("name", ""), known_ids if kind == KIND_ICON_PACK else set()
+            )
         )
         candidate_identity = repository_identity(repo.get("full_name", full_name))
-        if candidate_id in known_ids or candidate_identity in known_repository_identities:
+        if (
+            candidate_id in known_ids
+            or candidate_identity in known_repository_identities
+        ):
             print(f"Skipping duplicate package {full_name}", file=sys.stderr)
             continue
 
-        category = "iconpacks" if kind == KIND_ICON_PACK else category_cache.get(norm) or classify_category(repo)
+        category = (
+            "iconpacks"
+            if kind == KIND_ICON_PACK
+            else category_cache.get(norm) or classify_category(repo)
+        )
         category_cache[norm] = category
 
         releases = fetch_releases(full_name)
@@ -325,14 +409,26 @@ def main():
             print(f"Could not add {full_name}: releases unavailable", file=sys.stderr)
             continue
         release = newest_stable_release(releases)
-        if kind == KIND_ICON_PACK and not any(asset.get("name", "").lower().endswith(".zip") for asset in (release or {}).get("assets", [])):
+        if kind == KIND_ICON_PACK and not any(
+            asset.get("name", "").lower().endswith(".zip")
+            for asset in (release or {}).get("assets", [])
+        ):
             continue
-        icon_pack_colors = fetch_icon_pack_colors(releases) if kind == KIND_ICON_PACK else None
+        icon_pack_colors = (
+            fetch_icon_pack_colors(releases) if kind == KIND_ICON_PACK else None
+        )
         prerelease = newest_prerelease(releases)
         meta_id, meta_text, summary = build_meta(
-            repo, release, known_ids, category, meta_id=candidate_id,
-            kind=kind, name_override=extra["name"] if extra else None,
-            releases=releases, scraped_at=scraped_at, icon_pack_colors=icon_pack_colors,
+            repo,
+            release,
+            known_ids,
+            category,
+            meta_id=candidate_id,
+            kind=kind,
+            name_override=extra["name"] if extra else None,
+            releases=releases,
+            scraped_at=scraped_at,
+            icon_pack_colors=icon_pack_colors,
         )
         known_refs.add(norm)
         if candidate_identity:
@@ -340,23 +436,40 @@ def main():
 
         dest_dir = os.path.join(KOREADER_DIR, package_dir_name(meta_id, kind))
         dest = os.path.join(dest_dir, ".meta")
-        release_notes_url, release_notes_hash, _release_notes_changed, _release_notes_resolved = cache_release_notes(
-            releases, dest_dir, args.dry_run
-        )
-        prerelease_notes_url, prerelease_notes_hash, _prerelease_notes_changed, _prerelease_notes_resolved = cache_release_notes(
+        (
+            release_notes_url,
+            release_notes_hash,
+            _release_notes_changed,
+            _release_notes_resolved,
+        ) = cache_release_notes(releases, dest_dir, args.dry_run)
+        (
+            prerelease_notes_url,
+            prerelease_notes_hash,
+            _prerelease_notes_changed,
+            _prerelease_notes_resolved,
+        ) = cache_release_notes(
             releases, dest_dir, args.dry_run, "PRERELEASE_NOTES.md", prerelease=True
         )
         readme_url, readme_hash, _readme_changed, _readme_resolved = cache_readme(
             repo.get("full_name", full_name), dest_dir, args.dry_run
         )
         meta_id, meta_text, summary = build_meta(
-            repo, release, known_ids, category, meta_id=meta_id,
-            kind=kind, name_override=extra["name"] if extra else None,
-            readme_url=readme_url, readme_hash=readme_hash,
-            release_notes_url=release_notes_url, release_notes_hash=release_notes_hash,
-            prerelease=prerelease, prerelease_notes_url=prerelease_notes_url,
+            repo,
+            release,
+            known_ids,
+            category,
+            meta_id=meta_id,
+            kind=kind,
+            name_override=extra["name"] if extra else None,
+            readme_url=readme_url,
+            readme_hash=readme_hash,
+            release_notes_url=release_notes_url,
+            release_notes_hash=release_notes_hash,
+            prerelease=prerelease,
+            prerelease_notes_url=prerelease_notes_url,
             prerelease_notes_hash=prerelease_notes_hash,
-            releases=releases, scraped_at=scraped_at,
+            releases=releases,
+            scraped_at=scraped_at,
             icon_pack_colors=icon_pack_colors,
         )
         if readme_url:

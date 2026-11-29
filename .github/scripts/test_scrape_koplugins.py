@@ -136,22 +136,6 @@ class PluginScraperTests(unittest.TestCase):
                 self.assertIn("assets.0.url=https://example.com/solar-arm.zip\n", content)
                 self.assertNotIn("source_url=", content)
 
-    def test_five_star_minimum_for_plugins_and_patches(self):
-        repo = {"name": "myclippings.koplugin", "stargazers_count": 5}
-        self.assertTrue(scrape_koplugins.is_eligible_koplugin(repo, False))
-        self.assertTrue(scrape_kopatches.is_eligible_patch_repo(
-            {"name": "KOReader.patches", "stargazers_count": 5}, False
-        ))
-        self.assertFalse(scrape_koplugins.is_eligible_koplugin(repo | {"stargazers_count": 4}, False))
-        self.assertFalse(scrape_kopatches.is_eligible_patch_repo(
-            {"name": "KOReader.patches", "stargazers_count": 4}, False
-        ))
-        for fields in ({"archived": True}, {"pushed_at": "2000-01-01T00:00:00Z"}):
-            with self.subTest(fields=fields):
-                self.assertFalse(scrape_koplugins.is_eligible_koplugin(repo | fields, False))
-        self.assertTrue(scrape_koplugins.is_eligible_koplugin(repo | {"fork": True}, False))
-        self.assertFalse(scrape_koplugins.is_eligible_koplugin(repo | {"fork": True}, True))
-
     def test_koreader_plugin_topic_variants_are_discovered_and_eligible(self):
         for topic in ("koreader-plugin", "koreader-plugins"):
             with self.subTest(topic=topic):
@@ -160,14 +144,14 @@ class PluginScraperTests(unittest.TestCase):
                     "full_name": "owner/example",
                     "topics": [topic],
                 }
-                self.assertTrue(scrape_koplugins.is_koplugin(repo))
+                self.assertTrue(scrape_koplugins.is_eligible_koplugin(repo, False))
 
         self.assertIn(
-            f"topic:koreader-plugin stars:>={scrape_common.MIN_STARS} fork:true",
+            "topic:koreader-plugin fork:true",
             scrape_koplugins.PLUGIN_QUERIES,
         )
         self.assertIn(
-            f"topic:koreader-plugins stars:>={scrape_common.MIN_STARS} fork:true",
+            "topic:koreader-plugins fork:true",
             scrape_koplugins.PLUGIN_QUERIES,
         )
 
@@ -183,7 +167,7 @@ class PluginScraperTests(unittest.TestCase):
 
         self.assertFalse(scrape_koplugins.is_eligible_koplugin(repo, False))
 
-    def test_extra_repo_is_added_below_threshold_with_fixed_id(self):
+    def test_extra_repo_is_added_without_plugin_name_or_topic_with_fixed_id(self):
         repo = {
             "owner": {"login": "xZenLabs"},
             "name": "zen-fm",

@@ -10,7 +10,6 @@ import urllib.parse
 from scrape_common import (
     KIND_PATCH,
     KOREADER_DIR,
-    MIN_STARS,
     PATCH_CATEGORY,
     build_meta,
     cache_release_notes,
@@ -22,7 +21,6 @@ from scrape_common import (
     fetch_releases,
     fetch_repo,
     fetch_tree,
-    is_inactive,
     load_blacklist,
     looks_like_koreader_patch_repo,
     looks_like_zen_icon_pack_repo,
@@ -39,17 +37,15 @@ from scrape_common import (
 )
 
 PATCH_QUERIES = (
-    f"topic:koreader-user-patch stars:>={MIN_STARS} fork:true",
-    f"KOReader.patches in:name stars:>={MIN_STARS} fork:true",
+    "topic:koreader-user-patch fork:true",
+    "KOReader.patches in:name fork:true",
 )
 
 
 def is_eligible_patch_repo(repo, exclude_forks):
     return (
-        repo.get("stargazers_count", 0) >= MIN_STARS
-        and not repo.get("archived")
+        not repo.get("archived")
         and (not exclude_forks or not repo.get("fork"))
-        and not is_inactive(repo)
         and looks_like_koreader_patch_repo(repo)
     )
 

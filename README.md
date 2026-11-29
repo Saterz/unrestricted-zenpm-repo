@@ -1,6 +1,8 @@
-# ZenPM Default Package Repository
+# Unrestricted ZenPM Repo
 
-[Add to ZenPM](zenpm://add-repo?name=ZenLabs%20Repo&url=https://xzenlabs.github.io/repo/)
+An unofficial package repository for [Zen Package Manager (ZenPM)](https://github.com/xZenLabs/zen-pm) on jailbroken Kindle and Kobo devices.
+
+[Add to ZenPM](zenpm://add-repo?name=Unrestricted%20ZenPM%20Repo&url=https://xzenlabs.github.io/repo/)
 
 ## Requirements for automatic inclusion
 
@@ -11,12 +13,9 @@ needed for automatic discovery. Other package types are outside this process.
 
 ### Common requirements
 
-- **Public GitHub repository.** Plugins and patches require at least 5 stars;
-  repositories tagged `zen-icon-pack` have no star minimum. Forks are eligible too.
+- **Public GitHub repository.** Forks are eligible too. The scraper does not
+  require a minimum star count or recent activity.
 - **Not archived.**
-- **Recent activity:** the scraper rejects repositories whose GitHub
-  `pushed_at` timestamp is more than 730 whole days old. It does not reject a
-  repository if that timestamp is missing or cannot be parsed.
 - **Not a duplicate:** the repository must not already be cataloged, its
   generated package ID must not already be taken, and its normalized
   owner/repository identity must not match an existing package. Package IDs
@@ -85,13 +84,12 @@ Patch discovery rejects repositories containing a directory ending in
 
 ZenFM (`xzenlabs/zen-fm`) and ZenPM (`xzenlabs/zen-pm`) are explicitly listed in
 `EXTRA_PLUGIN_REPOS` in [scrape_koplugins.py](.github/scripts/scrape_koplugins.py).
-They bypass the star minimum and plugin name/topic requirement. The other
-eligibility checks still apply.
+They bypass the plugin name/topic requirement. The other eligibility checks
+still apply.
 
-These rules govern **new additions**. Already scraped packages continue to be
-refreshed without rechecking the star or inactivity threshold; blacklisted
-repositories are excluded from refreshes too. GitHub API failures or rate
-limits can delay discovery or addition, even when a repository qualifies.
+These rules govern **new additions**. Blacklisted repositories are excluded
+from both additions and refreshes. GitHub API failures or rate limits can
+delay discovery or addition, even when a repository qualifies.
 
 ## Key Generation
 
@@ -111,11 +109,11 @@ Add the private key as a GitHub Actions secret named `ZENPM_PRIVATE_KEY` so the 
 gh secret set ZENPM_PRIVATE_KEY --body "$(cat zenpm-key)"
 ```
 
-The signing is handled automatically on every push to `main` — no manual re-signing needed.
+The GitHub Pages deploy workflow regenerates and signs the published manifest.
 
 ## Signature Verification
 
-All package manifests in this repository are signed with an ed25519 key. Verify `manifest.json` with the public key below:
+The GitHub Pages manifest is signed with an ed25519 key. To verify the published `manifest.json`, use its matching `manifest.json.sig` and the public key below. The checked-in manifest is regenerated separately and may not match the checked-in signature.
 
 ```
 -----BEGIN PUBLIC KEY-----
@@ -140,14 +138,12 @@ openssl pkeyutl -sign -inkey zenpm-key -in manifest.json -rawin -out manifest.js
 - `zenpm-key.pub` — public key distributed with ZenPM
 
 
-Default package repository for [xZenLabs/zen-pm](https://github.com/xZenLabs/zen-pm) — the package manager for jailbroken Kindle and Kobo devices.
-
 ## How to use
 
 Add this repo to your ZenPM instance:
 
 ```sh
-zenpm repo add default https://xzenlabs.github.io/repo/
+zenpm repo add unrestricted-zenpm-repo https://xzenlabs.github.io/repo/
 zenpm repo refresh
 ```
 

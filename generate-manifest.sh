@@ -42,7 +42,7 @@ json_escape() {
     printf '  "schema_version": "1",\n'
     printf '  "repo": {\n'
     printf '    "id": "ZenLabs",\n'
-    printf '    "name": "ZenLabs Repo",\n'
+    printf '    "name": "Unrestricted ZenPM Repo",\n'
     printf '    "url": "https://repo.zen-labs.org/",\n'
     printf '    "icon_url": "https://repo.zen-labs.org/favicon.svg"\n'
     printf '  },\n'

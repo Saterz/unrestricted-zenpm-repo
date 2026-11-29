@@ -1,8 +1,8 @@
 ---
 ---
-# Contributing to this project
+# Contributing to Unrestricted ZenPM Repo
 
-Thank you for your interest in contributing. This project is a small, focused repository — contributions that keep it clean, minimal, and well-behaved are most welcome.
+Thank you for your interest in contributing to this unofficial ZenPM package repository. Contributions that keep it clean, minimal, and well-behaved are most welcome.
 
 ## Ways to contribute
 

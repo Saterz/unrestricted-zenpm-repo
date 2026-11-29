@@ -32,10 +32,10 @@ Reported vulnerabilities will be reviewed and responded to as promptly as possib
 
 ## Scope
 
-This repository is the default package repository for the [Zen Package Manager (ZenPM)](https://github.com/xZenLabs/ZenPackageManager). It is served as static content via GitHub Pages and does not run a server, handle authentication, or process external user data. The primary security surface is:
+Unrestricted ZenPM Repo is an unofficial package repository compatible with [Zen Package Manager (ZenPM)](https://github.com/xZenLabs/zen-pm). It is served as static content via GitHub Pages and does not run a server, handle authentication, or process external user data. The primary security surface is:
 
 - The package catalog (`manifest.json`), which is signed with an ed25519 key and verified by ZenPM clients before use
 - The per-package `install.sh` / `uninstall.sh` scripts, which run on the user's device when a package is installed or removed
-- The manifest signing and deploy workflow in `.github/`, which signs `manifest.json` on push using a private key stored as a secret
+- The GitHub Pages deploy workflow in `.github/`, which signs the published `manifest.json` using a private key stored as a secret
 
 Out-of-scope reports (e.g. vulnerabilities in the ZenPM client itself, in the packaged software distributed through this repository, or in the underlying device OS) should be directed to the appropriate upstream project.
