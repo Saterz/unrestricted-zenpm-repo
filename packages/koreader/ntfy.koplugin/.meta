@@ -1,0 +1,18 @@
+# Ntfy plugin for KOReader
+# https://github.com/tristinbaker/ntfy.koplugin
+# zenpm:auto-scraped
+id=ntfy
+name=Ntfy
+version=source
+description=A KOReader plugin allowing you to receive notifications from your configured ntfy topic.
+author=tristinbaker
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tristinbaker/ntfy.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ntfy.koplugin/README.md
+readme_hash=52dda9c2bbee7efcf8155c8e335f55847ae17f39
+source_type=source
+source_url=https://codeload.github.com/tristinbaker/ntfy.koplugin/zip/refs/heads/main

@@ -1,0 +1,33 @@
+# Warmer Game plugin for KOReader
+# https://github.com/beater-studios/warmer_game.koplugin
+# zenpm:auto-scraped
+id=warmer-game
+name=Warmer Game
+version=0.1.2
+description=Find the secret word by its meaning. A word guessing game for KOReader in Portuguese, English and Spanish, with a word of the day and free play.
+author=beater-studios
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/beater-studios/warmer_game.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-10T02:18:52Z
+readme_url=packages/koreader/warmer-game.koplugin/README.md
+readme_hash=7ca5dbd4707c506645a94c86f7ea85f6e0711616
+release_notes_url=packages/koreader/warmer-game.koplugin/RELEASE_NOTES.md
+release_notes_hash=a97666a51652f99fb63985aeac43b8dd2a359603ae8198e3154fc5c33da7961e
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"warmer_game.koplugin-100d.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.2/warmer_game.koplugin-100d.zip","size":9967168,"digest":"sha256:22217bbf4fbf60ff9a02fc19fb42977ab7cfd9f0b27ae320e78dc25cbba4144b"},{"name":"warmer_game.koplugin-300d.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.2/warmer_game.koplugin-300d.zip","size":28365915,"digest":"sha256:f5d92a5b0220e687c7e5360e36ed4aa607529ce4588ae9a8de4d400e7e218175"},{"name":"warmer_game.koplugin.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.2/warmer_game.koplugin.zip","size":14258328,"digest":"sha256:73c49697069e811d130bbbb5172e97b53d0add414152ea63b374810a182dec97"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"warmer_game.koplugin-100d.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.1/warmer_game.koplugin-100d.zip","size":9956914,"digest":"sha256:3053bc3c9ef53c488433b1a6a4933845b96cdb26da135c3b4aefd752a2632d39"},{"name":"warmer_game.koplugin-300d.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.1/warmer_game.koplugin-300d.zip","size":28355661,"digest":"sha256:3a5294340ee00a3da4c55aea400fe372253e65198307be89ca011de12f649bbf"},{"name":"warmer_game.koplugin.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.1/warmer_game.koplugin.zip","size":14248074,"digest":"sha256:0d7e2502a204bc7c48b3cbd851b29ce9f451eb5fb485f7f467b04d6b2f887923"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"warmer_game.koplugin-100d.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.0/warmer_game.koplugin-100d.zip","size":9900156,"digest":"sha256:fd3e503e21b8213495c899b893ce9de795459cc112ff1363bea540cfeba0af43"},{"name":"warmer_game.koplugin-300d.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.0/warmer_game.koplugin-300d.zip","size":28298903,"digest":"sha256:d99fec2667c4d3e87a79917318a3f5e2e74982e2dbceadb0b6e147560074646c"},{"name":"warmer_game.koplugin.zip","url":"https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.0/warmer_game.koplugin.zip","size":14191316,"digest":"sha256:e027d3ea0c684df27f1fa6c342af9acec2a8410d9382d78cd02ef801e1e68b4d"}],"name":"v0.1.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=warmer_game.koplugin-100d.zip
+assets.0.url=https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.2/warmer_game.koplugin-100d.zip
+assets.0.size=9967168
+assets.1.arch=any
+assets.1.asset=warmer_game.koplugin-300d.zip
+assets.1.url=https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.2/warmer_game.koplugin-300d.zip
+assets.1.size=28365915
+assets.2.arch=any
+assets.2.asset=warmer_game.koplugin.zip
+assets.2.url=https://github.com/beater-studios/warmer_game.koplugin/releases/download/v0.1.2/warmer_game.koplugin.zip
+assets.2.size=14258328

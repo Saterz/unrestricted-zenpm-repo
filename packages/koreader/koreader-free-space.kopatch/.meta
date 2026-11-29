@@ -1,0 +1,21 @@
+# Koreader Free Space patch for KOReader
+# https://github.com/Anamolia/koreader-free-space
+# zenpm:auto-scraped
+id=koreader-free-space
+name=Koreader Free Space
+version=source
+description=KOReader user patch: mostra o espaço livre no rodapé da pasta de livros. Testado no Kindle Colorsoft.
+author=Anamolia
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Anamolia/koreader-free-space
+stars=0
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-free-space.kopatch/README.md
+readme_hash=76f10faea969b8668b55f738b9a9a9c12212854d
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-espaco-livre.lua
+assets.0.url=https://raw.githubusercontent.com/Anamolia/koreader-free-space/main/patches/2-espaco-livre.lua
+assets.0.size=2467

@@ -1,69 +1,12 @@
-# 3.1.0 · 2026-11-16
+# v1.0.0 · 2026-03-30
 
-What's New in Simple UI v3.1.0
+Fleshed out the Currently Reading Module.
 
-- Flat Library View and Cross-Folder Series Grouping;
-- Per-Tab Views, Sorting, and Grid Size Controls;
-- Redesigned List Rows and Book Progress Bars;
-- Reorganized Settings and Faster On-Demand Startup;
-- Book Cover Window with Online Cover Search;
-- Connected Collections from Virtual Folders;
-- Hide Home Screen Pages and Reading History Entries;
-- File Manager Menu-Hiding Layout in Reader;
-- Reading Goals Alignment and Tiny Critter Visual Tweaks;
-- Navigation and Bug fixes Fixes
+- New stuff added to choose from.
+- Added two column support.
 
-# 3.0.3 · 2026-11-07
+That's the short version.
 
-What's New in Simple UI v3.0.3
+Download the module_currently.lua below and overwrite the existing file in simpleui.koplugin/desktop_modules
 
-- Cover Deck Improvements: Match tilted cover buffer type to screen specifications, and refine text truncation and character width ratio handling for non-Latin titles;
-- Apply visual refinements and tweaks to the Tiny Critter;
-- Fix Collections management by restoring missing sort options in Arrange Collections;
-- Stop foreign menus from unnecessarily refreshing the bottom navigation bar;
-- Sync bold clone orig_size during scaled getFace operations to ensure font rendering stability;
-- Update patch compatibility checks to automatically flag incompatible patches;
-
-# 3.0.2 · 2026-10-30
-
-What's New in Simple UI v3.0.2
-
-- Tiny Critter Updates: Introduce Hazel (a little witch companion), add mini-games and quotes on request, implement richer per-character voice phrases, enable quick settings access from both the module and status bar, and document all 12 custom phrase moods;
-- Add optional full-screen flash on every page turn for the Home Screen;
-- Add grid layout support to the Quick Actions Row;
-- Add "Style > Hidden Menu Items" settings to hide specific menu entries with live application and per-submenu control;
-- Show Bluetooth status on additional supported devices;
-- Boost startup performance by deferring library listings, and automatically disable conflicting user patches on boot;
-- Reduce Home Screen ghosting and enable dithering when active wallpapers or covers are displayed;
-- Auto-close action sheets when toast widgets appear on top, and make long messages scrollable instead of overflowing;
-- Fix pagination chevron visibility issues during UI resizes and restyling;
-- Fix Library hold-dialog column layout, preserve folder readability flags, and allow Dispatcher actions from Custom Screens to reach the File Manager;
-
-# 3.0.1 · 2026-10-27
-
-What's New in Simple UI v3.0.1
-
-- Add category grouping to the "Add Module" picker on the home screen;
-- Add stacking and free-width layout options to the screen grid;
-- Add automatic recovery from corrupt bookinfo cache databases in the Library;
-- Support case-insensitive searching and sorting in the Library for non-Latin scripts;
-- Fix automatic updates for Reading Stats cards past the first page;
-- Preserve original cover colors in Coverdeck's "Flow" layout while Night Mode is active;
-- Fix UI rendering bugs on the topbar, transparent wallpaper bars, and menu closures;
-- Reorganize detailed documentation into /docs and refresh the README.
-
-# 3.0.0 · 2026-10-24
-
-What's New in Simple UI v3.0
-
-Add Accent Color customization for supported color devices (with grayscale fallback for monochrome displays);
-Overhaul Reading Stats module with new Detailed Mode, built-in charts, category-grouped metrics, paginated grid layout, and per-card visual customization;
-Add live layout preview in settings and quick-adjust popup menu for Bento Grid homepages;
-Revamp Library UI with a compact tabbed title bar, resizable navigation elements, and Series sub-groupings in Author/Tag views;
-Introduce Tiny Critter reading companion with customizable decor, interactive dialogs, and daily challenges;
-Add Tabbed Grid module to categorize and jump between book lists directly from the home screen;
-Add dedicated Reader Mode to the Quick Settings bar;
-Add new "Flow" layout option to the Coverdeck module;
-Add backdrop opacity controls to improve readability over active wallpapers;
-Redesign dialog box UI across the entire plugin for a cleaner, cohesive aesthetic;
-General bug fixes and performance optimizations.
+If you've deselected something from the left column, you have to go back out to the home screen in order to select it for the right column and vice-versa.

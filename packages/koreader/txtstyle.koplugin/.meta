@@ -1,0 +1,23 @@
+# Txtstyle plugin for KOReader
+# https://github.com/doudou-xsz/txtstyle.koplugin
+# zenpm:auto-scraped
+id=txtstyle
+name=Txtstyle
+version=1.1.0
+description=Persistent text styling for .txt files in KOReader
+author=doudou-xsz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/doudou-xsz/txtstyle.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-17T15:39:05Z
+readme_url=packages/koreader/txtstyle.koplugin/README.md
+readme_hash=935751a76dc5ea10cd69854a743fe1bc1f035fe9
+release_notes_url=packages/koreader/txtstyle.koplugin/RELEASE_NOTES.md
+release_notes_hash=2c277866c32cf31cbb23e3d4f6c472ef7f253d32ef4ac0957ed5b72b5936101e
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"txtstyle.koplugin.zip","url":"https://github.com/doudou-xsz/txtstyle.koplugin/releases/download/v1.1.0/txtstyle.koplugin.zip","size":25888,"digest":"sha256:4a0a2f22f1e064411544572f24a65f2b3905e6916b02f0df8619f2787f466c3d"}],"name":"txtstyle.koplugin v1.1.0"}]
+source_type=release
+source_asset=txtstyle.koplugin.zip
+size=25888

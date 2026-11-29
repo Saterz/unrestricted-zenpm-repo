@@ -1,0 +1,23 @@
+# Kofb plugin for KOReader
+# https://github.com/Gh9518/kofb.koplugin
+# zenpm:auto-scraped
+id=kofb
+name=Kofb
+version=1.1.6
+description=KOReader 快捷方式插件：在 KOReader 内一键启动/关闭 Kindle 网页文件管理器 2，不用退出 KOReader、不另装 filebrowser（复用 KUAL 扩展包）。
+author=Gh9518
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Gh9518/kofb.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-23T09:05:36Z
+readme_url=packages/koreader/kofb.koplugin/README.md
+readme_hash=5dd886df851660fa15782ed6386ebb0fea97af6a
+release_notes_url=packages/koreader/kofb.koplugin/RELEASE_NOTES.md
+release_notes_hash=b0dfabaccd3506918ddee6ac705724fa25502e7e3a9d4730d9f421e35a087bba
+releases=[{"tag_name":"v1.1.6","assets":[{"name":"kofb.koplugin_v1.1.6.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.6/kofb.koplugin_v1.1.6.zip","size":18299,"digest":"sha256:6eb889dd14f793735f769c1a36844eb5847b3520116749c5500097a68221c9ee"}],"name":"v1.1.6 — 根治锁屏后解锁不了/硬重启"},{"tag_name":"v1.1.5","assets":[{"name":"kofb.koplugin_v1.1.5.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.5/kofb.koplugin_v1.1.5.zip","size":18578,"digest":"sha256:f52339c7ab6c6198c7e40213e58ae9c28a4b877d6dc541edcd1bf4f77e687840"}],"name":"v1.1.5 — 异步探针根治看护卡屏"},{"tag_name":"v1.1.4","assets":[{"name":"kofb.koplugin_v1.1.4.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.4/kofb.koplugin_v1.1.4.zip","size":17324,"digest":"sha256:e78a591b58e8e4a3e9e5039f83b7ba6c08b9c1bae4ae13011de714a7ca50ea73"}],"name":"v1.1.4 — 根治息屏卡死（需按电源键硬重启）"},{"tag_name":"v1.1.3","assets":[{"name":"kofb.koplugin_v1.1.3.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.3/kofb.koplugin_v1.1.3.zip","size":16836,"digest":"sha256:79cc51f10e405c08da95f9c65be60b6aff7b01d904637a43224abbcab775c858"}],"name":"v1.1.3 — 修复传输中被误判无传输"},{"tag_name":"v1.1.2","assets":[{"name":"kofb.koplugin_v1.1.2.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.2/kofb.koplugin_v1.1.2.zip","size":15829,"digest":"sha256:fe43a2d2e3e8a5c17a9c0104a2ee1ee22bab8b55d5ad38fb7555908b61b3f376"}],"name":"v1.1.2 — 结构化日志 / 更新说明优化"},{"tag_name":"v1.1.1","assets":[{"name":"kofb.koplugin_v1.1.1.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.1/kofb.koplugin_v1.1.1.zip","size":15373,"digest":"sha256:0b999e609e3c64bceab5ee570169c6204491a3a6434eb1d09b2df361b58f1546"}],"name":"v1.1.1 — 修复自动关闭失效 / 锁不住屏"},{"tag_name":"v1.1.0","assets":[{"name":"kofb.koplugin_v1.1.0.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.1.0/kofb.koplugin_v1.1.0.zip","size":14428,"digest":"sha256:ae49dee0ca542c3130017fdebf589d87fa34624624b2f6cdb8f2db0d7b5c1723"}],"name":"v1.1.0 — 活动感知常亮 / 可正常息屏省电"},{"tag_name":"v1.0.9","assets":[{"name":"kofb.koplugin_v1.0.9.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.0.9/kofb.koplugin_v1.0.9.zip","size":13016,"digest":"sha256:af505986a1a88c976beddc7cb39df71d4d10706b68903cd6574f0da30ad27bea"}],"name":"v1.0.9 — 修复锁屏卡死"},{"tag_name":"v1.0.8","assets":[{"name":"kofb.koplugin_v1.0.8.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.0.8/kofb.koplugin_v1.0.8.zip","size":11695,"digest":"sha256:d637812bc16b13480087dc6b4d035518f74745b73f7451296483b1d5be3a9b53"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"kofb.koplugin_v1.0.7.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.0.7/kofb.koplugin_v1.0.7.zip","size":10593,"digest":"sha256:b36b38b6df668099519ce6738852d90eec801723ddfaf9848cb96997fa696c39"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"kofb.koplugin_v1.0.6.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.0.6/kofb.koplugin_v1.0.6.zip","size":9890,"digest":"sha256:c447d08559ab7ebbcc9b0834cc8935784b5449d5a92d60fd0805e10512b6e6b2"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"kofb.koplugin_v1.0.5.zip","url":"https://github.com/Gh9518/kofb.koplugin/releases/download/v1.0.5/kofb.koplugin_v1.0.5.zip","size":8753,"digest":"sha256:c3cfde25c2a4fb6ae35227ea5aef15239c5cf5153c825124643491566bb7e76c"}],"name":"kofb.koplugin v1.0.5"}]
+source_type=release
+source_asset=kofb.koplugin_v1.1.6.zip
+size=18299

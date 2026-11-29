@@ -1,0 +1,23 @@
+# Pronunciation plugin for KOReader
+# https://github.com/karsyboy/pronunciation.koplugin
+# zenpm:auto-scraped
+id=pronunciation
+name=Pronunciation
+version=1.0.0
+description=Offline IPA and readable pronunciation lookup for KOReader
+author=karsyboy
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/karsyboy/pronunciation.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-10T18:55:03Z
+readme_url=packages/koreader/pronunciation.koplugin/README.md
+readme_hash=2259ded04618db067f75a136c4562d4d3295bade
+release_notes_url=packages/koreader/pronunciation.koplugin/RELEASE_NOTES.md
+release_notes_hash=cc8c469556a32f740080f6d6007d6b544acc500c4d6b6c5ef7b84ed0a79be5a8
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"pronunciation.koplugin-1.0.0.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v1.0.0/pronunciation.koplugin-1.0.0.zip","size":10574885,"digest":"sha256:fe2223437388502cb7b1ceec702291c0ab876257a274eb03e0aa71988766656e"}],"name":"Pronunciation 1.0.0"},{"tag_name":"v0.6.2","assets":[{"name":"pronunciation.koplugin-0.6.2.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.6.2/pronunciation.koplugin-0.6.2.zip","size":12302942,"digest":"sha256:1fc10444e4d841c45842f0c7c4d120c430631fba8129e97c76936dc53f43a5e7"}],"name":"Pronunciation 0.6.2"},{"tag_name":"v0.6.1","assets":[{"name":"pronunciation.koplugin-0.6.1.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.6.1/pronunciation.koplugin-0.6.1.zip","size":12302888,"digest":"sha256:3738f555719fd01196b62b1249bcfca8eb97aff9d1bf1224644550ad30349a3c"}],"name":"Pronunciation 0.6.1"},{"tag_name":"v0.6.0","assets":[{"name":"pronunciation.koplugin-0.6.0.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.6.0/pronunciation.koplugin-0.6.0.zip","size":12302582,"digest":"sha256:c039ceadb66917542f7705b0964bbc4ff3217386f148362b3888e516eb30d593"}],"name":"Pronunciation 0.6.0"},{"tag_name":"v0.5.4","assets":[{"name":"pronunciation.koplugin-0.5.4.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.5.4/pronunciation.koplugin-0.5.4.zip","size":12302296,"digest":"sha256:3ba760d4179996512f94da509b7bdb097b309d860f555bae78fab2230a236a23"}],"name":"Pronunciation 0.5.4"},{"tag_name":"v0.5.3","assets":[{"name":"pronunciation.koplugin-0.5.3.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.5.3/pronunciation.koplugin-0.5.3.zip","size":12302294,"digest":"sha256:a4fd7f84b28b81840cb09c2de8aaa4c5dae1a34e78d58af0a92e6692e22aa967"}],"name":"Pronunciation 0.5.3"},{"tag_name":"v0.5.2","assets":[{"name":"pronunciation.koplugin-0.5.2.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.5.2/pronunciation.koplugin-0.5.2.zip","size":12302278,"digest":"sha256:da8e7003383a7174958926c760202420262ef77246a27d8babc4be9cb96435be"}],"name":"Pronunciation 0.5.2"},{"tag_name":"v0.5.1","assets":[{"name":"pronunciation.koplugin-0.5.1.zip","url":"https://github.com/karsyboy/pronunciation.koplugin/releases/download/v0.5.1/pronunciation.koplugin-0.5.1.zip","size":12304162,"digest":"sha256:6e62562b7fd7faa972753bd5166264aeaa5456583c2826cbc1c21075a449cc4f"}],"name":"Pronunciation 0.5.1"}]
+source_type=release
+source_asset=pronunciation.koplugin-1.0.0.zip
+size=10574885

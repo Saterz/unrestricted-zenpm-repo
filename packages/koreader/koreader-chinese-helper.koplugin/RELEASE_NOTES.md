@@ -1,79 +1,131 @@
-# v2.24.0 · 2026-11-22
+# v2.29.0 · 2026-11-26
 
 
-Headwords: simplified • traditional, at the same size (#73)
-- Each entry's headword shows its traditional form after the simplified one, at the same size
-  and separated by a dot: **头发** • 頭髮, **门** • 門. The simplified form is bold. Nothing is
-  added when the two are the same (人, 大人).
-- A single character lists only its other forms, not itself: 干 • 乾/幹/榦 (it used to list
-  乾/干/幹). In a word, the form the word uses comes first: 发 • 髮/發 in 头发.
-- Tapped in traditional characters, the simplified form still comes first: 頭髮 shows
-  **头发** • 頭髮.
-- The setting is renamed **Show traditional in headwords** (still on by default). Off, every
-  headword is simplified only, including traditional taps.
-- The head line is now a single line of text, so in night mode the traditional form uses the
-  normal text colour.
+CBDB: well-known people, office titles of every dynasty, book titles (#87)
+- `tools/build_cbdb.py` builds a new CBDB file (8.7 MB, still your own file, never shared): 381
+  well-known people (dates, 字, 號, 諡, home town, 進士 year), 25,822 office titles of three or more
+  characters from every dynasty (with CBDB's English), and 35,297 book titles. Until now it held
+  2,900 Ming office titles. Rebuild it to get the new entries; Status says so for an old file.
+- What is in it was decided by testing CBDB on 150,000 simulated taps in 50 books and judging
+  1,358 matches in context (`tools/measure_cbdb.py`). People are those another dictionary also
+  knows (69 of 70 right), office titles leave out modern ones like 副总裁 (93% right), and book
+  titles show only when the tapped text is exactly a title in 《》 (109 of 109). Alternative names
+  (字, 號), places and lesser-known people were left out: CBDB has ordinary words among them
+  (知道 is somebody's 字), so they were mostly wrong.
+- CBDB entries show only where the word fits the plugin's word segmentation (not 试百户 inside
+  考试百户).
+- Readings take their tones from CC-CEDICT, matched to CBDB's toneless pinyin (王安石 Wáng
+  Ānshí; 单 Shàn as a surname); CBDB's own letters stay where nothing settles a tone.
+- In menus and on Status, "CBDB office titles" is now just "CBDB".
 
-# v2.23.0 · 2026-11-22
+CBDB on by default, right after CC-CEDICT, even for words CC-CEDICT has (#88)
+- With the CBDB file installed, CBDB's entry now comes right after CC-CEDICT's for the same word,
+  collapsed like MOE Always and before MOE's own Always entry: 王安石's dates, 字, 號, home town
+  and 進士 year under CC-CEDICT's one line. With **Words first**, each word's CBDB entry follows
+  its CC-CEDICT entry; in **Classical mode** the 文言 entry stays at the top.
+- A new **CBDB** item under CBDB's switch in the **Dictionaries** menu: off / fallback (only words
+  CC-CEDICT lacks, as before) / always (the default). Status shows the mode.
+- CBDB is now first in the order after CC-CEDICT. **If you had saved your own order, CBDB is moved
+  to its front once**; the rest of your order is kept, and you can move CBDB back with **Order**.
+- About 6 taps in 1,000 get a CBDB entry in the books it was tested on.
 
-Words first: the words around the tapped character come above the character's own entry (#71, #68)
-- A new popup setting, **Words first**, on by default: the words around the tapped character,
-  longest first, now come first; the character's own entry, its MOE entry and its components
-  follow them, together. Tap 发 in 头发 and 头发 is at the top.
-- The 字频 rank and the spoken-tone note stay on the character's own entry. 文言 Mode's entries
-  stay at the top, and the Chinese-language dictionaries' entries last. The buttons are unchanged.
-- Turn it off in the popup settings (after **Show character components**) to have the character
-  first, as before. It applies to popups opened from a popup too.
-- Suggested by Generalhooha in #68.
+# v2.28.0 · 2026-11-26
 
-# v2.22.0 · 2026-11-22
 
-文言 Mode: evidence, not an AI's judgement, decides which senses are classical (#69)
-- A sense stays in the 文言 entry if a dictionary marks it classical (Chinese Notes, Wiktionary,
-  CC-CEDICT's own labels), or if MOE (重編國語辭典) gives the same sense with a quotation from a
-  classical work written up to 1911. Vernacular novels, drama and anything after the Qing don't
-  count. This replaces 2.21.0's AI check, which wrongly left out about 1 in 6 of the senses it
-  removed.
-- Back in: 邦交 *diplomatic relations* (《周禮》), 外侮 *foreign aggression* (《左傳》), 先行 *to
-  proceed in advance* (《漢書》), and about 6,700 other senses. Still out: 就 *then*, 要 *need
-  to*, 的 *of*.
-- Left to the CC-CEDICT entry below: shared senses MOE quotes no classical text for, often a
-  character's plainest one (一 *one*, 人 *person*, 有 *to have*, 是 *to be*). About 6,400 senses
-  leave the 文言 entry.
-- On 128 judged words from classical texts, the 文言 entry has the needed sense 91% of the time
-  (95% in 2.21.0), first 65% (61%), in its first two 73% (73%); the whole popup still 95%.
-- MOE's text is not bundled: only the yes/no decision is. The database grows by 0.5 MB, to 53.0 MB.
+MOE's dictionaries come with the plugin, unmodified (#86)
+- 教育部《重編國語辭典修訂本》 and 《成語典》 are now in the release zip (`data/moe/`): nothing to
+  build. They come straight from MOE's own downloads (2026-09-29), not g0v/moedict-data, and hold
+  every record and every field exactly as MOE publishes them. They ship with MOE's usage notes
+  (使用說明) and a `LICENSE.txt` with the CC BY-ND 3.0 TW licence and MOE's attribution, which
+  Status also shows.
+- MOE's text is always shown as MOE writes it, in traditional characters. **Dictionary text:
+  Simplified** no longer applies to MOE or the 成語典, since the licence doesn't allow changing
+  them.
+- A MOE definition now shows MOE's whole definition field, line by line: part-of-speech labels
+  ([名]), sense numbers, examples and quotations (until now: the bare sense from g0v's copy).
+  Collapsed to two lines under MOE Always, as before.
+- A related idiom's short line keeps MOE's own punctuation: 即「胸有成竹」。比喻處事有定見。
+  (it was 即「胸有成竹」：比喻…). A line of the 成語典 holding one of MOE's image codes
+  (&25cd1.jpg;) is now left out instead of shown as code (31 idioms).
+- MOE files you built yourself (`chinesehelper-moe.sqlite`, `chinesehelper-idioms.sqlite` in
+  KOReader's data folder) are no longer read. Status says they can be deleted.
+  `tools/build_idioms.py` is gone; `tools/build_moe.py` now builds the bundled folder.
+- Sizes: release zip 23.4 MB → 57.7 MB; `data/moe/moe.sqlite` 78.6 MB unzipped (the two
+  self-built files were 45.2 MB and 36.3 MB); the main database is unchanged.
+- Entries: 重編國語辭典 163,909 records, all of them in the file (before: 153,041 rows kept from
+  g0v's copy). The popup looks up 153,140, 90,519 of them for words CC-CEDICT lacks (before:
+  90,501); everyday combinations and headwords that are not 1–8 Han characters stay in the file
+  but are not looked up, as before. 成語典 5,489 records, 5,474 looked up, 3,705 for idioms
+  CC-CEDICT lacks (before: 5,473 and 3,704).
+- The reading tables are unchanged: MOE still never decides the pinyin drawn.
 
-# v2.21.0 · 2026-11-22
+# v2.27.0 · 2026-11-25
 
-文言 Mode: complete, purely classical entries, for characters and words (#67)
-- The 文言 entry now lists every classical sense the sources give, numbered, commonest first, and
-  always in full (no more caps of 8, 6 or 5). Senses that exist only in modern Chinese are left
-  out: 的 keeps *target; bull's-eye*, not the structural particle; 就 keeps *to approach*, not
-  *then*; 要 drops *need to*.
-- Words get 文言 entries too: 26,093 words, from Chinese Notes, Wiktionary and CC-CEDICT
-  (賤人 *a lowly person*, 北面 *to face north as a subject*, 所以 *that by which*). In 文言 Mode
-  they follow the tapped character's entry, above everything else.
-- Long entries: the commonest function characters run to 15–30 senses (之, 為, 將), and the popup
-  scrolls to the rest.
-- How it's built: Claude Haiku merged, ordered and marked each headword's senses; Claude Sonnet
-  checked again the senses that came only from CC-CEDICT and left out 3,103 as modern-only. On
-  128 judged words from classical texts, the entry has the needed sense 95% of the time (93%
-  before), in its first two senses 73% (77%), and the whole popup 95%.
-- The database grows by 6.1 MB, to 52.5 MB.
 
-# v2.20.0 · 2026-11-22
+Learner-mode accuracy on the reader's own books (#35)
+- Measured: 300 random occurrences of characters with several readings, from 10 held-out
+  books, judged by Claude. About 98.7% get the right letters and tone; 94.0% counting pairs
+  (得 *de/děi*) and neutral-tone differences as wrong. The README's Accuracy section has the
+  details.
+- Fixed the four errors it found: 咳咳 (a cough) *ké ké*, adverb + 地点头 *de diǎn tóu*, the
+  rank title 五大夫 *wǔ dà fū*, and the name 李泌 *Lǐ Bì*.
+- g2pW (a neural model) was compared over 262,634 sampled occurrences. Most of its
+  disagreements were its own Taiwan readings (和 *hàn*, 包括 *guā*), so no other fixes came from it.
 
-文言 Mode: the Classical dictionary rebuilt for the top of the popup (#65)
-- The 文言 entry now lists a character's senses in order of how common they are in classical
-  texts, and it includes the senses classical and modern Chinese share when they are among the
-  commonest: 而 now opens with *and*, 于 (於) has *in; at*, *from*, *than* and *by*, and 陰 has
-  *secretly*. Modern-only senses are left out.
-- Up to eight senses for the 500 commonest characters, six for the next 2,500, five for the rest
-  (five for every character before).
-- CC-CEDICT's senses are now among the sources the entry is built from. A character with only
-  modern senses still gets no entry.
-- On 128 judged words from classical texts, the entry's first two senses have the needed one 77%
-  of the time (57% before), the whole entry 93% (73%), and the whole popup 95% (unchanged).
-- 21,191 characters (21,292 before; the ones dropped had only modern senses, such as 氟 and 乒).
-  The database grows by 1.8 MB, to 46.4 MB.
+# v2.26.0 · 2026-11-25
+
+Neutral tones of everyday words in learner mode (#83)
+- Learner mode now draws the neutral tone of common words the dictionary gives one: 时候
+  *shí hou*, 事情 *shì qing*, 回来 *huí lai*, 明白 *míng bai*, 名字 *míng zi*, 朋友 *péng you*
+  (447 words). Before, a word whose characters each have only one reading had no reading of
+  its own, so 时候 was drawn *shí hòu*.
+- Also inside longer words that the dictionary writes with full tones: 做生意 *zuò shēng yi*,
+  到时候, 儿媳妇, 发脾气, 晒太阳, 做买卖 and a few more.
+- Only learner mode is affected: the other settings never draw these characters.
+
+Reduplicated words (#77)
+- Repeated characters that no dictionary lists as a word now take one reading instead of the
+  uncertainty pair: 尽尽 *jìn jìn*, 撇撇嘴 *piě piě*, 写写画画 *xiě xiě*, 咋咋呼呼 *zhā zhā*
+  (it showed *zǎ/zé*), 长长的 *cháng cháng*, 晕晕乎乎, 挑挑拣拣 and about 40 more, found in
+  the reader's own books.
+- Repeats that are not one word keep their readings: 都得得罪 (*děi dé*), 吐蕃蕃部.
+
+# v2.25.0 · 2026-11-24
+
+One popup on screen at a time (#82)
+- A popup opened from another (a character tapped in a popup, or Origin & Usage) now takes its
+  place instead of being drawn on top of it, so there is only ever one **Close** row on the
+  screen. It is placed like the first popup, away from the character tapped on the page.
+- **Close** (and the Back key) goes back one step: the popup below comes back as you left it,
+  scrolled where it was, with its title-bar buttons and Translate row. A tap outside still
+  closes them all.
+- A nested popup's title shows the way you came: 崇 › 莞, cut from the left with … when it is
+  too long.
+
+Headwords that follow the text you tapped (#80)
+- **Show traditional in headwords** is replaced by **Headwords**, with four choices:
+  **Simplified • traditional** (the default, as before: **头发** • 頭髮 for any tap),
+  **As written • other form** (the form the text uses first: **頭髮** • 头发 in a traditional
+  book, **髮** • 发 for a single character), **As written only** (頭髮 in a traditional book,
+  头发 in a simplified one) and **Simplified only**.
+- It applies to every head line: the tapped character, the words around it, 文言 Mode and MOE
+  entries, and popups opened from a popup.
+- If you had turned **Show traditional in headwords** off, Headwords starts on Simplified only.
+- Suggested by Generalhooha in #78.
+
+Popup text size in 10% steps (#81)
+- **Popup text size** now offers every 10% from 40 to 120% of the book's text size (50, 70, 90
+  and 110% are new). The default stays 60%.
+- Suggested by Generalhooha in #78.
+
+Word choice by segmentation (#75)
+- The word that decides a character's reading (the pinyin on the page and the popup's "likely
+  here") now comes from the most probable split of the surrounding text into words, using every
+  CC-CEDICT word's frequency, instead of the longest word through the character. 到了 is read
+  dào le (not liǎo from 到了 "finally"), 手中的诏书 zhōng de (not zhòng dì from 中的 "hit the
+  target"), 一个劲敌 yī ge jìngdí (not 一个劲).
+- Checked on three books and the two samples with every character drawn: 3,122 readings change
+  in about 560,000 characters; of 30 checked by hand, 25 are better, 4 the same and 1 worse
+  (占梦). The regression set has no regressions.
+- A learner-mode page (pinyin on every character) builds in about 56 ms on a Boox Go 7, 8 ms
+  more than 2.24.0. The database grows from 53 to 56 MB.

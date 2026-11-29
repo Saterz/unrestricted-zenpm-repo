@@ -1,0 +1,18 @@
+# Koreadersync plugin for KOReader
+# https://github.com/breno5g/koreadersync.koplugin
+# zenpm:auto-scraped
+id=koreadersync
+name=Koreadersync
+version=source
+description=KOReader plugin that exports highlights and notes to a web server
+author=breno5g
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/breno5g/koreadersync.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreadersync.koplugin/README.md
+readme_hash=2bc9cc746c849eabe138d679e511da2b05c6acca
+source_type=source
+source_url=https://codeload.github.com/breno5g/koreadersync.koplugin/zip/refs/heads/main

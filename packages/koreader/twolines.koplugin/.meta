@@ -1,0 +1,18 @@
+# Twolines plugin for KOReader
+# https://github.com/s3vro-h1/twolines.koplugin
+# zenpm:auto-scraped
+id=twolines
+name=Twolines
+version=source
+description=KOreader plugin providing two  visual aid lines for speedreading.
+author=s3vro-h1
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/s3vro-h1/twolines.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/twolines.koplugin/README.md
+readme_hash=a80da4640f6118a20abd06a1d7a515df44486278
+source_type=source
+source_url=https://codeload.github.com/s3vro-h1/twolines.koplugin/zip/refs/heads/main

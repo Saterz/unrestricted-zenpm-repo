@@ -1,0 +1,18 @@
+# Ailearning plugin for KOReader
+# https://github.com/breeze101792/ailearning.koplugin
+# zenpm:auto-scraped
+id=ailearning
+name=Ailearning
+version=source
+description=
+author=breeze101792
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/breeze101792/ailearning.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ailearning.koplugin/README.md
+readme_hash=2b7b107b830aaee9450f9a6f42196d79dfb0719b
+source_type=source
+source_url=https://codeload.github.com/breeze101792/ailearning.koplugin/zip/refs/heads/main

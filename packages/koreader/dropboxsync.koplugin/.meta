@@ -1,0 +1,18 @@
+# Dropboxsync plugin for KOReader
+# https://github.com/zoyahav/dropboxsync.koplugin
+# zenpm:auto-scraped
+id=dropboxsync
+name=Dropboxsync
+version=source
+description=
+author=zoyahav
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/zoyahav/dropboxsync.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/dropboxsync.koplugin/README.md
+readme_hash=ab482ccf8a292401596522fb83c663ac4eb3e4ad
+source_type=source
+source_url=https://codeload.github.com/zoyahav/dropboxsync.koplugin/zip/refs/heads/main

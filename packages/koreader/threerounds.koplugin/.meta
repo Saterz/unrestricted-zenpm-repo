@@ -1,0 +1,23 @@
+# Threerounds plugin for KOReader
+# https://github.com/t2ym5u/threerounds.koplugin
+# zenpm:auto-scraped
+id=threerounds
+name=Threerounds
+version=1.2.5
+description=KOReader plugin: threerounds
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/threerounds.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:56:30Z
+readme_url=packages/koreader/threerounds.koplugin/README.md
+readme_hash=a68aed6a200c1de4bf8b3531b979f4f554c7f3fa
+release_notes_url=packages/koreader/threerounds.koplugin/RELEASE_NOTES.md
+release_notes_hash=c9585161e0550f1a1d5e471b3bb70c29b09b4475d95d11eec9cb4940b9ff20cd
+releases=[{"tag_name":"v1.2.5","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.2.5/threerounds.koplugin.zip","size":224286,"digest":"sha256:370edd3634890bed0c848d530f5825a1ad206c00413ff77b510b92c3c8a7313a"}],"name":"v1.2.5"},{"tag_name":"v1.2.4","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.2.4/threerounds.koplugin.zip","size":220152,"digest":"sha256:1453db9d78d1d2c760b57e2453d9992f22f165462b08c700c0022fc6593dc60f"}],"name":"v1.2.4"},{"tag_name":"v1.2.3","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.2.3/threerounds.koplugin.zip","size":218019,"digest":"sha256:a6ed5e47564074bb06bf5fd5ef53f804fcabc622dcb39f8754ddfca70eec60e1"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.2.2/threerounds.koplugin.zip","size":215544,"digest":"sha256:9760d3e18a8e6b7fdc9e37ca923a53b96aa03e801ebf2d1936b3e7ec182af93d"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.2.1/threerounds.koplugin.zip","size":213950,"digest":"sha256:63c654064dd82006f506d12d849f164c1413d61329881dc98e14125bd180989f"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.2.0/threerounds.koplugin.zip","size":205776,"digest":"sha256:30c160b4398c561dfa57efeff5d3617a1a47bb49a4c1bcc19a99b5455c884eb2"}],"name":"v1.2.0"},{"tag_name":"v1.1.3","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.1.3/threerounds.koplugin.zip","size":184680,"digest":"sha256:3eaa8b6321f406a67a155e0fd5a8242a15ef7e23f45bf250e719950e26780be3"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.1.2/threerounds.koplugin.zip","size":182364,"digest":"sha256:e54cb61556121e7e62c74c37c54283e714d27d3a032be3f9d4f068ad7f4aa581"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.1.1/threerounds.koplugin.zip","size":174971,"digest":"sha256:13a91e7d6957045fbe793512196d6391ebabdb2f264b4137e0a6c30b7199465e"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.1.0/threerounds.koplugin.zip","size":171461,"digest":"sha256:c2bf0b247b741310559c3b509ebdaac3752cc20a0ef1cea805c5347e7c674041"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.0.2/threerounds.koplugin.zip","size":166101,"digest":"sha256:0c5e67c33dfce0ae2972fbfa9e792e476cfdb213ea6c510ec11058cf611f3471"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.0.1/threerounds.koplugin.zip","size":158378,"digest":"sha256:984c00612a2f18d8577dde78e020f24798a01b14425cb3cd20c048e1dfe24beb"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"threerounds.koplugin.zip","url":"https://github.com/t2ym5u/threerounds.koplugin/releases/download/v1.0.0/threerounds.koplugin.zip","size":149996,"digest":"sha256:7069891bac72250c781af96265a3f0327b961af0a931e285f0048020850c2df2"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=threerounds.koplugin.zip
+size=224286

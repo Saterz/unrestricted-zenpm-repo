@@ -1,0 +1,23 @@
+# Pinlock plugin for KOReader
+# https://github.com/nessnos/pinlock.koplugin
+# zenpm:auto-scraped
+id=pinlock
+name=Pinlock
+version=2.0.0
+description=A PIN-code lock screen plugin for KOReader, styled after the numeric PIN prompt used on stock Kobo firmware.
+author=nessnos
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/nessnos/pinlock.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-25T13:51:31Z
+readme_url=packages/koreader/pinlock.koplugin/README.md
+readme_hash=ae9a28c008a1efb40ce4fe6932894c96bd15aa3a
+release_notes_url=packages/koreader/pinlock.koplugin/RELEASE_NOTES.md
+release_notes_hash=a29961eee1342c3d869ec9d8ed4d0726cf14fbc40a7227fcd11e7fcaf0701038
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"pinlock.koplugin-v2.0.0.zip","url":"https://github.com/nessnos/pinlock.koplugin/releases/download/v2.0.0/pinlock.koplugin-v2.0.0.zip","size":18370,"digest":"sha256:6d63d481b7c57da8823e773711dfba3880ade6a5b6b622d12a3322f3c6381a50"}],"name":"PinLock v2.0.0 — Keypad fonts & the \"device owner\" button"},{"tag_name":"v1.0.1","assets":[{"name":"pinlock.koplugin-v1.0.1.zip","url":"https://github.com/nessnos/pinlock.koplugin/releases/download/v1.0.1/pinlock.koplugin-v1.0.1.zip","size":21021,"digest":"sha256:c2b81f64a5a88c1e9f7b7d13f443026354bb84da3854c1c7915316ada37e7252"}],"name":"v1.0.1 - Keypad font picker"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/nessnos/pinlock.koplugin/zipball/v1.0.0"}],"name":"v1.0.0 - Initial release"}]
+source_type=release
+source_asset=pinlock.koplugin-v2.0.0.zip
+size=18370

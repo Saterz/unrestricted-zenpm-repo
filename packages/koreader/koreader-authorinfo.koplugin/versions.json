@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"authorinfo.koplugin.zip","url":"https://github.com/SandaruLJ/koreader-authorinfo/releases/download/v1.1.0/authorinfo.koplugin.zip","size":62466,"digest":"sha256:bc293399a2226f6ca115d3a03c7c76f71283927115ac3d909870815ffa81c8be"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"authorinfo.koplugin.zip","url":"https://github.com/SandaruLJ/koreader-authorinfo/releases/download/v1.0.0/authorinfo.koplugin.zip","size":61018,"digest":"sha256:e998d6fb018b2eedf3b7503c22db95061c8cd509cbfd7b711fca66665cb4d42b"}],"name":"v1.0.0"}]
+}

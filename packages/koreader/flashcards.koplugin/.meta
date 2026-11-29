@@ -1,0 +1,18 @@
+# Flashcards plugin for KOReader
+# https://github.com/denialbb/flashcards.koplugin
+# zenpm:auto-scraped
+id=flashcards
+name=Flashcards
+version=source
+description=
+author=denialbb
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/denialbb/flashcards.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/flashcards.koplugin/README.md
+readme_hash=89318ced92ad850d1310c177e8937afde07ad822
+source_type=source
+source_url=https://codeload.github.com/denialbb/flashcards.koplugin/zip/refs/heads/main

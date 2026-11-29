@@ -1,0 +1,23 @@
+# Inkshare plugin for KOReader
+# https://github.com/zacharykim88/inkshare.koplugin
+# zenpm:auto-scraped
+id=inkshare
+name=Inkshare
+version=1.0.0
+description=
+author=zacharykim88
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/zacharykim88/inkshare.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-11T07:01:58Z
+readme_url=packages/koreader/inkshare.koplugin/README.md
+readme_hash=4823062361de09e0423140c78da2740a85da5ff3
+release_notes_url=packages/koreader/inkshare.koplugin/RELEASE_NOTES.md
+release_notes_hash=04793b7d4fd73d156df608389ea3ff8c97922605792573ca4d08fffe6284f377
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"InkShare-v1.0.0-release-ready.zip","url":"https://github.com/zacharykim88/inkshare.koplugin/releases/download/v1.0.0/InkShare-v1.0.0-release-ready.zip","size":12586,"digest":"sha256:8a59ad2162f693ab8487f5f870e4c9ced05912c91a74c438d2d096bcb0253acc"}],"name":"墨享 InkShare v1.0.0"}]
+source_type=release
+source_asset=InkShare-v1.0.0-release-ready.zip
+size=12586

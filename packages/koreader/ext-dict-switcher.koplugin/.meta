@@ -1,0 +1,18 @@
+# Ext Dict Switcher plugin for KOReader
+# https://github.com/DiegoShan/ext_dict_switcher.koplugin
+# zenpm:auto-scraped
+id=ext-dict-switcher
+name=Ext Dict Switcher
+version=source
+description=This plugin adds an "External Dict" button to KOReader's dictionary popup, allowing you to directly look up words in external dictionaries without manually toggling settings.
+author=DiegoShan
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/DiegoShan/ext_dict_switcher.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ext-dict-switcher.koplugin/README.md
+readme_hash=65d1f67a028e5c6bc8908b1df35c8f8c2c4c4a90
+source_type=source
+source_url=https://codeload.github.com/DiegoShan/ext_dict_switcher.koplugin/zip/refs/heads/main

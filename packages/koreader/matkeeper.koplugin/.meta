@@ -1,0 +1,23 @@
+# Matkeeper plugin for KOReader
+# https://github.com/beater-studios/matkeeper.koplugin
+# zenpm:auto-scraped
+id=matkeeper
+name=Matkeeper
+version=0.1.2
+description=A table counter for trading card games in KOReader, made for e-ink: Magic life and counters, a Pokémon turn helper, dice, coins and a match clock.
+author=beater-studios
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/beater-studios/matkeeper.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T14:49:57Z
+readme_url=packages/koreader/matkeeper.koplugin/README.md
+readme_hash=d4a722ff186435253c21b32279adbc75934b1270
+release_notes_url=packages/koreader/matkeeper.koplugin/RELEASE_NOTES.md
+release_notes_hash=f4d1f93c335b6da1856cd276d2266fa8617eff60ad8882693fbbe54d056c316c
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"matkeeper.koplugin.zip","url":"https://github.com/beater-studios/matkeeper.koplugin/releases/download/v0.1.2/matkeeper.koplugin.zip","size":187035,"digest":"sha256:bb025118db32f3cb0814f9b68df546933512d340f9d2d1a99cc30ccc80d5eb01"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"matkeeper.koplugin.zip","url":"https://github.com/beater-studios/matkeeper.koplugin/releases/download/v0.1.1/matkeeper.koplugin.zip","size":185101,"digest":"sha256:45ec8f8876598e52adcca5e935ac6c83b6f4a17c726309a0d10a8921bc0a350a"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"matkeeper.koplugin.zip","url":"https://github.com/beater-studios/matkeeper.koplugin/releases/download/v0.1.0/matkeeper.koplugin.zip","size":180084,"digest":"sha256:400a29ca31faa0b6e0a1d4d0bbebe230520807107d07c0f90e2e69bc99309d46"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=matkeeper.koplugin.zip
+size=187035

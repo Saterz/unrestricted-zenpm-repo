@@ -1,0 +1,23 @@
+# Onepage plugin for KOReader
+# https://github.com/iamzhangjinpeng/onepage.koplugin
+# zenpm:auto-scraped
+id=onepage
+name=Onepage
+version=0.2.1
+description=
+author=iamzhangjinpeng
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/iamzhangjinpeng/onepage.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T16:13:16Z
+readme_url=packages/koreader/onepage.koplugin/README.md
+readme_hash=bff8e065438e71d91d0eadc7fa3511378eca0985
+release_notes_url=packages/koreader/onepage.koplugin/RELEASE_NOTES.md
+release_notes_hash=e5ab7d429cdad511da9249bbfd5815567286cc400517f43f1f3b2cf399145495
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"onepage.koplugin-v0.2.1.zip","url":"https://github.com/iamzhangjinpeng/onepage.koplugin/releases/download/v0.2.1/onepage.koplugin-v0.2.1.zip","size":61610,"digest":"sha256:139a8514ce7d8906a3857f3ab091df073ff27963d4f8583ad60feb7a25564b1e"}],"name":"0.2.1 · 满版圆角卡"},{"tag_name":"v0.2.0","assets":[{"name":"onepage.koplugin-v0.2.0.zip","url":"https://github.com/iamzhangjinpeng/onepage.koplugin/releases/download/v0.2.0/onepage.koplugin-v0.2.0.zip","size":61021,"digest":"sha256:79b695543ffd54e13b55330ecdd4a084784f5bf847a6b501f21953eb6482e96b"}],"name":"v0.2.0"},{"tag_name":"v0.1.1","assets":[{"name":"onepage.koplugin-v0.1.1.zip","url":"https://github.com/iamzhangjinpeng/onepage.koplugin/releases/download/v0.1.1/onepage.koplugin-v0.1.1.zip","size":60443,"digest":"sha256:7eaa015b6f0195dcfc028b9db4d57cd80ee7086754c9fdc0f17e0f03f808c614"}],"name":"v0.1.1"}]
+source_type=release
+source_asset=onepage.koplugin-v0.2.1.zip
+size=61610

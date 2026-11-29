@@ -1,10 +1,3 @@
-# Archived in favor of [ZenFM](https://github.com/xZenLabs/zen-fm)
-
-Please don't use this, because it isn't maintained
-and may have unfixed bugs and vulnerabilities.
-[ZenFM](https://github.com/xzenlabs/zen-fm) is a
-great replacement that I personally use now.
-
 # ![Filebrowser logo](https://avatars.githubusercontent.com/u/35781395?s=48&v=4) Filebrowser KOReader Plugin
 
 *Run Filebrowser server from within KOReader.*
@@ -18,9 +11,6 @@ Tested on jailbroken Kindle Paperwhite 4 (2018). It probably works on other devi
 ## Easy Installation (with bundled `filebrowser` binary)
 
 1. Download and extract [the latest release](https://github.com/b-/filebrowser.koplugin/releases/latest) for your platform, and copy it to the `plugins/filebrowser.koplugin` directory of your KOReader installation.
-
-* If you're unsure about your device's CPU architecture, please refer to [this file](device_query.md) to identify it and select the appropriate bundle.
-* If your device is not listed under the Easy Installation section, refer to the Custom Installation section instead.
 
 ## Custom Installation (add your own `filebrowser` binary)
 

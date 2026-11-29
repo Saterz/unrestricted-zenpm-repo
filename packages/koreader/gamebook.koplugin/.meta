@@ -1,0 +1,23 @@
+# Gamebook plugin for KOReader
+# https://github.com/t2ym5u/gamebook.koplugin
+# zenpm:auto-scraped
+id=gamebook
+name=Gamebook
+version=1.1.9
+description=KOReader plugin: gamebook
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/gamebook.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:44Z
+readme_url=packages/koreader/gamebook.koplugin/README.md
+readme_hash=9f514928c3de545fb092f9ba79530f8d10f6f065
+release_notes_url=packages/koreader/gamebook.koplugin/RELEASE_NOTES.md
+release_notes_hash=113936b1358e65db30bc617800efdf51341d15682e49cbf5d9e4d285b5380924
+releases=[{"tag_name":"v1.1.9","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.9/gamebook.koplugin.zip","size":402438,"digest":"sha256:6ed420efdd8a4332d71d2bea361b3038b6e73f7d3f55292712f1632e2bd3fff6"}],"name":"v1.1.9"},{"tag_name":"v1.1.8","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.8/gamebook.koplugin.zip","size":399303,"digest":"sha256:e5845d3b553b7ae9d64425ea85430506a4049af64dca988f2e2b851702058d98"}],"name":"v1.1.8"},{"tag_name":"v1.1.7","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.7/gamebook.koplugin.zip","size":397173,"digest":"sha256:d1e464f21269499e8170b03935e41fb41de644d0f7e2feea54a78ae20fe27ede"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.6/gamebook.koplugin.zip","size":394712,"digest":"sha256:ee947250bbe534d1bc4ebb3e49d42425f74ccd78aa06e1d0347ffa68af033865"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.5/gamebook.koplugin.zip","size":393126,"digest":"sha256:871b650d8cb0b9f2bae4db03b8590165b77e0ddf4e699cfa2e195f1aa030f856"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.4/gamebook.koplugin.zip","size":384967,"digest":"sha256:e0dde8e8d28d94c8a1d92c842d11763993c676676f45daeca6babfe6dd97bea7"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.3/gamebook.koplugin.zip","size":382658,"digest":"sha256:97b29cf1a6d0d13295df04be469c25ad80468c352832f5289d71897f1cdea1df"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.2/gamebook.koplugin.zip","size":375287,"digest":"sha256:e55925efe108979084a06e1ed8309ca0e92da79c0f40cbf238442df77dd2b5e2"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.1/gamebook.koplugin.zip","size":371801,"digest":"sha256:c20e64509d5b82850a98fae6d2dd9eef16a93739524f7f983585cda2994fd25d"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.1.0/gamebook.koplugin.zip","size":366959,"digest":"sha256:98974c50b5599291e9be28c4b5a3057f9588aae7d21e02f3836e48575eed219a"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.0.1/gamebook.koplugin.zip","size":353017,"digest":"sha256:832f87b80177caeecff4fd8b28b75ad01221673cf2d36005b549cbc746fbbe9d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"gamebook.koplugin.zip","url":"https://github.com/t2ym5u/gamebook.koplugin/releases/download/v1.0.0/gamebook.koplugin.zip","size":344664,"digest":"sha256:87defc7b07090a09104273f2c3b2359ed50e032ad28694e81325805db47fe2dc"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=gamebook.koplugin.zip
+size=402438

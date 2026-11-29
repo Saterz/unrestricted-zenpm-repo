@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.9.9","assets":[{"name":"storyrecall.koplugin.zip","url":"https://github.com/Akrota/koreader-story-recall/releases/download/v0.9.9/storyrecall.koplugin.zip","size":115325,"digest":"sha256:3566c285e27b33c179c1b949a763867ae9e8657bd5445af0d4d29915254df3c6"}],"name":"koreader-story-recall 0.9.9"}]
+}

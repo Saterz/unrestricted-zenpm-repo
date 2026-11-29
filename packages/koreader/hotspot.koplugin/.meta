@@ -1,0 +1,18 @@
+# Hotspot plugin for KOReader
+# https://github.com/thorondir/hotspot.koplugin
+# zenpm:auto-scraped
+id=hotspot
+name=Hotspot
+version=source
+description=KOReader plugin to create a wireless access point
+author=thorondir
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/thorondir/hotspot.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/hotspot.koplugin/README.md
+readme_hash=551bbf8275d50824650e8483c36d20159eda3fca
+source_type=source
+source_url=https://codeload.github.com/thorondir/hotspot.koplugin/zip/refs/heads/main

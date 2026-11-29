@@ -1,0 +1,23 @@
+# Yomimon plugin for KOReader
+# https://github.com/shiori-koreader/yomimon.koplugin
+# zenpm:auto-scraped
+id=yomimon
+name=Yomimon
+version=1.2.0
+description=KOReader plugin: a Pokémon reading pet that comments on what you read. Unofficial fork of Silverfish.
+author=shiori-koreader
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/shiori-koreader/yomimon.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-07T02:32:43Z
+readme_url=packages/koreader/yomimon.koplugin/README.md
+readme_hash=746ca6d1bd0bf2c80d4a29bfb109e8882111a342
+release_notes_url=packages/koreader/yomimon.koplugin/RELEASE_NOTES.md
+release_notes_hash=d2dec48476cd2f976cd84fe5cb3a36abb756788dbf58ea9dac0aaf6c8aa6bebd
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"yomimon.koplugin-v1.2.0.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v1.2.0/yomimon.koplugin-v1.2.0.zip","size":595063,"digest":"sha256:a2f3cfc7340e35685afc9f1cbccffa32cdac221f8ff67653f77c85c11a53c127"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"yomimon.koplugin-v1.1.0.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v1.1.0/yomimon.koplugin-v1.1.0.zip","size":592936,"digest":"sha256:bbab53749c7758db4453b5b831e8915d96d12687bb286eafe1c37830e4f69936"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"yomimon.koplugin-v1.0.2.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v1.0.2/yomimon.koplugin-v1.0.2.zip","size":596579,"digest":"sha256:54fdbb6b00e961c8c48bf34e9340c4f7f8d2070f08b084db97b15ae3f8f2784e"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"yomimon.koplugin-v1.0.1.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v1.0.1/yomimon.koplugin-v1.0.1.zip","size":596487,"digest":"sha256:672a64090268aff99c4347ec144c5fbe0ad1b8420e68ab6c113bc2427fc23c8f"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"yomimon.koplugin-v1.0.0.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v1.0.0/yomimon.koplugin-v1.0.0.zip","size":604964,"digest":"sha256:d53683157183dafca3d356394c9c2cd984572cf291443830e0fa0050a5367b84"}],"name":"v1.0.0"},{"tag_name":"v0.1.1","assets":[{"name":"yomimon.koplugin-v0.1.1.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v0.1.1/yomimon.koplugin-v0.1.1.zip","size":591443,"digest":"sha256:ab635960f0b48f3d738596bf7706566f1d92b0817e92589dff4b63471cb9a567"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"yomimon.koplugin-v0.1.0.zip","url":"https://github.com/shiori-koreader/yomimon.koplugin/releases/download/v0.1.0/yomimon.koplugin-v0.1.0.zip","size":590328,"digest":"sha256:947825ef5f054678f2a836885a27cd48ab9b0df688452c9d28dbaf1f0aeed63f"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=yomimon.koplugin-v1.2.0.zip
+size=595063

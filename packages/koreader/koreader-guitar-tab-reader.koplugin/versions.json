@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.7.0","assets":[{"name":"guitartabreader.koplugin.zip","url":"https://github.com/Akrota/koreader-guitar-tab-reader/releases/download/v0.7.0/guitartabreader.koplugin.zip","size":55960,"digest":"sha256:60366b9352c74ae83edd3d5d00241833e842c22f5949251409355ac67879c52a"}],"name":"koreader-guitar-tab-reader 0.7.0"}]
+}

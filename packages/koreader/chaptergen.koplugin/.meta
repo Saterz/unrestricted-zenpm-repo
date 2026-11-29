@@ -1,0 +1,23 @@
+# Chaptergen plugin for KOReader
+# https://github.com/fjordmaage/chaptergen.koplugin
+# zenpm:auto-scraped
+id=chaptergen
+name=Chaptergen
+version=0.1.2-alpha
+description=KOReader plugin: flattens nested EPUB TOCs so all chapters get progress-bar ticks and chapter navigation
+author=fjordmaage
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fjordmaage/chaptergen.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-01T21:07:06Z
+readme_url=packages/koreader/chaptergen.koplugin/README.md
+readme_hash=a41b2f808740da8d3aef9e47522a7eddd29824c6
+release_notes_url=packages/koreader/chaptergen.koplugin/RELEASE_NOTES.md
+release_notes_hash=549fe4dcaa39a90dc801d4493994a56bf87e07a0470a07fbe7c33795c5c4c1e8
+releases=[{"tag_name":"v0.1.2-alpha","assets":[{"name":"chaptergen.koplugin.zip","url":"https://github.com/fjordmaage/chaptergen.koplugin/releases/download/v0.1.2-alpha/chaptergen.koplugin.zip","size":22887,"digest":"sha256:e2dce17343cf96566b62661188d3c0d23ae6fa797f4eaef7fda5637a54776a6b"}],"name":"v0.1.2-alpha"},{"tag_name":"v0.1.1-alpha","assets":[{"name":"chaptergen.koplugin.zip","url":"https://github.com/fjordmaage/chaptergen.koplugin/releases/download/v0.1.1-alpha/chaptergen.koplugin.zip","size":22887,"digest":"sha256:66bd1e490cfbcae6f0e9dd3b71852d9a20a76188fb5889fc468eb5bafb53dd2f"}],"name":"v0.1.1-alpha","prerelease":true},{"tag_name":"v0.1.0-alpha","assets":[{"name":"chaptergen.koplugin.zip","url":"https://github.com/fjordmaage/chaptergen.koplugin/releases/download/v0.1.0-alpha/chaptergen.koplugin.zip","size":21435,"digest":"sha256:d3bb866108c1318e39cbf32d1277187e7e5097c46d47b2a4554594fca9f39061"}],"name":"v0.1.0-alpha","prerelease":true}]
+source_type=release
+source_asset=chaptergen.koplugin.zip
+size=22887

@@ -1,0 +1,29 @@
+# Kolibri plugin for KOReader
+# https://github.com/yumanuralfath/kolibri.koplugin
+# zenpm:auto-scraped
+id=kolibri
+name=Kolibri
+version=1.0.0
+description=
+author=yumanuralfath
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/yumanuralfath/kolibri.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-19T08:51:03Z
+readme_url=packages/koreader/kolibri.koplugin/README.md
+readme_hash=28e750c1ddf85b0314b0bd4270c6e3ba9cf12dc7
+release_notes_url=packages/koreader/kolibri.koplugin/RELEASE_NOTES.md
+release_notes_hash=e769cf7c345bb9effca97c3d6d934ec7f8c1823512660d2ef109c769938e9c83
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"Kolibri.koplugin-v1.0.0.zip","url":"https://github.com/yumanuralfath/kolibri.koplugin/releases/download/v1.0.0/Kolibri.koplugin-v1.0.0.zip","size":17456,"digest":"sha256:3974061a41d6ec769fb2e8e32d2fce733524229e46574ba030e5f62a8452dd8f"},{"name":"Kolibri.koplugin.zip","url":"https://github.com/yumanuralfath/kolibri.koplugin/releases/download/v1.0.0/Kolibri.koplugin.zip","size":17456,"digest":"sha256:3974061a41d6ec769fb2e8e32d2fce733524229e46574ba030e5f62a8452dd8f"}],"name":"Kolibri v1.0.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=Kolibri.koplugin-v1.0.0.zip
+assets.0.url=https://github.com/yumanuralfath/kolibri.koplugin/releases/download/v1.0.0/Kolibri.koplugin-v1.0.0.zip
+assets.0.size=17456
+assets.1.arch=any
+assets.1.asset=Kolibri.koplugin.zip
+assets.1.url=https://github.com/yumanuralfath/kolibri.koplugin/releases/download/v1.0.0/Kolibri.koplugin.zip
+assets.1.size=17456

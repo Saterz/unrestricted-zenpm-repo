@@ -1,0 +1,23 @@
+# Airead plugin for KOReader
+# https://github.com/MadSkittles/airead.koplugin
+# zenpm:auto-scraped
+id=airead
+name=Airead
+version=1.0.0
+description=AIRead：微信读书 KOReader 插件，墨水屏 App 风格的书城、书架和阅读界面 · WeRead plugin for KOReader with an e-ink app-style UI
+author=MadSkittles
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/MadSkittles/airead.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-29T07:21:45Z
+readme_url=packages/koreader/airead.koplugin/README.md
+readme_hash=7a3c49947de90e3828114b3a8acb9bb6c70ff332
+release_notes_url=packages/koreader/airead.koplugin/RELEASE_NOTES.md
+release_notes_hash=9360858786065c3bd4b1c6d37ae11296893a25a19eba4e55587b8ea907b88d40
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"airead.koplugin-v1.0.0.zip","url":"https://github.com/MadSkittles/airead.koplugin/releases/download/v1.0.0/airead.koplugin-v1.0.0.zip","size":1168896,"digest":"sha256:93f616d0c5e6cf984318d9a244a98b5824510dde4ebe4339dfa5b98cf3522527"}],"name":"Version 1.0.0"}]
+source_type=release
+source_asset=airead.koplugin-v1.0.0.zip
+size=1168896

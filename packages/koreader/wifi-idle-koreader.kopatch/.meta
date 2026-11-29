@@ -1,0 +1,25 @@
+# Wifi Idle Koreader patch for KOReader
+# https://github.com/Wolfazzo/Wifi-Idle-koreader
+# zenpm:auto-scraped
+id=wifi-idle-koreader
+name=Wifi Idle Koreader
+version=1
+description=Automatically turns off Wi-Fi after 30 seconds to 2 minutes when you close an online service while reading.
+author=Wolfazzo
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/Wifi-Idle-koreader
+stars=2
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-20T14:46:30Z
+readme_url=packages/koreader/wifi-idle-koreader.kopatch/README.md
+readme_hash=a1ab36cd9e5fc5d84ae3c035687ab7c471bafcc4
+release_notes_url=packages/koreader/wifi-idle-koreader.kopatch/RELEASE_NOTES.md
+release_notes_hash=3fafc88dc71ed417caa509fe064f31bd871682a20c6b194ab3902bd574c6663a
+releases=[{"tag_name":"v1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Wolfazzo/Wifi-Idle-koreader/zipball/v1"}],"name":"wifi-idle"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-reader-wifi-idle.lua
+assets.0.url=https://raw.githubusercontent.com/Wolfazzo/Wifi-Idle-koreader/main/2-reader-wifi-idle.lua
+assets.0.size=9738

@@ -1,0 +1,23 @@
+# Kobosurf plugin for KOReader
+# https://github.com/guillaumecharbonnier/kobosurf.koplugin
+# zenpm:auto-scraped
+id=kobosurf
+name=Kobosurf
+version=0.1.0
+description=Real web browser for KOReader on Kobo (NetSurf engine, Kobo port of InkSurf): pages, forms, images, saved logins for HTTP basic auth sites
+author=guillaumecharbonnier
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/guillaumecharbonnier/kobosurf.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-27T05:24:12Z
+readme_url=packages/koreader/kobosurf.koplugin/README.md
+readme_hash=89ca2057c636d109f263a41b4edb2bbb9f7ac800
+release_notes_url=packages/koreader/kobosurf.koplugin/RELEASE_NOTES.md
+release_notes_hash=fa6353b544f4dc51d9569049ea9f03cb9a3437bd4f8c17322db2e98f80e8fea7
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"kobosurf.koplugin.zip","url":"https://github.com/guillaumecharbonnier/kobosurf.koplugin/releases/download/v0.1.0/kobosurf.koplugin.zip","size":5552993,"digest":"sha256:70daa2efc00462b31f9fcdce22b1644c8f18f83ccf5eed381dd4f7fb6b1e003c"}],"name":"KoboSurf 0.1.0 (alpha)"}]
+source_type=release
+source_asset=kobosurf.koplugin.zip
+size=5552993

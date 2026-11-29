@@ -1,0 +1,2 @@
+# soxplayer.koplugin
+Plugin

@@ -1,0 +1,16 @@
+# Statspeed plugin for KOReader
+# https://github.com/cckinfo/statspeed.koplugin
+# zenpm:auto-scraped
+id=statspeed
+name=Statspeed
+version=source
+description=KOReader plugin to measure character reading speed
+author=cckinfo
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/cckinfo/statspeed.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/cckinfo/statspeed.koplugin/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"favouritesettings.koplugin-v1.1.0.zip","url":"https://github.com/bitesized/favouritesettings.koplugin/releases/download/v1.1.0/favouritesettings.koplugin-v1.1.0.zip","size":13154,"digest":"sha256:c0b7634cb7a34d0a7daa564a5d729f362bdb93155afe10aa953bf114224dab26"}],"name":"v1.1.0"}]
+}

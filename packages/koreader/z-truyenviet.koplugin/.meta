@@ -1,0 +1,18 @@
+# Z Truyenviet plugin for KOReader
+# https://github.com/magicxlll/Z-Truyenviet.koplugin
+# zenpm:auto-scraped
+id=z-truyenviet
+name=Z Truyenviet
+version=source
+description=Plugin đọc truyen online trên koreader
+author=magicxlll
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/magicxlll/Z-Truyenviet.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/z-truyenviet.koplugin/README.md
+readme_hash=ec33c7188e2ef05490d92dbc5e1fd3a873931ba0
+source_type=source
+source_url=https://codeload.github.com/magicxlll/Z-Truyenviet.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Simple Journal plugin for KOReader
+# https://github.com/dsyang/simple-journal
+# zenpm:auto-scraped
+id=simple-journal
+name=Simple Journal
+version=source
+description=KOReader plugin to write short daily journal entries on your e-reader and sync them to a Notion database.
+author=dsyang
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/dsyang/simple-journal
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/simple-journal.koplugin/README.md
+readme_hash=26a2894c611887acf21fa3ff34b2e401361e8c50
+source_type=source
+source_url=https://codeload.github.com/dsyang/simple-journal/zip/refs/heads/main

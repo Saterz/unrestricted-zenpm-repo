@@ -1,0 +1,22 @@
+# Obsidian Sync plugin for KOReader
+# https://github.com/right9code/obsidian-sync.koplugin
+# zenpm:auto-scraped
+id=obsidian-sync
+name=Obsidian Sync
+version=1.0.1
+description=A premium, full-featured bidirectional synchronization plugin for KOReader to sync your Obsidian vaults with a WebDAV cloud storage server (such as Koofr, Nextcloud, ownCloud, etc.).
+author=right9code
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/right9code/obsidian-sync.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-25T21:08:49Z
+readme_url=packages/koreader/obsidian-sync.koplugin/README.md
+readme_hash=6a623a4e55f67be091b6a3109947c1190fbe2edf
+release_notes_url=packages/koreader/obsidian-sync.koplugin/RELEASE_NOTES.md
+release_notes_hash=ea5a647382b9ced2f4052a88473432b4aa4043cd613af747c5ee13d75891a8ed
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/right9code/obsidian-sync.koplugin/zipball/v1.0.1"}],"name":"v1.0.1 — Fix crash on KOReader nightly"},{"tag_name":"v0.1","assets":[{"name":"obsidian-sync.koplugin-v0.1.zip","url":"https://github.com/right9code/obsidian-sync.koplugin/releases/download/v0.1/obsidian-sync.koplugin-v0.1.zip","size":28962,"digest":"sha256:76c62baf16b8564b17f041343a5b7ac9aa8e063f8b672cd37a942322c94da440"}],"name":"Initial Release"}]
+source_type=source
+source_url=https://codeload.github.com/right9code/obsidian-sync.koplugin/zip/refs/heads/master

@@ -1,0 +1,23 @@
+# Wpmstats plugin for KOReader
+# https://github.com/jandamm/wpmstats.koplugin
+# zenpm:auto-scraped
+id=wpmstats
+name=Wpmstats
+version=1.5.0
+description=KOReader plugin to show WPM statistics
+author=jandamm
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jandamm/wpmstats.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-21T17:28:30Z
+readme_url=packages/koreader/wpmstats.koplugin/README.md
+readme_hash=10e1dc782df3cd7f178419fdaf54b9ef8b951a07
+release_notes_url=packages/koreader/wpmstats.koplugin/RELEASE_NOTES.md
+release_notes_hash=bbb99298a130d790acad7b3d4a931d3776f46f5f6f83356904d879c721c68f1b
+releases=[{"tag_name":"v1.5.0","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.5.0/wpmstats.koplugin.zip","size":9824,"digest":"sha256:4fd95f93817036bf7619c540abdc307760ba2b3bcd185e50acb8d64bf874922e"}],"name":"Release v1.5.0"},{"tag_name":"v1.4.3","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.4.3/wpmstats.koplugin.zip","size":9443,"digest":"sha256:b64de8329eb63efb418f2429b04eba420e5752fa6d9acdfe269383e021008412"}],"name":"Release v1.4.3"},{"tag_name":"v1.4.2","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.4.2/wpmstats.koplugin.zip","size":8665,"digest":"sha256:57a946543b28e00ba3496b0817d9b97fb11b395e0d6dc1c090a0d1a29462134a"}],"name":"Release v1.4.2"},{"tag_name":"v1.4.1","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.4.1/wpmstats.koplugin.zip","size":8548,"digest":"sha256:200eac09d3f8901c4b0b6ef1736fe54ddfbaa2b90293c81fb576a12df88d96c9"}],"name":"Release v1.4.1"},{"tag_name":"v1.4.0","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.4.0/wpmstats.koplugin.zip","size":8416,"digest":"sha256:0740395956a4e7d51ee86212fcf6a22d27827c363e9079784e8cb73f375e3850"}],"name":"Release v1.4.0"},{"tag_name":"v1.3.1","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.3.1/wpmstats.koplugin.zip","size":7105,"digest":"sha256:74f871e0bd24617e6ebdd3e02ad0ef8b6ee06d4a93388a85207f796612918fe4"}],"name":"Release v1.3.1"},{"tag_name":"v1.3.0","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.3.0/wpmstats.koplugin.zip","size":7141,"digest":"sha256:9ceb4f5e2fe7d8c946fcf1aded73b4dd432a20b856095fc2b70137bcd8339820"}],"name":"Release v1.3.0"},{"tag_name":"v1.2.1","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.2.1/wpmstats.koplugin.zip","size":6507,"digest":"sha256:31f3dfd5e91cb7f8057f2be2f8df557a8b570056597c9702338b32750ec166d8"}],"name":"Release v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.2.0/wpmstats.koplugin.zip","size":6553,"digest":"sha256:480d36bae168c08c3653ccdcad04922b9079e20d4a652516c28bbf16041e6164"}],"name":"Release v1.2.0"},{"tag_name":"v1.1.2","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.1.2/wpmstats.koplugin.zip","size":5272,"digest":"sha256:e50359e7103169b2c22dfbec5a9d899cf4491b69453826425e261d48058f5d03"}],"name":"Release v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.1.1/wpmstats.koplugin.zip","size":5286,"digest":"sha256:1d71658ea163faf31b49e2b936e7fadc822bed6821e6760f07c3065ab752f06d"}],"name":"Release v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.1.0/wpmstats.koplugin.zip","size":5285,"digest":"sha256:5c63f50ed2520f576812716f86d86bf87d5e64cb26e774b965eb005f3cd08986"}],"name":"Release v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"wpmstats.koplugin.zip","url":"https://github.com/jandamm/wpmstats.koplugin/releases/download/v1.0.0/wpmstats.koplugin.zip","size":5347,"digest":"sha256:ca5ca67262bd8867e441fa226fe97a24788fb16ed3a977299a08378e25540f29"}],"name":"Release v1.0.0"}]
+source_type=release
+source_asset=wpmstats.koplugin.zip
+size=9824

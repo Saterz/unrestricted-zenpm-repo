@@ -1,0 +1,18 @@
+# Tuya plugin for KOReader
+# https://github.com/srynot4sale/tuya.koplugin
+# zenpm:auto-scraped
+id=tuya
+name=Tuya
+version=source
+description=Koreader Tuya Plugin
+author=srynot4sale
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/srynot4sale/tuya.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tuya.koplugin/README.md
+readme_hash=aaaad9b844906bc09f7fdbef3a9e0e90bd9174e1
+source_type=source
+source_url=https://codeload.github.com/srynot4sale/tuya.koplugin/zip/refs/heads/master

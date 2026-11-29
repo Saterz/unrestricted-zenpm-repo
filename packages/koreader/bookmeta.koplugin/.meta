@@ -1,0 +1,18 @@
+# Bookmeta plugin for KOReader
+# https://github.com/Devsur11/bookmeta.koplugin
+# zenpm:auto-scraped
+id=bookmeta
+name=Bookmeta
+version=source
+description=
+author=Devsur11
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Devsur11/bookmeta.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bookmeta.koplugin/README.md
+readme_hash=2f4212a70fc01583083b55b69a12b176666f3943
+source_type=source
+source_url=https://codeload.github.com/Devsur11/bookmeta.koplugin/zip/refs/heads/main

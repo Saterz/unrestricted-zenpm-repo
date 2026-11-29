@@ -1,0 +1,18 @@
+# Kodrop plugin for KOReader
+# https://github.com/hmcneill46/kodrop.koplugin
+# zenpm:auto-scraped
+id=kodrop
+name=Kodrop
+version=source
+description=Experimental AirDrop receiver for KOReader. Kindle Paperwhite 12 / Bellatrix, firmware 5.18.1 only; other devices unsupported.
+author=hmcneill46
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/hmcneill46/kodrop.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kodrop.koplugin/README.md
+readme_hash=d295a755aa12754f66e565bf1a5fbc24f83458a6
+source_type=source
+source_url=https://codeload.github.com/hmcneill46/kodrop.koplugin/zip/refs/heads/main

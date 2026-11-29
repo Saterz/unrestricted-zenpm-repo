@@ -1,0 +1,23 @@
+# Marumanga plugin for KOReader
+# https://github.com/MRHRTZ/MaruManga.koplugin
+# zenpm:auto-scraped
+id=marumanga
+name=Marumanga
+version=0.3.3
+description=Native KOReader plugin for discovering manga, downloading chapters as CBZ archives, and managing an offline manga library.
+author=MRHRTZ
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/MRHRTZ/MaruManga.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-06T08:39:39Z
+readme_url=packages/koreader/marumanga.koplugin/README.md
+readme_hash=2e9b4bb0c44b3e566c9db2c5cc5d326e38f2249c
+release_notes_url=packages/koreader/marumanga.koplugin/RELEASE_NOTES.md
+release_notes_hash=aa67d92cb18304ea3b8c43443e0dce19f1bd7245a4b53fb1e32d68d18518b964
+releases=[{"tag_name":"v0.3.3","assets":[{"name":"marumanga.koplugin.v0.3.3.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.3.3/marumanga.koplugin.v0.3.3.zip","size":1893187,"digest":"sha256:9e85fcec3480fffdbf579921f922be6f843f0797d51bf7fdee9bb1db7152bf45"}],"name":"MaruManga Downloader v0.3.3"},{"tag_name":"v0.3.2","assets":[{"name":"marumanga.koplugin.v0.3.2.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.3.2/marumanga.koplugin.v0.3.2.zip","size":1892852,"digest":"sha256:f21d3f7df86b01891273ca14ff282d8c2cc9328b5480bb5edd96eedf3aa0275d"}],"name":"MaruManga Downloader v0.3.2"},{"tag_name":"v0.3.1","assets":[{"name":"marumanga.koplugin.v0.3.1.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.3.1/marumanga.koplugin.v0.3.1.zip","size":1881776,"digest":"sha256:7e813a15ec387f76509fb24d8010d96bd05cc1c9740e25429625637c9de0be58"}],"name":"MaruManga Downloader v0.3.1"},{"tag_name":"v0.2.9","assets":[{"name":"marumanga.koplugin.v0.2.9.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.2.9/marumanga.koplugin.v0.2.9.zip","size":1845312,"digest":"sha256:7276e18241fe6185989dbc5da7072cfd08f9fbf40055a75154c91346ef9605b1"}],"name":"MaruManga Downloader v0.2.9"},{"tag_name":"v0.2.8","assets":[{"name":"marumanga.koplugin.v0.2.8.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.2.8/marumanga.koplugin.v0.2.8.zip","size":1839935,"digest":"sha256:ea0bc0eba169aa88a188bc63acee36cd6569de32ec5755c8e46d27c843581280"}],"name":"MaruManga Downloader v0.2.8"},{"tag_name":"v0.2.7","assets":[{"name":"marumanga.koplugin.v0.2.7.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.2.7/marumanga.koplugin.v0.2.7.zip","size":1844630,"digest":"sha256:a9b607d71aef91da0086720bff2155ed9040809c3094042342e34410192f4600"}],"name":"MaruManga Downloader v0.2.7"},{"tag_name":"v0.2.6","assets":[{"name":"marumanga.koplugin.v0.2.6.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.2.6/marumanga.koplugin.v0.2.6.zip","size":1842210,"digest":"sha256:2e754f8ed899a87a092326e9761e372827320e841185917ed1b20021b8e6c692"}],"name":"MaruManga Downloader v0.2.6"},{"tag_name":"v0.2.5","assets":[{"name":"marumanga.koplugin.v0.2.5.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.2.5/marumanga.koplugin.v0.2.5.zip","size":1836347,"digest":"sha256:9f33803b7f06a16be91637caa00241cdc0f12f1d4e072b0392b6ccb9c5628800"}],"name":"MaruManga Downloader v0.2.5"},{"tag_name":"v0.2.2","assets":[{"name":"marumanga.koplugin.v0.2.2.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.2.2/marumanga.koplugin.v0.2.2.zip","size":1831765,"digest":"sha256:96e0b216e63487963e566ab5f3d495877a1b9f14d260d8cd33293f8584cf56a0"}],"name":"MaruManga Downloader v0.2.2"},{"tag_name":"v0.1.0","assets":[{"name":"marumanga.koplugin.v0.1.0.zip","url":"https://github.com/MRHRTZ/MaruManga.koplugin/releases/download/v0.1.0/marumanga.koplugin.v0.1.0.zip","size":1330218,"digest":"sha256:23f6b491e326ed8a26d797a1d765a330c766d07e82042bf97e1aea9262936e69"}],"name":"MaruManga Downloader v0.1.0"}]
+source_type=release
+source_asset=marumanga.koplugin.v0.3.3.zip
+size=1893187

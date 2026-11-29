@@ -1,0 +1,23 @@
+# Dreamdiary plugin for KOReader
+# https://github.com/leocg/dreamdiary.koplugin
+# zenpm:auto-scraped
+id=dreamdiary
+name=Dreamdiary
+version=0.1.0
+description=A local, offline-first dream journal for KOReader.
+author=leocg
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/leocg/dreamdiary.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-20T20:52:25Z
+readme_url=packages/koreader/dreamdiary.koplugin/README.md
+readme_hash=d42a6a8459ab917cb8ca3fb9d90cb9fb6a626679
+release_notes_url=packages/koreader/dreamdiary.koplugin/RELEASE_NOTES.md
+release_notes_hash=a18ecd4863394b77c77947f207b7191701525c6e53fccb21a8b22aadaca98976
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"dreamdiary.koplugin-v0.1.0.zip","url":"https://github.com/leocg/dreamdiary.koplugin/releases/download/v0.1.0/dreamdiary.koplugin-v0.1.0.zip","size":49732,"digest":"sha256:c29e13ff88551f80388de5b607dae6a9c471ba2eb2363e137409ed55e7b49f93"}],"name":"Dream Diary v0.1.0"}]
+source_type=release
+source_asset=dreamdiary.koplugin-v0.1.0.zip
+size=49732

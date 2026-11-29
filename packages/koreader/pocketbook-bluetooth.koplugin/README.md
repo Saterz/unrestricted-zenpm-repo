@@ -1,80 +1,57 @@
-# Bluetooth.koplugin
+# pocketbook-bluetooth.koplugin
 
-A Bluetooth plugin for [KOReader](https://koreader.rocks/): scan for devices, pair, connect and manage them from the KOReader menu, and have them reconnect after the reader wakes.
+Toy KOReader plugin for PocketBook Inkpad 4 to toggle Bluetooth
 
-> **Status: in development.** It currently supports PocketBook (and Linux, for testing). Expect rough edges and please report them on the [issue tracker](https://github.com/sabrina553/bluetooth.koplugin/issues); feature requests are welcome too.
+Works on my Inkpad 4 with firmware 6.10, plausibly would work on any 6.8/6.10 firmware device, but may require some adjustment.
 
-## Supported devices
+This is my first koplugin, written to scratch an itch and learn how KOReader plugins work.  It was heavily based on the stock 'Hello World' and SSH plugins.  As a first effort, the quality is somewhere between proof of concept and first draft, but it worked for me.
 
-| Device | State |
-| --- | --- |
-| PocketBook (Linux-based) | Supported. Power is switched with `netagent`, everything else through BlueZ. |
-| Linux desktop / KOReader emulator | Supported through BlueZ (`bluetoothctl`). |
-| Kobo, Kindle, Android | Not yet. The plugin disables itself on these. |
 
-Tested on a PocketBook Verse Pro, Verse Pro Colour and Era Colour, and on Fedora under the KOReader emulator. It should work on other Linux-based PocketBooks that ship BlueZ.
+## What's the execuse for writing this
+I frequently use a Bluetooth device (8bitdo zero 2) as a page turner. While the PocketBook reader is pretty good on runtime between charges, Bluetooth does cut noticeably into the battery life.  Therefore, I'd like to turn Bluetooth off when I'm not actively using it. 
 
-It talks to `bluetoothctl`, so it works with both older BlueZ (5.52 on current PocketBooks) and newer releases; it detects which command spellings are available.
+The stock PocketBook panel where the Bluetooth control button is located is quick and easy to access...from the stock reader.  It can not be opened from within KOReader (Or at least I never figured out how).  To enable or disable WiFi or Bluetooth requires
+
+ 1) go back to main screen
+ 2) drop down top menu
+ 3) press Bluetooth button
+ 4) dismiss the top menu
+ 5) Press the KOReader Icon (You did put the KOReader icon on the front panel, right?)
+
+In all this sequence takes maybe 5-10 seconds depending on how fast the device is feeling today. Which is about 7 seconds too many.
+
+It would be nice to have a way to activate & deactivate Bluetooth without quitting back to the main screen.
+
+I have recently started using the beautiful and functional [ZenUI plugin](https://github.com/AnthonyGress/zen_ui.koplugin), which has a lovely drop down top menu with choice of lots of useful buttons. These buttons include one that skips the annoying trip out of KOReader for WiFi, but unfortunately not for Bluetooth.  
+
+ZenUI can, however create a custom button that may be assigned to a plugin action.  If only I had a plugin that could toggle Bluetooth...
 
 ## Installation
 
-1. Download `bluetooth.koplugin.zip` from the [latest release](https://github.com/sabrina553/bluetooth.koplugin/releases/latest) and extract it.
-2. Copy the inner `bluetooth.koplugin` folder into KOReader's `plugins` directory (on a PocketBook, `applications/koreader/plugins` on the internal storage).
-3. Restart KOReader.
+Download the zip, extract.
 
-Once installed, later versions can be installed from inside KOReader (see [Updating](#updating)).
+Place contents in the koreader/plugins directory:
+
+```
+plugins/
+├── pocketbook-bluetooth.koplugin/
+│   ├── _meta.lua
+│   └── main.lua
+├── some-other.koplugin/
+└── yet-another.koplugin/
+```
+Restart KOReader, if necessary.
 
 ## Usage
 
-Open the top menu, go to **Tools** (the crossed wrench and screwdriver) and choose **Bluetooth**.
+Appears in the top menu under Tools (Crossed Wrench and Screwdriver Icon) as "Pocketbook Bluetooth"
 
-- **Bluetooth** (tick box): turns the controller on or off.
-- **Settings**: see below.
-- **Scan**: searches for nearby devices for a short while and lists them. The list updates as devices appear and keeps your page. Tap a device to pair it.
-- **Your devices** (below the scan entry): tap to connect or disconnect, hold for the device actions (info, pair, trust, block, star).
+Provides three actions "Enable Bluetooth", "Disable Bluetooth" and "Toggle Bluetooth"
 
-### Settings
 
-| Setting | What it does |
-| --- | --- |
-| Disable on Suspend | Switch Bluetooth off when the reader suspends. |
-| Starred on Wake | Reconnect starred devices on wake. |
-| Last on Wake | Reconnect the last connected device on wake. |
+## General Disclaimer
+While this worked on my device I make no claims as to utility, safety or value.  I'm not a lawyer, but if this somehow manages to break your device, erase your books or make you sterile, its not my fault.  Use at your own risk.  
 
-Star a device from its hold menu to mark it as a favourite for *Starred on Wake*.
+## License
 
-Bluetooth is never switched on automatically: if you turned it off, it stays off after a restart or wake. If it was on when the reader suspended, it is restored on wake.
-
-A device you have trusted may reconnect by itself after you disconnect it, because BlueZ accepts connections from trusted devices. Untrust it if you do not want that.
-
-## Updating
-
-**Settings → About** shows the installed version and checks GitHub for a newer one. Pick a channel under **Update Channel**:
-
-| Channel | Gets |
-| --- | --- |
-| Stable | Tagged releases (`X.Y.Z`). |
-| Beta | Release candidates (`X.Y.Z-beta.N`, `-rc.N`) and stable. |
-| Development | Everything, including `X.Y.Z-dev.N` pre-releases. |
-
-Note: the updater does not verify the TLS certificate of GitHub, so only use it on networks you trust, or update by hand.
-
-## Troubleshooting
-
-KOReader writes its log to `crash.log` in its folder. The plugin logs its scans, state changes and timings there with device addresses shortened to the last two bytes, so it is safe to attach to an issue.
-
-## Contributing
-
-Branches are `main` (stable) ← `beta` ← `dev` ← feature branches. Open pull requests against `dev`. Tests are plain LuaJIT scripts:
-
-```sh
-for t in tests/*_test.lua; do luajit "$t"; done
-```
-
-## Credits
-
-Forked from, and jump-started by, the PocketBook work of [last-available-username](https://github.com/last-available-username). Plugins like this are built for their users and on the back of their contributions.
-
-## Licence
-
-GPL-3.0. See [LICENSE](./LICENSE).
+Licensed under GPL3.  For details see [LICENSE](./LICENSE).

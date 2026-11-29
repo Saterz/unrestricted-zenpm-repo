@@ -1,0 +1,23 @@
+# Bridgesync plugin for KOReader
+# https://github.com/cporcellijr/bridgesync.koplugin
+# zenpm:auto-scraped
+id=bridgesync
+name=Bridgesync
+version=0.9.12
+description=BridgeSync KOReader plugin for BookBridge, published from cporcellijr/bookbridge for KOReader plugin stores
+author=cporcellijr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/cporcellijr/bridgesync.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:14:18Z
+readme_url=packages/koreader/bridgesync.koplugin/README.md
+readme_hash=0678f45f89ebecaa3864c32ec5bce83b57219b1d
+release_notes_url=packages/koreader/bridgesync.koplugin/RELEASE_NOTES.md
+release_notes_hash=0bed810f01709c92d5482c6b70b6d38b07450c51c4523c8ded63860814246bde
+releases=[{"tag_name":"v0.9.12","assets":[{"name":"bridgesync-0.9.12.zip","url":"https://github.com/cporcellijr/bridgesync.koplugin/releases/download/v0.9.12/bridgesync-0.9.12.zip","size":71444,"digest":"sha256:55403884095d29b107fc8e3468b404849f5b4af57e6bb15a0f3339c15286706a"}],"name":"BridgeSync 0.9.12"},{"tag_name":"v0.9.10","assets":[{"name":"bridgesync-0.9.10.zip","url":"https://github.com/cporcellijr/bridgesync.koplugin/releases/download/v0.9.10/bridgesync-0.9.10.zip","size":71095,"digest":"sha256:cd288ceacdbbd0f4af06fcbb973af0882f1eaae9f19420245c81d3fb56feedec"}],"name":"BridgeSync 0.9.10"},{"tag_name":"v0.9.9","assets":[{"name":"bridgesync-0.9.9.zip","url":"https://github.com/cporcellijr/bridgesync.koplugin/releases/download/v0.9.9/bridgesync-0.9.9.zip","size":68633,"digest":"sha256:cdbd8be9c7561484062e6857e02b0e8feb9adfb9d894238aa56e878d1f7ec450"}],"name":"BridgeSync 0.9.9"}]
+source_type=release
+source_asset=bridgesync-0.9.12.zip
+size=71444

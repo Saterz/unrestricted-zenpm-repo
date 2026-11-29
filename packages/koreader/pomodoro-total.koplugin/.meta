@@ -1,0 +1,18 @@
+# Pomodoro Total plugin for KOReader
+# https://github.com/ivneetsingh813-arch/pomodoro_total.koplugin
+# zenpm:auto-scraped
+id=pomodoro-total
+name=Pomodoro Total
+version=source
+description="Pomodoro timer for KOReader with persistent study-time tracking"
+author=ivneetsingh813-arch
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/ivneetsingh813-arch/pomodoro_total.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pomodoro-total.koplugin/README.md
+readme_hash=49c769f7eceb730fdbbdf29bb0bbec6140ca015b
+source_type=source
+source_url=https://codeload.github.com/ivneetsingh813-arch/pomodoro_total.koplugin/zip/refs/heads/main

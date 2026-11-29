@@ -1,0 +1,23 @@
+# Kotavern plugin for KOReader
+# https://github.com/akachiina/kotavern.koplugin
+# zenpm:auto-scraped
+id=kotavern
+name=Kotavern
+version=0.1.1
+description=KOTavern: AI chat client for KOReader (SillyTavern-compatible)
+author=akachiina
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/akachiina/kotavern.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-10T18:32:35Z
+readme_url=packages/koreader/kotavern.koplugin/README.md
+readme_hash=4a1ea5c072648e96206a91af3b0213eeb7713a30
+release_notes_url=packages/koreader/kotavern.koplugin/RELEASE_NOTES.md
+release_notes_hash=d864ad69557d32e2d4f97c825c2cee729169dc0b9b89156d7cddf8392de7d00d
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"kotavern.koplugin-0.1.1.zip","url":"https://github.com/akachiina/kotavern.koplugin/releases/download/v0.1.1/kotavern.koplugin-0.1.1.zip","size":1680011,"digest":"sha256:ec9370a13248620bc3fa61f14dcc2cbe26e61b4497463b90e5cfa0a2526d4523"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"kotavern.koplugin-0.1.0.zip","url":"https://github.com/akachiina/kotavern.koplugin/releases/download/v0.1.0/kotavern.koplugin-0.1.0.zip","size":291076,"digest":"sha256:1439612da97ffbfa23a572f2b889b6ef7b6668cb1495118913871c40d6a4ced0"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=kotavern.koplugin-0.1.1.zip
+size=1680011

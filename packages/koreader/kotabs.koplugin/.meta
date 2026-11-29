@@ -1,0 +1,18 @@
+# Kotabs plugin for KOReader
+# https://github.com/WreckGitRalph/kotabs
+# zenpm:auto-scraped
+id=kotabs
+name=Kotabs
+version=source
+description=Guitar Tabs Plugin for KOReader
+author=WreckGitRalph
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/WreckGitRalph/kotabs
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kotabs.koplugin/README.md
+readme_hash=9d7caf87ed5880f11a842b0c5b9995891b379d1f
+source_type=source
+source_url=https://codeload.github.com/WreckGitRalph/kotabs/zip/refs/heads/main

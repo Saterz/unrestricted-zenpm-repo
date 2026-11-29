@@ -1,0 +1,23 @@
+# Weatherdash plugin for KOReader
+# https://github.com/RC-APC/weatherdash.koplugin
+# zenpm:auto-scraped
+id=weatherdash
+name=Weatherdash
+version=3.3.22
+description=一个kindle/koreader天气壁纸插件
+author=RC-APC
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/RC-APC/weatherdash.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-24T03:19:38Z
+readme_url=packages/koreader/weatherdash.koplugin/README.md
+readme_hash=fd56313f45cac4eeec16925747ddcb95e66ef5e1
+release_notes_url=packages/koreader/weatherdash.koplugin/RELEASE_NOTES.md
+release_notes_hash=fecf979ec0c78dd28dc4f0590632d7884570e13faf1cca1c9547ddcdbd257b94
+releases=[{"tag_name":"3.3.22","assets":[{"name":"Weatherdash-v3.3.22-koreader.koplugin.zip","url":"https://github.com/RC-APC/weatherdash.koplugin/releases/download/3.3.22/Weatherdash-v3.3.22-koreader.koplugin.zip","size":68084,"digest":"sha256:c6706f47f58f1505b21a03fc7b7d8da4749c54d8d3cc7682356529e690a50a46"}],"name":"Weatherdash。koplugin v3.3.22"}]
+source_type=release
+source_asset=Weatherdash-v3.3.22-koreader.koplugin.zip
+size=68084

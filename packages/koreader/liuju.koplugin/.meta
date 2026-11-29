@@ -1,0 +1,23 @@
+# Liuju plugin for KOReader
+# https://github.com/iamzhangjinpeng/liuju.koplugin
+# zenpm:auto-scraped
+id=liuju
+name=Liuju
+version=1.2.1
+description=
+author=iamzhangjinpeng
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/iamzhangjinpeng/liuju.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-07T00:48:54Z
+readme_url=packages/koreader/liuju.koplugin/README.md
+readme_hash=451cda0bccc884919d49231b4eff8c954640fb3e
+release_notes_url=packages/koreader/liuju.koplugin/RELEASE_NOTES.md
+release_notes_hash=b417fd14d4719e9db236f7a043f332ee6d58cc8d11dcad31430ebac5935aafd8
+releases=[{"tag_name":"v1.2.1","assets":[{"name":"liuju.koplugin-v1.2.1.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.2.1/liuju.koplugin-v1.2.1.zip","size":103361,"digest":"sha256:6dbc7c1bceb03de32c6a07a91ebef91ff7dc74b8abf6a7ccd30d4a62d6acb22e"}],"name":"留句 1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"liuju.koplugin-v1.2.0.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.2.0/liuju.koplugin-v1.2.0.zip","size":96937,"digest":"sha256:44a7f20275110674508e836eb910d1f1305b96050c42237da0ad0cc3c5517f3d"}],"name":"留句 1.2.0"},{"tag_name":"v1.1.1","assets":[{"name":"liuju.koplugin-v1.1.1.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.1.1/liuju.koplugin-v1.1.1.zip","size":91495,"digest":"sha256:ae536c4121cca04b264e78c5297ad3db7770bfb242744b1c2b55652bb4e86571"}],"name":"留句 1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"liuju.koplugin-v1.1.0.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.1.0/liuju.koplugin-v1.1.0.zip","size":89839,"digest":"sha256:884656c1c9ffbfe420e159312b7bbf0ae60e8a6eba1b0c4dd8207f55bde489ab"}],"name":"留句 1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"liuju.koplugin-v1.0.2.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.0.2/liuju.koplugin-v1.0.2.zip","size":18934,"digest":"sha256:8ff0a0e2740e7106bf629fc0b1968eb2b8acac0637da7c8de48848533f215c43"}],"name":"留句 1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"liuju.koplugin-v1.0.1.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.0.1/liuju.koplugin-v1.0.1.zip","size":18159,"digest":"sha256:14073b494f29c42acfaf7c48f5d3313fec5475be142db760fefa97a9ab8e621a"}],"name":"留句 1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"liuju.koplugin-v1.0.0.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v1.0.0/liuju.koplugin-v1.0.0.zip","size":18126,"digest":"sha256:bcae08bfd08297644b177a171baa2359ad8d315ba75ff3b2b4c4164b7ea0db8e"}],"name":"留句 1.0.0"},{"tag_name":"v0.1.1","assets":[{"name":"liuju.koplugin-v0.1.1.zip","url":"https://github.com/iamzhangjinpeng/liuju.koplugin/releases/download/v0.1.1/liuju.koplugin-v0.1.1.zip","size":18014,"digest":"sha256:1fba3b6668855cb390e8532cd8e8f6c6396826f91f002e0130a1c07ab6784547"}],"name":"留句 0.1.1"}]
+source_type=release
+source_asset=liuju.koplugin-v1.2.1.zip
+size=103361

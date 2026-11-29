@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"koreader-user-patch","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Wolfazzo/koreader-highlight-qr-code/zipball/koreader-user-patch"}],"name":"2-highlight-qr-code"}]
+}

@@ -1,0 +1,23 @@
+# Awale plugin for KOReader
+# https://github.com/t2ym5u/awale.koplugin
+# zenpm:auto-scraped
+id=awale
+name=Awale
+version=1.0.10
+description=KOReader plugin: awale
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/awale.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:53:56Z
+readme_url=packages/koreader/awale.koplugin/README.md
+readme_hash=663c49d334ffa1cbd821fb7e84fc04a74dc557d8
+release_notes_url=packages/koreader/awale.koplugin/RELEASE_NOTES.md
+release_notes_hash=a90286f523d07e9b54794dd43ff8c8eaed33101577044db9009b2641afa2fdb8
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.10/awale.koplugin.zip","size":143510,"digest":"sha256:c2308d5e18862d5d9490ba0db70d405f214e847fdc8cb90ebde1155e146b986a"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.9/awale.koplugin.zip","size":138333,"digest":"sha256:8331bf8e81f4698ab274845ee6e9a121d205d22d1972bd7d95ae1b4991464a8e"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.8/awale.koplugin.zip","size":136213,"digest":"sha256:e227fb34a0b935b314afbb5d3ffabebb520a07564c57a0c7dee8090397adf9f4"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.7/awale.koplugin.zip","size":133756,"digest":"sha256:ead2cf0077216ad74e5eeeb7f5f470620ec56817dfae8bd6bf880c5b6d886560"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.6/awale.koplugin.zip","size":132177,"digest":"sha256:58e89c13503ee431815aab0cde8be0ba64b339f337f46a516245fe2883629c49"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.5/awale.koplugin.zip","size":121839,"digest":"sha256:d920a3343bde2e461c71771cbcc581ee591b6d15b49c34691ab127917ccf9862"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.4/awale.koplugin.zip","size":114484,"digest":"sha256:1d32b0f63bf8ffe021c998bf123996540bd5e081f347b3503b012a30817eb5f5"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.3/awale.koplugin.zip","size":111004,"digest":"sha256:39d2f12cbe9fef0288f9348bfdb1fd1bd8652d8719862f5bf6af185eefbfb0e5"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.2/awale.koplugin.zip","size":106183,"digest":"sha256:95f6a3fd61446157b7c09cc58d2806bd9f6bedf1803a87fa87e1ddceedcac1b6"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.1/awale.koplugin.zip","size":98489,"digest":"sha256:0cf36b2e5c6103ba3782fb3d1ad85b44ab8d3309877e617b1f11a3cb36ef28d1"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"awale.koplugin.zip","url":"https://github.com/t2ym5u/awale.koplugin/releases/download/v1.0.0/awale.koplugin.zip","size":90001,"digest":"sha256:4c6b735e7ccb35845c067a403e81027688a71fd8e0c179b48035f6b87a8e6c01"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=awale.koplugin.zip
+size=143510

@@ -1,0 +1,18 @@
+# Koplugin Skill plugin for KOReader
+# https://github.com/aknahin/koplugin-skill
+# zenpm:auto-scraped
+id=koplugin-skill
+name=Koplugin Skill
+version=source
+description=Agent skill (Claude Code, Codex, Gemini CLI, …) for building and verifying KOReader plugins (*.koplugin)
+author=aknahin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/aknahin/koplugin-skill
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koplugin-skill.koplugin/README.md
+readme_hash=d6478921b5c98a9fad4dfb6b51e1efa805f0f348
+source_type=source
+source_url=https://codeload.github.com/aknahin/koplugin-skill/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Kindle Askai plugin for KOReader
+# https://github.com/abhignan-rakshith/kindle-askai
+# zenpm:auto-scraped
+id=kindle-askai
+name=Kindle Askai
+version=1.0.0
+description=An AI reading companion for jailbroken Kindles — a KOReader plugin powered by OpenRouter. Ask about highlights or the current page, with e-ink-first UI.
+author=abhignan-rakshith
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/abhignan-rakshith/kindle-askai
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-20T10:56:19Z
+readme_url=packages/koreader/kindle-askai.koplugin/README.md
+readme_hash=6c43a4fa0d31762b55cf755086c9f9cc12c90301
+release_notes_url=packages/koreader/kindle-askai.koplugin/RELEASE_NOTES.md
+release_notes_hash=29bc7abe1be2f51f72e5a78294e051bdc88bca732cae7c6500b695bfe0973f2f
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"askai-v1.0.0.zip","url":"https://github.com/abhignan-rakshith/kindle-askai/releases/download/v1.0.0/askai-v1.0.0.zip","size":66250,"digest":"sha256:0ef5f6b61dcca518922e14f95d8f7b83431e50be4b4f257c30fd4f812583af01"}],"name":"v1.0.0 — first release"}]
+source_type=release
+source_asset=askai-v1.0.0.zip
+size=66250

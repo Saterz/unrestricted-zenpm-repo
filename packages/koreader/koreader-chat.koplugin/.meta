@@ -1,0 +1,18 @@
+# Koreader Chat plugin for KOReader
+# https://github.com/cSohaib/koreader-chat.koplugin
+# zenpm:auto-scraped
+id=koreader-chat
+name=Koreader Chat
+version=source
+description=A simple AI chat bot, designed for OpenAI responses API, and support continuing previous chats.
+author=cSohaib
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/cSohaib/koreader-chat.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-chat.koplugin/README.md
+readme_hash=e64120ce037f475044456144f993e944fe2a7192
+source_type=source
+source_url=https://codeload.github.com/cSohaib/koreader-chat.koplugin/zip/refs/heads/main

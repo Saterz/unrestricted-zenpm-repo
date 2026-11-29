@@ -1,0 +1,23 @@
+# Cwsync plugin for KOReader
+# https://github.com/golgoth85/cwsync.koplugin
+# zenpm:auto-scraped
+id=cwsync
+name=Cwsync
+version=1.1.1
+description=
+author=golgoth85
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/golgoth85/cwsync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-21T09:17:14Z
+readme_url=packages/koreader/cwsync.koplugin/README.md
+readme_hash=21d2b27dc134fcd51f51d77c1f1db0830b0f0576
+release_notes_url=packages/koreader/cwsync.koplugin/RELEASE_NOTES.md
+release_notes_hash=68f550a372e37ab13e2944c5c196d9081a490a5bcf09040feed2f443114cf734
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"cwsync.koplugin.zip","url":"https://github.com/golgoth85/cwsync.koplugin/releases/download/v1.1.1/cwsync.koplugin.zip","size":103207,"digest":"sha256:02c2bcf2ed34442425c578ac213b69d14fc7cf4543b50e06d9baf88015b9b84b"}],"name":"CWSync 1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"cwsync.koplugin.zip","url":"https://github.com/golgoth85/cwsync.koplugin/releases/download/v1.1.0/cwsync.koplugin.zip","size":101588,"digest":"sha256:43f1bb68827088d894b483ea498e096845520284f456c91681f2ab631a5a1759"}],"name":"CWSync 1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"cwsync.koplugin.zip","url":"https://github.com/golgoth85/cwsync.koplugin/releases/download/v1.0.3/cwsync.koplugin.zip","size":93559,"digest":"sha256:2ac0d0c9ede0b608fb4c2d387341ac2c3f19c9caa314c489799b626301a8a68a"}],"name":"CWSync 1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"cwsync.koplugin.zip","url":"https://github.com/golgoth85/cwsync.koplugin/releases/download/v1.0.2/cwsync.koplugin.zip","size":89673,"digest":"sha256:43934949d6df1cf8cb69e73ea828e829c9dc60272fb6a45073545b05bfaf12a4"}],"name":"CWSync 1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"cwsync.koplugin.zip","url":"https://github.com/golgoth85/cwsync.koplugin/releases/download/v1.0.1/cwsync.koplugin.zip","size":89593,"digest":"sha256:18fbedc2cb1d31a3277efb53253b95d2aa7d753607d917734b879735fabd03b4"}],"name":"CWSync 1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"cwsync.koplugin.zip","url":"https://github.com/golgoth85/cwsync.koplugin/releases/download/v1.0.0/cwsync.koplugin.zip","size":86436,"digest":"sha256:d3be16f3bf77ead5c4296e0f88587420499cc0006300fa633ba212352de51723"}],"name":"CWSync 1.0.0"}]
+source_type=release
+source_asset=cwsync.koplugin.zip
+size=103207

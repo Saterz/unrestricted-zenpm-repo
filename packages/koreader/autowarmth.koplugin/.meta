@@ -1,0 +1,18 @@
+# Autowarmth plugin for KOReader
+# https://github.com/Martus0/autowarmth.koplugin
+# zenpm:auto-scraped
+id=autowarmth
+name=Autowarmth
+version=source
+description=
+author=Martus0
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Martus0/autowarmth.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/autowarmth.koplugin/README.md
+readme_hash=f87fb4df68d75c7c0a0502a2ade0d7f917ddcdce
+source_type=source
+source_url=https://codeload.github.com/Martus0/autowarmth.koplugin/zip/refs/heads/main

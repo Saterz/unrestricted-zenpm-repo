@@ -1,0 +1,23 @@
+# Momentsofzen plugin for KOReader
+# https://github.com/titandrive/momentsofzen.koplugin
+# zenpm:auto-scraped
+id=momentsofzen
+name=Momentsofzen
+version=1.0.0
+description=
+author=titandrive
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/titandrive/momentsofzen.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-27T15:37:11Z
+readme_url=packages/koreader/momentsofzen.koplugin/README.md
+readme_hash=06575bafe7d342c4d9369b5936292fa5829579d0
+release_notes_url=packages/koreader/momentsofzen.koplugin/RELEASE_NOTES.md
+release_notes_hash=64dab6542906edc826d7e25531f7570ba8bfd9f5986ff0c2c2cdd96881b39251
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"momentsofzen.koplugin-v1.0.0.zip","url":"https://github.com/titandrive/momentsofzen.koplugin/releases/download/v1.0.0/momentsofzen.koplugin-v1.0.0.zip","size":5559,"digest":"sha256:76051949a0d7c248b382a224595b2c4fffc645c26dfa75aeb2de6245f0f27b1d"}],"name":"Moments of Zen v1.0.0"}]
+source_type=release
+source_asset=momentsofzen.koplugin-v1.0.0.zip
+size=5559

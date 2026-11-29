@@ -1,0 +1,23 @@
+# Huelens plugin for KOReader
+# https://github.com/jaeusamio/huelens.koplugin
+# zenpm:auto-scraped
+id=huelens
+name=Huelens
+version=0.3.1
+description=
+author=jaeusamio
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jaeusamio/huelens.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T18:40:32Z
+readme_url=packages/koreader/huelens.koplugin/README.md
+readme_hash=efc52f9e3c768059295a39fad96968a748d160e0
+release_notes_url=packages/koreader/huelens.koplugin/RELEASE_NOTES.md
+release_notes_hash=ca93579f645618cc6ea6a231f5881525a1c4b9f6c4014c88d8e8acb1b2ae1877
+releases=[{"tag_name":"v0.3.1","assets":[{"name":"huelens.koplugin-v0.3.1.zip","url":"https://github.com/jaeusamio/huelens.koplugin/releases/download/v0.3.1/huelens.koplugin-v0.3.1.zip","size":8473,"digest":"sha256:25d4317db8d2513bbfbbf950d74bbfed4bf030bda692c6a0cdbf32eccd9f8e57"}],"name":"v0.3.1"},{"tag_name":"v0.3.0","assets":[{"name":"huelens.koplugin-v0.3.0.zip","url":"https://github.com/jaeusamio/huelens.koplugin/releases/download/v0.3.0/huelens.koplugin-v0.3.0.zip","size":8123,"digest":"sha256:b118278e73926f25fad0efb1b8eecf468dcd62fcac7e93b45aa5ded4e3be79ff"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"huelens.koplugin-v0.2.0.zip","url":"https://github.com/jaeusamio/huelens.koplugin/releases/download/v0.2.0/huelens.koplugin-v0.2.0.zip","size":6927,"digest":"sha256:556e61b6566c4c1d9d23b332f4f8b80da560e3d57f043e1887f976c8089acb43"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"huelens.koplugin-v0.1.0.zip","url":"https://github.com/jaeusamio/huelens.koplugin/releases/download/v0.1.0/huelens.koplugin-v0.1.0.zip","size":6556,"digest":"sha256:3a9cc28f7cf53abfdb2cfbc838bef67ef1021b76dd4229136ea5aac334034dd2"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=huelens.koplugin-v0.3.1.zip
+size=8473

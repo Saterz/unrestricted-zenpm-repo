@@ -1,0 +1,18 @@
+# Whitakers Words plugin for KOReader
+# https://github.com/abertellini2810-dev/whitakers_words.koplugin
+# zenpm:auto-scraped
+id=whitakers-words
+name=Whitakers Words
+version=source
+description=A little plugin for KOReader to use Whitaker's Words in texts: highlight a Latin word and have its inflection and definition returned.
+author=abertellini2810-dev
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/abertellini2810-dev/whitakers_words.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/whitakers-words.koplugin/README.md
+readme_hash=22e4110837dbc91d8f8b4dc70662c4f0bb87d9c0
+source_type=source
+source_url=https://codeload.github.com/abertellini2810-dev/whitakers_words.koplugin/zip/refs/heads/main

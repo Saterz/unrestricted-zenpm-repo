@@ -1,0 +1,18 @@
+# Bookkeeper plugin for KOReader
+# https://github.com/HighLibrarian/BookKeeper.koplugin
+# zenpm:auto-scraped
+id=bookkeeper
+name=Bookkeeper
+version=source
+description=a KoReader plugin that sends reading stats through a webhook.
+author=HighLibrarian
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/HighLibrarian/BookKeeper.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bookkeeper.koplugin/README.md
+readme_hash=6d4e5228853711590a6caba0d76dea6131dbd3a2
+source_type=source
+source_url=https://codeload.github.com/HighLibrarian/BookKeeper.koplugin/zip/refs/heads/main

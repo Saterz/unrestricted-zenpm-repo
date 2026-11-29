@@ -1,0 +1,18 @@
+# Readingreceipt plugin for KOReader
+# https://github.com/beuself/readingreceipt.koplugin
+# zenpm:auto-scraped
+id=readingreceipt
+name=Readingreceipt
+version=source
+description=
+author=beuself
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/beuself/readingreceipt.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readingreceipt.koplugin/README.md
+readme_hash=850680bff7c7dc3bacc05ad0f0a4dde7bea75a9f
+source_type=source
+source_url=https://codeload.github.com/beuself/readingreceipt.koplugin/zip/refs/heads/main

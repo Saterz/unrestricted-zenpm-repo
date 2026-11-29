@@ -1,0 +1,22 @@
+# Koreader Dynamic Panel Plus plugin for KOReader
+# https://github.com/darkpf/koreader-dynamic-panel-plus
+# zenpm:auto-scraped
+id=koreader-dynamic-panel-plus
+name=Koreader Dynamic Panel Plus
+version=1
+description=Automatic KOReader panel zoom plugin for comics, manga, and western Bandes dessinées, tuned for Kobo Clara Colour.
+author=darkpf
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/darkpf/koreader-dynamic-panel-plus
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-28T12:58:26Z
+readme_url=packages/koreader/koreader-dynamic-panel-plus.koplugin/README.md
+readme_hash=5de1edc0e08c3982040d1c9d7f9439e2380bc72c
+release_notes_url=packages/koreader/koreader-dynamic-panel-plus.koplugin/RELEASE_NOTES.md
+release_notes_hash=f97a893d04b7eece9379f6da6017f4a8dd9643b752869c5b524716754609a0c3
+releases=[{"tag_name":"v2.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/darkpf/koreader-dynamic-panel-plus/zipball/v2.1.0"}],"name":"v2.1.0"},{"tag_name":"v1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/darkpf/koreader-dynamic-panel-plus/zipball/v1"}],"name":"v1"}]
+source_type=source
+source_url=https://codeload.github.com/darkpf/koreader-dynamic-panel-plus/zip/refs/heads/master

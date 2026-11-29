@@ -1,0 +1,16 @@
+# Instaparserquickrss plugin for KOReader
+# https://github.com/5kxh2dxqmd-afk/instaparserquickrss.koplugin
+# zenpm:auto-scraped
+id=instaparserquickrss
+name=Instaparserquickrss
+version=source
+description=
+author=5kxh2dxqmd-afk
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/5kxh2dxqmd-afk/instaparserquickrss.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/5kxh2dxqmd-afk/instaparserquickrss.koplugin/zip/refs/heads/master

@@ -1,209 +1,132 @@
-# Page Turn Animation
+# Page Turn Animation for KOReader
 
-A KOReader plugin that adds a smooth **wipe animation** when you turn a
-page, instead of the instant flash. Fully configurable: pick the effect,
-the direction, the angle, the speed, and even set a different effect per
-tap zone on the screen.
+KOReader page-turn animation plugin for E-Ink devices, currently tuned around the Kindle Paperwhite 4 / Rex display path.
 
-> Originally based on a patch by @Euphoriyy, rewritten and extended with
-> AI assistance: configurable speed/steps, more effects, per-zone effect
-> grid, automatic angle, night mode tuning, and multi-language menus.
+The installable plugin folder is `page-turn-animation.koplugin`. Its KOReader plugin ID is `pageturnanimation`.
 
----
+Version **0.1.0** provides a fast configurable-step reveal with straight,
+diagonal, several curved edge shapes, a mathematical reference-like hybrid,
+and a GIF-derived page-flip mode.
 
-## 🛠️ Where to find it
+## Installation
 
-**Tools ➔ More tools ➔ Software page turn animation**
+Copy the `page-turn-animation.koplugin` folder into KOReader's `plugins` directory and restart KOReader.
 
-Every setting below lives in this one submenu.
+## How it works
 
----
+For a normal one-page turn:
 
-## 🌐 Language
+1. KOReader handles navigation and renders the destination page normally.
+2. Page Turn Animation snapshots the old framebuffer before paint and captures the completed destination framebuffer immediately before the first physical refresh.
+3. The destination is revealed in a configurable number of temporal steps: **3, 6, 12, 18, or 24**. The default remains **6**.
+4. Each step submits only **one E-Ink update**. Straight mode uses a full-height strip. Shaped modes calculate the edge in 24 horizontal bands in RAM, then refresh one bounding rectangle around all newly revealed pixels.
+5. After the animation the exact destination framebuffer is restored.
+6. Normally one full-screen `refreshUI()` / AUTO settle is performed. Optionally, **Full clean refresh afterwards** replaces that settle with `refreshFull()` for stronger ghost cleanup.
 
-The plugin's own menus and help text ship in **English, Spanish and
-Brazilian Portuguese**. It's the first item in the submenu:
+### Rapid consecutive turns
 
-**Language / Idioma**
+Animation steps are scheduled individually, so KOReader can process input between
+frames. If another eligible one-page turn arrives before the current one ends,
+the plugin keeps the earlier turn alive underneath a new page layer. Each layer
+continues to its own completion, and the framebuffer is composited from the
+oldest page upward on every frame. This creates the intended layered,
+quickly-turned-pages look instead of stopping the first animation in place.
 
-Leave it on **Auto** to follow KOReader's own UI language (falls back to
-English for any language the plugin doesn't ship), or pick one manually.
-Changing it applies immediately to the submenu; the plugin's name and
-description in the Plugin Manager list only refresh on the next KOReader
-start.
+The overlap is a framebuffer-level effect. The PW4 E-Ink controller can still
+serialize or wait for individual waveform updates, particularly with AUTO/GC16;
+DU or A2 usually gives the most responsive rapid-turn behavior, with more
+ghosting tradeoffs.
 
----
+## Reveal shapes
 
-## 🔌 Turning it on
+### Straight vertical
 
-- **Plugin active** — master switch. Turns the whole plugin on/off
-  (installs or removes its hook into KOReader's page-turning code).
-- **Enable animation** — turns the animation itself on/off without
-  disabling the plugin, so all your settings stay saved for when you
-  turn it back on.
+One vertical reveal edge moves across the page.
 
----
+### Diagonal — bottom first
 
-## 🎬 Effects
+The bottom edge leads while the top lags, producing a diagonal page-turn edge. The lead is strongest around the middle of the animation and disappears at the end so top and bottom finish aligned.
 
-Two independent pickers, one for each direction:
+### Curved bottom flip
 
-- **Next page effect**
-- **Previous page effect**
+Most of the edge remains close to vertical while the lower part bends sharply ahead. Fourth-power vertical weighting concentrates the lead near the bottom; the temporal envelope brings the edge back together at completion.
 
-Each can be set to any of these:
+The shaped modes still issue only one physical panel update per animation step; the extra geometry is calculated in the framebuffer before each update.
 
-| Effect | What it does |
-|---|---|
-| **Horizontal** | Plain left↔right band wipe. Fixed, ignores the angle setting. |
-| **Vertical** | Plain top↔bottom band wipe. Fixed, ignores the angle setting. |
-| **Top left / Top right / Bottom left / Bottom right** | Diagonal wipe pivoting from that screen corner. Angle controlled by **Diagonal angle** below (or overridden per-cell — see the effect grid). |
-| **Diagonal from right (auto)** | Diagonal wipe from the right side. Automatically picks the **top-right** or **bottom-right** corner depending on whether your tap lands in the top or bottom half of the screen, and always uses the **automatic angle** (see below) — no need to turn that toggle on separately. |
-| **Diagonal from left (auto)** | Same as above, mirrored to the left side (top-left / bottom-left). |
+### Reference-like hybrid
 
-Next-page and previous-page effects are fully independent — you can, for
-example, have the next page wipe in from the right and the previous page
-wipe in from the left.
+A mathematical approximation of the supplied hand-made outline. It combines a
+small early lead with a soft middle bulge across the vertical edge profile.
 
----
+### GIF-derived
 
-## 📐 Diagonal angle
+**GIF page flip** uses the sampled outline as a moving boundary. It uses the
+same interruptible scheduling as the mathematical shapes and can continue
+under a later page turn.
 
-Sets the angle (in degrees, measured from the screen's horizontal edge)
-of the diagonal wipe's front line, for the 4 fixed corner effects.
+## Page-turn animation settings
 
-- **45°** (default) — classic symmetric diagonal.
-- **Lower** values flatten it towards a top-to-bottom band sweep.
-- **Higher** values (up to **89°**, as close to vertical as the math
-  safely allows) steepen it towards a left-to-right sweep.
+### Reveal shape
 
-This is one shared value for both directions — not one angle for "next"
-and another for "previous" — unless you override a specific cell in the
-effect grid (see below).
+- **Straight vertical (default)**
+- **Diagonal — bottom first**
+- **Curved bottom flip**
+- **Curved bottom flip 2**
+- **Curved bottom flip 3**
+- **Reference-like hybrid**
+- **GIF page flip (experimental)**
 
-### 🎯 Automatic angle (by tap position)
+### Waveform
 
-Instead of a fixed angle, calculate it every turn from **where on the
-screen you tapped**:
+- **AUTO / UI (default)** — uses `Screen:refreshUI()` for each reveal step. On Kindle Rex this is KOReader's AUTO/UI waveform path.
+- **DU / Fast** — uses `Screen:refreshFast()`.
+- **A2** — uses `Screen:refreshA2()`. Very fast on PW4 but can produce more ghosting.
 
-- Tapping near the **vertical middle** of the screen gives the steepest
-  angle (**89°**, closest to a left/right sweep).
-- Tapping near the **top or bottom edge** flattens it back down to
-  **45°**.
-- Everything in between is a smooth gradient.
+### Scheduling
 
-Only applies to the 4 fixed corner effects (not Horizontal/Vertical), and
-only to turns triggered by an actual on-screen tap — swipes, buttons and
-physical keys have no tap position to go on, so they keep using the
-fixed **Diagonal angle** instead. A cell's own angle override (see the
-effect grid) always takes priority over this.
+- **Free-running (default)** — submit a reveal step, then wait the configured delay.
+- **Fixed interval** — target absolute step times from the start so rendering/submit overhead does not accumulate.
 
-> The **"Diagonal from right/left (auto)"** effects above always use this
-> automatic angle, regardless of whether this toggle is on.
+### Animation steps
 
-#### Central zone (%)
+Available values: **3, 6, 12, 18, and 24**. **6** is the default.
 
-Fine-tunes the automatic angle: sets how much of the half-screen
-(measured from the exact vertical middle out to the top/bottom edge)
-stays **flat at 89°** before the gradient down to 45° kicks in.
+More steps make each reveal strip narrower and submit more E-Ink updates. With the same strip delay, more steps also increase the nominal animation duration.
 
-- **0%** (default) — no flat zone, the gradient starts right at the
-  center.
-- **e.g. 20%** — tapping anywhere within 20% of the center still gives
-  89°; only past that does the angle start dropping, still reaching
-  exactly 45° right at the edge.
+### Strip delay
 
-Affects both the automatic-angle toggle above and the "Diagonal from
-right/left" effects, since they share this same calculation.
+Available values: 0, 5, 10, 20, 30, 40, 50, 60, 80, and 100 ms. **40 ms** is the default.
 
----
+### Full clean refresh afterwards
 
-## 🔲 Effect grid — a different effect per screen zone
+Disabled by default.
 
-Instead of (or on top of) the global next/previous effect pickers, you
-can split the screen into a grid and assign a **different effect to each
-zone**.
+- **Off:** after the configured reveal updates, restore the exact destination and perform a full-screen `refreshUI()` / AUTO settle.
+- **On:** restore the exact destination and call full-screen `refreshFull()` instead. This is intended for aggressive modes such as A2 when ghost cleanup matters more than the extra latency or visible flash.
 
-- **Grid enabled** — turns the per-zone grid on/off. When off, the plugin
-  just uses the global Next/Previous effect pickers above for every tap,
-  same as if there were no grid at all.
-- **Grid size** — set the number of columns and rows.
-- **Edit grid** — opens the visual editor:
-  - **Tap** a cell to cycle through: global effect (uses whichever of
-    Next/Previous applies) → Horizontal → Vertical → the 4 corners →
-    Diagonal from right (auto) → Diagonal from left (auto) → back to
-    global.
-  - **Long-press (hold)** a cell currently set to one of the 4 fixed
-    corners to give **that cell its own diagonal angle**, instead of the
-    global "Diagonal angle" setting — handy for a shallow wipe in one
-    zone and a steep one in another. A cell with its own angle shows it
-    next to its icon (e.g. "↖ 30°"). Long-pressing any other kind of
-    cell (global, horizontal, vertical, or one of the two auto-side
-    effects) shows a reminder that only the 4 fixed corners can have
-    their own angle.
-- **Show grid** — displays an overlay of the current grid and each
-  zone's assigned effect, without opening the editor.
+## Menu
 
----
+1. **Animate normal page turns**
+2. **Page-turn animation settings**
+   - Reveal shape
+   - Waveform
+   - Scheduling
+   - Animation steps
+   - Strip delay
+   - Full clean refresh afterwards
+3. **Test animated next page**
+4. **Test animated previous page**
+5. **update plugin**
 
-## ⏱️ Speed
+## Normal navigation
 
-- **Speed** — four ready-made presets (step count + delay bundled
-  together):
+KOReader still handles taps, swipes, page-turn keys, RTL/inverse reading order, and document navigation normally. Page Turn Animation only records the direction for eligible one-page turns and performs the transition later in the framebuffer repaint lifecycle.
 
-  | Preset | Steps | Delay |
-  |---|---|---|
-  | Slow | 16 | 40 ms |
-  | Medium | 8 | 20 ms |
-  | Fast | 4 | 10 ms |
-  | Instant | 2 | 5 ms |
+Internal `no_page_turn` calls and multi-page jumps are left alone.
 
-- **Steps** — number of intermediate frames per page turn (2–24). More
-  steps = smoother but slower.
-- **Delay** — pause between steps, in milliseconds (5–100 ms).
+## Self-update
 
-Picking a preset just sets Steps and Delay to matching values — you can
-still fine-tune either one afterwards; they're independent settings, not
-locked to the preset.
+**update plugin** remains the final menu item. It updates only `page-turn-animation.koplugin` from this repository's `main` branch, verifies revision/blob integrity, syntax-checks downloaded Lua, stages the replacement, retains a rollback backup, and offers to restart KOReader.
+## Attribution
 
----
-
-## 🌙 Dark mode (night mode tuning)
-
-Configures how the animation behaves specifically while KOReader's night
-mode is on. **Light mode is never affected by any of this.**
-
-- **Refresh mode**:
-  - **Automatic** (default) — intermediate steps use the fast `ui`
-    refresh, same as light mode (fluid); only the last step of each turn
-    is upgraded to `partial`, to clean up any leftover ghosting.
-  - **Quality on every step** — every step uses `partial`, paced with a
-    real e-ink vsync wait instead of a fixed delay, so it doesn't look
-    choppy. Pair this with a lower "Steps in quality mode" below, since
-    each step is heavier than in light mode.
-  - **Same as light mode** — disables all of this, restoring the
-    original unconditional `ui` behavior (may show ghosting at night).
-- **Steps in quality mode** — step count used only in "Quality" mode,
-  independent from the normal step count above.
-- **Quality refresh frequency** — only 1 out of every N steps pays the
-  full `partial` + vsync-wait cost; the rest use the fast `ui` refresh.
-  Defaults to 1 (every step is `partial`), since the fast refresh doesn't
-  invert blacks cleanly on many panels (Kindles included) — raising this
-  only helps if your panel handles it well; otherwise expect flicker
-  instead of fluidity.
-- **Extra pause between steps** — optional extra delay (ms), on top of
-  the vsync wait, for a slower feel in Quality mode.
-- **Full refresh at the end** — upgrades the last step to a full
-  flashing refresh instead of `partial`, for the rare case where
-  `partial` alone still leaves something behind.
-
-### Why this exists
-
-The fast `ui` refresh doesn't reliably commit solid blacks, which showed
-up as leftover gray ("ghosting") on inverted/dark backgrounds — most
-noticeable on devices without hardware inversion (e.g. Kindles), where
-night mode is emulated by inverting pixels in software. `partial` (the
-same mode normal page turns already use) fixes that but settles slower on
-the panel, so pacing it with a real vsync wait — instead of the same
-short fixed delay used for `ui` — is what keeps "Quality on every step"
-smooth instead of stuttering.
+This plugin is based on the KOReader page-animation plugin found in the [r/kindlejailbreak Reddit thread](https://old.reddit.com/r/kindlejailbreak/comments/1um8v2i/page_animation_for_kpw4_koreader/).

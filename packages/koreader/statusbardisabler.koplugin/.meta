@@ -1,0 +1,23 @@
+# Statusbardisabler plugin for KOReader
+# https://github.com/LK4D4/statusbardisabler.koplugin
+# zenpm:auto-scraped
+id=statusbardisabler
+name=Statusbardisabler
+version=0.1.0
+description=KOReader plugin that hides the bottom status bar for books whose paths match configured fragments and restores it elsewhere.
+author=LK4D4
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/LK4D4/statusbardisabler.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-20T19:22:03Z
+readme_url=packages/koreader/statusbardisabler.koplugin/README.md
+readme_hash=1f85303c7bf6a7c6a3fa0f3389bbbbdad2b6fe5d
+release_notes_url=packages/koreader/statusbardisabler.koplugin/RELEASE_NOTES.md
+release_notes_hash=d6508878929010eb4ffbd6201580426f639941cdf7e23843365507847a3d2a75
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"statusbardisabler.koplugin.zip","url":"https://github.com/LK4D4/statusbardisabler.koplugin/releases/download/v0.1.0/statusbardisabler.koplugin.zip","size":4287,"digest":"sha256:516edfc9c2b591f70de81f8ac1fe4ad1af6a376ae0d389d0bed014ac181a20fe"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=statusbardisabler.koplugin.zip
+size=4287

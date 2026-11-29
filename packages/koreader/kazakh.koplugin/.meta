@@ -1,0 +1,18 @@
+# Kazakh plugin for KOReader
+# https://github.com/iDynbek/kazakh.koplugin
+# zenpm:auto-scraped
+id=kazakh
+name=Kazakh
+version=source
+description=Kazakh morphological dictionary lookup for KOReader
+author=iDynbek
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/iDynbek/kazakh.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kazakh.koplugin/README.md
+readme_hash=45f655f0afaa878e74fae05d81457aadd97e9367
+source_type=source
+source_url=https://codeload.github.com/iDynbek/kazakh.koplugin/zip/refs/heads/main

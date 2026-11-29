@@ -1,4 +1,43 @@
-# 美术馆 / ArtGallery — KOReader 看图插件
+# 美术馆 / ArtGallery — KOReader 看图插件「美术馆 / ArtGallery修改版」
+**说明**：本项目fork自上游项目[artgallery.koplugin](https://github.com/ksaMask123/artgallery.koplugin),在其基础上做了以下修改：
+
+### 删除全屏沉浸式看图模式，代之以抽屉比例（0.8/1/0/0.5）配置
+- 任何比例均保持原有沉浸式看图所有额外功能
+- 双击/双指打开/捏合/滑动手势缩放移动
+- 可切换背景色为黑色
+- 抽屉比例为1时显示关闭按钮、取消圆角
+- 切换可选开启无残留模式
+### 底部菜单优化添加部分按钮
+- 底部菜单添加部分按钮
+- 点击抽屉任意地方显示/隐藏底部菜单
+- 底部按钮自动根据可用空间部分按优先级顺序隐藏
+### 新增功能【优化方向：笔记、复习】
+- 添加已过滤图库视图并优化循环顺序
+- 添加/编辑/删除图片备注
+- 添加复习模式（显示备注隐藏图片，单击切换图片显示/隐藏）
+> 抽屉比例：0.5、0.8、1（点击底部最左侧比例按钮循环切换）
+<table>
+  <tr>
+    <td><img src="assets/screenshots/修改版-0.5倍抽屉.png" alt="修改版-0.5倍抽屉" width="300" /></td>
+    <td><img src="assets/screenshots/修改版-0.8倍抽屉.png" alt="修改版-0.8倍抽屉" width="300" /></td>
+    <td><img src="assets/screenshots/修改版-1倍抽屉.png" alt="修改版-1倍抽屉" width="300" /></td>
+  </tr>
+</table>
+> 图库界面：底部按钮自动根据可用空间显示/隐藏计数项目
+<table>
+  <tr>
+    <td><img src="assets/screenshots/修改版-图库按钮-0.5倍抽屉.png" alt="修改版-图库按钮-0.5倍抽屉" width="400" /></td>
+    <td><img src="assets/screenshots/修改版-图库按钮-0.8倍抽屉.png" alt="修改版-图库按钮-0.8倍抽屉" width="400" /></td>
+  </tr>
+</table>
+> 更多菜单/添加备注/智能旋转功能
+<table>
+  <tr>
+    <td><img src="assets/screenshots/修改版-更多菜单.png" alt="修改版-更多菜单" width="300" /></td>
+    <td><img src="assets/screenshots/修改版-添加备注.png" alt="修改版-添加备注" width="300" /></td>
+    <td><img src="assets/screenshots/修改版-智能旋转.png" alt="修改版-智能旋转" width="300" /></td>
+  </tr>
+</table>
 
 > 中文说明在上，English below. / Chinese description first, English below.
 

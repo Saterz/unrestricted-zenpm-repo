@@ -1,0 +1,22 @@
+# Kindle Wifi Koreader Stores plugin for KOReader
+# https://github.com/lanceliude/kindle-wifi-koreader-stores
+# zenpm:auto-scraped
+id=kindle-wifi-koreader-stores
+name=Kindle Wifi Koreader Stores
+version=1.0.3
+description=无数据线，通过本地 Wi-Fi 给已越狱 Kindle / 电子书阅读器无线安装 KOReader 插件商店（AppStore + 卡欧市场 komarket），用 kTerm 一条短命令完成
+author=lanceliude
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/lanceliude/kindle-wifi-koreader-stores
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-14T11:04:06Z
+readme_url=packages/koreader/kindle-wifi-koreader-stores.koplugin/README.md
+readme_hash=4e4e840eb7d344a7bd532e37f8d39b0ec131a01d
+release_notes_url=packages/koreader/kindle-wifi-koreader-stores.koplugin/RELEASE_NOTES.md
+release_notes_hash=1ea09183641c00096983b06e3e95888f2d2e5b9934e17b57bc42529ac7d42268
+releases=[{"tag_name":"v1.0.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/lanceliude/kindle-wifi-koreader-stores/zipball/v1.0.3"}],"name":"v1.0.3 — 可直接复制给 Agent 的一句话 + 30 秒自检"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/lanceliude/kindle-wifi-koreader-stores/zipball/v1.0.0"}],"name":"v1.0.0 - Wi-Fi install KOReader plugin stores"}]
+source_type=source
+source_url=https://codeload.github.com/lanceliude/kindle-wifi-koreader-stores/zip/refs/heads/main

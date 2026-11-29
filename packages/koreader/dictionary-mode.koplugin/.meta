@@ -1,0 +1,18 @@
+# Dictionary Mode plugin for KOReader
+# https://github.com/E5DR/dictionary-mode.koplugin
+# zenpm:auto-scraped
+id=dictionary-mode
+name=Dictionary Mode
+version=source
+description=Enables dictionary mode (one tap dictionary lookups) in KOReader; with proper language support
+author=E5DR
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/E5DR/dictionary-mode.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/dictionary-mode.koplugin/README.md
+readme_hash=6c5bde510ad30b6161569f3bd58f1a334cc2caef
+source_type=source
+source_url=https://codeload.github.com/E5DR/dictionary-mode.koplugin/zip/refs/heads/main

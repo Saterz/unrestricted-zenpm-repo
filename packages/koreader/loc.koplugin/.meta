@@ -1,0 +1,18 @@
+# Loc plugin for KOReader
+# https://github.com/darkivist/loc.koplugin
+# zenpm:auto-scraped
+id=loc
+name=Loc
+version=source
+description=
+author=darkivist
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/darkivist/loc.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/loc.koplugin/README.md
+readme_hash=f73297cec748abe4a8399edc4bd5f16e237393c5
+source_type=source
+source_url=https://codeload.github.com/darkivist/loc.koplugin/zip/refs/heads/master

@@ -1,0 +1,18 @@
+# Openaiclient plugin for KOReader
+# https://github.com/ellipticalshadowfax/openaiclient.koplugin
+# zenpm:auto-scraped
+id=openaiclient
+name=Openaiclient
+version=source
+description=OpenAI-compatible chat client plugin for KOReader
+author=ellipticalshadowfax
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ellipticalshadowfax/openaiclient.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/openaiclient.koplugin/README.md
+readme_hash=791ea86db11fe1723c4e1d99ef6a711387545145
+source_type=source
+source_url=https://codeload.github.com/ellipticalshadowfax/openaiclient.koplugin/zip/refs/heads/main

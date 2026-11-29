@@ -1,0 +1,23 @@
+# Kmatrix Koreader plugin for KOReader
+# https://github.com/nu-code-dev/kmatrix-koreader
+# zenpm:auto-scraped
+id=kmatrix-koreader
+name=Kmatrix Koreader
+version=betav1
+description=A Matrix client that runs on KOReader
+author=nu-code-dev
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/nu-code-dev/kmatrix-koreader
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-31T03:15:59Z
+readme_url=packages/koreader/kmatrix-koreader.koplugin/README.md
+readme_hash=743e8043856e8631ed82e1ddeeec1f2c97baa48a
+release_notes_url=packages/koreader/kmatrix-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=8cdd3143a4b2889da7233a6dcfd5292ff8d06c56f7afaf3a2724d56472c02acb
+releases=[{"tag_name":"betav1","assets":[{"name":"kmatrix-koreader.zip","url":"https://github.com/nu-code-dev/kmatrix-koreader/releases/download/betav1/kmatrix-koreader.zip","size":1665606,"digest":"sha256:2e189ca104e105b0f52a9fe495d78f788982bd0f53e2b42d29fc8a761a371678"}],"name":"v0.1.1-beta"},{"tag_name":"beta","assets":[{"name":"kmatrix-koreader.zip","url":"https://github.com/nu-code-dev/kmatrix-koreader/releases/download/beta/kmatrix-koreader.zip","size":1665942,"digest":"sha256:4ac39c21f3e05f7765d3c6febedf9c5cfb1ad1d03ba28ef1302132c35e9161e8"}],"name":"v0.1.0-beta"}]
+source_type=release
+source_asset=kmatrix-koreader.zip
+size=1665606

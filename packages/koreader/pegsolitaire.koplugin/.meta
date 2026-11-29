@@ -1,0 +1,23 @@
+# Pegsolitaire plugin for KOReader
+# https://github.com/t2ym5u/pegsolitaire.koplugin
+# zenpm:auto-scraped
+id=pegsolitaire
+name=Pegsolitaire
+version=1.1.7
+description=KOReader plugin: pegsolitaire
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/pegsolitaire.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:16:18Z
+readme_url=packages/koreader/pegsolitaire.koplugin/README.md
+readme_hash=8672f012826cdea517884ea9bf9fce01a32552af
+release_notes_url=packages/koreader/pegsolitaire.koplugin/RELEASE_NOTES.md
+release_notes_hash=b39f92e9bc04badbe0203db38dbde7d0aa08d7ad86248edf6aa9376115af41ae
+releases=[{"tag_name":"v1.1.7","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.7/pegsolitaire.koplugin.zip","size":180635,"digest":"sha256:9e3adb5354adab9952fda387fb428f87941d03a78f92f5a671ea14326d60e948"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.6/pegsolitaire.koplugin.zip","size":175501,"digest":"sha256:3e06c497971736d571ef69c5334fbf00554e837a32e2b4b7d934b2b363a2b111"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.5/pegsolitaire.koplugin.zip","size":173367,"digest":"sha256:56807c067d839e8967522b62a02eaab6f6607ccde2608cbf81f38cbffa858623"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.4/pegsolitaire.koplugin.zip","size":170905,"digest":"sha256:9399c83f40918808e771d2aeee01ba4a008fb39d39fe761b97913f66bc73a8ce"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.3/pegsolitaire.koplugin.zip","size":169315,"digest":"sha256:2d63254bf8874334208989a9ad54f0e93c0b6844ecea48f9b4f692dce55897c7"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.2/pegsolitaire.koplugin.zip","size":158925,"digest":"sha256:b4c7e3947f66713f951f8d4bf8c1c7daacbe5ab5b295ff533eaa1708dbeb6be9"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.1/pegsolitaire.koplugin.zip","size":151531,"digest":"sha256:9006828b32209a338e506c7c1d562c2a8daa80f85218f3d28c8816b2339de034"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.1.0/pegsolitaire.koplugin.zip","size":150553,"digest":"sha256:aad578d2a999c0a720b81308a2d666387f6ba5ca3bb284bc33332a1fd1fd3819"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.0.3/pegsolitaire.koplugin.zip","size":146654,"digest":"sha256:572ed0f2e49792d22fe0dbb83805dcd53328e92d891db8ef868be17dc52b5dc4"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.0.2/pegsolitaire.koplugin.zip","size":141805,"digest":"sha256:466ac646b2d20d4b033a7ed5841d46e7a11025d7d5ce583d66fff0994e335731"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.0.1/pegsolitaire.koplugin.zip","size":134086,"digest":"sha256:d2a412c0e8412a04deaebfe3abaa1383910c9f4c2193c339923b319293bc2e3d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"pegsolitaire.koplugin.zip","url":"https://github.com/t2ym5u/pegsolitaire.koplugin/releases/download/v1.0.0/pegsolitaire.koplugin.zip","size":125701,"digest":"sha256:e57af61223c6a38ac2eeed07314ce427da0afda9a86bc5ec21d4e50eeb2f7b1d"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=pegsolitaire.koplugin.zip
+size=180635

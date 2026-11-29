@@ -1,0 +1,18 @@
+# Zmanim plugin for KOReader
+# https://github.com/yparitcher/zmanim.koplugin
+# zenpm:auto-scraped
+id=zmanim
+name=Zmanim
+version=source
+description=Koreader Zmanim Calendar & Screensaver plugin using libzmanim
+author=yparitcher
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/yparitcher/zmanim.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/zmanim.koplugin/README.md
+readme_hash=d629c21da93ea7b42f17b43df45479c500f1c7a3
+source_type=source
+source_url=https://codeload.github.com/yparitcher/zmanim.koplugin/zip/refs/heads/master

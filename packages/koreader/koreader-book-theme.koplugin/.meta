@@ -1,0 +1,18 @@
+# Koreader Book Theme plugin for KOReader
+# https://github.com/Dylan-Cairns/koreader-book-theme
+# zenpm:auto-scraped
+id=koreader-book-theme
+name=Koreader Book Theme
+version=source
+description=KOReader plugin that gives each book a consistent house style: body, quotes, and real or pseudo-headings, through a generated per-book stylesheet.
+author=Dylan-Cairns
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Dylan-Cairns/koreader-book-theme
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-book-theme.koplugin/README.md
+readme_hash=34de0b4a7804444277c9000def75b20129714e16
+source_type=source
+source_url=https://codeload.github.com/Dylan-Cairns/koreader-book-theme/zip/refs/heads/main

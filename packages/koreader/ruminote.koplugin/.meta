@@ -1,0 +1,23 @@
+# Ruminote plugin for KOReader
+# https://github.com/Rumi-Note/ruminote.koplugin
+# zenpm:auto-scraped
+id=ruminote
+name=Ruminote
+version=1.0.2
+description=Ruminote 如觅书摘 · KOReader 划线自动同步到微信小程序
+author=Rumi-Note
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Rumi-Note/ruminote.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-20T05:34:51Z
+readme_url=packages/koreader/ruminote.koplugin/README.md
+readme_hash=4f61bba2c3db2ee0c788b429e32a2b3e4161ef2b
+release_notes_url=packages/koreader/ruminote.koplugin/RELEASE_NOTES.md
+release_notes_hash=09eff44f47b8774876f0422e188d6b74ddf8aed266794d53a6c43b8debacbf47
+releases=[{"tag_name":"v1.0.2","assets":[{"name":"ruminote.koplugin-v1.0.2.zip","url":"https://github.com/Rumi-Note/ruminote.koplugin/releases/download/v1.0.2/ruminote.koplugin-v1.0.2.zip","size":27151,"digest":"sha256:6d2fd3db58247f49fc7e69629613dc55442013ab18fd3c98ed8c9391f0103bdf"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"ruminote.koplugin-v1.0.1.zip","url":"https://github.com/Rumi-Note/ruminote.koplugin/releases/download/v1.0.1/ruminote.koplugin-v1.0.1.zip","size":26300,"digest":"sha256:1c610d70caee0880b15bef02b51c839412ce5ec8adf2e0b7081cb70988be2d60"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"ruminote.koplugin-v1.0.0.zip","url":"https://github.com/Rumi-Note/ruminote.koplugin/releases/download/v1.0.0/ruminote.koplugin-v1.0.0.zip","size":26214,"digest":"sha256:7340efeb29898d9bf90eeddc407dbc3ee3706fbb6b43929cdc559b6b1be21194"}],"name":"v1.0.0 release"}]
+source_type=release
+source_asset=ruminote.koplugin-v1.0.2.zip
+size=27151

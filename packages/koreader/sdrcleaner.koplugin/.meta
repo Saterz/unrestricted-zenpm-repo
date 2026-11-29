@@ -1,0 +1,23 @@
+# Sdrcleaner plugin for KOReader
+# https://github.com/michael-galaxy/sdrcleaner.koplugin
+# zenpm:auto-scraped
+id=sdrcleaner
+name=Sdrcleaner
+version=1.1.0
+description=A KOReader Plugin. Scans for orphaned .sdr directories and lets you safely clean them up or relocate them.
+author=michael-galaxy
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/michael-galaxy/sdrcleaner.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-14T05:10:13Z
+readme_url=packages/koreader/sdrcleaner.koplugin/README.md
+readme_hash=3e64ac1a442c0179eaa040928c3ac8e041a6d4bd
+release_notes_url=packages/koreader/sdrcleaner.koplugin/RELEASE_NOTES.md
+release_notes_hash=2b05009ff587f3c73b9fcf39403fa211ff593842370e2f70f26753d60bb6bba6
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"sdrcleaner-koplugin-v1.1.0.zip","url":"https://github.com/michael-galaxy/sdrcleaner.koplugin/releases/download/v1.1.0/sdrcleaner-koplugin-v1.1.0.zip","size":20307,"digest":"sha256:5daddb79cec901ac7fdf66b2897fbc0fb4c44121aa7ab6fc93dad4df889993d2"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=sdrcleaner-koplugin-v1.1.0.zip
+size=20307

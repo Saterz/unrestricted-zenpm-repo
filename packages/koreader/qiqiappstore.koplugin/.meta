@@ -1,0 +1,23 @@
+# Qiqiappstore plugin for KOReader
+# https://github.com/bailigebai/qiqiappstore.koplugin
+# zenpm:auto-scraped
+id=qiqiappstore
+name=Qiqiappstore
+version=0.1.7
+description=qiqi 应用商店：浏览、安装和管理 bailigebai 账号下以 .koplugin 结尾的公开 KOReader 插件，附中文说明及 v0.1.0 安装包。
+author=bailigebai
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bailigebai/qiqiappstore.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-08T15:23:42Z
+readme_url=packages/koreader/qiqiappstore.koplugin/README.md
+readme_hash=a120f687a1e7fce903152d68199d64862da04099
+release_notes_url=packages/koreader/qiqiappstore.koplugin/RELEASE_NOTES.md
+release_notes_hash=a4472679f48baf84f9741948392becd9959fd1a6b5ff43babb73382d7dbe6de0
+releases=[{"tag_name":"v0.1.7","assets":[{"name":"qiqiappstore.koplugin-v0.1.7.zip","url":"https://github.com/bailigebai/qiqiappstore.koplugin/releases/download/v0.1.7/qiqiappstore.koplugin-v0.1.7.zip","size":217703,"digest":"sha256:1b3107aa80abaa7e5edd72bda096913c53512d36225f622e4b68c64f62e2da04"}],"name":"v0.1.7 下载地址错误与连接断开修复"},{"tag_name":"v0.1.6","assets":[{"name":"qiqiappstore.koplugin-v0.1.6.zip","url":"https://github.com/bailigebai/qiqiappstore.koplugin/releases/download/v0.1.6/qiqiappstore.koplugin-v0.1.6.zip","size":217125,"digest":"sha256:1722f21cc8e23b7c3daa2d9b4f0ec0c1961cc028e94b510c4d55b2a628269d1c"}],"name":"v0.1.6 安装包下载、组合包和403刷新修复"},{"tag_name":"v0.1.5","assets":[{"name":"qiqiappstore.koplugin-v0.1.5.zip","url":"https://github.com/bailigebai/qiqiappstore.koplugin/releases/download/v0.1.5/qiqiappstore.koplugin-v0.1.5.zip","size":211648,"digest":"sha256:3474838e5bb7f583a15f082562276422b59b4f9f51b0e7719817d1d32b4381ad"}],"name":"v0.1.5 仓库检查重试与错误提示修复"},{"tag_name":"v0.1.3","assets":[{"name":"qiqiappstore.koplugin-v0.1.3.zip","url":"https://github.com/bailigebai/qiqiappstore.koplugin/releases/download/v0.1.3/qiqiappstore.koplugin-v0.1.3.zip","size":209949,"digest":"sha256:563066595e8621cd9f48a892509d35c77a6b797f408f0e299d2de6e5414a552d"}],"name":"qiqi 应用商店 v0.1.3 · TLS 下载超时处理"},{"tag_name":"v0.1.2","assets":[{"name":"qiqiappstore.koplugin-v0.1.2.zip","url":"https://github.com/bailigebai/qiqiappstore.koplugin/releases/download/v0.1.2/qiqiappstore.koplugin-v0.1.2.zip","size":209344,"digest":"sha256:dac9b1bac21539089438958bd60b29a6f131e68feb2c6e6e2cb95cca0efc2039"}],"name":"qiqi 应用商店 v0.1.2 · 下载超时修复"}]
+source_type=release
+source_asset=qiqiappstore.koplugin-v0.1.7.zip
+size=217703

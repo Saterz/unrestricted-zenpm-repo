@@ -1,0 +1,16 @@
+# Fixate plugin for KOReader
+# https://github.com/ramon86/fixate.koplugin
+# zenpm:auto-scraped
+id=fixate
+name=Fixate
+version=source
+description=
+author=ramon86
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ramon86/fixate.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/ramon86/fixate.koplugin/zip/refs/heads/main

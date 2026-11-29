@@ -1,0 +1,16 @@
+# Koprinter plugin for KOReader
+# https://github.com/pierre-x/KOPrinter.koplugin
+# zenpm:auto-scraped
+id=koprinter
+name=Koprinter
+version=source
+description=See your e-reader as a printer, and print on it!
+author=pierre-x
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/pierre-x/KOPrinter.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/pierre-x/KOPrinter.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Mtastop plugin for KOReader
+# https://github.com/HaukeCornell/mtastop.koplugin
+# zenpm:auto-scraped
+id=mtastop
+name=Mtastop
+version=source
+description=A native Lua plugin for KOreader that displays real-time MTA bus arrivals. Optimized for Kindle e-ink displays.
+author=HaukeCornell
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/HaukeCornell/mtastop.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/mtastop.koplugin/README.md
+readme_hash=0989a17e629e9e8761ab1b4e549cf1230bb08fc6
+source_type=source
+source_url=https://codeload.github.com/HaukeCornell/mtastop.koplugin/zip/refs/heads/main

@@ -1,0 +1,29 @@
+# Koreader Gesture Patches patch for KOReader
+# https://github.com/ChengChihz/KOReader-Gesture-Patches
+# zenpm:auto-scraped
+id=koreader-gesture-patches
+name=Koreader Gesture Patches
+version=1.0.0
+description=Edge-swipe back and center-tap bottom menu patches for KOReader
+author=ChengChihz
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/ChengChihz/KOReader-Gesture-Patches
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-20T17:06:18Z
+readme_url=packages/koreader/koreader-gesture-patches.kopatch/README.md
+readme_hash=e7594f1064a74053a06af1d3dc93d45298a89b09
+release_notes_url=packages/koreader/koreader-gesture-patches.kopatch/RELEASE_NOTES.md
+release_notes_hash=abe95c9295a627f74a35781ad7f3004aa11fdb3a6c660e48b1c4793d1a859381
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ChengChihz/KOReader-Gesture-Patches/zipball/v1.0.0"}],"name":"KOReader Gesture Patches v1.0.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-center-tap-bottom-menu.lua
+assets.0.url=https://raw.githubusercontent.com/ChengChihz/KOReader-Gesture-Patches/main/2-center-tap-bottom-menu.lua
+assets.0.size=1309
+assets.1.arch=any
+assets.1.asset=2-edge-swipe-back-experimental.lua
+assets.1.url=https://raw.githubusercontent.com/ChengChihz/KOReader-Gesture-Patches/main/2-edge-swipe-back-experimental.lua
+assets.1.size=2866

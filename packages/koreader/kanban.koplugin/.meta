@@ -1,0 +1,23 @@
+# Kanban plugin for KOReader
+# https://github.com/CaptainCamin/kanban.koplugin
+# zenpm:auto-scraped
+id=kanban
+name=Kanban
+version=source
+description=
+author=CaptainCamin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/CaptainCamin/kanban.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.1.0-rc.1
+prerelease_published_at=2026-11-09T14:46:18Z
+readme_url=packages/koreader/kanban.koplugin/README.md
+readme_hash=47acdcebaa533d7ac9bb61cbaa53d1b0d026d25b
+prerelease_notes_url=packages/koreader/kanban.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=4cfc3a4388d1228fac2d03e7f43837b394dd020070411cdafcb292eb1eeca8b1
+releases=[{"tag_name":"v0.1.0-rc.1","assets":[{"name":"kanban.koplugin.zip","url":"https://github.com/CaptainCamin/kanban.koplugin/releases/download/v0.1.0-rc.1/kanban.koplugin.zip","size":55016,"digest":"sha256:d4f52d3f69a6cf293a68c09aeba7f44e90fc0f469e1e48e35be2dd346db1e4cb"}],"name":"v0.1.0-rc.1 — E-reader UI test release","prerelease":true},{"tag_name":"v0.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/CaptainCamin/kanban.koplugin/zipball/v0.0.0"}],"name":"0.0.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/CaptainCamin/kanban.koplugin/zip/refs/heads/main

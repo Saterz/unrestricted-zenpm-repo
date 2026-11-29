@@ -1,0 +1,23 @@
+# Legado Full plugin for KOReader
+# https://github.com/Insouciant21/legado-full.koplugin
+# zenpm:auto-scraped
+id=legado-full
+name=Legado Full
+version=0.3.4
+description=KOReader plugin for importing Legado book sources, bookshelves, and reading progress to jailbroken Kindle devices, with generic source rules and continuous chapter reading.
+author=Insouciant21
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Insouciant21/legado-full.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-15T06:56:27Z
+readme_url=packages/koreader/legado-full.koplugin/README.md
+readme_hash=e558452ce4cd962aab6c05ad07a53b0e589c4e84
+release_notes_url=packages/koreader/legado-full.koplugin/RELEASE_NOTES.md
+release_notes_hash=2fa24b82947d27bba67fb53b12ecb18a5dd486d2b0198048c809d962bba88ecf
+releases=[{"tag_name":"v0.3.4","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.3.4/legado.koplugin.zip","size":3013834,"digest":"sha256:db1710f029fbeb26d4c92c9003a6595fb3d76ed56ceabee44180e647c95e27ee"}],"name":"v0.3.4"},{"tag_name":"v0.3.3","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.3.3/legado.koplugin.zip","size":3013592,"digest":"sha256:9264fd1c7078af78afaa0a19878dd76f842845c287945bee3493971eedd2d1df"}],"name":"v0.3.3"},{"tag_name":"v0.3.2","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.3.2/legado.koplugin.zip","size":3013582,"digest":"sha256:e44bf8391a3cd283cd7a4c5265dbb155ecf0ebb54707b1cb62e5aa909f8c87be"}],"name":"v0.3.2"},{"tag_name":"v0.3.1","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.3.1/legado.koplugin.zip","size":3013578,"digest":"sha256:e2dd8cfe396e0957f310d539e3d933dfaaa345fc74ffd1f4d519f31287862cc1"}],"name":"v0.3.1"},{"tag_name":"v0.3.0","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.3.0/legado.koplugin.zip","size":3013429,"digest":"sha256:3b1853e457667c853d0fd0491647aa14e226350678b60e441ea0c46c44de6459"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.2.0/legado.koplugin.zip","size":3001902,"digest":"sha256:a6d6ffd818ae7c9ccd5a75ea2866f62316554ca6690ebb0d90c6238d5c273fe6"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"legado.koplugin.zip","url":"https://github.com/Insouciant21/legado-full.koplugin/releases/download/v0.1.0/legado.koplugin.zip","size":3001114,"digest":"sha256:be34d0bc16adfcc3083de4f207ffc93e8f9186e8af2fbb613a567c4ed669b897"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=legado.koplugin.zip
+size=3013834

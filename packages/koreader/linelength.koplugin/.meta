@@ -1,0 +1,23 @@
+# Linelength plugin for KOReader
+# https://github.com/Charliechin/linelength.koplugin
+# zenpm:auto-scraped
+id=linelength
+name=Linelength
+version=0.8.1
+description=KOReader plugin: counts the characters of a selected line, or of the longest lines on a page, and rates them against recommended line lengths (tested on a Kobo Libra Colour)
+author=Charliechin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Charliechin/linelength.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-20T21:45:45Z
+readme_url=packages/koreader/linelength.koplugin/README.md
+readme_hash=7796c88aed6f1d95e5ad6650d5f360b4130272f2
+release_notes_url=packages/koreader/linelength.koplugin/RELEASE_NOTES.md
+release_notes_hash=86822904c1bfe78c385850c530216f47455d6d6e212b8debf40feb6dd73338cf
+releases=[{"tag_name":"v0.8.1","assets":[{"name":"linelength.koplugin.zip","url":"https://github.com/Charliechin/linelength.koplugin/releases/download/v0.8.1/linelength.koplugin.zip","size":34894,"digest":"sha256:16a6035f066d462bfae6d984fa91a7deeec049b57d78b5c468bd3adb59e9536c"}],"name":"v0.8.1"},{"tag_name":"v0.8.0","assets":[{"name":"linelength.koplugin.zip","url":"https://github.com/Charliechin/linelength.koplugin/releases/download/v0.8.0/linelength.koplugin.zip","size":33194,"digest":"sha256:54c5c16a8ded1f5883fab59f29e0d44e362048fc86769c83e5d33f14eeeb9a97"}],"name":"v0.8.0"},{"tag_name":"v0.7.0","assets":[{"name":"linelength.koplugin.zip","url":"https://github.com/Charliechin/linelength.koplugin/releases/download/v0.7.0/linelength.koplugin.zip","size":26522,"digest":"sha256:6c463a5767ca1b285c96557c29081cc648529cb2023553d445c57b316c095fbf"}],"name":"v0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"wordcount.koplugin.zip","url":"https://github.com/Charliechin/linelength.koplugin/releases/download/v0.6.0/wordcount.koplugin.zip","size":26345,"digest":"sha256:54d40da2a772affb3842366c6f5ad30b56c33ceae895d5e719c16fe3a88a4b2d"}],"name":"v0.6.0"},{"tag_name":"v0.5.1","assets":[{"name":"wordcount.koplugin.zip","url":"https://github.com/Charliechin/linelength.koplugin/releases/download/v0.5.1/wordcount.koplugin.zip","size":21445,"digest":"sha256:51c005859b5ac7809b765a32545e1bee2d7cdd8e5e93afed72aacaa4d2967333"}],"name":"v0.5.1"}]
+source_type=release
+source_asset=linelength.koplugin.zip
+size=34894

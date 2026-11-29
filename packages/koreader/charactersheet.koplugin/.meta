@@ -1,0 +1,18 @@
+# Charactersheet plugin for KOReader
+# https://github.com/Billiam/charactersheet.koplugin
+# zenpm:auto-scraped
+id=charactersheet
+name=Charactersheet
+version=source
+description=
+author=Billiam
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Billiam/charactersheet.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/charactersheet.koplugin/README.md
+readme_hash=b9ba0bb90f27a1a0b4c0d91cd276feea925bed4e
+source_type=source
+source_url=https://codeload.github.com/Billiam/charactersheet.koplugin/zip/refs/heads/main

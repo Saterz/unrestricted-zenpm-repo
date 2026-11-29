@@ -1,0 +1,23 @@
+# Codex plugin for KOReader
+# https://github.com/lolwierd/codex.koplugin
+# zenpm:auto-scraped
+id=codex
+name=Codex
+version=1.0.12
+description=ChatGPT inside KOReader, signed in with your ChatGPT subscription (no API key). Device-code OAuth, multi-turn chat, highlight actions, web search.
+author=lolwierd
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/lolwierd/codex.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-01T14:37:18Z
+readme_url=packages/koreader/codex.koplugin/README.md
+readme_hash=e0d19da81dae9d01c0e35c24df72e72f6f5da479
+release_notes_url=packages/koreader/codex.koplugin/RELEASE_NOTES.md
+release_notes_hash=ec0155b9d598fb248ee8976b6a455affd87147a8f8b76f9ffc6bd31bd7e179ef
+releases=[{"tag_name":"v1.0.12","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.12/codex.koplugin.zip","size":20014,"digest":"sha256:64f37309dc4d1e6dba53301d10a190049f8d074704782f19caf5cb4e59b36efe"}],"name":"v1.0.12"},{"tag_name":"v1.0.11","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.11/codex.koplugin.zip","size":19902,"digest":"sha256:51cfd5f68a842e7b75e4cff6bd6ea85359ff0fb6aa3be714356aa705e8dc9643"}],"name":"v1.0.11"},{"tag_name":"v1.0.10","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.10/codex.koplugin.zip","size":19802,"digest":"sha256:3a2f15aa549ef386ffc1123569551ccd4682fcae886dbafd6e218996b66fca88"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.9/codex.koplugin.zip","size":23081,"digest":"sha256:ec1410c4a9083421be65c4a8d07d6822d68ca4e3ba2ca78431c72396ffbdcf7a"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.8/codex.koplugin.zip","size":19118,"digest":"sha256:c0fefe6c7a46dd6222201be856e3ebfc714af68977e190f6769a38ec2ad88753"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.7/codex.koplugin.zip","size":18995,"digest":"sha256:1476c58e1b3c3c903d937ae339336cd0ad5733dbc440f6c1fbabec9bab329fda"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.6/codex.koplugin.zip","size":18514,"digest":"sha256:539982a4ff51a064fa73c12cbc112d995a030a51c6339a57caeaf9970e095bbe"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.5/codex.koplugin.zip","size":18505,"digest":"sha256:b2c3cb1a6e65b10da7a02e00c24bf29f5af6a0efd5d7b54209a974c639ac17a8"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.4/codex.koplugin.zip","size":19665,"digest":"sha256:2aaa8f5ba08994210665d3ab16dc193de105bec3040817a5af38cc4b90579cbf"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.3/codex.koplugin.zip","size":17869,"digest":"sha256:76ec00d4260238ff9b74932a31918af384f1fe7c02183d1c5280ed722ab41f8b"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.2/codex.koplugin.zip","size":17863,"digest":"sha256:046fb5cb0d8a3da9143bdb03fef12b2bb4ee23fe765bf33831352adbe06772de"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.1/codex.koplugin.zip","size":17495,"digest":"sha256:c6a8c739257bdd6f4f66557cb89c84b6f85ea0923646684c2036467b47bdd54d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"codex.koplugin.zip","url":"https://github.com/lolwierd/codex.koplugin/releases/download/v1.0.0/codex.koplugin.zip","size":17322,"digest":"sha256:d30dd63f089af83add7dc099de5c235c248c541bd1c54c5689d01939e9c9af0c"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=codex.koplugin.zip
+size=20014

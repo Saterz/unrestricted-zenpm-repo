@@ -1,0 +1,23 @@
+# Koreader Drive Library plugin for KOReader
+# https://github.com/Akrota/koreader-drive-library
+# zenpm:auto-scraped
+id=koreader-drive-library
+name=Koreader Drive Library
+version=0.5.4
+description=Drive Library: Google Drive as a cloud library for books and comics in KOReader
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-drive-library
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-28T01:12:20Z
+readme_url=packages/koreader/koreader-drive-library.koplugin/README.md
+readme_hash=d4e194614b08f1f920b6eafa2e22cbb643831539
+release_notes_url=packages/koreader/koreader-drive-library.koplugin/RELEASE_NOTES.md
+release_notes_hash=612ffd4177935ce6fc0817b877aa7d43ce1e751c955e641eeae3974a971eefda
+releases=[{"tag_name":"v0.5.4","assets":[{"name":"drivelibrary.koplugin.zip","url":"https://github.com/Akrota/koreader-drive-library/releases/download/v0.5.4/drivelibrary.koplugin.zip","size":31886,"digest":"sha256:bb3f11a68e63337c46f86603da75576d96ad805618c92d39ed4d555d8c958cf8"}],"name":"koreader-drive-library 0.5.4"},{"tag_name":"v0.5.3","assets":[{"name":"drivelibrary.koplugin.zip","url":"https://github.com/Akrota/koreader-drive-library/releases/download/v0.5.3/drivelibrary.koplugin.zip","size":31838,"digest":"sha256:a282df58957a8207179975d9a48083a880c02edab6f81e95152b7f4b5d3b208e"}],"name":"koreader-drive-library 0.5.3"},{"tag_name":"v0.5.2","assets":[{"name":"drivelibrary.koplugin.zip","url":"https://github.com/Akrota/koreader-drive-library/releases/download/v0.5.2/drivelibrary.koplugin.zip","size":31839,"digest":"sha256:93b8065c77f7bfabffb70aeac91c6b15676ff3abcccd312aa171924992fea47b"}],"name":"koreader-drive-library 0.5.2"}]
+source_type=release
+source_asset=drivelibrary.koplugin.zip
+size=31886

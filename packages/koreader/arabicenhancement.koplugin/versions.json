@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0","assets":[{"name":"arabicenhancement.koplugin.zip","url":"https://github.com/mahmoudfa/arabicenhancement.koplugin/releases/download/v1.0/arabicenhancement.koplugin.zip","size":853447,"digest":"sha256:da146342f1ec11ca5524be73f786caf664b98844bca5e1cc390b697cf7e6dda7"}],"name":"Initial release"}]
+}

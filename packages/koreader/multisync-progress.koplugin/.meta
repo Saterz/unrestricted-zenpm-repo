@@ -1,0 +1,18 @@
+# Multisync Progress plugin for KOReader
+# https://github.com/oscargull/multisync-progress.koplugin
+# zenpm:auto-scraped
+id=multisync-progress
+name=Multisync Progress
+version=source
+description=
+author=oscargull
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/oscargull/multisync-progress.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/multisync-progress.koplugin/README.md
+readme_hash=8ef8f33f138c9e66cc0657d4d9883a6b97b5de7d
+source_type=source
+source_url=https://codeload.github.com/oscargull/multisync-progress.koplugin/zip/refs/heads/main

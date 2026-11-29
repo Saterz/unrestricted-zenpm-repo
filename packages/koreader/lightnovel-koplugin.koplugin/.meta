@@ -1,0 +1,18 @@
+# Lightnovel Koplugin plugin for KOReader
+# https://github.com/nianqianha/lightnovel-koplugin
+# zenpm:auto-scraped
+id=lightnovel-koplugin
+name=Lightnovel Koplugin
+version=source
+description=轻之国度 lightnovel.fun 的 KOReader 插件：书架下载、按卷评论、EPUB 导出
+author=nianqianha
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/nianqianha/lightnovel-koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/lightnovel-koplugin.koplugin/README.md
+readme_hash=c82dde81d6564f72d70dbab77769624480aa45c6
+source_type=source
+source_url=https://codeload.github.com/nianqianha/lightnovel-koplugin/zip/refs/heads/master

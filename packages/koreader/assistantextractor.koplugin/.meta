@@ -1,0 +1,18 @@
+# Assistantextractor plugin for KOReader
+# https://github.com/jdbway/assistantextractor.koplugin
+# zenpm:auto-scraped
+id=assistantextractor
+name=Assistantextractor
+version=source
+description=AnnotationSync Extractor for assistant.koplugin (koreader) -- see AnnotationSync.koplugin#93
+author=jdbway
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jdbway/assistantextractor.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/assistantextractor.koplugin/README.md
+readme_hash=e2849c0a1cd6f16671d2adce3ddf73c924c03f3e
+source_type=source
+source_url=https://codeload.github.com/jdbway/assistantextractor.koplugin/zip/refs/heads/main

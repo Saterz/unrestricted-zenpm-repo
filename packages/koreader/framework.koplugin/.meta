@@ -1,0 +1,22 @@
+# Framework plugin for KOReader
+# https://github.com/mooocow124/framework.koplugin
+# zenpm:auto-scraped
+id=framework
+name=Framework
+version=1.0.0
+description=KOReader Framework Mode
+author=mooocow124
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mooocow124/framework.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-06T12:47:29Z
+readme_url=packages/koreader/framework.koplugin/README.md
+readme_hash=1581e7dfd36f6f450bffcc8cca1a43f66f3af55e
+release_notes_url=packages/koreader/framework.koplugin/RELEASE_NOTES.md
+release_notes_hash=4445bed0a8dddda0e21850b059d364e9c0914dc27c86938382e5f11cc3e6aee7
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/mooocow124/framework.koplugin/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/mooocow124/framework.koplugin/zip/refs/heads/main

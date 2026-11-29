@@ -1,0 +1,16 @@
+# Todotxt plugin for KOReader
+# https://github.com/h4rryhaller/todotxt.koplugin
+# zenpm:auto-scraped
+id=todotxt
+name=Todotxt
+version=source
+description=Plugin para la gestión de un Todo.txt en KOReader
+author=h4rryhaller
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/h4rryhaller/todotxt.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/h4rryhaller/todotxt.koplugin/zip/refs/heads/main

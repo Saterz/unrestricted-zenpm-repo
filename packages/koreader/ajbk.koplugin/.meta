@@ -1,0 +1,23 @@
+# Ajbk plugin for KOReader
+# https://github.com/dmscode/AJBK.koplugin
+# zenpm:auto-scraped
+id=ajbk
+name=Ajbk
+version=0.2.2
+description=KOReader 插件：AI 基百科——用 AI 替代维基百科，本地词典的后备查询工具
+author=dmscode
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dmscode/AJBK.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-24T23:26:52Z
+readme_url=packages/koreader/ajbk.koplugin/README.md
+readme_hash=25cdf03895816ae322d909300be9fb611bf158af
+release_notes_url=packages/koreader/ajbk.koplugin/RELEASE_NOTES.md
+release_notes_hash=f283f5e74a2d7e264a9e66a6d3545602e203df0a901d7b02ca89e12aa8e242c3
+releases=[{"tag_name":"v0.2.2","assets":[{"name":"AJBK.koplugin-v0.2.2.zip","url":"https://github.com/dmscode/AJBK.koplugin/releases/download/v0.2.2/AJBK.koplugin-v0.2.2.zip","size":41903,"digest":"sha256:944ff5c321198f7fe2334ee372c7b05fe7e5ed9157513607e23efd4279765665"}],"name":"v0.2.2"},{"tag_name":"v0.2.1","assets":[{"name":"AJBK.koplugin-v0.2.1.zip","url":"https://github.com/dmscode/AJBK.koplugin/releases/download/v0.2.1/AJBK.koplugin-v0.2.1.zip","size":37825,"digest":"sha256:bf0818cd5fefdf400e6132d44ea83ba42338f931b7be8da0de1f0c715bbd59ae"}],"name":"v0.2.1"},{"tag_name":"v0.1.0","assets":[{"name":"AJBK.koplugin-v0.1.0.zip","url":"https://github.com/dmscode/AJBK.koplugin/releases/download/v0.1.0/AJBK.koplugin-v0.1.0.zip","size":19334,"digest":"sha256:26ba5260ab4a915ea23aac1416245e48cf8577940849d5a3c1353b0ae8314b85"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=AJBK.koplugin-v0.2.2.zip
+size=41903

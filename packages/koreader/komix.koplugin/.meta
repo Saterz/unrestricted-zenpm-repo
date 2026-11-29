@@ -1,0 +1,23 @@
+# Komix plugin for KOReader
+# https://github.com/golgoth85/komix.koplugin
+# zenpm:auto-scraped
+id=komix
+name=Komix
+version=1.0.7
+description=Komga client for KOReader: browse, search, download and sync your library. A merge of the kokomga and komga plugins, plus read lists, one-shots and category subscriptions. 100% vibe coded.
+author=golgoth85
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/golgoth85/komix.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-13T21:00:30Z
+readme_url=packages/koreader/komix.koplugin/README.md
+readme_hash=cd6a9fcbdb8c7c49ccec85267016f0fbf58f9883
+release_notes_url=packages/koreader/komix.koplugin/RELEASE_NOTES.md
+release_notes_hash=de2ebf8956b8c767777a87f90fc63e28317bbb01e03d6d866927fd6814e9d2e2
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"komix.koplugin.zip","url":"https://github.com/golgoth85/komix.koplugin/releases/download/v1.0.7/komix.koplugin.zip","size":84699,"digest":"sha256:39b553ce3d67af505722973fcb803615f8b254c60f87e8a0bf9f17143592d48b"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"komix.koplugin.zip","url":"https://github.com/golgoth85/komix.koplugin/releases/download/v1.0.6/komix.koplugin.zip","size":83800,"digest":"sha256:18372cd2d8d0f3d2f0d1ac027a19f8d7db471162895f82ac81506011668bb551"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"komix.koplugin.zip","url":"https://github.com/golgoth85/komix.koplugin/releases/download/v1.0.5/komix.koplugin.zip","size":78365,"digest":"sha256:7b3ac9e7525aa485c7367127896eb630d63c0f90ac1788fa7b3ba104ead0fcb8"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"komix.koplugin.zip","url":"https://github.com/golgoth85/komix.koplugin/releases/download/v1.0.4/komix.koplugin.zip","size":77702,"digest":"sha256:79fe00be18e0599889a5b381474545a090bb33155027cad60f8d565b4b841e10"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"komix.koplugin.zip","url":"https://github.com/golgoth85/komix.koplugin/releases/download/v1.0.3/komix.koplugin.zip","size":72152,"digest":"sha256:fa33eb0f7f8279ca6bede201f4aa541eed075648c233e9d5e6b6d7ff359e8f40"}],"name":"v1.0.3"}]
+source_type=release
+source_asset=komix.koplugin.zip
+size=84699

@@ -1,0 +1,18 @@
+# Pocketchess plugin for KOReader
+# https://github.com/tvventykeys/pocketchess.koplugin
+# zenpm:auto-scraped
+id=pocketchess
+name=Pocketchess
+version=source
+description=An offline chess tactics trainer for KOReader, featuring Lichess puzzles, interactive chessboards, progress tracking, and Bluetooth page-turner support on Kobo e-readers.
+author=tvventykeys
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/tvventykeys/pocketchess.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pocketchess.koplugin/README.md
+readme_hash=c1117cd6f685382f9c0641d7821a2ef694cc984b
+source_type=source
+source_url=https://codeload.github.com/tvventykeys/pocketchess.koplugin/zip/refs/heads/main

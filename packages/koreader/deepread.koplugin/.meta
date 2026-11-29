@@ -1,0 +1,18 @@
+# Deepread plugin for KOReader
+# https://github.com/toolboxmd/deepread.koplugin
+# zenpm:auto-scraped
+id=deepread
+name=Deepread
+version=source
+description=Deep Read for KOReader: pick a topic and read one continuous article, written as you read.
+author=toolboxmd
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/toolboxmd/deepread.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/deepread.koplugin/README.md
+readme_hash=a0e0b41a4ff13767cfb1ad0c2d48d4a1147b6b3b
+source_type=source
+source_url=https://codeload.github.com/toolboxmd/deepread.koplugin/zip/refs/heads/main

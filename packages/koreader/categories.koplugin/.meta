@@ -1,0 +1,23 @@
+# Categories plugin for KOReader
+# https://github.com/t2ym5u/categories.koplugin
+# zenpm:auto-scraped
+id=categories
+name=Categories
+version=1.2.5
+description=KOReader plugin: categories
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/categories.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:11Z
+readme_url=packages/koreader/categories.koplugin/README.md
+readme_hash=2d9d024d519e59096c0f101efc94fe8f0de42a24
+release_notes_url=packages/koreader/categories.koplugin/RELEASE_NOTES.md
+release_notes_hash=9e2208c1ca68d259a89c6ad7d28c35d9cc1dc042e1fa693dfafdf8ad5c7cf498
+releases=[{"tag_name":"v1.2.5","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.2.5/categories.koplugin.zip","size":228492,"digest":"sha256:d756771b8f98a66c42c02f508f4825c879e8413ebd510fb2c8984743d3409a0c"}],"name":"v1.2.5"},{"tag_name":"v1.2.4","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.2.4/categories.koplugin.zip","size":218532,"digest":"sha256:49e934a4ed571ddbd26a354b10d69477d6d2d093fa7d8d8dd95161953be60c43"}],"name":"v1.2.4"},{"tag_name":"v1.2.3","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.2.3/categories.koplugin.zip","size":216398,"digest":"sha256:bbf4847b9e6e1ea3c538b891a9496364cec35330003b8419f3c4aa8965abeb22"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.2.2/categories.koplugin.zip","size":213931,"digest":"sha256:8346227212da8339e49e915ba55f0dd77ad5c6226f3ffc4a3d5e07a232de6904"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.2.1/categories.koplugin.zip","size":212342,"digest":"sha256:8ed3dcdd63b95d8fdea7a3810776593f7a22ccfbca19b140053921f014d69e72"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.2.0/categories.koplugin.zip","size":204172,"digest":"sha256:4765fa108843a29b01543c0b2d444714909279f33bdc8d204b6c1d316e747f8b"}],"name":"v1.2.0"},{"tag_name":"v1.1.3","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.1.3/categories.koplugin.zip","size":194414,"digest":"sha256:501194e44070f7ef47b7e07f687ced5cb0c6bd14b78a7d3009ccef8a05845fa6"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.1.2/categories.koplugin.zip","size":192135,"digest":"sha256:6f16ece0a25a2433a875ebd5b8e766867fb9fa2238c47dd429e929aa391b7a03"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.1.1/categories.koplugin.zip","size":184751,"digest":"sha256:c523e880ad1777369c99817eedc6bb117dcf17a43890af82b05bee75105b86fb"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.1.0/categories.koplugin.zip","size":181127,"digest":"sha256:4ce9031e5eeb5acf993de204abb5a7a8f89a70c2731d6aee0bed3996a6e5ab19"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.0.2/categories.koplugin.zip","size":166291,"digest":"sha256:0b867d5c7b91f0de57dd585a3ad8730ee623f453c3b41e6b28f76b0cb379823c"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.0.1/categories.koplugin.zip","size":158579,"digest":"sha256:c43056224ec7983b8da0fa8254bcd8b3af6aa5a85c90e5113fa7c2f30b97098b"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"categories.koplugin.zip","url":"https://github.com/t2ym5u/categories.koplugin/releases/download/v1.0.0/categories.koplugin.zip","size":150212,"digest":"sha256:0dff67e727a18a8ff3a585e0d32604b2c7facc7f916ff079be8c9ddf953a0cb1"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=categories.koplugin.zip
+size=228492

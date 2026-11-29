@@ -1,0 +1,23 @@
+# Checkers plugin for KOReader
+# https://github.com/kbarni/checkers.koplugin
+# zenpm:auto-scraped
+id=checkers
+name=Checkers
+version=1.1
+description=Checkers game for Koreader
+author=kbarni
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/kbarni/checkers.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-01T07:42:13Z
+readme_url=packages/koreader/checkers.koplugin/README.md
+readme_hash=749b7151ecd21e38d964ea4f9d74204d8b9d02a3
+release_notes_url=packages/koreader/checkers.koplugin/RELEASE_NOTES.md
+release_notes_hash=4ef949c2bdd06e97cfae4cec2cf1cf12c009921691e89d37c8a87a768323bb5e
+releases=[{"tag_name":"1.1","assets":[{"name":"checkers.koplugin.zip","url":"https://github.com/kbarni/checkers.koplugin/releases/download/1.1/checkers.koplugin.zip","size":21532,"digest":"sha256:ec7869ca49b5c21ca859d07387d7a8d4bc21a172e18f0cd878f0440d90e05866"}],"name":"Checkers 1.1"},{"tag_name":"1.0","assets":[{"name":"checkers.koplugin.zip","url":"https://github.com/kbarni/checkers.koplugin/releases/download/1.0/checkers.koplugin.zip","size":20801,"digest":"sha256:cc037afdfcbf267d8a8858f7fc240347dc328b9370a474e04b399e0a5481f107"}],"name":"Checkers 1.0"}]
+source_type=release
+source_asset=checkers.koplugin.zip
+size=21532

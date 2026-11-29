@@ -1,18 +1,23 @@
 # Pomodoro plugin for KOReader
-# https://github.com/s4m-mo/pomodoro.koplugin
+# https://github.com/Alsharifs/Pomodoro
 # zenpm:auto-scraped
 id=pomodoro
 name=Pomodoro
-version=source
-description=Pomodoro timer for KOReader.
-author=s4m-mo
+version=2.0.0
+description=A standalone, full-screen Pomodoro timer for KOReader. This plugin transforms your E-ink device into a dedicated productivity and focus tool.
+author=Alsharifs
 category=productivity
 platforms=koreader
 dependencies=
-source=https://github.com/s4m-mo/pomodoro.koplugin
-stars=8
-updated_at=2026-11-24T09:01:04Z
+source=https://github.com/Alsharifs/Pomodoro
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-11T22:42:22Z
 readme_url=packages/koreader/pomodoro.koplugin/README.md
-readme_hash=70d4868aa1f15c0d41427646e2050bceeb47572c
-source_type=source
-source_url=https://codeload.github.com/s4m-mo/pomodoro.koplugin/zip/refs/heads/main
+readme_hash=b5131df2c116e63af0c5a18ef7a847faca01efa3
+release_notes_url=packages/koreader/pomodoro.koplugin/RELEASE_NOTES.md
+release_notes_hash=35afb280400ea98b68a07e4716ea05219c18216c70349a03551ab8a50c7163db
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"pomodoro.koplugin.zip","url":"https://github.com/Alsharifs/Pomodoro/releases/download/v2.0.0/pomodoro.koplugin.zip","size":3297,"digest":"sha256:6d8a587cdec8a688d6a2af57df4649346c304fab1cd56767951cbc2a0dd7cc8c"}],"name":"v2.0.0"}]
+source_type=release
+source_asset=pomodoro.koplugin.zip
+size=3297

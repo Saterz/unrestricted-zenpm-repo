@@ -1,0 +1,18 @@
+# Ssh Android plugin for KOReader
+# https://github.com/lheimbs/SSH-android.koplugin
+# zenpm:auto-scraped
+id=ssh-android
+name=Ssh Android
+version=source
+description=A koreader SSH plugin for android
+author=lheimbs
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lheimbs/SSH-android.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ssh-android.koplugin/README.md
+readme_hash=61d60847e82a7c44cf786f95882af607f4402490
+source_type=source
+source_url=https://codeload.github.com/lheimbs/SSH-android.koplugin/zip/refs/heads/main

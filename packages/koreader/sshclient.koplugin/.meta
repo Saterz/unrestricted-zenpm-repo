@@ -1,0 +1,23 @@
+# Sshclient plugin for KOReader
+# https://github.com/josiahdunn97/sshclient.koplugin
+# zenpm:auto-scraped
+id=sshclient
+name=Sshclient
+version=KOReader
+description=
+author=josiahdunn97
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/josiahdunn97/sshclient.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-27T21:05:31Z
+readme_url=packages/koreader/sshclient.koplugin/README.md
+readme_hash=75155cb1c0b64cb9710b7d2897b943ebb7c47b6f
+release_notes_url=packages/koreader/sshclient.koplugin/RELEASE_NOTES.md
+release_notes_hash=e458c727de291dc908dc8f2c675ea36654826580b403261297cbc5db9545d0b7
+releases=[{"tag_name":"KOReader","assets":[{"name":"sshclient.koplugin.zip","url":"https://github.com/josiahdunn97/sshclient.koplugin/releases/download/KOReader/sshclient.koplugin.zip","size":25221,"digest":"sha256:f2be16325d8194433a9368fe8625e55554d0970069d71e574b7ebce7b2d4be71"}],"name":"V1.0.0"}]
+source_type=release
+source_asset=sshclient.koplugin.zip
+size=25221

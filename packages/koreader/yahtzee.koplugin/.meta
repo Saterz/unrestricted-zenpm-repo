@@ -1,0 +1,23 @@
+# Yahtzee plugin for KOReader
+# https://github.com/t2ym5u/yahtzee.koplugin
+# zenpm:auto-scraped
+id=yahtzee
+name=Yahtzee
+version=1.0.10
+description=KOReader plugin: yahtzee
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/yahtzee.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:56:59Z
+readme_url=packages/koreader/yahtzee.koplugin/README.md
+readme_hash=54f3153bc3b3a81b93af75e133bad684adb7798a
+release_notes_url=packages/koreader/yahtzee.koplugin/RELEASE_NOTES.md
+release_notes_hash=1c8a2fa7200cc635d9d9392f19340c9d01b9531b8fc979840b24c6202b78451a
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.10/yahtzee.koplugin.zip","size":167249,"digest":"sha256:160fdf59e9f8db552d6480eec5c19d69881a39017ab52c6694da0c4f36337047"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.9/yahtzee.koplugin.zip","size":162072,"digest":"sha256:214e48ee11eeafb9e1767760a2cb5ff7f2f91fd5474b109fef4cbc6444de35e2"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.8/yahtzee.koplugin.zip","size":159948,"digest":"sha256:407c3a95a42de6834d8a88068140c7a94cdd527328300f70e5be6030fce9fb14"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.7/yahtzee.koplugin.zip","size":157490,"digest":"sha256:b10ee7816bae0d538bebebb6045450680c442d9d7966a9e667c0b46acc37252a"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.6/yahtzee.koplugin.zip","size":155907,"digest":"sha256:5444bfb1591ab6afb74d6d7377084dee6b1959ffe34802ea02a634601d043ee4"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.5/yahtzee.koplugin.zip","size":145555,"digest":"sha256:101c25fbf13c1d0279010ce1ce3d21cee16b9e06128600a52048097494b85701"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.4/yahtzee.koplugin.zip","size":138186,"digest":"sha256:34a832b22737ae61c8db768e334396e5b54e787f20e3cecac2d3b7b9e73bc5be"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.3/yahtzee.koplugin.zip","size":134706,"digest":"sha256:8938a6e9cceed58f510195ca30e9552d67a73e1a465da005e58f74d5a6110969"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.2/yahtzee.koplugin.zip","size":129876,"digest":"sha256:b9c5873128b1bc1e1e355bb5e8dcc771c936379b8f251bb969f99c94ae1fcf1e"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.1/yahtzee.koplugin.zip","size":122171,"digest":"sha256:d4cd0ea16ac839109ebe4d688ceece080896f9918cc6f3b89cb7e964132300e9"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"yahtzee.koplugin.zip","url":"https://github.com/t2ym5u/yahtzee.koplugin/releases/download/v1.0.0/yahtzee.koplugin.zip","size":113665,"digest":"sha256:9ca991637d9f128023ce35bf00243360ec411bdc8a127f4c0e93cbd594833383"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=yahtzee.koplugin.zip
+size=167249

@@ -1,0 +1,23 @@
+# Dogearbooks plugin for KOReader
+# https://github.com/seshakiran/dogearbooks.koplugin
+# zenpm:auto-scraped
+id=dogearbooks
+name=Dogearbooks
+version=1.6.1
+description=Decorative KOReader bookmarks, packaged source and Viwoods-tested setup with PageScribe 0.12.1+. Fork of Wolfazzo’s DogEarBooks / KitanaCode’s Book Nook Charms.
+author=seshakiran
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/seshakiran/dogearbooks.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T00:12:52Z
+readme_url=packages/koreader/dogearbooks.koplugin/README.md
+readme_hash=2434cb9f1947a226a0c1b4eb65dab39b06360fdf
+release_notes_url=packages/koreader/dogearbooks.koplugin/RELEASE_NOTES.md
+release_notes_hash=a465ce019f8de4b12cd025832ca3812e874483c91117dc8001f9c2f92b635c5f
+releases=[{"tag_name":"v1.6.1","assets":[{"name":"dogearbooks.koplugin.zip","url":"https://github.com/seshakiran/dogearbooks.koplugin/releases/download/v1.6.1/dogearbooks.koplugin.zip","size":1572800,"digest":"sha256:466ec2337bbee169fdded93a7e8825dd68f4ee4b8d1a6e7dff24ce0e4e49f3bb"}],"name":"DogEarBooks 1.6.1"},{"tag_name":"v1.6.0","assets":[{"name":"dogearbooks.koplugin.zip","url":"https://github.com/seshakiran/dogearbooks.koplugin/releases/download/v1.6.0/dogearbooks.koplugin.zip","size":1572746,"digest":"sha256:ad4736384ab988a1555ff1bfeb7f79605f7a975067aa067419b51bd5e29a9a4e"}],"name":"DogEarBooks 1.6 — PageScribe-compatible setup"}]
+source_type=release
+source_asset=dogearbooks.koplugin.zip
+size=1572800

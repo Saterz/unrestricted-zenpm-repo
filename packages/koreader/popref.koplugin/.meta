@@ -1,0 +1,23 @@
+# Popref plugin for KOReader
+# https://github.com/jaeusamio/popref.koplugin
+# zenpm:auto-scraped
+id=popref
+name=Popref
+version=0.1.1
+description=KOReader plugin: tap a figure, table, equation or citation link in a PDF to preview it in a popup instead of jumping to its page.
+author=jaeusamio
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/jaeusamio/popref.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T18:44:02Z
+readme_url=packages/koreader/popref.koplugin/README.md
+readme_hash=16da62f5304d74d1ef53922ec552af38ead3e3af
+release_notes_url=packages/koreader/popref.koplugin/RELEASE_NOTES.md
+release_notes_hash=6dc2092b906932b39547df23535db9bf4bf514709029091633864377c8647f45
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"popref.koplugin-v0.1.1.zip","url":"https://github.com/jaeusamio/popref.koplugin/releases/download/v0.1.1/popref.koplugin-v0.1.1.zip","size":23538,"digest":"sha256:df7cc943c05beef95b04af8b03d8bff3d100451f5d85f9cac02c25917f1be0f7"}]},{"tag_name":"v0.1.0","assets":[{"name":"popref.koplugin-v0.1.0.zip","url":"https://github.com/jaeusamio/popref.koplugin/releases/download/v0.1.0/popref.koplugin-v0.1.0.zip","size":23355,"digest":"sha256:408c35a507f71ce7c1937102c4966cadabae1fa1ec5ad3734c3c35ea9d00d045"}]}]
+source_type=release
+source_asset=popref.koplugin-v0.1.1.zip
+size=23538

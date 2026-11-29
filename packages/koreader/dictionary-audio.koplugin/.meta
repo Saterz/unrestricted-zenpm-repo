@@ -1,0 +1,23 @@
+# Dictionary Audio plugin for KOReader
+# https://github.com/seshakiran/dictionary-audio.koplugin
+# zenpm:auto-scraped
+id=dictionary-audio
+name=Dictionary Audio
+version=0.4.2
+description=Standalone KOReader offline English and Spanish dictionary pronunciation, independent language controls, Spanish speed settings and optional PageScribe integration.
+author=seshakiran
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/seshakiran/dictionary-audio.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T00:12:21Z
+readme_url=packages/koreader/dictionary-audio.koplugin/README.md
+readme_hash=3705a94d911bc35714930adbf3e1bedde99e3529
+release_notes_url=packages/koreader/dictionary-audio.koplugin/RELEASE_NOTES.md
+release_notes_hash=6c55e6ae0176b7de3d2dc36d272ef597dfcd6a5e0d45a0e5c872b100746e42e2
+releases=[{"tag_name":"v0.4.2","assets":[{"name":"dictionary-audio.koplugin.zip","url":"https://github.com/seshakiran/dictionary-audio.koplugin/releases/download/v0.4.2/dictionary-audio.koplugin.zip","size":21263,"digest":"sha256:ad40493c05cbc42582e3dd84b38924eb62d6832c32ad166ad64c33b21303d7d0"}],"name":"Dictionary Audio 0.4.2"},{"tag_name":"v0.4.0","assets":[{"name":"dictionary-audio.koplugin.zip","url":"https://github.com/seshakiran/dictionary-audio.koplugin/releases/download/v0.4.0/dictionary-audio.koplugin.zip","size":20794,"digest":"sha256:d53ffc96cc089c1cfba975db8f07347fff0d8692b278b8dd7ae2e20468140b02"}],"name":"Dictionary Audio 0.4.0"}]
+source_type=release
+source_asset=dictionary-audio.koplugin.zip
+size=21263

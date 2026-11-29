@@ -1,0 +1,18 @@
+# Varbook plugin for KOReader
+# https://github.com/ndieschburg/varbook.koplugin
+# zenpm:auto-scraped
+id=varbook
+name=Varbook
+version=source
+description=Synchronize reading progress between KOReader and a Varbook (Bookshelf) server. Read on your e-reader, pick up where you left off on the web — and vice versa.
+author=ndieschburg
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/ndieschburg/varbook.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/varbook.koplugin/README.md
+readme_hash=cd3c8960bca9bf9c8d12c9dedc04d48079af575a
+source_type=source
+source_url=https://codeload.github.com/ndieschburg/varbook.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Anilistsync plugin for KOReader
+# https://github.com/rachelmgaldino/anilistsync.koplugin
+# zenpm:auto-scraped
+id=anilistsync
+name=Anilistsync
+version=source
+description=Auto-syncs manga chapter progress from Rakuyomi to AniList as you read — QR-based OAuth, GraphQL API, and non-blocking HTTP so a slow request never freezes the reader.
+author=rachelmgaldino
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/rachelmgaldino/anilistsync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/anilistsync.koplugin/README.md
+readme_hash=e4564639df55342755545d5fca9fdff00f704f4d
+source_type=source
+source_url=https://codeload.github.com/rachelmgaldino/anilistsync.koplugin/zip/refs/heads/main

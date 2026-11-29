@@ -1,0 +1,18 @@
+# Fabledlands plugin for KOReader
+# https://github.com/kairosecrans/FabledLands.koplugin
+# zenpm:auto-scraped
+id=fabledlands
+name=Fabledlands
+version=source
+description=A KOReader companion plugin for the Fabled Lands gamebooks by Dave Morris and Jamie Thomson.
+author=kairosecrans
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/kairosecrans/FabledLands.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/fabledlands.koplugin/README.md
+readme_hash=8a3193db03b67a864440f2b47568a0b001651663
+source_type=source
+source_url=https://codeload.github.com/kairosecrans/FabledLands.koplugin/zip/refs/heads/master

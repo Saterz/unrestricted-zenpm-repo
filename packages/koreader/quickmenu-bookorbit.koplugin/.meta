@@ -1,0 +1,23 @@
+# Quickmenu Bookorbit plugin for KOReader
+# https://github.com/Dukko/quickmenu_bookorbit.koplugin
+# zenpm:auto-scraped
+id=quickmenu-bookorbit
+name=Quickmenu Bookorbit
+version=1.0.0
+description=BookOrbit as a toggleable QuickMenu item: tap opens BookOrbit, hold syncs. QuickMenu styling.
+author=Dukko
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Dukko/quickmenu_bookorbit.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T02:27:26Z
+readme_url=packages/koreader/quickmenu-bookorbit.koplugin/README.md
+readme_hash=12baa64e3e22e1dc7bb21d10f8634c6a8fc8793d
+release_notes_url=packages/koreader/quickmenu-bookorbit.koplugin/RELEASE_NOTES.md
+release_notes_hash=7d2a29c7e0d9eb98ea2207560c84d895f6b0209a196654069b9fcdb38afd4630
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"quickmenu_bookorbit.koplugin.zip","url":"https://github.com/Dukko/quickmenu_bookorbit.koplugin/releases/download/v1.0.0/quickmenu_bookorbit.koplugin.zip","size":2710,"digest":"sha256:4a37d4e3fe7e1ed87cf5ae542b344f6d8c8bb4cec5fbf6c41f1d88151744b9bc"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=quickmenu_bookorbit.koplugin.zip
+size=2710

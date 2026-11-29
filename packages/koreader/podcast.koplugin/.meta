@@ -1,0 +1,18 @@
+# Podcast plugin for KOReader
+# https://github.com/KevinTCoughlin/podcast.koplugin
+# zenpm:auto-scraped
+id=podcast
+name=Podcast
+version=source
+description=Podcast subscriptions, episode downloads and playback for KOReader.
+author=KevinTCoughlin
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/KevinTCoughlin/podcast.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/podcast.koplugin/README.md
+readme_hash=f8ee7486ce42815d630feb1aa240ac05796e8721
+source_type=source
+source_url=https://codeload.github.com/KevinTCoughlin/podcast.koplugin/zip/refs/heads/main

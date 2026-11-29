@@ -1,0 +1,18 @@
+# Quran plugin for KOReader
+# https://github.com/zeeyado/quran.koplugin
+# zenpm:auto-scraped
+id=quran
+name=Quran
+version=source
+description=Quran companion plugin for KOReader (early beta)
+author=zeeyado
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/zeeyado/quran.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/quran.koplugin/README.md
+readme_hash=8138f3361192f529e877f49b29461dac60b508b9
+source_type=source
+source_url=https://codeload.github.com/zeeyado/quran.koplugin/zip/refs/heads/main

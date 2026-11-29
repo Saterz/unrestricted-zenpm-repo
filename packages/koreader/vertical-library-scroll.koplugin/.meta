@@ -1,0 +1,23 @@
+# Vertical Library Scroll plugin for KOReader
+# https://github.com/nessnos/vertical_library_scroll.koplugin
+# zenpm:auto-scraped
+id=vertical-library-scroll
+name=Vertical Library Scroll
+version=1.0.0
+description=Kindle-style vertical scrolling for KOReader's file browser; swipe up/down to page, with a scrollbar and arrow buttons on the edge.
+author=nessnos
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/nessnos/vertical_library_scroll.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-21T17:14:01Z
+readme_url=packages/koreader/vertical-library-scroll.koplugin/README.md
+readme_hash=a83ce18e6fb5542d60d24f16757fe8a408cc53bd
+release_notes_url=packages/koreader/vertical-library-scroll.koplugin/RELEASE_NOTES.md
+release_notes_hash=3188055d88a77625bc7fd4e73429d9f1ce06a4094bd6948211cd84042e6e4969
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"vertical_library_scroll.koplugin-v1.0.0.zip","url":"https://github.com/nessnos/vertical_library_scroll.koplugin/releases/download/v1.0.0/vertical_library_scroll.koplugin-v1.0.0.zip","size":12225,"digest":"sha256:31bb7f2373e060e8b17cb8df39889cffc0db809758af52c9d794ee12e418ff57"}],"name":"Initial release"}]
+source_type=release
+source_asset=vertical_library_scroll.koplugin-v1.0.0.zip
+size=12225

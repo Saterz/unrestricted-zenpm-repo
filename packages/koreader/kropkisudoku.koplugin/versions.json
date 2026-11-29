@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"kropkisudoku.koplugin.zip","url":"https://github.com/shyndaliu/kropkisudoku.koplugin/releases/download/v1.0.0/kropkisudoku.koplugin.zip","size":13693,"digest":"sha256:0cb9b7ab3aa3ec066cea480fddee6a315ec6e4bdf2d8247e469179f1eb495984"}],"name":"Kropki Sudoku v1.0.0"}]
+}

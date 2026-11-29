@@ -1,0 +1,18 @@
+# Koreader Scroll Tuning plugin for KOReader
+# https://github.com/6801318d8d/koreader-scroll-tuning
+# zenpm:auto-scraped
+id=koreader-scroll-tuning
+name=Koreader Scroll Tuning
+version=source
+description=KOReader plugin: smoother continuous-mode scrolling on Android (pan threshold halved, scroll redraw cap 30 -> 120 per second)
+author=6801318d8d
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/6801318d8d/koreader-scroll-tuning
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-scroll-tuning.koplugin/README.md
+readme_hash=3a01810db147548f01bc194805e4735b00b6e4e9
+source_type=source
+source_url=https://codeload.github.com/6801318d8d/koreader-scroll-tuning/zip/refs/heads/main

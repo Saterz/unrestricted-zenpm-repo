@@ -1,0 +1,23 @@
+# Fireworks plugin for KOReader
+# https://github.com/t2ym5u/fireworks.koplugin
+# zenpm:auto-scraped
+id=fireworks
+name=Fireworks
+version=1.0.10
+description=KOReader plugin: fireworks
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/fireworks.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:46Z
+readme_url=packages/koreader/fireworks.koplugin/README.md
+readme_hash=af761d24a5a4bd64064c03e3c4839c5fe5dc29a8
+release_notes_url=packages/koreader/fireworks.koplugin/RELEASE_NOTES.md
+release_notes_hash=10aed1a3130dc5bf77d0a7681669d89d4b116d896291c6fa6840dae90ddcfe26
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.10/fireworks.koplugin.zip","size":192547,"digest":"sha256:5a71b8c25e98b4493b0f8e84be5535c0a74632a8510e924779d1703b5b304fe9"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.9/fireworks.koplugin.zip","size":190170,"digest":"sha256:cfd966eda35f7cb8b4efcbcc453d5aaa0bb48329a4aabf73a7544c99c40a9b54"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.8/fireworks.koplugin.zip","size":188039,"digest":"sha256:21cebfd325b46fecf31548faa7bd09fd5cbe1f1f0018b139d7b5f2cec704f2b8"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.7/fireworks.koplugin.zip","size":185573,"digest":"sha256:50fcd3b3d3461eb665984c40c116dccaab2eed608daf56c43a20b0871c721a72"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.6/fireworks.koplugin.zip","size":183985,"digest":"sha256:4798a9e6e85244bf939f4a1649a756377183b6522133b7e8a7c68971693dc93e"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.5/fireworks.koplugin.zip","size":173616,"digest":"sha256:496f2735e0752927a3018b097520f8388151ab078789574b698f3efb4bc81435"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.4/fireworks.koplugin.zip","size":166241,"digest":"sha256:2e374fb56f73708dd5ee5d3e2ec5f81268f53fbffbb0ff8c2c9afab687a40191"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.3/fireworks.koplugin.zip","size":162744,"digest":"sha256:3ab33ec9e039f4e29c837f809c37efe8993b483e6ae743b6d968417423f50382"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.2/fireworks.koplugin.zip","size":157909,"digest":"sha256:e3de04d0411603a932eee31317ec250a2113e9a4fde563cb429265abd4f2ce10"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.1/fireworks.koplugin.zip","size":150199,"digest":"sha256:75a262cc45b043a49f11a17c86b23d4e22cd66955d92145b71f3b536add485c1"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"fireworks.koplugin.zip","url":"https://github.com/t2ym5u/fireworks.koplugin/releases/download/v1.0.0/fireworks.koplugin.zip","size":141840,"digest":"sha256:c7793b7c9b337dedebb6e15273f542a509b403de92fdff31f4ccb3eb4fa39a31"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=fireworks.koplugin.zip
+size=192547

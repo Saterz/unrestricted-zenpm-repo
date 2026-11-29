@@ -1,0 +1,23 @@
+# Aivision plugin for KOReader
+# https://github.com/RC-APC/AIVision.koplugin
+# zenpm:auto-scraped
+id=aivision
+name=Aivision
+version=2.2.0
+description=在 Kindle 上长按选中一段文字 → 直接生成配图，画面对比电子墨水屏优化，存本地随时翻看。
+author=RC-APC
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/RC-APC/AIVision.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-12T14:06:36Z
+readme_url=packages/koreader/aivision.koplugin/README.md
+readme_hash=0d1d1c1f6176e2f9a3b18d0d3e9a172e2e2de91e
+release_notes_url=packages/koreader/aivision.koplugin/RELEASE_NOTES.md
+release_notes_hash=dae846b10faebca251720f176744aa4ca7177722d30590206e5431c7a7e89a49
+releases=[{"tag_name":"2.2.0","assets":[{"name":"AIVision.koplugin.zip","url":"https://github.com/RC-APC/AIVision.koplugin/releases/download/2.2.0/AIVision.koplugin.zip","size":8072,"digest":"sha256:91eacd85ef4c5643058eb931cff7c64197a63125923aefa7fa8e12cfbb4fb2eb"}],"name":"AIVision.koplugin v2.2.0"},{"tag_name":"2.1.0","assets":[{"name":"AIVision.koplugin.zip","url":"https://github.com/RC-APC/AIVision.koplugin/releases/download/2.1.0/AIVision.koplugin.zip","size":6963,"digest":"sha256:3144048140b159a6fb1d263e70db78dfa6092abbc36e788316b90e0f1716a369"}],"name":"AIVision.koplugin v2.1.0"},{"tag_name":"0.1","assets":[{"name":"AIVision.koplugin.zip","url":"https://github.com/RC-APC/AIVision.koplugin/releases/download/0.1/AIVision.koplugin.zip","size":41386,"digest":"sha256:ee10f2cb2b5f8083e379dd99d0f398a3cc4a15812907af131ef08d97b9c018bc"}],"name":"AIVision.koplugin v0.1"}]
+source_type=release
+source_asset=AIVision.koplugin.zip
+size=8072

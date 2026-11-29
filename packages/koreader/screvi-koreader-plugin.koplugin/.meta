@@ -1,0 +1,23 @@
+# Screvi Koreader Plugin plugin for KOReader
+# https://github.com/screvi/screvi-koreader-plugin
+# zenpm:auto-scraped
+id=screvi-koreader-plugin
+name=Screvi Koreader Plugin
+version=1.2.0
+description=KOReader plugin: sync highlights and notes from Kindle, Kobo, PocketBook and Android e-readers to Screvi.
+author=screvi
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/screvi/screvi-koreader-plugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-13T15:57:06Z
+readme_url=packages/koreader/screvi-koreader-plugin.koplugin/README.md
+readme_hash=3eaaa6516adbe71d11faaa1f9420a554751c91b6
+release_notes_url=packages/koreader/screvi-koreader-plugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=be8dd986b715eb6fd423b290cbaff24eda00abfca2d8bb63acdddb8ac215112e
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"screvi-koreader.zip","url":"https://github.com/screvi/screvi-koreader-plugin/releases/download/v1.2.0/screvi-koreader.zip","size":10322,"digest":"sha256:825bcdc324f3714e0725af9c6c37495abffc8a3308d3d046a8e9e923d3153a9c"}],"name":"Screvi for KOReader 1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"screvi-koreader.zip","url":"https://github.com/screvi/screvi-koreader-plugin/releases/download/v1.1.0/screvi-koreader.zip","size":8250,"digest":"sha256:9fbe09248e4bfd26b62eb4679397ac339cd9ee38f98fd06ce6175b3376d84c23"}],"name":"Screvi for KOReader 1.1.0"}]
+source_type=release
+source_asset=screvi-koreader.zip
+size=10322

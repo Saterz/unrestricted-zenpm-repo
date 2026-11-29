@@ -1,0 +1,22 @@
+# Penscribe plugin for KOReader
+# https://github.com/usag1r/penscribe.koplugin
+# zenpm:auto-scraped
+id=penscribe
+name=Penscribe
+version=1.0.0
+description=
+author=usag1r
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/usag1r/penscribe.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-26T18:52:01Z
+readme_url=packages/koreader/penscribe.koplugin/README.md
+readme_hash=d47f104dc45f7a9dcd154a2a0c9846490f89f06a
+release_notes_url=packages/koreader/penscribe.koplugin/RELEASE_NOTES.md
+release_notes_hash=cfd1cbbd64219cd645af88bc39b8868716129d2eb0ad9382c4121d9bac7b4a12
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/usag1r/penscribe.koplugin/zipball/v1.0.0"}],"name":"PenScribe 1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/usag1r/penscribe.koplugin/zip/refs/heads/main

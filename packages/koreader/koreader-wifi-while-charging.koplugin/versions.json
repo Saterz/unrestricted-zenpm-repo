@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"wifiwhilecharging.koplugin.zip","url":"https://github.com/Akrota/koreader-wifi-while-charging/releases/download/v0.1.0/wifiwhilecharging.koplugin.zip","size":5004,"digest":"sha256:1dbb06e2870829ed56f4bb49ca7f7fb92791b0f307d37220ea88d4b554c9ae9e"}],"name":"koreader-wifi-while-charging 0.1.0"}]
+}

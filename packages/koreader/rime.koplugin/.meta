@@ -1,0 +1,22 @@
+# Rime plugin for KOReader
+# https://github.com/Blithe-Chiang/rime.koplugin
+# zenpm:auto-scraped
+id=rime
+name=Rime
+version=0.5.0
+description=Offline Rime Chinese input plugin for KOReader on Kindle
+author=Blithe-Chiang
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Blithe-Chiang/rime.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-24T14:03:28Z
+readme_url=packages/koreader/rime.koplugin/README.md
+readme_hash=6f41075e57f0e5532e03b1faea20313a1f7e63e9
+release_notes_url=packages/koreader/rime.koplugin/RELEASE_NOTES.md
+release_notes_hash=c8d0d0faa036e3f869c9bb3e25b8408c5ca5c3f3792be6a2626aa29c8209f02b
+releases=[{"tag_name":"v0.5.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Blithe-Chiang/rime.koplugin/zipball/v0.5.0"}],"name":"Rime for KOReader v0.5.0"}]
+source_type=source
+source_url=https://codeload.github.com/Blithe-Chiang/rime.koplugin/zip/refs/heads/main

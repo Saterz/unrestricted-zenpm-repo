@@ -1,0 +1,18 @@
+# Maki plugin for KOReader
+# https://github.com/SirProdigle/maki.koplugin
+# zenpm:auto-scraped
+id=maki
+name=Maki
+version=source
+description=KOReader OPDS plugin: long-press a folder to bulk-download with series-aware folder layout. Fork of koesac/OPDSfoldersync.koplugin.
+author=SirProdigle
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/SirProdigle/maki.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/maki.koplugin/README.md
+readme_hash=6ea28d10386a522343e17c908931b2a5052b40c6
+source_type=source
+source_url=https://codeload.github.com/SirProdigle/maki.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Calculator plugin for KOReader
+# https://github.com/code2344/calculator.koplugin
+# zenpm:auto-scraped
+id=calculator
+name=Calculator
+version=source
+description=A calculator plugin for KOReader
+author=code2344
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/code2344/calculator.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/calculator.koplugin/README.md
+readme_hash=a95801e27821a75ffdaa279f90945e005744ecb5
+source_type=source
+source_url=https://codeload.github.com/code2344/calculator.koplugin/zip/refs/heads/master

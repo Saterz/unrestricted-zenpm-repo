@@ -1,0 +1,23 @@
+# Batterymonitor plugin for KOReader
+# https://github.com/ksaMask123/batterymonitor.koplugin
+# zenpm:auto-scraped
+id=batterymonitor
+name=Batterymonitor
+version=1.0.8
+description=KOReader 插件「电量监测 / BatteryMonitor」：合并自 BatteryGraph（电量曲线）+ sleepwaketracker（休眠/唤醒追踪），面向 Kindle PaperWhite 3 等墨水屏。
+author=ksaMask123
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ksaMask123/batterymonitor.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-11T05:25:00Z
+readme_url=packages/koreader/batterymonitor.koplugin/README.md
+readme_hash=6c6526a27dd61605a44d4da364f55f8dc95ea236
+release_notes_url=packages/koreader/batterymonitor.koplugin/RELEASE_NOTES.md
+release_notes_hash=7231df78c9cf2a7d13df4dc963b31ae8c84629fed1a41c6d574d7c7fd694d0bf
+releases=[{"tag_name":"v1.0.8","assets":[{"name":"batterymonitor.koplugin-v1.0.8.zip","url":"https://github.com/ksaMask123/batterymonitor.koplugin/releases/download/v1.0.8/batterymonitor.koplugin-v1.0.8.zip","size":192803,"digest":"sha256:9872bfd5c27cf95d4dc2efa960f2de2c35ee0b7084383b2d588b62e92d87a96c"}],"name":"BatteryMonitor v1.0.8"},{"tag_name":"v1.0.6","assets":[{"name":"batterymonitor.koplugin.zip","url":"https://github.com/ksaMask123/batterymonitor.koplugin/releases/download/v1.0.6/batterymonitor.koplugin.zip","size":35375,"digest":"sha256:ba3ca726ca483b40d05090505a3b4ccb6a75b066cca0338eed4bba1812dbfa3a"}],"name":"BatteryMonitor v1.0.6"}]
+source_type=release
+source_asset=batterymonitor.koplugin-v1.0.8.zip
+size=192803

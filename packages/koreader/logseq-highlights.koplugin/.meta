@@ -1,0 +1,18 @@
+# Logseq Highlights plugin for KOReader
+# https://github.com/arthurrump/logseq-highlights.koplugin
+# zenpm:auto-scraped
+id=logseq-highlights
+name=Logseq Highlights
+version=source
+description=A KOReader plugin that exports highlights in a format compatible with Logseq's PDF highlight features
+author=arthurrump
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/arthurrump/logseq-highlights.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/logseq-highlights.koplugin/README.md
+readme_hash=d589f93dfba5f6a3026aa5630056fc2bfb7de49f
+source_type=source
+source_url=https://codeload.github.com/arthurrump/logseq-highlights.koplugin/zip/refs/heads/main

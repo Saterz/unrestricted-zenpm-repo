@@ -1,0 +1,16 @@
+# Puzzle plugin for KOReader
+# https://github.com/MuteMini/puzzle.koplugin
+# zenpm:auto-scraped
+id=puzzle
+name=Puzzle
+version=source
+description=one-stop plugin for playing paper puzzles on koreader
+author=MuteMini
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/MuteMini/puzzle.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/MuteMini/puzzle.koplugin/zip/refs/heads/main

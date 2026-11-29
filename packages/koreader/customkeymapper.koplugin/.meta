@@ -1,0 +1,22 @@
+# Customkeymapper plugin for KOReader
+# https://github.com/Blithe-Chiang/customkeymapper.koplugin
+# zenpm:auto-scraped
+id=customkeymapper
+name=Customkeymapper
+version=2.2.5
+description=KOReader plugin that maps an external USB HID page-turner/remote to actions on Kindle PW3
+author=Blithe-Chiang
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Blithe-Chiang/customkeymapper.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-29T06:39:44Z
+readme_url=packages/koreader/customkeymapper.koplugin/README.md
+readme_hash=375f7f1bdd268a251d74aaaed5a33b828f6def1b
+release_notes_url=packages/koreader/customkeymapper.koplugin/RELEASE_NOTES.md
+release_notes_hash=7536fb62eb75a622351c26ce8cdded57a65f98c864985e9540b59f6fa541cf5a
+releases=[{"tag_name":"v2.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Blithe-Chiang/customkeymapper.koplugin/zipball/v2.2.5"}],"name":"v2.2.5 — 修复休眠/屏保事件"}]
+source_type=source
+source_url=https://codeload.github.com/Blithe-Chiang/customkeymapper.koplugin/zip/refs/heads/main

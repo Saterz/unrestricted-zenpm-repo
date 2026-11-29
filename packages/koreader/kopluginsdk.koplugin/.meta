@@ -1,0 +1,18 @@
+# Kopluginsdk plugin for KOReader
+# https://github.com/stanley1984/KOPluginSDK
+# zenpm:auto-scraped
+id=kopluginsdk
+name=Kopluginsdk
+version=source
+description=KO插件框架SDK
+author=stanley1984
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/stanley1984/KOPluginSDK
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kopluginsdk.koplugin/README.md
+readme_hash=0e7521c41cecb22ccb7e88ad9317938d42237160
+source_type=source
+source_url=https://codeload.github.com/stanley1984/KOPluginSDK/zip/refs/heads/master

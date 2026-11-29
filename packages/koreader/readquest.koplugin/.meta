@@ -1,0 +1,23 @@
+# Readquest plugin for KOReader
+# https://github.com/mrHizen/readquest.koplugin
+# zenpm:auto-scraped
+id=readquest
+name=Readquest
+version=3.4.0
+description=ReadQuest for KOReader – Turning daily reading, book completion, and streaks into a lightweight RPG quest
+author=mrHizen
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mrHizen/readquest.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-27T05:33:43Z
+readme_url=packages/koreader/readquest.koplugin/README.md
+readme_hash=044a750f61731ff6f8c7c8c42a60239ea718ac82
+release_notes_url=packages/koreader/readquest.koplugin/RELEASE_NOTES.md
+release_notes_hash=45929c60a5e1ba155078eb5a9f9a75a1d5be1e0cbfe2f856756a0e6f4b8ba4db
+releases=[{"tag_name":"v3.4.0","assets":[{"name":"readquest.koplugin-v3.4.0.zip","url":"https://github.com/mrHizen/readquest.koplugin/releases/download/v3.4.0/readquest.koplugin-v3.4.0.zip","size":119737,"digest":"sha256:910ff928bdcab2d0c39351b9f4bbfb840cb64fdefaab85309b0e4ad9132734ef"}],"name":"ReadQuest v3.4.0 — Rank Progression & Reading Trends"},{"tag_name":"v3.0.1","assets":[{"name":"readquest.koplugin-v3.0.1.zip","url":"https://github.com/mrHizen/readquest.koplugin/releases/download/v3.0.1/readquest.koplugin-v3.0.1.zip","size":95512,"digest":"sha256:142554f0feea636f303f0067a83be9cbfb0b296cfed14a98d8e1ba1725c53395"}]},{"tag_name":"v3.0.0","assets":[{"name":"readquest.koplugin-v3.0.0.zip","url":"https://github.com/mrHizen/readquest.koplugin/releases/download/v3.0.0/readquest.koplugin-v3.0.0.zip","size":88059,"digest":"sha256:a97ec2440c8c35592c9113d855dfc488ea85757cdaaf01c8dbfeb2be24e7a2bf"}],"name":"ReadQuest v3.0.0"},{"tag_name":"v2.5.2","assets":[{"name":"readquest.koplugin-v2.5.2.zip","url":"https://github.com/mrHizen/readquest.koplugin/releases/download/v2.5.2/readquest.koplugin-v2.5.2.zip","size":52374,"digest":"sha256:003389ddeb4735cda459eb4c8dd6c2a79b7213ef1c8cad8ff2fba849adbecc34"}],"name":"ReadQuest v2.5.2"}]
+source_type=release
+source_asset=readquest.koplugin-v3.4.0.zip
+size=119737

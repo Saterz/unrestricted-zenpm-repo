@@ -1,0 +1,23 @@
+# Readaloud plugin for KOReader
+# https://github.com/jgarcia24n/readaloud.koplugin
+# zenpm:auto-scraped
+id=readaloud
+name=Readaloud
+version=1.0.0
+description=A KOReader plugin that plays EPUB3 Media Overlay audio while highlighting the currently spoken text element in sync. Targets books produced by the Storyteller platform.
+author=jgarcia24n
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/jgarcia24n/readaloud.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-10T19:09:02Z
+readme_url=packages/koreader/readaloud.koplugin/README.md
+readme_hash=5365d07b972c16a55e2c9aef3e228b8f1336fc95
+release_notes_url=packages/koreader/readaloud.koplugin/RELEASE_NOTES.md
+release_notes_hash=080af29f9ec11c30b68f4c0ebb09d7823ebf20eee94b0fedd61032ed795deeac
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"readaloud.koplugin.zip","url":"https://github.com/jgarcia24n/readaloud.koplugin/releases/download/v1.0.0/readaloud.koplugin.zip","size":49420,"digest":"sha256:8dff2fff5f4c0b6e103a9568fa01d51bbed5aed786fc26261922c53002b40372"}],"name":"v1.0.0 - Initial Release"}]
+source_type=release
+source_asset=readaloud.koplugin.zip
+size=49420

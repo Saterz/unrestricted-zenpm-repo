@@ -1,0 +1,18 @@
+# Bookwyrm plugin for KOReader
+# https://github.com/benwoody/bookwyrm.koplugin
+# zenpm:auto-scraped
+id=bookwyrm
+name=Bookwyrm
+version=source
+description=Mirror of bookwyrm.koplugin on Codeberg
+author=benwoody
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/benwoody/bookwyrm.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bookwyrm.koplugin/README.md
+readme_hash=89360c1c86d922dbcb3d9a70e4ddbaee76c95ba9
+source_type=source
+source_url=https://codeload.github.com/benwoody/bookwyrm.koplugin/zip/refs/heads/main

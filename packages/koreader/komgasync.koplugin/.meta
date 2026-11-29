@@ -1,0 +1,16 @@
+# Komgasync plugin for KOReader
+# https://github.com/AhzeLeSteak/komgasync.koplugin
+# zenpm:auto-scraped
+id=komgasync
+name=Komgasync
+version=source
+description=Komga interface for Koreader
+author=AhzeLeSteak
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AhzeLeSteak/komgasync.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/AhzeLeSteak/komgasync.koplugin/zip/refs/heads/main

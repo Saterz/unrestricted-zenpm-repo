@@ -1,0 +1,23 @@
+# Koreader Folder To Series plugin for KOReader
+# https://github.com/Akrota/koreader-folder-to-series
+# zenpm:auto-scraped
+id=koreader-folder-to-series
+name=Koreader Folder To Series
+version=0.4.0
+description=Folder to series: turn a comic folder into a series with volume numbers (KOReader plugin)
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-folder-to-series
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:28:49Z
+readme_url=packages/koreader/koreader-folder-to-series.koplugin/README.md
+readme_hash=208a7aa5c5384760d14eaa16d94915471df8575b
+release_notes_url=packages/koreader/koreader-folder-to-series.koplugin/RELEASE_NOTES.md
+release_notes_hash=65d524954f5c70224dccbd4d87ca4475d6b03afeb5c0224cc3eabc4833040203
+releases=[{"tag_name":"v0.4.0","assets":[{"name":"ordnerzureihe.koplugin.zip","url":"https://github.com/Akrota/koreader-folder-to-series/releases/download/v0.4.0/ordnerzureihe.koplugin.zip","size":16158,"digest":"sha256:dcf88bd68fcf54d0b2109fe4e9ee06263eb84584d14633c35bba41d872ee6bd4"}],"name":"koreader-folder-to-series 0.4.0"}]
+source_type=release
+source_asset=ordnerzureihe.koplugin.zip
+size=16158

@@ -1,0 +1,23 @@
+# Quotecard plugin for KOReader
+# https://github.com/LittleHaku/quotecard.koplugin
+# zenpm:auto-scraped
+id=quotecard
+name=Quotecard
+version=1.1.0
+description=
+author=LittleHaku
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/LittleHaku/quotecard.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-15T11:58:34Z
+readme_url=packages/koreader/quotecard.koplugin/README.md
+readme_hash=ab9da765a861de0d4a593ff36e74f2ae31d10a72
+release_notes_url=packages/koreader/quotecard.koplugin/RELEASE_NOTES.md
+release_notes_hash=e70b84ee8f1de21101aa3b2ba82b51f9e406f8aa2d1673c0eb40ddc749098d70
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"quotecard.koplugin-v1.1.0.zip","url":"https://github.com/LittleHaku/quotecard.koplugin/releases/download/v1.1.0/quotecard.koplugin-v1.1.0.zip","size":3394,"digest":"sha256:5d6ec7b0af83556463f7fa1c051a577483cc46b0111685258d03bdb413ddc174"}],"name":"Quote card v1.1.0"}]
+source_type=release
+source_asset=quotecard.koplugin-v1.1.0.zip
+size=3394

@@ -1,0 +1,23 @@
+# Fbd Koplugin plugin for KOReader
+# https://github.com/rmmr111/FBD-Koplugin
+# zenpm:auto-scraped
+id=fbd-koplugin
+name=Fbd Koplugin
+version=1.0
+description=A lightweight plugin that automatically extracts and stores book metadata from EPUB files in a structured JSON database.
+author=rmmr111
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/rmmr111/FBD-Koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-11T11:37:21Z
+readme_url=packages/koreader/fbd-koplugin.koplugin/README.md
+readme_hash=b546493b36e4b062d691d0e2d1384e0817766849
+release_notes_url=packages/koreader/fbd-koplugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=eaf3395e77983cd72858b52c75d4ae93a7ba07c1de758f28acea30cb45a92652
+releases=[{"tag_name":"V1.0","assets":[{"name":"FullBookDetails_v1.zip","url":"https://github.com/rmmr111/FBD-Koplugin/releases/download/V1.0/FullBookDetails_v1.zip","size":19556,"digest":"sha256:bf00d47b21d234437c83c9fcf58ac40af737b18f14f0d68fa525f5708763173e"}],"name":"Full Book Details V1.0"}]
+source_type=release
+source_asset=FullBookDetails_v1.zip
+size=19556

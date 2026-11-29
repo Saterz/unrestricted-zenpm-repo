@@ -1,0 +1,23 @@
+# Tap To Top plugin for KOReader
+# https://github.com/no39utopia/tap_to_top.koplugin
+# zenpm:auto-scraped
+id=tap-to-top
+name=Tap To Top
+version=1.4.1
+description=A unique and efficient way to scroll in KOReader. No more stressing over overscrolling words or cramping your thumb scrolling pages while having to use an ereader with one hand (such as when readin...
+author=no39utopia
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/no39utopia/tap_to_top.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-23T22:31:27Z
+readme_url=packages/koreader/tap-to-top.koplugin/README.md
+readme_hash=70bedad5aef8aeed189fff82410739aad4705212
+release_notes_url=packages/koreader/tap-to-top.koplugin/RELEASE_NOTES.md
+release_notes_hash=6f525f65f61eba05a876f03c1f00507d6da793dfb2d64a1bc9acf312984ead1c
+releases=[{"tag_name":"v1.4.1","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.4.1/tap_to_top.koplugin.zip","size":11251,"digest":"sha256:372c796b5783e85d81ceac91282a66298671d038f4024db9f19bb7ecab45842f"}],"name":"Tap to top v1.4.1 - Respect native link tap settings"},{"tag_name":"v1.4.0","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.4.0/tap_to_top.koplugin.zip","size":10868,"digest":"sha256:0b4d58a44cf099104f2cffc2a08de6d845f86c481ec5246fd19979cfd075b793"}],"name":"Tap to top v1.4.0 - Double-tap highlights and dictionary lookup"},{"tag_name":"v1.3.6","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.3.6/tap_to_top.koplugin.zip","size":10478,"digest":"sha256:c6cebef22bbfdb38c0d226461f97868167d5063516bf59900549bc848896526d"}],"name":"Tap to top v1.3.6 - Conflicting tap actions label"},{"tag_name":"v1.3.4","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.3.4/tap_to_top.koplugin.zip","size":10293,"digest":"sha256:c92de7460c3ec5eeda4f6efcd6d0634ac5149976ec4f4e19236c7961b07ba639"}],"name":"Tap to top v1.3.4 - Wait only on double-tap targets"},{"tag_name":"v1.3.3","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.3.3/tap_to_top.koplugin.zip","size":10023,"digest":"sha256:aac6e268288d55c028d5b2ea100d0109d43759a2c3bdb7be310ef6fa84b50f0f"}],"name":"Tap to top v1.3.3 - Right-click gesture fix"},{"tag_name":"v1.3.0","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.3.0/tap_to_top.koplugin.zip","size":9154,"digest":"sha256:b5ec9891604d84ba23c10efbb8002c8cc2ffd3e4918fc1eff199e7c181651080"}],"name":"Tap to top v1.3.0 - Simplified tap actions"},{"tag_name":"v1.2.2","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.2.2/tap_to_top.koplugin.zip","size":9018,"digest":"sha256:8f812ad9dd8a1390185673ec76f22c8b159c4b99774d58932b0895506501cef9"}],"name":"Tap to top v1.2.2 - Tap actions menu fix"},{"tag_name":"v1.1.1","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.1.1/tap_to_top.koplugin.zip","size":7222,"digest":"sha256:c0c9ef4239948db33fc8bfe3b92b4bcc558dfd53b4ece0c1acc6b456d05a083d"}],"name":"Tap to top v1.1.1 — PDF page alignment fix"},{"tag_name":"v1.1.0","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.1.0/tap_to_top.koplugin.zip","size":6764,"digest":"sha256:b9f02d16fbac497adf1889ac2c1d7854abc1d7501f4018da2e4dbd94dd9237c3"}],"name":"Tap to top v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"tap_to_top.koplugin.zip","url":"https://github.com/no39utopia/tap_to_top.koplugin/releases/download/v1.0.0/tap_to_top.koplugin.zip","size":6437,"digest":"sha256:99617780abbbae987cb43bddb64cd61fb6c72cc05213331b879497f1197a317f"}],"name":"Tap to top v1.0.0"}]
+source_type=release
+source_asset=tap_to_top.koplugin.zip
+size=11251

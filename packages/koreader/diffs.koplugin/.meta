@@ -1,0 +1,27 @@
+# Diffs plugin for KOReader
+# https://github.com/Saterz/diffs.koplugin
+# zenpm:auto-scraped
+id=diffs
+name=Diffs
+version=1.0.0
+description=A KOReader plugin for viewing the changes between two revisions of a public GitHub repository.
+author=Saterz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Saterz/diffs.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-30T18:18:54Z
+prerelease_version=1.1.0-beta.3
+prerelease_published_at=2026-10-29T18:29:25Z
+readme_url=packages/koreader/diffs.koplugin/README.md
+readme_hash=040e36048e33c7598864c954cb9818b7180f6c09
+release_notes_url=packages/koreader/diffs.koplugin/RELEASE_NOTES.md
+release_notes_hash=4e137b57cdd8e49faefe779a5d349cbfcd602f375a556251928404dbad3fb2ec
+prerelease_notes_url=packages/koreader/diffs.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=62ce703c0ab5f3b00e8ad3afa3d54cadbf5a87df553709421bdf425e96c3bbc1
+releases=[{"tag_name":"v1.1.0-beta.3","assets":[{"name":"diffs.koplugin.zip","url":"https://github.com/Saterz/diffs.koplugin/releases/download/v1.1.0-beta.3/diffs.koplugin.zip","size":30102,"digest":"sha256:0d97345ebd22ac4ed49839c762d764ff610b687bcc96b3113eab4c338cc5d334"}],"name":"v1.1.0-beta.3","prerelease":true},{"tag_name":"v1.1.0-beta.2","assets":[{"name":"diffs.koplugin.zip","url":"https://github.com/Saterz/diffs.koplugin/releases/download/v1.1.0-beta.2/diffs.koplugin.zip","size":27648,"digest":"sha256:e3f4701701cef6cf1b44a262a25bbcf7d90588e599840b02937b7a07325ae2f8"}],"name":"v1.1.0-beta.2","prerelease":true},{"tag_name":"v1.1.0-beta.1","assets":[{"name":"diffs.koplugin.zip","url":"https://github.com/Saterz/diffs.koplugin/releases/download/v1.1.0-beta.1/diffs.koplugin.zip","size":25961,"digest":"sha256:9b1f20679babff52f87340a847ad8b53ba6712eaff6f15b20d4bf0e73f7e75c1"}],"name":"v1.1.0-beta.1","prerelease":true},{"tag_name":"v1.0.0","assets":[{"name":"diffs.koplugin.zip","url":"https://github.com/Saterz/diffs.koplugin/releases/download/v1.0.0/diffs.koplugin.zip","size":23442,"digest":"sha256:a487898244d6ae3c31cddee2b8ecabf9e64cf3672235ca0e127f7c22589426c1"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=diffs.koplugin.zip
+size=23442

@@ -1,0 +1,18 @@
+# Koreader Home Screen plugin for KOReader
+# https://github.com/SirSharanChakradhar/koreader-home-screen
+# zenpm:auto-scraped
+id=koreader-home-screen
+name=Koreader Home Screen
+version=source
+description=A launcher-style home screen for KOReader: clock, weather, panchang, now playing, continue reading, apps grid and built-in mini apps
+author=SirSharanChakradhar
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/SirSharanChakradhar/koreader-home-screen
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-home-screen.koplugin/README.md
+readme_hash=4989a7b05dada5daeb91b2c1891336de3fa371b9
+source_type=source
+source_url=https://codeload.github.com/SirSharanChakradhar/koreader-home-screen/zip/refs/heads/main

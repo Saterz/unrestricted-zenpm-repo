@@ -1,0 +1,18 @@
+# Inkpane Device plugin for KOReader
+# https://github.com/inkpane/inkpane-device
+# zenpm:auto-scraped
+id=inkpane-device
+name=Inkpane Device
+version=source
+description=KOReader plugin that shows your InkPane dashboard on your e-reader
+author=inkpane
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/inkpane/inkpane-device
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/inkpane-device.koplugin/README.md
+readme_hash=9df4171c00680b60bc27dd0894de67b154f2b81e
+source_type=source
+source_url=https://codeload.github.com/inkpane/inkpane-device/zip/refs/heads/main

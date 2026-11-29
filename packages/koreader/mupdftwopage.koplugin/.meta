@@ -1,0 +1,23 @@
+# Mupdftwopage plugin for KOReader
+# https://github.com/Craftwork2720/mupdftwopage.koplugin
+# zenpm:auto-scraped
+id=mupdftwopage
+name=Mupdftwopage
+version=1.0.1
+description=
+author=Craftwork2720
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Craftwork2720/mupdftwopage.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-11T19:05:26Z
+readme_url=packages/koreader/mupdftwopage.koplugin/README.md
+readme_hash=08746fc43561463141bd025375a71a11d9f637dc
+release_notes_url=packages/koreader/mupdftwopage.koplugin/RELEASE_NOTES.md
+release_notes_hash=daedce21774b58f083913740f1cb8f7fc244b2d567d1011b8396a32fd39eb177
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"mupdftwopage.koplugin.zip","url":"https://github.com/Craftwork2720/mupdftwopage.koplugin/releases/download/v1.0.1/mupdftwopage.koplugin.zip","size":9575,"digest":"sha256:6da5a6436e3b6932cfc3f6bf1d05384ae5cad439d02e46c5a800ace736b2ef81"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"mupdftwopage.koplugin.zip","url":"https://github.com/Craftwork2720/mupdftwopage.koplugin/releases/download/v1.0.0/mupdftwopage.koplugin.zip","size":9519,"digest":"sha256:4465381315c5fffc244a67697bb4cd8a7678b16a84bb370ec6a9cba799e64014"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=mupdftwopage.koplugin.zip
+size=9575

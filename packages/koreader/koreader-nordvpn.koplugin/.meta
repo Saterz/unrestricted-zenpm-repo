@@ -1,0 +1,18 @@
+# Koreader Nordvpn plugin for KOReader
+# https://github.com/GuitarWag/koreader-nordvpn
+# zenpm:auto-scraped
+id=koreader-nordvpn
+name=Koreader Nordvpn
+version=source
+description=NordVPN for KOReader: routes KOReader traffic through NordLynx with wireproxy
+author=GuitarWag
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/GuitarWag/koreader-nordvpn
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-nordvpn.koplugin/README.md
+readme_hash=0554a64747d4d77daebb476c5034138c5c7d76fa
+source_type=source
+source_url=https://codeload.github.com/GuitarWag/koreader-nordvpn/zip/refs/heads/main

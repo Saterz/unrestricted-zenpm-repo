@@ -1,0 +1,23 @@
+# Kindle Menu plugin for KOReader
+# https://github.com/wtfffffffff511/kindle-menu.koplugin
+# zenpm:auto-scraped
+id=kindle-menu
+name=Kindle Menu
+version=koplugin
+description=koreader下拉菜单美化
+author=wtfffffffff511
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/wtfffffffff511/kindle-menu.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-08T13:56:03Z
+readme_url=packages/koreader/kindle-menu.koplugin/README.md
+readme_hash=e4365bc95df5ab41666850c68cc0ed7e9c2a9146
+release_notes_url=packages/koreader/kindle-menu.koplugin/RELEASE_NOTES.md
+release_notes_hash=8d6c205f6f848d7093ef956f7d1ab7dae6629fe508db071735307fcd52210cb5
+releases=[{"tag_name":"koplugin","assets":[{"name":"kindle-menu.koplugin.zip","url":"https://github.com/wtfffffffff511/kindle-menu.koplugin/releases/download/koplugin/kindle-menu.koplugin.zip","size":8940,"digest":"sha256:28a69c123f35e218a8604258a51c46c64200b542d7f33da7520b332ee8b209c2"}],"name":"kindle-menu.koplugin"}]
+source_type=release
+source_asset=kindle-menu.koplugin.zip
+size=8940

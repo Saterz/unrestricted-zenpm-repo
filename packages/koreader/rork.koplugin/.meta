@@ -1,0 +1,18 @@
+# Rork plugin for KOReader
+# https://github.com/aisaiev/rork.koplugin
+# zenpm:auto-scraped
+id=rork
+name=Rork
+version=source
+description=
+author=aisaiev
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/aisaiev/rork.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/rork.koplugin/README.md
+readme_hash=c3b7a6d2ed487ae98cbf2402ab86925a3b6ebf0b
+source_type=source
+source_url=https://codeload.github.com/aisaiev/rork.koplugin/zip/refs/heads/main

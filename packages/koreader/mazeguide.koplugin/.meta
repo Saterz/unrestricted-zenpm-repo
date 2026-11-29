@@ -1,0 +1,23 @@
+# Mazeguide plugin for KOReader
+# https://github.com/t2ym5u/mazeguide.koplugin
+# zenpm:auto-scraped
+id=mazeguide
+name=Mazeguide
+version=1.0.5
+description=KOReader plugin: mazeguide
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/mazeguide.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:31Z
+readme_url=packages/koreader/mazeguide.koplugin/README.md
+readme_hash=975139b5a5124c816eb7aede23aa1c4253f33043
+release_notes_url=packages/koreader/mazeguide.koplugin/RELEASE_NOTES.md
+release_notes_hash=c759aefb79f2bdbcac7580f534eb930ee8b998eb3a770bd241fe382932e71fa6
+releases=[{"tag_name":"v1.0.5","assets":[{"name":"mazeguide.koplugin.zip","url":"https://github.com/t2ym5u/mazeguide.koplugin/releases/download/v1.0.5/mazeguide.koplugin.zip","size":141012,"digest":"sha256:687d0af220426ac3d33f42c4135faf6542ee8b53625986f03fbc02adaf315bb1"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"mazeguide.koplugin.zip","url":"https://github.com/t2ym5u/mazeguide.koplugin/releases/download/v1.0.4/mazeguide.koplugin.zip","size":135873,"digest":"sha256:7fc47b260b534317bf4c94e9ed713aca5df9abf2bbd633d67b4ff3a9a5642be7"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"mazeguide.koplugin.zip","url":"https://github.com/t2ym5u/mazeguide.koplugin/releases/download/v1.0.3/mazeguide.koplugin.zip","size":133741,"digest":"sha256:dfa4118ad35395fbdcac454b16400f422c947598974d7d4383d104ee9f15136d"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"mazeguide.koplugin.zip","url":"https://github.com/t2ym5u/mazeguide.koplugin/releases/download/v1.0.2/mazeguide.koplugin.zip","size":131267,"digest":"sha256:08936d07e5cd5e257ebf77d785b0d04a2a12e39a256145d1837f0f07cc9a2b1a"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"mazeguide.koplugin.zip","url":"https://github.com/t2ym5u/mazeguide.koplugin/releases/download/v1.0.1/mazeguide.koplugin.zip","size":129662,"digest":"sha256:60958771c479c8aa962914a5360df6de3a2be907186459796facb314bde15a3d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"mazeguide.koplugin.zip","url":"https://github.com/t2ym5u/mazeguide.koplugin/releases/download/v1.0.0/mazeguide.koplugin.zip","size":129535,"digest":"sha256:00102954564d2e2414e258d17f1861519839bc3a4433519dca51a7901b53ec0f"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=mazeguide.koplugin.zip
+size=141012

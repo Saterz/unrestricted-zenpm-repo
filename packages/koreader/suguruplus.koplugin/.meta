@@ -1,0 +1,23 @@
+# Suguruplus plugin for KOReader
+# https://github.com/nnccii/suguruplus.koplugin
+# zenpm:auto-scraped
+id=suguruplus
+name=Suguruplus
+version=1.2.0
+description=Suguru (Tectonic) puzzle game for KOReader: on-device generation, always solvable by deduction
+author=nnccii
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/nnccii/suguruplus.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-01T12:41:26Z
+readme_url=packages/koreader/suguruplus.koplugin/README.md
+readme_hash=ed6a6faec6628dda0239b80e968fe82f6233e5cf
+release_notes_url=packages/koreader/suguruplus.koplugin/RELEASE_NOTES.md
+release_notes_hash=631d75bbd726703ce29d25508191317999361a381f604625b3551215e6803430
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"suguruplus.koplugin.zip","url":"https://github.com/nnccii/suguruplus.koplugin/releases/download/v1.2.0/suguruplus.koplugin.zip","size":32511,"digest":"sha256:8a2762e4c907d1ec8f546aabf8c0cef270859c12349867f9f20e7780ae44ba06"}],"name":"v1.2.0: renamed Suguru+"},{"tag_name":"v1.1.0","assets":[{"name":"suguru.koplugin.zip","url":"https://github.com/nnccii/suguruplus.koplugin/releases/download/v1.1.0/suguru.koplugin.zip","size":32485,"digest":"sha256:8780c4915c8d5075bb94ce7b79f93061da711081213289ccd1c96c43b3aaa275"}],"name":"Suguru 1.1.0"}]
+source_type=release
+source_asset=suguruplus.koplugin.zip
+size=32511

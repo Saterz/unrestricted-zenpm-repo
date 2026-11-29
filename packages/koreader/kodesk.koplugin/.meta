@@ -1,0 +1,18 @@
+# Kodesk plugin for KOReader
+# https://github.com/Riddmaker/kodesk
+# zenpm:auto-scraped
+id=kodesk
+name=Kodesk
+version=source
+description=Desktop app (Linux, Windows, macOS) to update KOReader on your e-reader, manage community plugins and patches, and tune its look in a live mockup — without breaking your setup. Snapshot before ever...
+author=Riddmaker
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Riddmaker/kodesk
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kodesk.koplugin/README.md
+readme_hash=05d086d4adb1797e5d9fbc8be65fed67b9fb0870
+source_type=source
+source_url=https://codeload.github.com/Riddmaker/kodesk/zip/refs/heads/main

@@ -1,80 +1,82 @@
-# v1.5.0-beta.1 · 2026-11-21
+# v1.5.0-beta.8 · 2026-11-28
 
-### Select text with FingerTips
+### Continue a series from the last page or Home
 
-Touch and drag to see the line above your finger. After lifting your finger, drag either handle to adjust the selection. The floating bar uses your six OrbitUI shortcuts, including actions provided by KOAssistant. FingerTips is bundled and enabled by default on touchscreens. An enabled standalone copy takes priority and existing FingerTips preferences carry over. You can turn it off under **OrbitUI → Integrations → Reader panel & X-Ray → FingerTips text selection**.
+Reaching the end of a book now marks it finished by default. The end dialog shows the cover and title of the next volume on your reader. If a volume is missing, the dialog tells you which one before offering the next available book.
 
-### Revisit words from your books
+On Home, the finished book leaves **Ongoing books**. **Next in series** shows the next local cover with a label such as **Read volume 5**. The book stays unread until you open it. The local annual reading goal counts the finished book once, including after a restart.
 
-Add **Vocab Word** to the Bookshelf start menu to review words saved in KOReader’s Vocabulary Builder. It uses your installed dictionaries offline and can show the original sentence and book. Tap the word to open its dictionary entry or mark it as known to remove it from rotation. Opening the module picker skips the dictionary lookup.
+### Library and Manga
 
-### Home, Reading log and shelves
+OrbitUI can reuse the saved order of an unchanged folder shelf after restarting KOReader. On a HiBreak with 2,556 Manga files and a previously populated cache, the median first visit after restart fell from 2.06 seconds to 0.85 seconds across three paired runs. Opening a book from a series found through search now preserves the selected volume and the original search when you go back.
 
-- Home can adapt text contrast to the wallpaper. The Reading log adds a monthly books/pages chart and shows your pace towards the annual goal.
-- Bookshelf 6.5.3 discards taps queued while a book opens. The reviewed SimpleUI 3.1.0 updates include statistics-card actions, clock date formats and subview navigation fixes.
-- Optional Library and Manga diagnostics measure the time to first paint on the device.
+### Hardcover and display settings
 
-To update, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates, then restart KOReader. For manual installation, use the attached **orbitui.koplugin.zip**. The stable channel offers **1.4.0**.
+- Open **Settings → Integrations → Hardcover → Hardcover activity** to follow or stop a library-wide ratings update or edition-link scan and reopen the last report. You can keep using the reader while the job runs.
+- Series names appear under series boxes by default. You can choose their position, and captions display colons from series metadata.
+- Translator credits use **(övers.)** when KOReader is set to Swedish.
+- After an OrbitUI update, the restart notice identifies the active OrbitUI version.
 
-Tested in KOReader 2026.07.1 on an emulated Tolino Vision Color with a local dictionary and an EPUB. Physical Bigme and Kobo checks are still open for this beta.
+Beta 8 was tested across two KOReader launches on the Swedish Tolino Vision Color emulator. The HiBreak shelf timings are from the preceding private build.
 
-# v1.4.0-beta.7 · 2026-11-18
+# v1.5.0-beta.7 · 2026-11-27
 
-Tap **Reading streak** on Home to open the new **Reading log**. See reading time and pages over the last seven days, explore a twelve-week calendar, and tap a day to see which books you read. The Goal tab follows the goal already configured on your dashboard.
+### Faster Hardcover linking
 
-**BookOrbit achievements** is a new optional Home card. The connected BookOrbit plugin supplies the latest earned badge and the next goal. To browse the full catalogue of earned and remaining badges on BookOrbit 3.8.0 or later, add a read-only BookOrbit API key. The card keeps the last results available offline.
+If your books already contain a Hardcover edition ID, OrbitUI can now link up to 25 editions in one request. The same request retrieves the book details, including page counts, publication year and ratings.
 
-### Library and search
+In **Settings → Integrations → Hardcover**, choose **Auto-link all books → Auto-link editions** to link books that are still unlinked. To check the entire library, choose **Re-scan all books with edition IDs → Auto-link editions**. This also corrects links pointing to a different edition. Matching links are checked locally. If Hardcover leaves an edition out of a batch, OrbitUI retries it individually.
 
-- Library and Manga do fewer filesystem checks when preparing large shelves. The Next shelf preloads progress in short steps so you can keep navigating.
-- Manga folder boxes retain their display order without sorting books twice. Library folder matching, typo-tolerant search and word suggestions do less work.
-- You can clear a rating by tapping the selected star again. The BookOrbit Want to Read action now shows its feedback dialog reliably.
+On a Tolino Vision Color emulator with simulated Hardcover replies, linking 25 EPUBs went from **50 requests and 66 seconds in beta 6** to **one request and 11 seconds with this release ZIP**. A repeat scan made zero requests. A separate 1,000-book test of the batch lookup took about 18 minutes and 40 requests. Checking those 1,000 links again took 37 seconds with zero requests. Times on a physical reader and the live service will vary.
 
-### Home and file browser
+# v1.5.0-beta.6 · 2026-11-27
 
-- Closing a book refreshes enabled reading statistics even when Home is already waiting to rebuild. Empty book modules avoid unnecessary page redraws. A fix found during emulator testing also keeps lightweight modules from crashing Home when their first item appears.
-- The file browser has independent shadow settings for list and mosaic views, stacked folder covers in lists, and a reading progress bar that uses the available row width.
-- Includes the latest reviewed SimpleUI 3.1.0 fixes and translation updates. Bookshelf is at 6.5.2.
+### Check Hardcover links across your library
 
-Update through OrbitUI’s preview channel or install the attached **orbitui.koplugin.zip**. The stable channel continues to offer 1.3.0.
+Open **OrbitUI settings → Integrations → Hardcover book information → Re-scan all books with edition IDs → Auto-link editions**. OrbitUI compares each book’s embedded Hardcover edition ID with its saved link, creates missing links and corrects links that point to the wrong edition. The report also counts books that already match and books without an edition ID. Previously this menu only checked unlinked books.
 
-# v1.4.0-beta.6 · 2026-11-16
+The regular auto-link action still starts with unlinked books. Its confirmation now explains that a first pass on a large library can take hours. An edition ID avoids a title search, but new links still need Hardcover lookups and book details.
 
-## What’s new
+### Bookshelf 6.6.1 and SimpleUI 3.1.1
 
-- **Hide Home pages.** Open **OrbitUI → Home → Layout & modules** to hide a page and bring it back with its configured modules.
-- **Hide books from reading history.** Use **Hide from history** in History. Restore books from **Hidden books** in the Recent Books source settings. OrbitUI also excludes those books from its ongoing reading lists.
-- **File browser views.** SimpleUI 3.1.0 adds per-tab view and sort options, updated list rows and a flat view that includes books in subfolders. Open **OrbitUI → Dock & interface → File browser appearance** for the file browser’s settings.
-- **Bookshelf 6.5.2.** Spine marks such as the favorite icon update after a setting change. Kindle read flags and custom title and author metadata are handled more accurately.
+- Page counting moves on if rendering one book stalls for five minutes. KOReader menu search also handles accented and other multibyte characters when a book preview is shortened.
+- The finished-books list shows the author ahead of the dates and offers a button for book actions. Tabs have larger default labels and more vertical spacing. French, Polish and Simplified Chinese translations have been updated.
 
-Enable **Include preview releases** under **OrbitUI → System & maintenance → Update OrbitUI**, check for updates, and restart after installing.
+To install, enable **Include preview releases** in **OrbitUI → System & maintenance → Updates**, check for updates and restart KOReader after installation. For manual installation, download **orbitui.koplugin.zip**.
 
-Tested with KOReader 2026.07.1 in the Tolino emulator. Physical Bigme and Kindle testing is pending.
+# v1.5.0-beta.5 · 2026-11-25
 
-# v1.4.0-beta.5 · 2026-11-15
+### Pick how your current books look on Home
 
-## Text selection shortcuts
+Hold the ongoing-books card and choose **Ongoing book display**. **Cover fan** places your selected book in front. Swipe through the fan or tap a smaller cover to bring it forward. **Book in focus** pairs a large cover with the author, reading progress and time remaining. **Straight cover row** keeps several books side by side. If you use Silverfish, the footer can also show your pet’s reading days, books and generation.
 
-- Select text and open **More… → Customize text selection menu**. Tap any of the six positions to choose what goes there.
-- Use actions offered by installed plugins, including **Hardcover quote** and KOAssistant quick actions. A KOAssistant shortcut follows the chosen action when the plugin reorders its list.
-- **More…** continues to show the full list for the current selection.
+Fresh installations start with Cover fan. If you already have OrbitUI and your Reading dashboard is off, a one-time invitation shows a screenshot before you choose whether to add it. Existing dashboard users keep their chosen layout.
 
-To update in KOReader, enable **Include preview releases** under **OrbitUI → System & maintenance → Update OrbitUI**, check for updates and restart after installing.
+### Dock, shelves and dashboard fixes
 
-Tested with KOReader 2026.07.1 in the Tolino emulator, with KOAssistant and a test button that uses the same label mechanism as Hardcover. Physical Bigme testing is pending.
+- Hold a dock shortcut to make its destination your startup view.
+- Large Library and Manga shelves reuse sort orders and book details across visits and background index refreshes.
+- Fixed a redraw error that could leave part of Home visible again beneath the dock after replacing a dashboard card. BookOrbit achievement medals now blend into the card in day and night modes.
 
-# v1.4.0-beta.4 · 2026-11-15
+The book displays and Silverfish footer were tested on a physical HiBreak. The invitation was tested in Swedish and English in KOReader on an emulated Tolino Vision Color, including a 600 × 800 screen.
 
-## What’s new
+To install, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates and restart KOReader after installation. For manual installation, download **orbitui.koplugin.zip**.
 
-- **Customize the reading row on Home.** Choose up to five books in **Straight cover row** and show titles or reading percentages under the covers. The default is four books with percentages. **See all** opens the books in progress from your local reading history.
-- **Assign shortcuts to dashboard cards.** Use **When tapped** in the card’s settings to pick an action.
-- **Literary Clock.** Install the optional add-on from **Get more modules…**, restart KOReader, then add its card from **Shelf modules**. It works offline and uses English quotes.
-- **Reader tools.** Hold **Bookmarks** in the reader panel to choose a color for the current page bookmark. Filter the bookmark list by color. When a saved KOAssistant X-Ray is available, the reader panel shows its coverage and can open KOAssistant’s Mentions view.
-- **Book information.** The overview shows book language and page count when available.
-- **Bookshelf 6.5.1 and SimpleUI fixes.** Arrange Favorites in collection order, see Hardcover ratings rounded to the nearest half star, and use the library in Turkish. SimpleUI keeps goal columns aligned as percentages change and improves compatibility with older KOReader versions.
-- **Less background work on Home and in the library.** Statistics updates reuse the cover lists. Android batches cover repaints, and cold library metadata snapshots are written after opening.
+# v1.5.0-beta.4 · 2026-11-25
 
-Enable **Include preview releases** under **OrbitUI → System & maintenance → Update OrbitUI**, then check for updates and restart after installing.
+### Dashboard long presses
 
-Tested in KOReader emulators and with the updater from 1.4.0-beta.3 and stable 1.3.0. Physical Bigme testing of this combined build is still pending.
+Long-press a card to open its usual menu. Choose **Replace module…** to swap the card in place. **BookOrbit achievements** is on the first screen of the picker. Holding a book cover still opens its book actions.
+
+### A sun for Day Mode
+
+When night mode is active, the button for switching back to Day Mode shows the Solar Colour sun. You can pick separate icons for Day Mode and Night Mode. An existing Day Mode choice takes precedence.
+
+### Library search and finished books
+
+- Bookshelf search now matches uppercase and lowercase accented and Cyrillic letters. Searching for `ångström` finds `ÅNGSTRÖM`.
+- Two finished books that share a partial file checksum keep separate entries. Moving one or marking it as reading again keeps the other book’s completion record.
+
+Verified in Swedish KOReader on an emulated Tolino Vision Color. Physical HiBreak testing is still pending.
+
+To update, enable **Include preview releases** under **OrbitUI → System & maintenance → Updates**, check for updates, install and restart KOReader. For manual installation, download **orbitui.koplugin.zip** below.

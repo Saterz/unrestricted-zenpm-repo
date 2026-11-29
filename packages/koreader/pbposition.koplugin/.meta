@@ -1,0 +1,23 @@
+# Pbposition plugin for KOReader
+# https://github.com/glaucon1984/pbposition.koplugin
+# zenpm:auto-scraped
+id=pbposition
+name=Pbposition
+version=0.1.0
+description=KOReader plugin: PBReader reading-position sync on PocketBook (replaces pocketbooktools' progress sync)
+author=glaucon1984
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/glaucon1984/pbposition.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-29T20:46:45Z
+readme_url=packages/koreader/pbposition.koplugin/README.md
+readme_hash=2f619ff1f6c01d5a9cc8658eb7eeddcb5d7b00b2
+release_notes_url=packages/koreader/pbposition.koplugin/RELEASE_NOTES.md
+release_notes_hash=03f6068c0ea5de70833695aa0fce5f99e5633e9f8c0acfa624d6a701a08f9020
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"pbposition.koplugin.zip","url":"https://github.com/glaucon1984/pbposition.koplugin/releases/download/v0.1.0/pbposition.koplugin.zip","size":15076,"digest":"sha256:7064383c37ddda95431d987ff7b63a7dc9732f3d40076d98c0918a1cfe79c353"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=pbposition.koplugin.zip
+size=15076

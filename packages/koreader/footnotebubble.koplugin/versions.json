@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"footnotebubble.koplugin.zip","url":"https://github.com/mazenoss/footnotebubble.koplugin/releases/download/v1.0.0/footnotebubble.koplugin.zip","size":20834,"digest":"sha256:531247d450b75aa4a059e81cad0622843bb18dd5bb1fb43cb528a1cced613aba"}],"name":"footnotebubble"}]
+}

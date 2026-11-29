@@ -1,0 +1,23 @@
+# Sleepscreenwidgets plugin for KOReader
+# https://github.com/valentderah/sleepscreenwidgets.koplugin
+# zenpm:auto-scraped
+id=sleepscreenwidgets
+name=Sleepscreenwidgets
+version=0.20.0
+description=A KOReader plugin that enhances the standard sleep screen with a customisable grid of widgets.
+author=valentderah
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/valentderah/sleepscreenwidgets.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-17T11:36:31Z
+readme_url=packages/koreader/sleepscreenwidgets.koplugin/README.md
+readme_hash=830911a00f58035e310e186301b259e75e75a8d2
+release_notes_url=packages/koreader/sleepscreenwidgets.koplugin/RELEASE_NOTES.md
+release_notes_hash=368d287f3043357a7b004aad126f2c21dd3bdb35154eb329d104c7c58836397a
+releases=[{"tag_name":"v0.20.0","assets":[{"name":"sleepscreenwidgets-0.20.0.zip","url":"https://github.com/valentderah/sleepscreenwidgets.koplugin/releases/download/v0.20.0/sleepscreenwidgets-0.20.0.zip","size":100806,"digest":"sha256:7a63c9f7783c80fc9d7fe9ef8b7481aeb7123b307aa88387d8bc61e7c9a745c5"}],"name":"v0.20.0"},{"tag_name":"v0.12.0","assets":[{"name":"sleepscreenwidgets-0.12.0.zip","url":"https://github.com/valentderah/sleepscreenwidgets.koplugin/releases/download/v0.12.0/sleepscreenwidgets-0.12.0.zip","size":59289,"digest":"sha256:043040f497d85a6db89f4dc5c7bb3399247038d31639a51fd90da4b3e3e84a52"}],"name":"v0.12.0 (beta)"},{"tag_name":"v0.10.1","assets":[{"name":"sleepscreen-widgets-0.10.1.zip","url":"https://github.com/valentderah/sleepscreenwidgets.koplugin/releases/download/v0.10.1/sleepscreen-widgets-0.10.1.zip","size":49836,"digest":"sha256:8cb10deceb93925bfa577e2abb3e5408640aed5fec0910d9cb68945c9c976150"}],"name":"v0.10.1(beta)"}]
+source_type=release
+source_asset=sleepscreenwidgets-0.20.0.zip
+size=100806

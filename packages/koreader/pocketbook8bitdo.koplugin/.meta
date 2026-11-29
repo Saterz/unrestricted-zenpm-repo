@@ -1,0 +1,18 @@
+# Pocketbook8Bitdo plugin for KOReader
+# https://github.com/igarizio/pocketbook8bitdo.koplugin
+# zenpm:auto-scraped
+id=pocketbook8bitdo
+name=Pocketbook8Bitdo
+version=source
+description=A plugin to easily use the 8BitDo Bluetooth controller with Pocketbook.
+author=igarizio
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/igarizio/pocketbook8bitdo.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pocketbook8bitdo.koplugin/README.md
+readme_hash=96f357363670e17a18e4363a6a3548a08d31858e
+source_type=source
+source_url=https://codeload.github.com/igarizio/pocketbook8bitdo.koplugin/zip/refs/heads/main

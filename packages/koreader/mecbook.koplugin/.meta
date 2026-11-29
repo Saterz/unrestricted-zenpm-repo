@@ -1,0 +1,27 @@
+# Mecbook plugin for KOReader
+# https://github.com/shiori-koreader/mecbook.koplugin
+# zenpm:auto-scraped
+id=mecbook
+name=Mecbook
+version=1.1.0
+description=KOReader plugin to read books borrowed on MEC Livros, treating each loan as a loan
+author=shiori-koreader
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/shiori-koreader/mecbook.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T14:17:51Z
+prerelease_version=0.1.0-rc1
+prerelease_published_at=2026-11-02T18:17:59Z
+readme_url=packages/koreader/mecbook.koplugin/README.md
+readme_hash=8e16ed1db8b507d59e4835da175d895d5cbfb500
+release_notes_url=packages/koreader/mecbook.koplugin/RELEASE_NOTES.md
+release_notes_hash=70c48d2fb6c3e25f45d6e3e5380561c286f177f66f51d0ba378fef5c8e99ddf1
+prerelease_notes_url=packages/koreader/mecbook.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=208bd9a2cc5e94aa9f1d496efc8bbb32a104b33817e8951d2a2bea9584a20d48
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"mecbook.koplugin-v1.1.0.zip","url":"https://github.com/shiori-koreader/mecbook.koplugin/releases/download/v1.1.0/mecbook.koplugin-v1.1.0.zip","size":21686,"digest":"sha256:7c5b72d46a9efd02876d44200e86fb3a3f55d3a4ced3648a4ccd23743c27c8bf"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"mecbook.koplugin-v1.0.0.zip","url":"https://github.com/shiori-koreader/mecbook.koplugin/releases/download/v1.0.0/mecbook.koplugin-v1.0.0.zip","size":20565,"digest":"sha256:150f9cf2d23875b951d8e79fab97ee51e726754d20a5c3301274c8f4f7602304"}],"name":"MECBook v1.0.0"},{"tag_name":"v0.1.0-rc1","assets":[{"name":"mecbook.koplugin-v0.1.0-rc1.zip","url":"https://github.com/shiori-koreader/mecbook.koplugin/releases/download/v0.1.0-rc1/mecbook.koplugin-v0.1.0-rc1.zip","size":18170,"digest":"sha256:f4ff35136d8b181b187d9cea45329e5fa8437761a6350c9905c3623449b4eed3"}],"name":"v0.1.0-rc1","prerelease":true}]
+source_type=release
+source_asset=mecbook.koplugin-v1.1.0.zip
+size=21686

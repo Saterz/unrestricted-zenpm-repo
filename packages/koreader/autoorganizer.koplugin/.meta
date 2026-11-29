@@ -1,0 +1,18 @@
+# Autoorganizer plugin for KOReader
+# https://github.com/tonybenoy/autoorganizer.koplugin
+# zenpm:auto-scraped
+id=autoorganizer
+name=Autoorganizer
+version=source
+description=KOReader plugin: automatically find books across the device and file them as Author/Series/NN - Title
+author=tonybenoy
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tonybenoy/autoorganizer.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/autoorganizer.koplugin/README.md
+readme_hash=5a3ef3234593bab939eb618ec1acb397e8123719
+source_type=source
+source_url=https://codeload.github.com/tonybenoy/autoorganizer.koplugin/zip/refs/heads/main

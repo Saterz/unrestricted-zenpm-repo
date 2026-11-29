@@ -1,0 +1,23 @@
+# Werewolf plugin for KOReader
+# https://github.com/t2ym5u/werewolf.koplugin
+# zenpm:auto-scraped
+id=werewolf
+name=Werewolf
+version=1.1.8
+description=KOReader plugin: werewolf
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/werewolf.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:56:45Z
+readme_url=packages/koreader/werewolf.koplugin/README.md
+readme_hash=6d18f274c0c5239a8be9f874fe43ffc63ce827ff
+release_notes_url=packages/koreader/werewolf.koplugin/RELEASE_NOTES.md
+release_notes_hash=98be889787e8a3dd32b38b5018851d59eb0a72101db991d6fec37b87ed8c8117
+releases=[{"tag_name":"v1.1.8","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.8/werewolf.koplugin.zip","size":278057,"digest":"sha256:ab4e023bfaeadbfa65257b5a60d3c525293a286e6b41486ae9d23b3c484a533b"}],"name":"v1.1.8"},{"tag_name":"v1.1.7","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.7/werewolf.koplugin.zip","size":279378,"digest":"sha256:8e9a537d4af4a23a3ffcefef0e2fb7ac51e241f1c080dba7fba30fcabc5f81fd"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.6/werewolf.koplugin.zip","size":277250,"digest":"sha256:d484ecc490cdc22965ac0aa403905aa0225c53cd76d0bc52320eed676f08d5b1"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.5/werewolf.koplugin.zip","size":274786,"digest":"sha256:0bf0412726c96ff7291d18249ef0ab7fa3052a8ac986f18205145068bb04e225"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.4/werewolf.koplugin.zip","size":273200,"digest":"sha256:bb1ef5f90032f6282270e4e957e269cabc929aadeb09f19f9ec306eab0bb657a"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.3/werewolf.koplugin.zip","size":265045,"digest":"sha256:498ccebcc2717d217aa0428657a256606f32a5979b4c45edaaeda42ba870abd0"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.2/werewolf.koplugin.zip","size":262857,"digest":"sha256:4846f38238341fb82ef6ae7440efa316ca3fc9ae4cf7bad475a3a48392060155"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.1/werewolf.koplugin.zip","size":255490,"digest":"sha256:e6a6ac840ac205183281262d56f737e0af4f7c31d76b5cdd8d5896dd39023f5d"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.1.0/werewolf.koplugin.zip","size":251994,"digest":"sha256:a9a11a14d61aa4f8aaf69862c4d4335000edd3e9fb7231b755e36652a70f9853"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.0.2/werewolf.koplugin.zip","size":223470,"digest":"sha256:fed01dcad6110d852f9271af25ed279e5e2113b00805e94627623806d66456b1"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.0.1/werewolf.koplugin.zip","size":215762,"digest":"sha256:3921e61d95875c36cd908c8966bc6b9cc07ee72fb995b5b70688a0c2644d98c2"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"werewolf.koplugin.zip","url":"https://github.com/t2ym5u/werewolf.koplugin/releases/download/v1.0.0/werewolf.koplugin.zip","size":207408,"digest":"sha256:897c00cbe38970bf298d51a20f8dfb988a458b8e50ab3757a6ade2ec0b90515f"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=werewolf.koplugin.zip
+size=278057

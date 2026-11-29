@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"betterlibrary.koplugin-v1.0.0.zip","url":"https://github.com/bitesized/betterlibrary.koplugin/releases/download/v1.0.0/betterlibrary.koplugin-v1.0.0.zip","size":15878,"digest":"sha256:c3acfb31d2e2663b9fa5e153aed2c1e74893543a0b2d2efbc738d8761d9f1425"}],"name":"v1.0.0"}]
+}

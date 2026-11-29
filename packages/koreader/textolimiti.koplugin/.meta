@@ -1,0 +1,18 @@
+# Textolimiti plugin for KOReader
+# https://github.com/sypianski/textolimiti.koplugin
+# zenpm:auto-scraped
+id=textolimiti
+name=Textolimiti
+version=source
+description=KOReader plugin: honest reading-% by marking where the real book text starts and ends (front matter / endnotes excluded)
+author=sypianski
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/sypianski/textolimiti.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/textolimiti.koplugin/README.md
+readme_hash=0bd5922ee7bab686f355b4f124fbb918ffb7c5f9
+source_type=source
+source_url=https://codeload.github.com/sypianski/textolimiti.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Shamela plugin for KOReader
+# https://github.com/mohammed4bs/shamela.koplugin
+# zenpm:auto-scraped
+id=shamela
+name=Shamela
+version=0.2.1
+description=KOReader plugin for browsing and converting Shamela texts to EPUB
+author=mohammed4bs
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mohammed4bs/shamela.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-07T19:57:17Z
+readme_url=packages/koreader/shamela.koplugin/README.md
+readme_hash=284e4093c7240f8643cddd135a9f0a74c33cc4b7
+release_notes_url=packages/koreader/shamela.koplugin/RELEASE_NOTES.md
+release_notes_hash=cec38fb5dcc2d7f682397e12c10655e447f388024305affe6b64d2bdd57f22fb
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"shamela.koplugin.zip","url":"https://github.com/mohammed4bs/shamela.koplugin/releases/download/v0.2.1/shamela.koplugin.zip","size":7016,"digest":"sha256:6647ac4e4f7055f0cd48e6a0bb811f534a9c87c375c4c29d7da68e5589b09c81"}],"name":"v0.2.1 - Fix category selection crash"},{"tag_name":"v0.2.0","assets":[{"name":"shamela.koplugin.zip","url":"https://github.com/mohammed4bs/shamela.koplugin/releases/download/v0.2.0/shamela.koplugin.zip","size":7004,"digest":"sha256:011da347ab3a6a7bfc13fad7612dc8cbba1c9a9d37793dc7cb33560725e60600"}],"name":"v0.2.0 - No API key required"},{"tag_name":"v0.1.0","assets":[{"name":"shamela.koplugin.zip","url":"https://github.com/mohammed4bs/shamela.koplugin/releases/download/v0.1.0/shamela.koplugin.zip","size":7641,"digest":"sha256:698f1a0957002b7ac7152886132560d5ad389076e76efd69497394ffa8f42e2b"}],"name":"Shamela KOReader plugin v0.1.0"}]
+source_type=release
+source_asset=shamela.koplugin.zip
+size=7016

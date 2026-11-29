@@ -1,0 +1,23 @@
+# Wifistatus plugin for KOReader
+# https://github.com/isaiahaguilera/wifistatus.koplugin
+# zenpm:auto-scraped
+id=wifistatus
+name=Wifistatus
+version=2.1.0
+description=KOReader plugin for Kobo and Kindle: connect to Wi-Fi in the background without freezing, quiet status icons, saved networks reconnect after sleep on Kobo. Based on asxelot/wifiindicator.koplugin.
+author=isaiahaguilera
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/isaiahaguilera/wifistatus.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-01T18:39:37Z
+readme_url=packages/koreader/wifistatus.koplugin/README.md
+readme_hash=29e5a68bcc94f6c5abcdb62b1a8e7e4a92a64c9d
+release_notes_url=packages/koreader/wifistatus.koplugin/RELEASE_NOTES.md
+release_notes_hash=02c57d67bb19452d51b7796baa493aaa2cea5848caef724e45728e4f0c5be203
+releases=[{"tag_name":"v2.1.0","assets":[{"name":"wifistatus.koplugin.zip","url":"https://github.com/isaiahaguilera/wifistatus.koplugin/releases/download/v2.1.0/wifistatus.koplugin.zip","size":15243,"digest":"sha256:ce95a813d1183dbcd3e38fd10242e3a9b657be53be12625666ade4376482b397"}],"name":"Wi-Fi status & connect v2.1.0"},{"tag_name":"v2.0.1","assets":[{"name":"wifistatus.koplugin.zip","url":"https://github.com/isaiahaguilera/wifistatus.koplugin/releases/download/v2.0.1/wifistatus.koplugin.zip","size":13445,"digest":"sha256:ac89b781abdfa93ce127cdfed2c6757578ad60467354c5045669a7e463cf1174"}],"name":"Wi-Fi status & connect v2.0.1"},{"tag_name":"v2.0.0","assets":[{"name":"wifistatus.koplugin.zip","url":"https://github.com/isaiahaguilera/wifistatus.koplugin/releases/download/v2.0.0/wifistatus.koplugin.zip","size":13211,"digest":"sha256:fcda6783ef7e8b8617ec8bc2a4ae42a06e77dfdff89bf72af251a8db7ba509e0"}],"name":"Wi-Fi status & connect v2.0.0"}]
+source_type=release
+source_asset=wifistatus.koplugin.zip
+size=15243

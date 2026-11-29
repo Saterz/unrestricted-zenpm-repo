@@ -1,0 +1,23 @@
+# Kindleui plugin for KOReader
+# https://github.com/hhoangg/kindleui.koplugin
+# zenpm:auto-scraped
+id=kindleui
+name=Kindleui
+version=0.1.2
+description=Kindle's interface for KOReader: home screen, control centre, reading toolbar, page browser, settings and lock screen in one plugin. A fork of bookshelf.koplugin by AndyHazz with a Kindle-shaped ch...
+author=hhoangg
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/hhoangg/kindleui.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-28T11:35:53Z
+readme_url=packages/koreader/kindleui.koplugin/README.md
+readme_hash=7840b3b30d2231eea80fcf6e43b1c06292cec56d
+release_notes_url=packages/koreader/kindleui.koplugin/RELEASE_NOTES.md
+release_notes_hash=8a01793c312332542e8e28934fd83d8311c7712e54c7ba18a7a3bb71231f67fc
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"kindleui.koplugin.zip","url":"https://github.com/hhoangg/kindleui.koplugin/releases/download/v0.1.2/kindleui.koplugin.zip","size":3132269,"digest":"sha256:4ea9325745a8a25d42a1e6e6a7e5e23ff42c24ddf5114e20bc08ec766c00a0a4"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"kindleui.koplugin.zip","url":"https://github.com/hhoangg/kindleui.koplugin/releases/download/v0.1.1/kindleui.koplugin.zip","size":3128705,"digest":"sha256:423810607d6c63b407dfa819cdec72e3f610a0f5a3cc62daa4d521f7ba57b8ad"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"kindleui.koplugin.zip","url":"https://github.com/hhoangg/kindleui.koplugin/releases/download/v0.1.0/kindleui.koplugin.zip","size":3131566,"digest":"sha256:0e50955396868815ce24c214446d34d31eaed47f8d3f5e17cceb732ca28de91d"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=kindleui.koplugin.zip
+size=3132269

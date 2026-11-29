@@ -1,0 +1,18 @@
+# K3Aplayer plugin for KOReader
+# https://github.com/Lmart89/k3aplayer
+# zenpm:auto-scraped
+id=k3aplayer
+name=K3Aplayer
+version=source
+description=K3aPlayer: Kindle 3 Audio Player. Reproductor de audio para Kindle 3 sobre KOReader.
+author=Lmart89
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Lmart89/k3aplayer
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/k3aplayer.koplugin/README.md
+readme_hash=c12fdbf648bf6120345d55ddeae175aa3964e010
+source_type=source
+source_url=https://codeload.github.com/Lmart89/k3aplayer/zip/refs/heads/main

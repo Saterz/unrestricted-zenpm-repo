@@ -1,0 +1,23 @@
+# Readinglist plugin for KOReader
+# https://github.com/maxcaplan/readinglist.koplugin
+# zenpm:auto-scraped
+id=readinglist
+name=Readinglist
+version=1.1
+description=A plugin for KOReader to manage reading lists on your e-reader
+author=maxcaplan
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/maxcaplan/readinglist.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-01-20T19:37:23Z
+readme_url=packages/koreader/readinglist.koplugin/README.md
+readme_hash=55e98cb59f893b3d27f2f0d3611b3b76946a932c
+release_notes_url=packages/koreader/readinglist.koplugin/RELEASE_NOTES.md
+release_notes_hash=69e6c2836d198f3775b5b4b23c212281761c37996d56ac7c47c18238e17fc239
+releases=[{"tag_name":"v1.1","assets":[{"name":"readinglist-v1-1.zip","url":"https://github.com/maxcaplan/readinglist.koplugin/releases/download/v1.1/readinglist-v1-1.zip","size":37649,"digest":"sha256:677a76e84abd1575f2e026ac8eee6a99722c28ed2d7db00a2ccab51fdcdc2c0e"}],"name":"readinglist.koplugin v1.1"}]
+source_type=release
+source_asset=readinglist-v1-1.zip
+size=37649

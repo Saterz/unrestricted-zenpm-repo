@@ -1,0 +1,18 @@
+# Projecttitle plugin for KOReader
+# https://github.com/tenmo2003/ProjectTitle
+# zenpm:auto-scraped
+id=projecttitle
+name=Projecttitle
+version=source
+description=UI Plugin for KOReader by @elfbutt and @joshuacant
+author=tenmo2003
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/tenmo2003/ProjectTitle
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/projecttitle.koplugin/README.md
+readme_hash=d1effd86c7f35ddd861718b2f6c611feb25f2817
+source_type=source
+source_url=https://codeload.github.com/tenmo2003/ProjectTitle/zip/refs/heads/master

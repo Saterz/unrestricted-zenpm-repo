@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.9.0-rc1","assets":[{"name":"dndsheet-0.9.0.zip","url":"https://github.com/CapoElMate/dndsheet.koplugin/releases/download/v0.9.0-rc1/dndsheet-0.9.0.zip","size":228430,"digest":"sha256:dcf707cc2c46190779e1d54f5bcad40964c477be2bbfb29ee8119aa418b5d8c7"}],"name":"v0.9.0-rc1","prerelease":true}]
+}

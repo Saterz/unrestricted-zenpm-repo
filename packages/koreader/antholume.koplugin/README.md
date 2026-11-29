@@ -44,6 +44,14 @@ The OPDS API endpoint is located at: `http(s)://<SERVER>/api/opds`
 
 Set `PUBLIC_ORIGIN` to the exact browser origin, with no trailing slash. Explicit default ports (`:443` for HTTPS, `:80` for HTTP) are omitted before matching browser requests. Use HTTPS for deployed instances. Loopback HTTP is allowed for local development. Cookies are always `HttpOnly` and use `Secure` when `PUBLIC_ORIGIN` is HTTPS.
 
+Optional Hardcover integration: register a [server-side OAuth app](https://hardcover.app/account/developer-apps/new) with redirect URI `{PUBLIC_ORIGIN}/oauth/hardcover/callback` and scopes `read:me:content` and `read:library`. Set `HARDCOVER_CLIENT_ID`, `HARDCOVER_CLIENT_SECRET`, and `HARDCOVER_TOKEN_KEY` on the server. Generate the token key **once** with `openssl rand -base64 32` and keep it in your deployment’s secret store, separate from the OAuth client secret. It encrypts reader tokens in SQLite. Keep it stable across restarts; changing it makes existing tokens unreadable.
+
+Readers can choose **Settings → Connect Hardcover** to preview their Want to Read shelf. This does not request downloads or change reading status. Deleting a reader deletes their local link. Database and archive backups omit reader OAuth links because refresh tokens rotate. After restoring a backup, readers reconnect in Settings.
+
+**Identify Book** uses Open Library by default. To use the Hardcover catalog instead, create a [Hardcover API token](https://hardcover.app/account/api) with `read:catalog` access. Set the raw token as `HARDCOVER_CATALOG_TOKEN` in the server environment, restart, then select **Hardcover** under **Settings → Administration → Library → Metadata provider**. This applies to the entire instance and does not require reader OAuth. Backups contain the provider choice and confirmed work links, not the catalog token. If you remove the token and restart, Open Library becomes active until you restore the token or change the choice. An expired token or failed Hardcover request reports an error instead of switching providers. With Docker Compose, supply the token in the deployment environment and recreate the container after changing it.
+
+In **Identify Book**, previewing a result saves nothing. **Link Book** confirms the provider’s work ID without changing your metadata; **Link and Apply** also saves the selected fields. Switching providers does not remove existing links: a library book can have a confirmed Open Library match and a confirmed Hardcover match.
+
 ```bash
 # Make Data Directory
 mkdir -p antholume_data
@@ -66,7 +74,7 @@ When the new app first loads on a browser, it deletes the previous release’s l
 
 Configure storage roots in **Settings → Administration → Library**. Library is the only managed root and defaults to `$DATA_PATH/documents`. Imported books can be copied into Library or referenced in place from a source root. In Docker, mount source directories into the container before adding them. To relocate a source without changing book IDs or reading history, edit the existing root and keep paths relative to that root unchanged. If you change `DATA_PATH` during an upgrade, books with a recorded path outside the new Library stay on an unmanaged source. If you moved those books into the new Library folder, point the source at that folder and confirm **Merge into Library**.
 
-Backups download on demand and the server does not retain a copy. Before restoring, download a backup if you want to keep the current data. Backups always include the database; **Database + Library files** also includes cataloged Library EPUBs and covers. Source files are not included. If **Create Backup** reports an invalid catalog path, place the original file under a safe name and relink it, or explicitly clear the reference. Clearing does not delete files or reading history. A full restore copies bundled books into the current Library without overwriting existing files. A matching KOReader book can be reused; otherwise, a path collision gets a new filename in the restored catalog. A database-only restore leaves all files untouched. After restore, review the source mappings before re-enabling auto-import schedules. Restore upgrades backups from the supported pre-React release before asking for confirmation. Newer and unrecognized schemas are rejected. Legacy source folders still need to be mapped locally.
+Backups download on demand and the server does not retain a copy. Before restoring, download a backup if you want to keep the current data. Backups always include the database; **Database + Library files** also includes cataloged Library EPUBs and covers. Source files are not included. If **Create Backup** reports an invalid catalog path, place the original file under a safe name and relink it, or explicitly clear the reference. Clearing does not delete files or reading history. A full restore copies bundled books into the current Library without overwriting existing files. A matching KOReader book can be reused; otherwise, a path collision gets a new filename in the restored catalog. A database-only restore leaves all files untouched. Restore runs pending migrations on a staged copy before asking for confirmation. Backups from a newer database version are rejected. After restore, readers reconnect Hardcover in Settings; admins review source mappings before re-enabling auto-import schedules. Legacy source folders still need to be mapped locally.
 
 ### Configuration
 
@@ -84,6 +92,11 @@ Backups download on demand and the server does not retain a copy. Before restori
 | REGISTRATION_ENABLED | false         | Whether to allow registration (applies to both WebApp & KOSync API)        |
 | COOKIE_AUTH_KEY      | <EMPTY>       | Optional secret cookie authentication key (auto generated if not provided) |
 | COOKIE_ENC_KEY       | <EMPTY>       | Optional secret cookie encryption key (16 or 32 bytes)                     |
+| SHELFMARK_URL        | <EMPTY>       | Shelfmark service URL; use HTTPS when connecting over a network |
+| SHELFMARK_API_KEY    | <EMPTY>       | Server-only Shelfmark admin API key; requires a Shelfmark admin user and a policy allowing release downloads |
+| HARDCOVER_CATALOG_TOKEN | <EMPTY>    | Optional server-only Hardcover catalog API token; enables the admin choice |
+
+With both Shelfmark variables set, **Request** lets readers find books, review ebook releases ranked by match, and queue a specific file with **Download**. When a release’s full title and author or edition ISBN match without conflicting evidence, the best qualifying release appears first as [**Recommended**](screenshots/mobile/request.png). Nothing downloads automatically. Administrators can disable it under **Administration → Library**. Shared History groups releases queued or attempted through AnthoLume by book. The same release cannot be submitted twice; a different release of the same book can. **Queued** means Shelfmark accepted the submission, not that delivery finished.
 
 ## Security
 
@@ -145,9 +158,8 @@ make build_web
 # Clean Local Build
 make clean
 
-# Tests (after building React assets)
-make tests
-npm --prefix web test
+# Run before tagging: the tag workflow publishes only after these same checks pass.
+make check-release
 ```
 
 ## Notes

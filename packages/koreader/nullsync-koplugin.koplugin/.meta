@@ -1,0 +1,23 @@
+# Nullsync Koplugin plugin for KOReader
+# https://github.com/Henri93/nullsync-koplugin
+# zenpm:auto-scraped
+id=nullsync-koplugin
+name=Nullsync Koplugin
+version=0.2.0
+description=KOReader plugin: vocabulary and highlight backup plus the Reading Recap podcast, for reader-progress sync servers
+author=Henri93
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Henri93/nullsync-koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-10T17:20:57Z
+readme_url=packages/koreader/nullsync-koplugin.koplugin/README.md
+readme_hash=f930bf8e0442ac02d5c6881e10617d7a7c9ec4a8
+release_notes_url=packages/koreader/nullsync-koplugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=a8b23fc8147829237d92b7ad0758a2583c54ca318e5a48ae5a335ddf09786b81
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"nullsync.koplugin.zip","url":"https://github.com/Henri93/nullsync-koplugin/releases/download/v0.2.0/nullsync.koplugin.zip","size":9398,"digest":"sha256:7ecb4a7136afe05ad9b2bd5e1be89febe3748edaf36c672b00989a68fb907e52"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"nullsync.koplugin.zip","url":"https://github.com/Henri93/nullsync-koplugin/releases/download/v0.1.0/nullsync.koplugin.zip","size":9265,"digest":"sha256:1730ff65b0fb5a50353b0457b11643ab41dcae7e82444a05a095866887db4acc"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=nullsync.koplugin.zip
+size=9398

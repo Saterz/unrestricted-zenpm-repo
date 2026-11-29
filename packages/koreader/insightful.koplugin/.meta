@@ -1,0 +1,23 @@
+# Insightful plugin for KOReader
+# https://github.com/jyliuu/insightful.koplugin
+# zenpm:auto-scraped
+id=insightful
+name=Insightful
+version=0.7.0
+description=Agentic reading harness for KOReader and jailbroken Kindles
+author=jyliuu
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jyliuu/insightful.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-03T07:46:45Z
+readme_url=packages/koreader/insightful.koplugin/README.md
+readme_hash=66127b0c4d6800fbaa2c743da0773f3692f5ff4b
+release_notes_url=packages/koreader/insightful.koplugin/RELEASE_NOTES.md
+release_notes_hash=f3c559110f0a493e610b8374be4312ec4a8c527b7b2c79e87aee757df8ec26f7
+releases=[{"tag_name":"v0.7.0","assets":[{"name":"insightful.koplugin-v0.7.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.7.0/insightful.koplugin-v0.7.0.zip","size":63905,"digest":"sha256:71b8b79003402f1ed6017386e8e315dcf5a07ceafe8ec51fec0d219fc22ff29d"}],"name":"Insightful v0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"insightful.koplugin-v0.6.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.6.0/insightful.koplugin-v0.6.0.zip","size":61260,"digest":"sha256:d9adc7f5692fcafcc07d1551189b3d9f53b333d9f9b9ddb738fed88e4ff2550d"}],"name":"Insightful v0.6.0"},{"tag_name":"v0.5.0","assets":[{"name":"insightful.koplugin-v0.5.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.5.0/insightful.koplugin-v0.5.0.zip","size":58375,"digest":"sha256:a599e83e9be07c0c3baec7648ca8634529223437247da235a434d7c3e01c8e0a"}],"name":"Insightful v0.5.0"},{"tag_name":"v0.4.2","assets":[{"name":"insightful.koplugin-v0.4.2.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.4.2/insightful.koplugin-v0.4.2.zip","size":58158,"digest":"sha256:478fcd38352e270ba5aada0737a20fbf963c8f0c4713c2018829569f2f2a4981"}],"name":"Insightful v0.4.2"},{"tag_name":"v0.4.1","assets":[{"name":"insightful.koplugin-v0.4.1.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.4.1/insightful.koplugin-v0.4.1.zip","size":58339,"digest":"sha256:b994b86b0bb8625dde05aa7969305de7d17e418cbc77df0645575b6bfdce0a7c"}],"name":"Insightful v0.4.1"},{"tag_name":"v0.4.0","assets":[{"name":"insightful.koplugin-v0.4.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.4.0/insightful.koplugin-v0.4.0.zip","size":58060,"digest":"sha256:ccfe8b43aca9733da7a80787dbfa626c53ee5262972366fb1d699972c5e7657b"}],"name":"Insightful v0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"insightful.koplugin-v0.3.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.3.0/insightful.koplugin-v0.3.0.zip","size":56520,"digest":"sha256:704676f1cf1d8e5000081e0c66c3ac5cf30431241e6f7a1708efeb7943db4710"}],"name":"Insightful v0.3.0"},{"tag_name":"v0.2.1","assets":[{"name":"insightful.koplugin-v0.2.1.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.2.1/insightful.koplugin-v0.2.1.zip","size":50649,"digest":"sha256:c2fe3bb9a21edf712751d819f27e61645c4d6f06fe0b232ca8955385d030db85"}],"name":"Insightful v0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"insightful.koplugin-v0.2.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.2.0/insightful.koplugin-v0.2.0.zip","size":47079,"digest":"sha256:51486c6e06ddd603397803cac85d740df4c84df0d4790d9457b487e52368b9cc"}],"name":"Insightful v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"insightful.koplugin-v0.1.0.zip","url":"https://github.com/jyliuu/insightful.koplugin/releases/download/v0.1.0/insightful.koplugin-v0.1.0.zip","size":43355,"digest":"sha256:e061657ee7ed64d0f36f104a7e3902bfb28d5e11a213452d502ca270efde34c1"}],"name":"Insightful v0.1.0"}]
+source_type=release
+source_asset=insightful.koplugin-v0.7.0.zip
+size=63905

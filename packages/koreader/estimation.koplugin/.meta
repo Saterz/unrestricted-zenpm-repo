@@ -1,0 +1,23 @@
+# Estimation plugin for KOReader
+# https://github.com/t2ym5u/estimation.koplugin
+# zenpm:auto-scraped
+id=estimation
+name=Estimation
+version=1.0.11
+description=KOReader plugin: estimation
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/estimation.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:34Z
+readme_url=packages/koreader/estimation.koplugin/README.md
+readme_hash=967c1226acb9e5fd9560571910d58cc10accca8e
+release_notes_url=packages/koreader/estimation.koplugin/RELEASE_NOTES.md
+release_notes_hash=696003442968e7f8d04873bc8e82036d978ad70d3c5e9d3294d7ad306ed43115
+releases=[{"tag_name":"v1.0.11","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.11/estimation.koplugin.zip","size":269694,"digest":"sha256:b8e1e128a48b7b3325ffe9a1a8e0713ec555073389a53e91f5912387d285081c"}],"name":"v1.0.11"},{"tag_name":"v1.0.10","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.10/estimation.koplugin.zip","size":266949,"digest":"sha256:2bb714107e435fbd570c02a80549fb7beb97d35bf6b7e1f2838885b01e411c6a"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.9/estimation.koplugin.zip","size":264816,"digest":"sha256:41c7d395130d8ac843a906887c6a3d6b64d4a737590062991f58ef7ef58ea92b"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.8/estimation.koplugin.zip","size":262343,"digest":"sha256:04071eba0499c3013678c2987f63c515688c76ec55377aa32ff6dfd54e537053"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.7/estimation.koplugin.zip","size":260756,"digest":"sha256:a8d322acc5cf47495183c37c6e34b8e439d525605018eec98e571375bd845ccd"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.6/estimation.koplugin.zip","size":252587,"digest":"sha256:4302464921987d765cbe26b2f305d368d9fc7033b1f2699daec2ff22c88856b1"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.5/estimation.koplugin.zip","size":250255,"digest":"sha256:9823114b1ffd78162597e893a7ab100ee5e18d8f66dc0fc68dcaa6e93bd0b640"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.4/estimation.koplugin.zip","size":242866,"digest":"sha256:a1fe37187e57559eff211ff9911ff2ef2babdc605de43d7ba7cbadf74ee4929f"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.3/estimation.koplugin.zip","size":238969,"digest":"sha256:733878a2a8d886dfbaf81fc10f6efa92bbbfd04b83ca7eafc26317b50e8bd113"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.2/estimation.koplugin.zip","size":234128,"digest":"sha256:4f510d91cc13567aa0006c6b2fe68775a24865ccc27c03fdec366c36b0034744"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.1/estimation.koplugin.zip","size":226414,"digest":"sha256:c4663080e7b2b4f2b7fa86bb34fa4d6d92b57eb382a81707b2d2235b4c1169e1"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"estimation.koplugin.zip","url":"https://github.com/t2ym5u/estimation.koplugin/releases/download/v1.0.0/estimation.koplugin.zip","size":218039,"digest":"sha256:4b22205a49466db23e57ba4004ce1edf9242075762810e5d4c902329f15a095a"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=estimation.koplugin.zip
+size=269694

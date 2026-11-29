@@ -1,0 +1,23 @@
+# Kobo Sage Clock plugin for KOReader
+# https://github.com/mitokm/kobo-sage-clock
+# zenpm:auto-scraped
+id=kobo-sage-clock
+name=Kobo Sage Clock
+version=2.4.1
+description=Đồng hồ pixel toàn màn hình cho Kobo Sage — plugin KOReader, chỉ hiện giờ:phút, cập nhật 2 phút một lần
+author=mitokm
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/mitokm/kobo-sage-clock
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-27T13:46:45Z
+readme_url=packages/koreader/kobo-sage-clock.koplugin/README.md
+readme_hash=3a24fcb9d65bf27e53bb4b85103d0ed6b99947fd
+release_notes_url=packages/koreader/kobo-sage-clock.koplugin/RELEASE_NOTES.md
+release_notes_hash=7e7f0bc897a6cf9b171649762fac575db3d828e22a6199376c3985db49338bea
+releases=[{"tag_name":"v2.4.1","assets":[{"name":"KoboSageClock-v2.4.1.zip","url":"https://github.com/mitokm/kobo-sage-clock/releases/download/v2.4.1/KoboSageClock-v2.4.1.zip","size":25401,"digest":"sha256:cd88b1024caeba595cecfd43b6379695e883a4ae02e866073276201b8483298d"}],"name":"Sage Clock v2.4.1"},{"tag_name":"v2.2.0","assets":[{"name":"KoboSageClock-v2.2.zip","url":"https://github.com/mitokm/kobo-sage-clock/releases/download/v2.2.0/KoboSageClock-v2.2.zip","size":17361,"digest":"sha256:f210de78442ecb4740dd00f8d046a5b0bd035d86ada2937d4c017974113767e4"}],"name":"Sage Clock v2.2.0"},{"tag_name":"v2.1.0","assets":[{"name":"KoboSageClock-v2.1.zip","url":"https://github.com/mitokm/kobo-sage-clock/releases/download/v2.1.0/KoboSageClock-v2.1.zip","size":15935,"digest":"sha256:9e7e080dcebc2e51543d72e58d9da11d55bc745296e5b10774cad364a0c4fd07"}],"name":"Sage Clock v2.1.0"}]
+source_type=release
+source_asset=KoboSageClock-v2.4.1.zip
+size=25401

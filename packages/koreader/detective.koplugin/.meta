@@ -1,0 +1,23 @@
+# Detective plugin for KOReader
+# https://github.com/t2ym5u/detective.koplugin
+# zenpm:auto-scraped
+id=detective
+name=Detective
+version=1.4.4
+description=KOReader plugin: detective
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/detective.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:14:11Z
+readme_url=packages/koreader/detective.koplugin/README.md
+readme_hash=5f5272a86b4856f3fdcd8a7c97acbfb5b4784d0d
+release_notes_url=packages/koreader/detective.koplugin/RELEASE_NOTES.md
+release_notes_hash=22cd86dfd2615cb255f9f0d6bc9dfb099960874815073c34005fb57eaf1dbda9
+releases=[{"tag_name":"v1.4.4","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.4.4/detective.koplugin.zip","size":215782,"digest":"sha256:d97c403a26af957d890e05025c697eac605e22ea35f71b0c874c528aba4ef3fd"}],"name":"v1.4.4"},{"tag_name":"v1.4.3","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.4.3/detective.koplugin.zip","size":210660,"digest":"sha256:6ca6e0b90389c85b46cdfc3b48b85d2a5806efd94c1e5f583c45bfd409236e5c"}],"name":"v1.4.3"},{"tag_name":"v1.4.2","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.4.2/detective.koplugin.zip","size":208534,"digest":"sha256:969a7f2b45f87fcee7a636778a6c4dfa835727ceb378b3deb8a8272867b476fe"}],"name":"v1.4.2"},{"tag_name":"v1.4.1","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.4.1/detective.koplugin.zip","size":206070,"digest":"sha256:2a844e5a91dd01033c56cd95ff605fe89d5483f0b8e954bb612579367fd2f00c"}],"name":"v1.4.1"},{"tag_name":"v1.4.0","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.4.0/detective.koplugin.zip","size":204481,"digest":"sha256:7bc36e06cd668becd250738974888606b202d8b57b070e8557c55767c4d4428a"}],"name":"v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.3.0/detective.koplugin.zip","size":193250,"digest":"sha256:66bb69e109202323e91cdc49a4b1ce2000161aa94db7481a35e318b40149c618"}],"name":"v1.3.0"},{"tag_name":"v1.2.1","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.2.1/detective.koplugin.zip","size":182243,"digest":"sha256:46839575948ea2ffbeabcf90d92864cbe17f93b2d65851a2b55413869b948544"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.2.0/detective.koplugin.zip","size":179935,"digest":"sha256:5aff20374bd72ff98093ef266025203283c02d16de6cb5a4b06b2f4feb688def"}],"name":"v1.2.0"},{"tag_name":"v1.1.3","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.1.3/detective.koplugin.zip","size":176198,"digest":"sha256:b6628ec8d16ad1666597a285f67b6a1b4d1cedcc59de2aed7803f86fd150193e"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.1.2/detective.koplugin.zip","size":168823,"digest":"sha256:66d380c95fcc8c051e24a17783208236fbf520ee7fbdd142e23b3f668d6ea1d3"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.1.1/detective.koplugin.zip","size":164477,"digest":"sha256:01cbab356d78044143e60f948247f5f8a76cbe50c17a66095a470a1010b13c22"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.1.0/detective.koplugin.zip","size":159631,"digest":"sha256:c2216a4a3c34985b5f19a2679b2cef0dbff793273c6de51687434427b067090c"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.0.1/detective.koplugin.zip","size":145402,"digest":"sha256:fbb95f1855f2b55ed8d4be8e348211926cb839e74ae8d46882b414b18f84c284"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"detective.koplugin.zip","url":"https://github.com/t2ym5u/detective.koplugin/releases/download/v1.0.0/detective.koplugin.zip","size":137040,"digest":"sha256:3841cde3977c01d3ece38dbba6296e00c21da75c808fb0d1e6ee4c593148af05"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=detective.koplugin.zip
+size=215782

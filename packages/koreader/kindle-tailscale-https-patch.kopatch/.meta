@@ -1,0 +1,21 @@
+# Kindle Tailscale Https Patch patch for KOReader
+# https://github.com/jdamner/kindle-tailscale-https-patch
+# zenpm:auto-scraped
+id=kindle-tailscale-https-patch
+name=Kindle Tailscale Https Patch
+version=source
+description=KOReader user patch for HTTPS through the Tailscale userspace HTTP CONNECT proxy
+author=jdamner
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/jdamner/kindle-tailscale-https-patch
+stars=0
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/kindle-tailscale-https-patch.kopatch/README.md
+readme_hash=7958389297aa618019d7baebb9d29b971844a6e1
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-tailscale-https-connect.lua
+assets.0.url=https://raw.githubusercontent.com/jdamner/kindle-tailscale-https-patch/main/2-tailscale-https-connect.lua
+assets.0.size=5941

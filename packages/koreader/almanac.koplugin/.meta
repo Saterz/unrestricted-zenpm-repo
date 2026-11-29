@@ -1,0 +1,23 @@
+# Almanac plugin for KOReader
+# https://github.com/t2ym5u/almanac.koplugin
+# zenpm:auto-scraped
+id=almanac
+name=Almanac
+version=1.0.7
+description=KOReader plugin: almanac
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/almanac.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:53:51Z
+readme_url=packages/koreader/almanac.koplugin/README.md
+readme_hash=d2b4c8105fcfa90a44db1d17d2328f0f3646c0c0
+release_notes_url=packages/koreader/almanac.koplugin/RELEASE_NOTES.md
+release_notes_hash=40482eaa5db7b9671e85a4b8bd14cec2c619c62abdaacfa37d9d320f89a44bcc
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.7/almanac.koplugin.zip","size":176870,"digest":"sha256:75bfa97692bad544b674334afa02dac99fb28b264f5a55034d89752d4d25de57"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.6/almanac.koplugin.zip","size":169836,"digest":"sha256:274018ec0c1ca189fe9a3deba402135681afb7fbb792e725991b16bccd20b035"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.5/almanac.koplugin.zip","size":167709,"digest":"sha256:dd3bd3ff35b1eb21901d36d96c3537fb96c2098784dc8dfa41c7d03fb200bdf7"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.4/almanac.koplugin.zip","size":165245,"digest":"sha256:f36e6dfccfb6e02bbf5805972064c7e61f241028e29f9aab27d14bdf773a33d5"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.3/almanac.koplugin.zip","size":163661,"digest":"sha256:efb44fd93f8378507caac15d2bdb85e78328ec3627b4d3d2043e59d863aaad2a"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.2/almanac.koplugin.zip","size":153288,"digest":"sha256:54bae61562a84c1e36351a3967da203b170e8a9b7884800019b162ee8c448ac4"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.1/almanac.koplugin.zip","size":145915,"digest":"sha256:ab82b1aa6e16506e363a0b471a0d039b53dfa2ecde4ab7c83ec7cf791a39c42e"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"almanac.koplugin.zip","url":"https://github.com/t2ym5u/almanac.koplugin/releases/download/v1.0.0/almanac.koplugin.zip","size":142425,"digest":"sha256:e16fb4f2480185e6f67f00f797827ac3177404f0704190537ee24bb94777aacc"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=almanac.koplugin.zip
+size=176870

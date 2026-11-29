@@ -1,0 +1,23 @@
+# Chessuite plugin for KOReader
+# https://github.com/ThePixelPro366/chessuite.koplugin
+# zenpm:auto-scraped
+id=chessuite
+name=Chessuite
+version=1.0.0
+description=
+author=ThePixelPro366
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ThePixelPro366/chessuite.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-06T22:26:18Z
+readme_url=packages/koreader/chessuite.koplugin/README.md
+readme_hash=d6579ec5a61fa000f21a3ca59661d1839f8ef2b7
+release_notes_url=packages/koreader/chessuite.koplugin/RELEASE_NOTES.md
+release_notes_hash=bc12f69b6aadabe91a2e2b43dfa8c3227d52f7b6b62ac9484da384634389fa59
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"chessuite.koplugin-1.0.0.zip","url":"https://github.com/ThePixelPro366/chessuite.koplugin/releases/download/v1.0.0/chessuite.koplugin-1.0.0.zip","size":13243877,"digest":"sha256:e81478b00ef355f918ecdda16dde2d9477747427cf3f06a0e533d51f7f6cf990"}],"name":"Chessuite 1.0.0"}]
+source_type=release
+source_asset=chessuite.koplugin-1.0.0.zip
+size=13243877

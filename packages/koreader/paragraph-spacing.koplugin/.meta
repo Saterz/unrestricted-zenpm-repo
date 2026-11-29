@@ -1,0 +1,23 @@
+# Paragraph Spacing plugin for KOReader
+# https://github.com/eikopf/paragraph-spacing.koplugin
+# zenpm:auto-scraped
+id=paragraph-spacing
+name=Paragraph Spacing
+version=0.1.0
+description=A KOReader plugin for controlling per-book paragraph spacing
+author=eikopf
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/eikopf/paragraph-spacing.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-03T11:31:56Z
+readme_url=packages/koreader/paragraph-spacing.koplugin/README.md
+readme_hash=224696bbaa70855142969f4423a5d756102e7a9b
+release_notes_url=packages/koreader/paragraph-spacing.koplugin/RELEASE_NOTES.md
+release_notes_hash=a3c6e96bd74621db0016231dec3d5c978a1f895fffea11c23fca397aa0958bba
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"paragraph-spacing.koplugin-v0.1.0.zip","url":"https://github.com/eikopf/paragraph-spacing.koplugin/releases/download/v0.1.0/paragraph-spacing.koplugin-v0.1.0.zip","size":7362,"digest":"sha256:e99cf4b7439b81ab1c8e2e82f8226ef59bbce885d4902fcde3229285d626d770"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=paragraph-spacing.koplugin-v0.1.0.zip
+size=7362

@@ -1,0 +1,18 @@
+# Maomao Dict plugin for KOReader
+# https://github.com/MaoMao-Corp/MaoMao-Dict.koplugin
+# zenpm:auto-scraped
+id=maomao-dict
+name=Maomao Dict
+version=source
+description=A lightweight adaptation of the original project, tailored specifically for e-readers running KOReader.
+author=MaoMao-Corp
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/MaoMao-Corp/MaoMao-Dict.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/maomao-dict.koplugin/README.md
+readme_hash=41b72748e0d34eddfd9b075d944e9073c039923c
+source_type=source
+source_url=https://codeload.github.com/MaoMao-Corp/MaoMao-Dict.koplugin/zip/refs/heads/main

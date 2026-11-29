@@ -1,43 +1,19 @@
-# v0.2.5 · 2026-11-23
+# v0.1.19 · 2026-03-23
 
-This update adds a cancel button to the search. In case you want to cancel a long running search you can press it and exit the search  process early on. The plugin will quit on cancel.
+Automated release for commit ab3a58a64cf0bea3eff7b90adef28853670dfda3
 
-# v0.2.4 · 2026-10-09
+# v0.1.18 · 2026-03-23
 
-Correctly switch to next mirror if unavailable, fix error message.
+Automated release for commit 80cfd0af0664afd95540384b5b0a7c71e840f991
 
-This release changes to the next mirror of LibGen when the current one is unavailable. Additionally the error messages reported on failure are improved.
+# v0.1.17 · 2026-03-23
 
-Thanks to @prBigBrother for the help.
+Automated release for commit 3bce2a00030957b5b1bf6bc7f458d9deaad6fd7d
 
-# v0.2.3 · 2026-10-02
+# v0.1.16 · 2026-03-23
 
-This update adds relevance sorting to the search results.
+Automated release for commit 54b8174fe6469c2810518b152bd7d3495577c009
 
-The fallback implemented in the last version doesn't natively support sorting of the results so its added in this version on device.
+# v0.1.15 · 2026-03-23
 
-# v0.2.2 · 2026-09-28
-
-Fix No results with direct Libgen fallback.
-Adds direct Libgen fallback when Anna is gone.
-
-Since the DDoS guard seems to stay with us for a while the plugin will now directly search Libgen for queries. While the original implementation would look for results from different hosts, most files should be available on Libgen as well.
-
-Note that search filters might not work as well as on Annas.
-
-Also added Czech and Slovak language filters.
-
-# v0.2.0 · 2026-08-13
-
-This update separates the underlying code forked from the ZLibrary KOReader plugin and fixes issues with invalid server response handling:
-
-
-Fixes compatibility issues when both ZLibrary and Annas plugin are installed.
-Fixes issue where language filter is ignored. Thanks to @LaiKash
-Fixes issue where format filter is ignored.
-Fixes issue where format of search result is not shown.
-
-
-Please note that the associated plugins dispatcher action was renamed in this process, which might lead to your saved gestures / shortcuts connected to this plugin to be silently deleted. Please check and rebind them to this plugin.
-
-**Full Changelog**: https://github.com/fischer-hub/annas.koplugin/compare/v0.1.8...v0.2.0
+Automated release for commit 4292ce05e344b85e26508552a3d904d37ab2684f

@@ -1,0 +1,23 @@
+# Aquarium plugin for KOReader
+# https://github.com/t2ym5u/aquarium.koplugin
+# zenpm:auto-scraped
+id=aquarium
+name=Aquarium
+version=1.2.6
+description=KOReader plugin: aquarium
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/aquarium.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:13:27Z
+readme_url=packages/koreader/aquarium.koplugin/README.md
+readme_hash=838dae27d2f8ce822e321e050cb6d34c4aa740f8
+release_notes_url=packages/koreader/aquarium.koplugin/RELEASE_NOTES.md
+release_notes_hash=419498507ccb9644ae3602deb34234dd5c133cfc1d30a77d30b3e3649a303628
+releases=[{"tag_name":"v1.2.6","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.6/aquarium.koplugin.zip","size":157336,"digest":"sha256:13ab8ab52bfa3dedb6813ace8cba1f4cce81a7c0238793067eac8e942b3a6bd4"}],"name":"v1.2.6"},{"tag_name":"v1.2.5","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.5/aquarium.koplugin.zip","size":152212,"digest":"sha256:cb0b77e9f8e8cb660c373785b4b329c4b655cb5529c2e4886fe9e49aa89177e5"}],"name":"v1.2.5"},{"tag_name":"v1.2.4","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.4/aquarium.koplugin.zip","size":150087,"digest":"sha256:bad972e8f9bb4d214c6b105ac92877f2d671b172aa4ac5878b274cddb88f936b"}],"name":"v1.2.4"},{"tag_name":"v1.2.3","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.3/aquarium.koplugin.zip","size":147623,"digest":"sha256:4a72adc091963f504a742358a5de2c7ef82a2e2f1798f3b961691ff3bc274e04"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.2/aquarium.koplugin.zip","size":146038,"digest":"sha256:cbf4d95dcbb5f5901d988072e230a1e913f0836706d40da82ec868d3f83eae77"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.1/aquarium.koplugin.zip","size":135676,"digest":"sha256:6b6e67cc7cd2d1be75f6742b0b481237efff7611a0d40b3e8fd9a9858babaa57"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.2.0/aquarium.koplugin.zip","size":128306,"digest":"sha256:98ded64baf39c6ff385913925d660eafc46b1f89ccbe25f2e9e659cf66ee7d27"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.1.0/aquarium.koplugin.zip","size":122579,"digest":"sha256:ef1e9b391f53b36269f0a76187603fe4a89de54b7765d75db2e645b9abd379cd"}],"name":"v1.1.0"},{"tag_name":"v1.0.4","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.0.4/aquarium.koplugin.zip","size":115868,"digest":"sha256:3f36f97478f65282a74b4d963f99a1d6b42b2147a4c8d30f30f5daf23b75fd69"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.0.3/aquarium.koplugin.zip","size":111039,"digest":"sha256:ee0e9069fb576841c94791860ee1e18bfb196da7fbd1fec37704f2e3685ecbfb"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.0.2/aquarium.koplugin.zip","size":103328,"digest":"sha256:29ef1af2efe0113272bfbcf4e5e3ae846ce7335a5f4f827e4607a66510059596"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.0.1/aquarium.koplugin.zip","size":95782,"digest":"sha256:ff7593cd2144de25ce74700ebbdf429a940155ab2f8aea9e63127be36f119cec"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"aquarium.koplugin.zip","url":"https://github.com/t2ym5u/aquarium.koplugin/releases/download/v1.0.0/aquarium.koplugin.zip","size":94525,"digest":"sha256:8fbc1c626c22e3e15160e810065c0ca6518a7434d2d79fd2a022345cbe19cfaa"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=aquarium.koplugin.zip
+size=157336

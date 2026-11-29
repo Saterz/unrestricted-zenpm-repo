@@ -1,23 +1,18 @@
 # Syncthing plugin for KOReader
-# https://github.com/bps/syncthing.koplugin
+# https://github.com/arthurrump/syncthing.koplugin
 # zenpm:auto-scraped
 id=syncthing
 name=Syncthing
-version=1.0.0
-description=KOReader plugin that runs Syncthing on Kindle and Kobo e-readers
-author=bps
+version=source
+description=Run Syncthing from within KOReader
+author=arthurrump
 category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/bps/syncthing.koplugin
-stars=10
-updated_at=2026-11-24T09:01:04Z
-published_at=2026-03-10T21:32:38Z
+source=https://github.com/arthurrump/syncthing.koplugin
+stars=53
+updated_at=2026-11-29T10:54:23Z
 readme_url=packages/koreader/syncthing.koplugin/README.md
-readme_hash=4d09ba2a144663fba6260331c8f09abb3613b1b4
-release_notes_url=packages/koreader/syncthing.koplugin/RELEASE_NOTES.md
-release_notes_hash=003e0c0fed50ec626dc5bdeb2cd356fd62c8be174154dde197b0dc429f16d2fd
-releases=[{"tag_name":"v1.0.0","assets":[{"name":"syncthing.koplugin.zip","url":"https://github.com/bps/syncthing.koplugin/releases/download/v1.0.0/syncthing.koplugin.zip","size":148374,"digest":"sha256:35e746a3a11e4660bf91e2ac469e08cc3ca44788fc9979d2a08d98744af4dde6"}],"name":"v1.0.0"}]
-source_type=release
-source_asset=syncthing.koplugin.zip
-size=148374
+readme_hash=110e51f9a787c2a98b51bc482a8500ddc2f51457
+source_type=source
+source_url=https://codeload.github.com/arthurrump/syncthing.koplugin/zip/refs/heads/main

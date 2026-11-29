@@ -1,0 +1,23 @@
+# Komga plugin for KOReader
+# https://github.com/Eernie/komga.koplugin
+# zenpm:auto-scraped
+id=komga
+name=Komga
+version=1.4.0
+description=KOReader plugin to sync CBZ comics and reading progress bi-directionally with a self-hosted Komga server
+author=Eernie
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Eernie/komga.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-24T09:58:11Z
+readme_url=packages/koreader/komga.koplugin/README.md
+readme_hash=3319d620c95b8ab682dbfcfe9803bf817baf4d4a
+release_notes_url=packages/koreader/komga.koplugin/RELEASE_NOTES.md
+release_notes_hash=aefe234db6214ddfdbde75fd473ecd9cb652bbdd8feb548501b0a4a42789b1df
+releases=[{"tag_name":"v1.4.0","assets":[{"name":"komga.koplugin.zip","url":"https://github.com/Eernie/komga.koplugin/releases/download/v1.4.0/komga.koplugin.zip","size":14034,"digest":"sha256:8926eef5326aaf8ffaa1338774751c6624f4bc1050d3ae76c36ae47d73015642"}],"name":"v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"komga.koplugin.zip","url":"https://github.com/Eernie/komga.koplugin/releases/download/v1.3.0/komga.koplugin.zip","size":13477,"digest":"sha256:eeeb34627fa3707dc62deaf89bf54298294589d62c5163df39bdc20aca50b718"}],"name":"v1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"komga.koplugin.zip","url":"https://github.com/Eernie/komga.koplugin/releases/download/v1.2.0/komga.koplugin.zip","size":12545,"digest":"sha256:29eca358e964a1b4bf6c241ee32df60062208a5c7e395a57407e4e97c89f87e0"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"komga.koplugin.zip","url":"https://github.com/Eernie/komga.koplugin/releases/download/v1.1.0/komga.koplugin.zip","size":12216,"digest":"sha256:28e6ee6cb1cb6cd1cda2acb2f66d6bf94d8ca48a7c4b617942beaaa3ad29e46f"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"komga.koplugin.zip","url":"https://github.com/Eernie/komga.koplugin/releases/download/v1.0.0/komga.koplugin.zip","size":11765,"digest":"sha256:e290403691276bd64896afe42eef374fdec57f60f4bfc16f76383b3c53a4b18f"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=komga.koplugin.zip
+size=14034

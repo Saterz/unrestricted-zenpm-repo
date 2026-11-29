@@ -1,0 +1,25 @@
+# Koreader Kobo Sleepscreen patch for KOReader
+# https://github.com/NPT1506/koreader-kobo-sleepscreen
+# zenpm:auto-scraped
+id=koreader-kobo-sleepscreen
+name=Koreader Kobo Sleepscreen
+version=source
+description=A standalone KOReader user patch for a Kobo-style sleep screen with progress and remaining time stats.
+author=NPT1506
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/NPT1506/koreader-kobo-sleepscreen
+stars=1
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-kobo-sleepscreen.kopatch/README.md
+readme_hash=d8b7fc1ef9d53449efde18893f7e44a72db067a8
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-dual-state-screensaver.lua
+assets.0.url=https://raw.githubusercontent.com/NPT1506/koreader-kobo-sleepscreen/main/2-dual-state-screensaver.lua
+assets.0.size=15736
+assets.1.arch=any
+assets.1.asset=2-kobo-style-sleepscreen-banner.lua
+assets.1.url=https://raw.githubusercontent.com/NPT1506/koreader-kobo-sleepscreen/main/2-kobo-style-sleepscreen-banner.lua
+assets.1.size=39952

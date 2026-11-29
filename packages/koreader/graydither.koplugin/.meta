@@ -1,0 +1,23 @@
+# Graydither plugin for KOReader
+# https://github.com/bailigebai/graydither.koplugin
+# zenpm:auto-scraped
+id=graydither
+name=Graydither
+version=0.3.1
+description=漫画灰度与墨水屏刷新：KOReader漫画灰度抖动、手动/自动全刷与黑白辅助；支持MangaWeb/WebDAV内置阅读器独立开关，默认关闭。v0.3.0设备测试版，可在琪琪市场刷新发现。
+author=bailigebai
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bailigebai/graydither.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-08T10:24:44Z
+readme_url=packages/koreader/graydither.koplugin/README.md
+readme_hash=012b00bc605196b3e164a07386742730040d7b0b
+release_notes_url=packages/koreader/graydither.koplugin/RELEASE_NOTES.md
+release_notes_hash=e494c3b0e857275d24d92b2e0763b3b5d8bd49f79dc7e5a7c66bb51acc78c46b
+releases=[{"tag_name":"v0.3.1","assets":[{"name":"graydither-0.3.1.zip","url":"https://github.com/bailigebai/graydither.koplugin/releases/download/v0.3.1/graydither-0.3.1.zip","size":38522,"digest":"sha256:e02e48ea959080dcee14b3832160819bcf06c80d08f30f75e1871ce65839a5e9"}],"name":"GrayDither v0.3.1 刷新数字框与设置稳定性修复（设备测试版）"},{"tag_name":"v0.3.0","assets":[{"name":"graydither-0.3.0.zip","url":"https://github.com/bailigebai/graydither.koplugin/releases/download/v0.3.0/graydither-0.3.0.zip","size":36998,"digest":"sha256:6af6065c81c948f2f8bca6d55508d70f026bc5b97cc1a97cf13890b936340f0d"}],"name":"GrayDither v0.3.0 内置漫画灰度与全刷（设备测试版）"},{"tag_name":"v0.2.0","assets":[{"name":"graydither-0.2.0.zip","url":"https://github.com/bailigebai/graydither.koplugin/releases/download/v0.2.0/graydither-0.2.0.zip","size":30404,"digest":"sha256:65a72526e5bb0f0b255f28d798db5b714bfc048f26078face45fac6d77d5dfce"}],"name":"v0.2.0 漫画灰度与墨水屏刷新（设备测试版）"}]
+source_type=release
+source_asset=graydither-0.3.1.zip
+size=38522

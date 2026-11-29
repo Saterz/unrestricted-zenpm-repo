@@ -1,0 +1,18 @@
+# Koreader Extras plugin for KOReader
+# https://github.com/YunshuangXiao/koreader-extras
+# zenpm:auto-scraped
+id=koreader-extras
+name=Koreader Extras
+version=source
+description=Some personalized patches and plugins
+author=YunshuangXiao
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/YunshuangXiao/koreader-extras
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-extras.koplugin/README.md
+readme_hash=b4c82cf3056e3f7b8c17a25fb90d7a6b6dc8f97d
+source_type=source
+source_url=https://codeload.github.com/YunshuangXiao/koreader-extras/zip/refs/heads/main

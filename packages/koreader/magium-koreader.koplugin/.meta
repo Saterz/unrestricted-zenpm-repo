@@ -1,0 +1,23 @@
+# Magium Koreader plugin for KOReader
+# https://github.com/lettuceketchup/magium-koreader
+# zenpm:auto-scraped
+id=magium-koreader
+name=Magium Koreader
+version=1.0
+description=Play Magium, the text-based CYOA game, inside KOReader on a Kindle or e-reader. All 3 books, saves, stats, achievements. Unofficial fan port.
+author=lettuceketchup
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/lettuceketchup/magium-koreader
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-02T15:12:46Z
+readme_url=packages/koreader/magium-koreader.koplugin/README.md
+readme_hash=c3fcc1879c3e33c572e661a359ad7e87dc445e66
+release_notes_url=packages/koreader/magium-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=0591cae772030b890ab107f44466c69395a546c33e08a8a60128509c23505d43
+releases=[{"tag_name":"v1.0","assets":[{"name":"magium-koreader-v1.0.zip","url":"https://github.com/lettuceketchup/magium-koreader/releases/download/v1.0/magium-koreader-v1.0.zip","size":1878343,"digest":"sha256:37e9b5cd19843cd921a81c0904c6e43354c058a3ba57c48d0d280c995a3fe689"}],"name":"magium-koreader v1.0"}]
+source_type=release
+source_asset=magium-koreader-v1.0.zip
+size=1878343

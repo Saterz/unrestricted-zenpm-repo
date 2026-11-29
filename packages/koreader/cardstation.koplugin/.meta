@@ -1,0 +1,23 @@
+# Cardstation plugin for KOReader
+# https://github.com/alfajrd/cardstation.koplugin
+# zenpm:auto-scraped
+id=cardstation
+name=Cardstation
+version=1.0.0
+description=Card games for KOReader: solitaire on your own, and two-player games on a single device with a pass-the-device curtain.
+author=alfajrd
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/alfajrd/cardstation.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-27T22:26:39Z
+readme_url=packages/koreader/cardstation.koplugin/README.md
+readme_hash=1cb1e22dd72eeefd85ddd635aeb6a29c06fe5754
+release_notes_url=packages/koreader/cardstation.koplugin/RELEASE_NOTES.md
+release_notes_hash=aa028f31a08ee4eb5a60743b0eb8ba4dafbcf6d729b2c1ec1404ac116849f51d
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"cardstation.koplugin.zip","url":"https://github.com/alfajrd/cardstation.koplugin/releases/download/v1.0.0/cardstation.koplugin.zip","size":69263,"digest":"sha256:6cd2166779f995e51dba7d54e91b6ced09d5a1273b04ebc4d4d0e95f168f1cc3"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=cardstation.koplugin.zip
+size=69263

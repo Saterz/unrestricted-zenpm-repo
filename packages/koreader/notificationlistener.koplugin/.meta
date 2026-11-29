@@ -1,0 +1,23 @@
+# Notificationlistener plugin for KOReader
+# https://github.com/omer-faruq/notificationlistener.koplugin
+# zenpm:auto-scraped
+id=notificationlistener
+name=Notificationlistener
+version=1.0.0
+description=Receive notifications via HTTP and show them while reading on KOReader
+author=omer-faruq
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/omer-faruq/notificationlistener.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2025-12-24T08:19:08Z
+readme_url=packages/koreader/notificationlistener.koplugin/README.md
+readme_hash=42a87d11a40fd8597c7b58c296cb35f85aa7268e
+release_notes_url=packages/koreader/notificationlistener.koplugin/RELEASE_NOTES.md
+release_notes_hash=e216d02e7a7c938c664d24224f3ae4957a36df645da0169022340dc40c5b7af5
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"notificationlistener.koplugin.zip","url":"https://github.com/omer-faruq/notificationlistener.koplugin/releases/download/v1.0.0/notificationlistener.koplugin.zip","size":21907,"digest":"sha256:cb17cad7f513a4f7f203fb70db031cd5f00a339ae89866a1b84426ac468da609"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=notificationlistener.koplugin.zip
+size=21907

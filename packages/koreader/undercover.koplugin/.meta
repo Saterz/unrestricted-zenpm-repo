@@ -1,0 +1,23 @@
+# Undercover plugin for KOReader
+# https://github.com/t2ym5u/undercover.koplugin
+# zenpm:auto-scraped
+id=undercover
+name=Undercover
+version=1.1.8
+description=KOReader plugin: undercover
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/undercover.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:56:34Z
+readme_url=packages/koreader/undercover.koplugin/README.md
+readme_hash=82591f22fd9665af769e4b4fae29223de3df7d6d
+release_notes_url=packages/koreader/undercover.koplugin/RELEASE_NOTES.md
+release_notes_hash=53a1b1d072877946750524144d86f8ef9845fca2755ed9372839d596b7f4946d
+releases=[{"tag_name":"v1.1.8","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.8/undercover.koplugin.zip","size":231559,"digest":"sha256:2ed1c9d26ee1cea4425466c51e3b19d0264d856359a967076dc5a87ec0762ac2"}],"name":"v1.1.8"},{"tag_name":"v1.1.7","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.7/undercover.koplugin.zip","size":226624,"digest":"sha256:5bbab18168ac5226464806896a338dd618dcbdad5b77da2b05589161b692d6ea"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.6/undercover.koplugin.zip","size":224490,"digest":"sha256:61c8fffe86fa6459e392a4a0ec72d9c0cd466769203a5840a70ef43f4da87b20"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.5/undercover.koplugin.zip","size":222021,"digest":"sha256:4c8201558b402de7d3665db2e33cd5643086a692a317ef5bfa99ac0c9553718c"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.4/undercover.koplugin.zip","size":220428,"digest":"sha256:02bcaf1a819960057c100326bd0ca9e13d9ba5b5ac2a3595788accbd06ad6177"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.3/undercover.koplugin.zip","size":212259,"digest":"sha256:36dd12e71a686a3579d304a7a1ef27690faf887180ac548e292ff7f3c2b188cd"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.2/undercover.koplugin.zip","size":209932,"digest":"sha256:005b08f62bae7983c3f0c80df68fe8f01334ec30e09f8009d97e4e02e9a55c38"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.1/undercover.koplugin.zip","size":202550,"digest":"sha256:d33d7402743b44d43fb69ad5e89dc8c7009565397fbdefc45a35a87b64104377"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.1.0/undercover.koplugin.zip","size":199054,"digest":"sha256:228958f8dc81fe1bf716e8e289fc9db70c973ed7fb3a055bcb0852200a9892ef"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.0.2/undercover.koplugin.zip","size":192747,"digest":"sha256:79bf43cb29fda9af3da9a6e67ca32a3cc29b2881245333ada7e608384d5cd460"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.0.1/undercover.koplugin.zip","size":185037,"digest":"sha256:3d40312cf0cad7253190801a505a119a1141b90451d979cf3c2abe9144367353"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"undercover.koplugin.zip","url":"https://github.com/t2ym5u/undercover.koplugin/releases/download/v1.0.0/undercover.koplugin.zip","size":176668,"digest":"sha256:1a6225ed9a7f763086ff491df5e822020c156922bfc04b8af5de174a0b5e1ba7"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=undercover.koplugin.zip
+size=231559

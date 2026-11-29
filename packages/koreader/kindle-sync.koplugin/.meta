@@ -1,0 +1,23 @@
+# Kindle Sync plugin for KOReader
+# https://github.com/cisidro93/kindle-sync.koplugin
+# zenpm:auto-scraped
+id=kindle-sync
+name=Kindle Sync
+version=0.1.0
+description=Enhanced KOReader plugin for Kindle native library with batch book preparation and reading goal sync
+author=cisidro93
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/cisidro93/kindle-sync.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-23T17:07:31Z
+readme_url=packages/koreader/kindle-sync.koplugin/README.md
+readme_hash=e3d46ae574099407bdd59f8de64173aa6d828946
+release_notes_url=packages/koreader/kindle-sync.koplugin/RELEASE_NOTES.md
+release_notes_hash=ee32c7cf60da73ec0b23e9b3e0d1e03bd10b9006ccf81e5ef8dd9e36c7d13a67
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"kindle-koplugin-armv7.zip","url":"https://github.com/cisidro93/kindle-sync.koplugin/releases/download/v0.1.0/kindle-koplugin-armv7.zip","size":22103563,"digest":"sha256:52d766bfa9993a2dc80762887d087da56001ad98d719c1d6546f05a56df11787"}],"name":"v0.1.0 - Multi-Book Batch Preparation & Whispersync Daily Reading Goals"}]
+source_type=release
+source_asset=kindle-koplugin-armv7.zip
+size=22103563

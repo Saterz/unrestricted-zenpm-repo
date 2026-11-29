@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v.1.9.3_bundle","assets":[{"name":"koreader-print-bundle-2.zip","url":"https://github.com/myviscariaalc-droid/koreader-print/releases/download/v.1.9.3_bundle/koreader-print-bundle-2.zip","size":41962,"digest":"sha256:2a080eb4ffe77bdc5321c503fe9055794a61e5f6fb092e610431dae27f755048"}],"name":"v1.9.3"},{"tag_name":"v1.9.2_koreader_plugin","assets":[{"name":"koreader-print.koplugin.zip","url":"https://github.com/myviscariaalc-droid/koreader-print/releases/download/v1.9.2_koreader_plugin/koreader-print.koplugin.zip","size":23265,"digest":"sha256:1d94bea995723850c34da3ec0f18172a97dd411c854ff6c90b0285f339dcc1de"}],"name":"KOReader Print Plugin — Print Directly from Your E-Reader (Separate Plugin)"}]
+}

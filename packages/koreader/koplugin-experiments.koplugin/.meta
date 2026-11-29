@@ -1,0 +1,23 @@
+# Koplugin Experiments plugin for KOReader
+# https://github.com/SMUsamaShah/koplugin-experiments
+# zenpm:auto-scraped
+id=koplugin-experiments
+name=Koplugin Experiments
+version=0.1.15
+description=Koreader plugin experiments
+author=SMUsamaShah
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SMUsamaShah/koplugin-experiments
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-14T23:22:16Z
+readme_url=packages/koreader/koplugin-experiments.koplugin/README.md
+readme_hash=c96ac41a75b7f6d9520bbfe27f4a7b8e955c2880
+release_notes_url=packages/koreader/koplugin-experiments.koplugin/RELEASE_NOTES.md
+release_notes_hash=a89e37e97f1cd4b6ee74b85086cb5fa8b07ffa5e0e0e5d046be5c3a831ce15d7
+releases=[{"tag_name":"v0.1.15","assets":[{"name":"einkmotionlab.koplugin.zip","url":"https://github.com/SMUsamaShah/koplugin-experiments/releases/download/v0.1.15/einkmotionlab.koplugin.zip","size":509133,"digest":"sha256:55c79943105839aafa5a02c224fb445e0dc0894692f882a8ac254936a889006e"}],"name":"E-Ink Motion / Grayscale Lab 0.1.15"}]
+source_type=release
+source_asset=einkmotionlab.koplugin.zip
+size=509133

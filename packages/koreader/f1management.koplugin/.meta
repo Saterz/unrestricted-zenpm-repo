@@ -1,0 +1,18 @@
+# F1Management plugin for KOReader
+# https://github.com/superespaditas/f1management.koplugin
+# zenpm:auto-scraped
+id=f1management
+name=F1Management
+version=source
+description=F1 Management game
+author=superespaditas
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/superespaditas/f1management.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/f1management.koplugin/README.md
+readme_hash=d20a9e39cd071ab18877281e2b8c9248eaeb6785
+source_type=source
+source_url=https://codeload.github.com/superespaditas/f1management.koplugin/zip/refs/heads/main

@@ -1,0 +1,22 @@
+# Weighttracker plugin for KOReader
+# https://github.com/KikyTokamuro/weighttracker.koplugin
+# zenpm:auto-scraped
+id=weighttracker
+name=Weighttracker
+version=0.1.0
+description=Tiny KOReader plugin for tracking weight measurements
+author=KikyTokamuro
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/KikyTokamuro/weighttracker.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2025-09-06T18:39:09Z
+readme_url=packages/koreader/weighttracker.koplugin/README.md
+readme_hash=fda7d9bed6efb100d5e6206ab00ab7094c0e231e
+release_notes_url=packages/koreader/weighttracker.koplugin/RELEASE_NOTES.md
+release_notes_hash=982e5a928eab68b3181fc6a5c96cfb80e9290558dd2075aad6b81a6fd6c39156
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/KikyTokamuro/weighttracker.koplugin/zipball/v0.1.0"}],"name":"v0.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/KikyTokamuro/weighttracker.koplugin/zip/refs/heads/main

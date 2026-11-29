@@ -1,0 +1,23 @@
+# Charart plugin for KOReader
+# https://github.com/afzafri/charart.koplugin
+# zenpm:auto-scraped
+id=charart
+name=Charart
+version=1.1.0
+description=See what the characters in your book look like.
+author=afzafri
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/afzafri/charart.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-29T04:54:37Z
+readme_url=packages/koreader/charart.koplugin/README.md
+readme_hash=c324cc09f5366bd0bb549d70bb0d9c901b01cd26
+release_notes_url=packages/koreader/charart.koplugin/RELEASE_NOTES.md
+release_notes_hash=deacfca016caddc236890e6fd4a03661097b91886e8665163a95a071dc4de975
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"charart.koplugin.zip","url":"https://github.com/afzafri/charart.koplugin/releases/download/v1.1.0/charart.koplugin.zip","size":35451,"digest":"sha256:78f5bac4b3715d6256eb6f30ab320dc6ccadebe2b2edf282bb7d045cad875bce"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"charart.koplugin.zip","url":"https://github.com/afzafri/charart.koplugin/releases/download/v1.0.0/charart.koplugin.zip","size":28403,"digest":"sha256:3eca01f5521434a7d75f3120ae53c79ba91820595645e7d323d04790278d673f"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=charart.koplugin.zip
+size=35451

@@ -1,0 +1,22 @@
+# Tiktok plugin for KOReader
+# https://github.com/arduinodude456/tiktok.koplugin
+# zenpm:auto-scraped
+id=tiktok
+name=Tiktok
+version=koplugin2
+description=WATCH VIDEOS like on TikTok on your E-READER!!! Internet required. Disable Color Rendering in KOReader.
+author=arduinodude456
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/arduinodude456/tiktok.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-21T07:57:33Z
+readme_url=packages/koreader/tiktok.koplugin/README.md
+readme_hash=dbc7cdec1ad0256c448d7551800241390a3248b6
+release_notes_url=packages/koreader/tiktok.koplugin/RELEASE_NOTES.md
+release_notes_hash=a776ebcc83876395d2b6ef52545eff57419daee93f101698a6e1d14182ac8d14
+releases=[{"tag_name":"koplugin2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/tiktok.koplugin/zipball/koplugin2"}],"name":"Tiktok.koplugin"},{"tag_name":"koplugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/tiktok.koplugin/zipball/koplugin"}],"name":"tiktok.koplugin"}]
+source_type=source
+source_url=https://codeload.github.com/arduinodude456/tiktok.koplugin/zip/refs/heads/main

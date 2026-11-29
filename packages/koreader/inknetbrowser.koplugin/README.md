@@ -1,0 +1,1 @@
+# inknetbrowser.koplugin

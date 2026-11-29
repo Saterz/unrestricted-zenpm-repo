@@ -1,0 +1,23 @@
+# Arabicenhancement plugin for KOReader
+# https://github.com/mahmoudfa/arabicenhancement.koplugin
+# zenpm:auto-scraped
+id=arabicenhancement
+name=Arabicenhancement
+version=1.0
+description=​A KOReader plugin that automatically applies RTL reading, right text alignment, and Arabic fallback fonts to e-books.
+author=mahmoudfa
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mahmoudfa/arabicenhancement.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-10T20:06:40Z
+readme_url=packages/koreader/arabicenhancement.koplugin/README.md
+readme_hash=a490c53a3030392542831a26eaacf13b7c181e45
+release_notes_url=packages/koreader/arabicenhancement.koplugin/RELEASE_NOTES.md
+release_notes_hash=4443b4a8598df71745301ee29015975df136df1d17d218ccbee8144463439013
+releases=[{"tag_name":"v1.0","assets":[{"name":"arabicenhancement.koplugin.zip","url":"https://github.com/mahmoudfa/arabicenhancement.koplugin/releases/download/v1.0/arabicenhancement.koplugin.zip","size":853447,"digest":"sha256:da146342f1ec11ca5524be73f786caf664b98844bca5e1cc390b697cf7e6dda7"}],"name":"Initial release"}]
+source_type=release
+source_asset=arabicenhancement.koplugin.zip
+size=853447

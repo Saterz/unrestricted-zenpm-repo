@@ -1,0 +1,23 @@
+# Wizlight plugin for KOReader
+# https://github.com/Tasty-Murder/wizlight.koplugin
+# zenpm:auto-scraped
+id=wizlight
+name=Wizlight
+version=1.4.0
+description=
+author=Tasty-Murder
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Tasty-Murder/wizlight.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-10T14:52:07Z
+readme_url=packages/koreader/wizlight.koplugin/README.md
+readme_hash=3d061b68c6ab091841c1a72398fa4077c4023c6b
+release_notes_url=packages/koreader/wizlight.koplugin/RELEASE_NOTES.md
+release_notes_hash=bc8b8797f798ab49d28f88e99fd01a0aa84b286a7dc63a96270fa19d100f93c7
+releases=[{"tag_name":"v1.4.0","assets":[{"name":"wizlight.koplugin.zip","url":"https://github.com/Tasty-Murder/wizlight.koplugin/releases/download/v1.4.0/wizlight.koplugin.zip","size":28497,"digest":"sha256:bf3e39be69ad93c2f91145ead15312a78c171736ff51f4e43ee85ab13bf913bb"}],"name":"WiZ Light v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"wizlight.koplugin.zip","url":"https://github.com/Tasty-Murder/wizlight.koplugin/releases/download/v1.3.0/wizlight.koplugin.zip","size":16165,"digest":"sha256:3ebf07559fd0900a72afd5f8b6a044389406f7b5f9b0da210aada74c1dc18271"}],"name":"WiZ Light v1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"wizlight.koplugin.zip","url":"https://github.com/Tasty-Murder/wizlight.koplugin/releases/download/v1.2.0/wizlight.koplugin.zip","size":13413,"digest":"sha256:38ef0ae995b3304053486c7325c9be442a324eb25db8273a53ddcc3c35adaf62"}],"name":"WiZ Light v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"wizlight.koplugin.zip","url":"https://github.com/Tasty-Murder/wizlight.koplugin/releases/download/v1.1.0/wizlight.koplugin.zip","size":12882,"digest":"sha256:fa622d298f8510628e572bf45d22e42a8160ef09cd7ffd34fc8191e35d2e897b"}],"name":"WiZ Light v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"wizlight.koplugin.zip","url":"https://github.com/Tasty-Murder/wizlight.koplugin/releases/download/v1.0.0/wizlight.koplugin.zip","size":12750,"digest":"sha256:13dd4dc9626b99e4edeaf466ccba9e9794e978932035eb81fe3226a3caab639c"}],"name":"WiZ Light v1.0.0"}]
+source_type=release
+source_asset=wizlight.koplugin.zip
+size=28497

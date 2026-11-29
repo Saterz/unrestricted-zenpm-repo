@@ -1,0 +1,23 @@
+# Acanthis Koplugin plugin for KOReader
+# https://github.com/ConstasJ/acanthis-koplugin
+# zenpm:auto-scraped
+id=acanthis-koplugin
+name=Acanthis Koplugin
+version=0.1.0
+description=KOReader plugin for Acanthis — async per-volume EPUB sync with e-ink optimization and 3-way reading progress sync
+author=ConstasJ
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/ConstasJ/acanthis-koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-28T17:09:41Z
+readme_url=packages/koreader/acanthis-koplugin.koplugin/README.md
+readme_hash=db94c85fd8468d788eb9adc1d1366e229ad2c629
+release_notes_url=packages/koreader/acanthis-koplugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=889265484a9a77f790d13bc43d4491ab5a5457409d1c081123ecd2a725fbed67
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"acanthis.koplugin.zip","url":"https://github.com/ConstasJ/acanthis-koplugin/releases/download/v0.1.0/acanthis.koplugin.zip","size":31681,"digest":"sha256:881b5a048f64eb0f868b34094ac4a9b0381fe4055e1475cd76c5564d733c73ae"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=acanthis.koplugin.zip
+size=31681

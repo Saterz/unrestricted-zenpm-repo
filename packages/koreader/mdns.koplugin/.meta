@@ -1,0 +1,18 @@
+# Mdns plugin for KOReader
+# https://github.com/Syakhisk/mdns.koplugin
+# zenpm:auto-scraped
+id=mdns
+name=Mdns
+version=source
+description=
+author=Syakhisk
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Syakhisk/mdns.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/mdns.koplugin/README.md
+readme_hash=34b5a9a6f6fdec70d9ead1effb60a3494ae53f32
+source_type=source
+source_url=https://codeload.github.com/Syakhisk/mdns.koplugin/zip/refs/heads/master

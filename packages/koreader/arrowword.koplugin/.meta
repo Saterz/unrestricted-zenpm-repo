@@ -1,0 +1,18 @@
+# Arrowword plugin for KOReader
+# https://github.com/dhalang-schildpad/arrowword.koplugin
+# zenpm:auto-scraped
+id=arrowword
+name=Arrowword
+version=source
+description=Arrowword puzzles (Swedish-style crosswords / Zweedse puzzels / Schwedenrätsel / mots fléchés) for e-readers running KOReader. Tested on a Kobo Forma.
+author=dhalang-schildpad
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/dhalang-schildpad/arrowword.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/arrowword.koplugin/README.md
+readme_hash=961e59cf8046426bcdda20d7509b8be48dd2e3a5
+source_type=source
+source_url=https://codeload.github.com/dhalang-schildpad/arrowword.koplugin/zip/refs/heads/main

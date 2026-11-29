@@ -1,0 +1,23 @@
+# Jnc Reader plugin for KOReader
+# https://github.com/reubensinha/jnc-reader.koplugin
+# zenpm:auto-scraped
+id=jnc-reader
+name=Jnc Reader
+version=0.2.2
+description=Read your J-Novel Club subscription in KOReader — new pre-pub releases, followed series, and your owned library.
+author=reubensinha
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/reubensinha/jnc-reader.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-27T21:33:08Z
+readme_url=packages/koreader/jnc-reader.koplugin/README.md
+readme_hash=0c94b75a492ea14ffdc0b4f0e1105b6e5ddd88b0
+release_notes_url=packages/koreader/jnc-reader.koplugin/RELEASE_NOTES.md
+release_notes_hash=fe060e2637fcba1f51af9c6f0ace8c1d6e3294438d0782d62d38508e9d90f220
+releases=[{"tag_name":"v0.2.2","assets":[{"name":"jnc-reader.koplugin.zip","url":"https://github.com/reubensinha/jnc-reader.koplugin/releases/download/v0.2.2/jnc-reader.koplugin.zip","size":22987,"digest":"sha256:d91e2c46b3347fcc003793461b29e76e7f19bcae63fab7fef9d9e560ac39ddc0"}],"name":"v0.2.2"},{"tag_name":"v0.2.1","assets":[{"name":"jnc-reader.koplugin.zip","url":"https://github.com/reubensinha/jnc-reader.koplugin/releases/download/v0.2.1/jnc-reader.koplugin.zip","size":20528,"digest":"sha256:e20a2c28f248578aa5a5d30723b681bace3f0c9a3d0842588af2e84155a3a641"}],"name":"v0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"jnc-reader.koplugin.zip","url":"https://github.com/reubensinha/jnc-reader.koplugin/releases/download/v0.2.0/jnc-reader.koplugin.zip","size":20570,"digest":"sha256:e5035cc28d2ef38f3ebe470a36029473720c6c07d87962672d640fad9359c77e"}],"name":"v0.2.0"}]
+source_type=release
+source_asset=jnc-reader.koplugin.zip
+size=22987

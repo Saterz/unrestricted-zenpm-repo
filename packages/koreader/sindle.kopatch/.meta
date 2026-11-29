@@ -1,25 +1,25 @@
 # Sindle patch for KOReader
-# https://github.com/idkrandombuilds/SINdle
+# https://github.com/gesubn/SINdle
 # zenpm:auto-scraped
 id=sindle
 name=Sindle
-version=1.4.0
-description=A hidden, password protected library for your most secret Kindle books. KoReader Patch.
-author=idkrandombuilds
+version=1.0
+description=Hide private KOReader books behind a decoy book with passcode-protected library access that leaves no history or stats.
+author=gesubn
 category=patches
 platforms=koreader
 dependencies=
-source=https://github.com/idkrandombuilds/SINdle
-stars=7
-updated_at=2026-11-24T09:08:43Z
-published_at=2026-10-02T22:21:52Z
+source=https://github.com/gesubn/SINdle
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2025-01-24T01:24:27Z
 readme_url=packages/koreader/sindle.kopatch/README.md
-readme_hash=11ed81811c44170a4c06c960d034a23280a3ced1
+readme_hash=8b17aebb60f92d9b0995e221266a38959af0cf88
 release_notes_url=packages/koreader/sindle.kopatch/RELEASE_NOTES.md
-release_notes_hash=1746a8fad6592a719d86b07863da6e584ae70126e5c967d8ea0ea435c608eb0d
-releases=[{"tag_name":"v1.4.0","assets":[{"name":"SINdle-v1.4.zip","url":"https://github.com/idkrandombuilds/SINdle/releases/download/v1.4.0/SINdle-v1.4.zip","size":165200,"digest":"sha256:dad509dca38c34485e15c1aa37abc03afff2f193bfabca12e208bba0dcf52b5c"}],"name":"SINdle v1.4"},{"tag_name":"v1.3.0","assets":[{"name":"SINdle-v1.3.zip","url":"https://github.com/idkrandombuilds/SINdle/releases/download/v1.3.0/SINdle-v1.3.zip","size":164194,"digest":"sha256:bc73dd4942032192a91569175c1564e13936b899cdab2d4601e33a321ce698c5"}],"name":"SINdle v1.3"},{"tag_name":"v1.2.0","assets":[{"name":"SINdle-v1.2.zip","url":"https://github.com/idkrandombuilds/SINdle/releases/download/v1.2.0/SINdle-v1.2.zip","size":163537,"digest":"sha256:f7c73d3658d8fcb46cbe80911067ce321bdc750ea4f2d1143969267dff73275e"}],"name":"SINdle v1.2"},{"tag_name":"v1.1.0","assets":[{"name":"SINdle-v1.1.zip","url":"https://github.com/idkrandombuilds/SINdle/releases/download/v1.1.0/SINdle-v1.1.zip","size":160912,"digest":"sha256:d5cebf07c749411281d9844dd9b031a6de3f3c2b91e64ac16a46b2ceb5659620"}],"name":"SINdle v1.1"},{"tag_name":"v1.0.0","assets":[{"name":"SINdle-v1.0.zip","url":"https://github.com/idkrandombuilds/SINdle/releases/download/v1.0.0/SINdle-v1.0.zip","size":142448,"digest":"sha256:0b2721f50f9c63732c51f595821b6aa61ac07f6c9c6ae8a6721b032fa1db04b1"}],"name":"SINdle v1.0"}]
+release_notes_hash=8f4d42c0592644da7f9730d6ed8ba94c2a665f92d483fadba742720dd73a7f2e
+releases=[{"tag_name":"v1.0","assets":[{"name":"Release.zip","url":"https://github.com/gesubn/SINdle/releases/download/v1.0/Release.zip","size":501205}],"name":"toffee_v1.0"}]
 source_type=source
 assets.0.arch=any
 assets.0.asset=2-sindle.lua
-assets.0.url=https://raw.githubusercontent.com/idkrandombuilds/SINdle/main/koreader/patches/2-sindle.lua
+assets.0.url=https://raw.githubusercontent.com/gesubn/SINdle/main/koreader/patches/2-sindle.lua
 assets.0.size=94001

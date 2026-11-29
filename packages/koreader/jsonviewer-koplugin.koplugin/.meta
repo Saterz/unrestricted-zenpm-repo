@@ -1,0 +1,16 @@
+# Jsonviewer Koplugin plugin for KOReader
+# https://github.com/isaachsanu/jsonviewer-koplugin
+# zenpm:auto-scraped
+id=jsonviewer-koplugin
+name=Jsonviewer Koplugin
+version=source
+description=Koreader Plugin - Showing json data from given URL
+author=isaachsanu
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/isaachsanu/jsonviewer-koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/isaachsanu/jsonviewer-koplugin/zip/refs/heads/main

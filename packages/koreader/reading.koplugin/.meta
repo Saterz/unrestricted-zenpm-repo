@@ -1,0 +1,23 @@
+# Reading plugin for KOReader
+# https://github.com/hesan1232/reading.koplugin
+# zenpm:auto-scraped
+id=reading
+name=Reading
+version=0.3.0
+description=koreader 开源阅读插件，用于下载链接webdav云端的书架、书库、进度同步
+author=hesan1232
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/hesan1232/reading.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-11T15:35:06Z
+readme_url=packages/koreader/reading.koplugin/README.md
+readme_hash=d487e2ee69a1b172b78c4b501ea13e2d12be39f3
+release_notes_url=packages/koreader/reading.koplugin/RELEASE_NOTES.md
+release_notes_hash=e96ec166d6c49339e72783eff13d42120490f6d5961639ee630d5c7222fd4cdc
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"reading.koplugin.zip","url":"https://github.com/hesan1232/reading.koplugin/releases/download/v0.3.0/reading.koplugin.zip","size":182257,"digest":"sha256:fe9f91609fd8d9321b575b8d8ccb54d3ffe21c568d3bc585b02a94003e24a2ca"}],"name":"开源阅读插件"}]
+source_type=release
+source_asset=reading.koplugin.zip
+size=182257

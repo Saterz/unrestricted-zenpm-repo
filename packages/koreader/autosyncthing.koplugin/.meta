@@ -1,0 +1,21 @@
+# Autosyncthing plugin for KOReader
+# https://github.com/adnaanbheda/autosyncthing.koplugin
+# zenpm:auto-scraped
+id=autosyncthing
+name=Autosyncthing
+version=source
+description=
+author=adnaanbheda
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/adnaanbheda/autosyncthing.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.1
+prerelease_published_at=2025-12-27T09:51:37Z
+prerelease_notes_url=packages/koreader/autosyncthing.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=1c6e5488f70319473749c4e663a639e07846ee8d50ab50c834aab2029bbe5413
+releases=[{"tag_name":"v0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/adnaanbheda/autosyncthing.koplugin/zipball/v0.1"}],"name":"v0.1","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/adnaanbheda/autosyncthing.koplugin/zip/refs/heads/main

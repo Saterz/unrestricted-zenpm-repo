@@ -1,0 +1,23 @@
+# Bookorbit Scopes plugin for KOReader
+# https://github.com/faysu/bookorbit-scopes.koplugin
+# zenpm:auto-scraped
+id=bookorbit-scopes
+name=Bookorbit Scopes
+version=0.2.1
+description=KOreader plugin: Bookshelf shelves backed by BookOrbit SmartScopes, showing only the books on your device, offline-first
+author=faysu
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/faysu/bookorbit-scopes.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-12T21:11:35Z
+readme_url=packages/koreader/bookorbit-scopes.koplugin/README.md
+readme_hash=019c7d478455210bca894842450abff04cbb70ea
+release_notes_url=packages/koreader/bookorbit-scopes.koplugin/RELEASE_NOTES.md
+release_notes_hash=70f0ef8d685d0c8acb12cda9375f0b76b8253546971581c64227d1785c6646aa
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"bookorbit-scopes.koplugin.zip","url":"https://github.com/faysu/bookorbit-scopes.koplugin/releases/download/v0.2.1/bookorbit-scopes.koplugin.zip","size":29859,"digest":"sha256:2e1b94537831f8d74660f9f236ed1c23f0071ccc3fce9082c7277970cb14c7b6"}],"name":"v0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"bookorbit-scopes.koplugin.zip","url":"https://github.com/faysu/bookorbit-scopes.koplugin/releases/download/v0.2.0/bookorbit-scopes.koplugin.zip","size":29468,"digest":"sha256:43846ed11815b58753298e3f2c81ef1719eca183acdb2d0d7262664425c7f48f"}],"name":"v0.2.0"},{"tag_name":"v0.1.2","assets":[{"name":"bookorbit-scopes.koplugin.zip","url":"https://github.com/faysu/bookorbit-scopes.koplugin/releases/download/v0.1.2/bookorbit-scopes.koplugin.zip","size":20787,"digest":"sha256:7e244b8bbfb5c89df62adc80dcac11eb3311b0b93446b9462b81c1de25d02da6"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"bookorbit-scopes.koplugin.zip","url":"https://github.com/faysu/bookorbit-scopes.koplugin/releases/download/v0.1.1/bookorbit-scopes.koplugin.zip","size":19985,"digest":"sha256:e9bf9192162a10e5f7befb8f8dbc4886a745a61888bd42d3f7cd321a55610398"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"bookorbit-scopes.koplugin.zip","url":"https://github.com/faysu/bookorbit-scopes.koplugin/releases/download/v0.1.0/bookorbit-scopes.koplugin.zip","size":18928,"digest":"sha256:dd6723d3492e5dd36535f2a9310edb737075350fb77ddbb1cf1de16317765db4"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=bookorbit-scopes.koplugin.zip
+size=29859

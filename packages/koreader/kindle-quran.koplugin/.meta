@@ -1,0 +1,23 @@
+# Kindle Quran plugin for KOReader
+# https://github.com/alfajrd/kindle-quran
+# zenpm:auto-scraped
+id=kindle-quran
+name=Kindle Quran
+version=1.0.2
+description=Qur'an reader for jailbroken Kindle — a KOReader plugin, launched from KUAL
+author=alfajrd
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/alfajrd/kindle-quran
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-03T12:15:46Z
+readme_url=packages/koreader/kindle-quran.koplugin/README.md
+readme_hash=4600fcf084e07104b57c1f2a461715a53debc1f8
+release_notes_url=packages/koreader/kindle-quran.koplugin/RELEASE_NOTES.md
+release_notes_hash=fbdacd6ed155eb2c642da99de72d590ebf30c45f1c352efa00062566d2665616
+releases=[{"tag_name":"v1.0.2","assets":[{"name":"quran.koplugin.zip","url":"https://github.com/alfajrd/kindle-quran/releases/download/v1.0.2/quran.koplugin.zip","size":913066,"digest":"sha256:8849b8a0de7ced487ea633af3823ba12c8fff886bebbe272525ae6d5fcba1c24"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"quran.koplugin.zip","url":"https://github.com/alfajrd/kindle-quran/releases/download/v1.0.1/quran.koplugin.zip","size":912185,"digest":"sha256:23c4aa2bdb860c062a5a9327c5a75eac808e986d3cb153785ed89f81b3dfd238"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"quran.koplugin.zip","url":"https://github.com/alfajrd/kindle-quran/releases/download/v1.0.0/quran.koplugin.zip","size":911755,"digest":"sha256:c320d2a881ccc4bbc1c011fd6b3b081377892e45efee15fb7d330700b0cda122"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=quran.koplugin.zip
+size=913066

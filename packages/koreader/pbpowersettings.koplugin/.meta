@@ -1,0 +1,23 @@
+# Pbpowersettings plugin for KOReader
+# https://github.com/apastuszak/pbpowersettings
+# zenpm:auto-scraped
+id=pbpowersettings
+name=Pbpowersettings
+version=1.0.0
+description=KOReader plugin: set the PocketBook sleep and power-off timeouts from inside KOReader
+author=apastuszak
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/apastuszak/pbpowersettings
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-17T14:12:38Z
+readme_url=packages/koreader/pbpowersettings.koplugin/README.md
+readme_hash=13226fe946c2b3dc5dda0fc36bb93e7408cf4b69
+release_notes_url=packages/koreader/pbpowersettings.koplugin/RELEASE_NOTES.md
+release_notes_hash=ee884ff4809f2134b80ee73fbf9cda7899d28b52f5fa6c4e2676d08b89e6cb74
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"pbpowersettings.koplugin.zip","url":"https://github.com/apastuszak/pbpowersettings/releases/download/v1.0.0/pbpowersettings.koplugin.zip","size":17983,"digest":"sha256:97ac546b739236334ede7b3dedb3a27b57caac271fb4b4f70498a0b70c90c725"}],"name":"1.0.0"}]
+source_type=release
+source_asset=pbpowersettings.koplugin.zip
+size=17983

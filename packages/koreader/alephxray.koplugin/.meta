@@ -1,0 +1,16 @@
+# Alephxray plugin for KOReader
+# https://github.com/kokomobanana/alephxray.koplugin
+# zenpm:auto-scraped
+id=alephxray
+name=Alephxray
+version=source
+description=Aleph's X-Ray as a standalone KOReader plugin
+author=kokomobanana
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/kokomobanana/alephxray.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/kokomobanana/alephxray.koplugin/zip/refs/heads/main

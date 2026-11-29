@@ -1,0 +1,23 @@
+# Lofter plugin for KOReader
+# https://github.com/ygud/lofter.koplugin
+# zenpm:auto-scraped
+id=lofter
+name=Lofter
+version=1.0.0
+description=为lofter提供Koreader的插件支持。
+author=ygud
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/ygud/lofter.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-05T02:29:44Z
+readme_url=packages/koreader/lofter.koplugin/README.md
+readme_hash=841da3b2b1015142fd6a0f43dd3a98498a42804a
+release_notes_url=packages/koreader/lofter.koplugin/RELEASE_NOTES.md
+release_notes_hash=3295d8f46fada5cf46dcfdb6c0c643cc5000ad70553c55c6bcfbddc8db1667da
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"lofter.koplugin.zip","url":"https://github.com/ygud/lofter.koplugin/releases/download/v1.0.0/lofter.koplugin.zip","size":22675,"digest":"sha256:bb4d48a4cbe65e6dd9578a703414675a44d336220e61c27820919a41a9d3c41f"}],"name":"v1.0.0: Initial Release"}]
+source_type=release
+source_asset=lofter.koplugin.zip
+size=22675

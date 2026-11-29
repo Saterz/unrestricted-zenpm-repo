@@ -1,0 +1,18 @@
+# Kosync Cloud plugin for KOReader
+# https://github.com/lheimbs/kosync-cloud.koplugin
+# zenpm:auto-scraped
+id=kosync-cloud
+name=Kosync Cloud
+version=source
+description=Read progress synchronization for KOReader - using a configured cloud service
+author=lheimbs
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lheimbs/kosync-cloud.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kosync-cloud.koplugin/README.md
+readme_hash=d3a7d467e8d6e818f778f3cfeec76381f00bc666
+source_type=source
+source_url=https://codeload.github.com/lheimbs/kosync-cloud.koplugin/zip/refs/heads/main

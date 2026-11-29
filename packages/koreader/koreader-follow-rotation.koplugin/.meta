@@ -1,0 +1,18 @@
+# Koreader Follow Rotation plugin for KOReader
+# https://github.com/6801318d8d/koreader-follow-rotation
+# zenpm:auto-scraped
+id=koreader-follow-rotation
+name=Koreader Follow Rotation
+version=source
+description=KOReader plugin for Android: the screen follows the device's orientation (auto-rotate), until koreader#15507 lands
+author=6801318d8d
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/6801318d8d/koreader-follow-rotation
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-follow-rotation.koplugin/README.md
+readme_hash=60c91e6b29c83568fb91ef47431bff397418c340
+source_type=source
+source_url=https://codeload.github.com/6801318d8d/koreader-follow-rotation/zip/refs/heads/main

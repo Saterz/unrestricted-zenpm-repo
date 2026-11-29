@@ -1,0 +1,23 @@
+# Partyquestions plugin for KOReader
+# https://github.com/t2ym5u/partyquestions.koplugin
+# zenpm:auto-scraped
+id=partyquestions
+name=Partyquestions
+version=1.0.11
+description=KOReader plugin: partyquestions
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/partyquestions.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:55:37Z
+readme_url=packages/koreader/partyquestions.koplugin/README.md
+readme_hash=b30ed1cc4e7659f2de505129ebe860f4e4ba05e7
+release_notes_url=packages/koreader/partyquestions.koplugin/RELEASE_NOTES.md
+release_notes_hash=582ff4bec536625dd0f135c9751baf1e0ba7e75617974f95b246a91a4f7a083e
+releases=[{"tag_name":"v1.0.11","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.11/partyquestions.koplugin.zip","size":344323,"digest":"sha256:2ed61a5c9130abadabc92878f125d9468c06a3a735d329d988a5d09867577e1a"}],"name":"v1.0.11"},{"tag_name":"v1.0.10","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.10/partyquestions.koplugin.zip","size":344211,"digest":"sha256:bd763b383c57a9b53f67e1605a08dc36f92461764033b5aefe513aab35c4e668"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.9/partyquestions.koplugin.zip","size":342068,"digest":"sha256:dffd63c2ea591ad3df872a27a4fa1a52578119118c74eaf3703968bc165a7447"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.8/partyquestions.koplugin.zip","size":339593,"digest":"sha256:e388589b51ba4add4edbd15f5c037fd9aca8798d799e04ae8615065508f8324c"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.7/partyquestions.koplugin.zip","size":337996,"digest":"sha256:828cf6e86259af3e69ef4c2549328aa6a0343f2a71a6bd366261634ce643bb43"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.6/partyquestions.koplugin.zip","size":329803,"digest":"sha256:b2b568d5f274b945ea89ff0544e1c11964a3dc3a3e60f144b7dcd958277906f9"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.5/partyquestions.koplugin.zip","size":327516,"digest":"sha256:c77b8fd327cce2579b14c965d43ff88a5dd92ad64ac3c396e126404348e4be9a"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.4/partyquestions.koplugin.zip","size":320103,"digest":"sha256:c1d7c83c51fb3f6f3fc3eaeea242c61b08532c284912c75e89559b6aad77ac52"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.3/partyquestions.koplugin.zip","size":316583,"digest":"sha256:c18537d95a9cc02a7578cd8d9908782af73660078db13dcf9fb4575b00e2339a"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.2/partyquestions.koplugin.zip","size":311724,"digest":"sha256:15fbb1857ff88fcb7eb16643d8bcf643ce0bd55884086ce8c0d66dd7fde43246"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.1/partyquestions.koplugin.zip","size":303998,"digest":"sha256:d66c551c6df5aa8b7b6d96859473c6171767640a12d403bc2a82932ba31886fc"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"partyquestions.koplugin.zip","url":"https://github.com/t2ym5u/partyquestions.koplugin/releases/download/v1.0.0/partyquestions.koplugin.zip","size":295583,"digest":"sha256:09f82ffbfef971e4dd286fe7d81f493e08846fa8e7ab278e439bc9e6fceb2da7"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=partyquestions.koplugin.zip
+size=344323

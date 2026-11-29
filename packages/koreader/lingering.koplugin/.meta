@@ -1,0 +1,16 @@
+# Lingering plugin for KOReader
+# https://github.com/lingering-app/lingering.koplugin
+# zenpm:auto-scraped
+id=lingering
+name=Lingering
+version=source
+description=
+author=lingering-app
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lingering-app/lingering.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/lingering-app/lingering.koplugin/zip/refs/heads/master

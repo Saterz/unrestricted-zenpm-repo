@@ -1,0 +1,18 @@
+# Wordwise Cefr plugin for KOReader
+# https://github.com/MohamedYousof/wordwise-cefr.koplugin
+# zenpm:auto-scraped
+id=wordwise-cefr
+name=Wordwise Cefr
+version=source
+description=KOReader plugin: Word Wise-style inline hints picked by your CEFR level (A1–C2). Fork of inlinehints with Arabic (RTL) shaping, hint font & size, bundled EN-AR/EN-EN dictionaries.
+author=MohamedYousof
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/MohamedYousof/wordwise-cefr.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/wordwise-cefr.koplugin/README.md
+readme_hash=6fade9a3e949effee4ff79db55b3ec62a7b40e2b
+source_type=source
+source_url=https://codeload.github.com/MohamedYousof/wordwise-cefr.koplugin/zip/refs/heads/main

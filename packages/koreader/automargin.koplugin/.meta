@@ -1,0 +1,23 @@
+# Automargin plugin for KOReader
+# https://github.com/vishnumad/automargin.koplugin
+# zenpm:auto-scraped
+id=automargin
+name=Automargin
+version=1.0.0
+description=Keeps the text vertically centered on the page, whatever the font, font size or line spacing.
+author=vishnumad
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/vishnumad/automargin.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-27T22:50:09Z
+readme_url=packages/koreader/automargin.koplugin/README.md
+readme_hash=061e7255eff68443a34dff897b963266450290d5
+release_notes_url=packages/koreader/automargin.koplugin/RELEASE_NOTES.md
+release_notes_hash=812611c1e4b50bfdf5095969966fd8e5db936c517e00e5f2b1cf1aca89ff6a89
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"automargin.koplugin.zip","url":"https://github.com/vishnumad/automargin.koplugin/releases/download/v1.0.0/automargin.koplugin.zip","size":30706,"digest":"sha256:96ebbc70d69abe953162927b7833a62c2398aa9263b4f5d2aca657ad6fe34be7"}],"name":"v1.0.0"},{"tag_name":"v0.1.2","assets":[{"name":"automargin.koplugin.zip","url":"https://github.com/vishnumad/automargin.koplugin/releases/download/v0.1.2/automargin.koplugin.zip","size":29744,"digest":"sha256:31313db81a473cc2179a6a87f88b77735d72d9c8f7f3e53a019571432b155cef"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"automargin.koplugin.zip","url":"https://github.com/vishnumad/automargin.koplugin/releases/download/v0.1.1/automargin.koplugin.zip","size":23698,"digest":"sha256:d6322b74e227c423473326833d50d70efdcebf468729876c6af9dccca1921a31"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"automargin.koplugin.zip","url":"https://github.com/vishnumad/automargin.koplugin/releases/download/v0.1.0/automargin.koplugin.zip","size":23363,"digest":"sha256:d1d2733676417b39f6651e530012b0f1fbad1d01363a5b3d0b183b07970a243d"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=automargin.koplugin.zip
+size=30706

@@ -1,0 +1,23 @@
+# Whoisx plugin for KOReader
+# https://github.com/jopidovba-a11y/whoisx.koplugin
+# zenpm:auto-scraped
+id=whoisx
+name=Whoisx
+version=1.1
+description=Recall characters of your book offline
+author=jopidovba-a11y
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/whoisx.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T03:20:31Z
+readme_url=packages/koreader/whoisx.koplugin/README.md
+readme_hash=8790d19124e1c47e3717ffd3b56162e92802274b
+release_notes_url=packages/koreader/whoisx.koplugin/RELEASE_NOTES.md
+release_notes_hash=b41e5a4e2c93528592affe850cde357f545f6d917f666de4070a3ef2775a4c03
+releases=[{"tag_name":"v1.1","assets":[{"name":"whoisx.zip","url":"https://github.com/jopidovba-a11y/whoisx.koplugin/releases/download/v1.1/whoisx.zip","size":7783,"digest":"sha256:bbd8b9160ea6fcefa163fb6f821276b0002fb1c82fff709988f42ede55a5e493"}],"name":"v1.1"},{"tag_name":"v1.0","assets":[{"name":"whoisx.zip","url":"https://github.com/jopidovba-a11y/whoisx.koplugin/releases/download/v1.0/whoisx.zip","size":6939,"digest":"sha256:614b343a2f581888746d4b2bb736ebb049cfb211e07ee9e86c421e4b4ee98b8c"}],"name":"v1.0"}]
+source_type=release
+source_asset=whoisx.zip
+size=7783

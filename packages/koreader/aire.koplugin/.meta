@@ -1,0 +1,23 @@
+# Aire plugin for KOReader
+# https://github.com/pau00x/aire.koplugin
+# zenpm:auto-scraped
+id=aire
+name=Aire
+version=source
+description=
+author=pau00x
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/pau00x/aire.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.6.0
+prerelease_published_at=2026-11-22T16:19:37Z
+readme_url=packages/koreader/aire.koplugin/README.md
+readme_hash=63d4dc32b15f0546a1b4cc64fa1c5ae0a8ccc6fd
+prerelease_notes_url=packages/koreader/aire.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=5fedc5080fc00e6e8227cb1b4c3d91fbec45d936592a303323aea1f5933fa0fd
+releases=[{"tag_name":"v0.6.0","assets":[{"name":"aire-0.6.0.zip","url":"https://github.com/pau00x/aire.koplugin/releases/download/v0.6.0/aire-0.6.0.zip","size":880281,"digest":"sha256:21795c74177da2345463909f5dc58c233e4660d6d9abb53cc5e12bb259306ea1"}],"name":"Aire 0.6.0","prerelease":true},{"tag_name":"v0.5.0","assets":[{"name":"aire-0.5.0.zip","url":"https://github.com/pau00x/aire.koplugin/releases/download/v0.5.0/aire-0.5.0.zip","size":790839,"digest":"sha256:d96648e7cae8346b17c55bce70e594f87653bfcabc0821e92b7594a82edd4f47"}],"name":"Aire 0.5.0","prerelease":true},{"tag_name":"v0.4.0","assets":[{"name":"aire-0.4.0.zip","url":"https://github.com/pau00x/aire.koplugin/releases/download/v0.4.0/aire-0.4.0.zip","size":763615,"digest":"sha256:18a1dcf0c53f280183063bc29edf865edcd616178dc772e8db05d272f7153df7"}],"name":"Aire 0.4.0","prerelease":true},{"tag_name":"v0.3.0","assets":[{"name":"aire-0.3.0.zip","url":"https://github.com/pau00x/aire.koplugin/releases/download/v0.3.0/aire-0.3.0.zip","size":756304,"digest":"sha256:8572d05d8fb315cabae1eed2714a9748edc2ace171f00a72d205dc820dfa9ef0"}],"name":"Aire 0.3.0","prerelease":true},{"tag_name":"v0.2.0","assets":[{"name":"aire-0.2.0.zip","url":"https://github.com/pau00x/aire.koplugin/releases/download/v0.2.0/aire-0.2.0.zip","size":736191,"digest":"sha256:2311cfe90d119c1572f9307ce2aa15d8307a7affbe96752ffc1058070221800c"}],"name":"Aire 0.2.0","prerelease":true},{"tag_name":"v0.1.0","assets":[{"name":"aire-0.1.0.zip","url":"https://github.com/pau00x/aire.koplugin/releases/download/v0.1.0/aire-0.1.0.zip","size":687292,"digest":"sha256:07ea635e13bed049c79b92eadc2e692705673ce395ed88cb9b5b19b008098129"}],"name":"Aire 0.1.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/pau00x/aire.koplugin/zip/refs/heads/main

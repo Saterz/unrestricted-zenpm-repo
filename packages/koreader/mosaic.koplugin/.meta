@@ -1,0 +1,23 @@
+# Mosaic plugin for KOReader
+# https://github.com/t2ym5u/mosaic.koplugin
+# zenpm:auto-scraped
+id=mosaic
+name=Mosaic
+version=1.0.10
+description=KOReader plugin: mosaic
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/mosaic.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:42Z
+readme_url=packages/koreader/mosaic.koplugin/README.md
+readme_hash=8e10f23e9e76597fc43a9c185030e7d3a201f7ca
+release_notes_url=packages/koreader/mosaic.koplugin/RELEASE_NOTES.md
+release_notes_hash=523f7cc547ad51516af94ca944b6767eec1da1ef9bcf30c76f1f54cb955a08f3
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.10/mosaic.koplugin.zip","size":167250,"digest":"sha256:f05055ccc2c714c8b9e5eae7ee705361b4455cb093d67151bbceae9b2a33a445"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.9/mosaic.koplugin.zip","size":162136,"digest":"sha256:f90588d105123d0ef95c83f176152d2ef7ce3866346fb3c381928d432c9d0473"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.8/mosaic.koplugin.zip","size":160014,"digest":"sha256:83aba79d2529eb653e116bb8cb1109b2986f517d56b8550fdacdf3a28887a295"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.7/mosaic.koplugin.zip","size":157553,"digest":"sha256:ff147f9c19ce454b4f9fd22cff3f73cc96f1bd8ba96391afa41ba88caf7f72c6"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.6/mosaic.koplugin.zip","size":155972,"digest":"sha256:974ed21914e195660bbfed66b2a8ab7cfe53e22a5fd7636bddd3f7f1a58d93bb"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.5/mosaic.koplugin.zip","size":145627,"digest":"sha256:675cc4063bc121fcb1db2f7aa6829709a101b5da238996d2a73157697df3dd7d"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.4/mosaic.koplugin.zip","size":138271,"digest":"sha256:639fb2adc360d1c83263411a930eb7bacaad2f18f3775ee4da239717f15776a8"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.3/mosaic.koplugin.zip","size":134507,"digest":"sha256:02a3c2ebac0ca9b39640d1f8e7507d25e75b9b3c8b1fce1c4ef143854fdb6de6"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.2/mosaic.koplugin.zip","size":129685,"digest":"sha256:bdc1f079524c16ceb9211a3d8d0a2ec8c90df72fe9cbd141558bc1d25c412e1b"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.1/mosaic.koplugin.zip","size":121986,"digest":"sha256:4eeebc51997f666b65e015794558307ee1da8f993f8856f35a1ce7d63da1905d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"mosaic.koplugin.zip","url":"https://github.com/t2ym5u/mosaic.koplugin/releases/download/v1.0.0/mosaic.koplugin.zip","size":113493,"digest":"sha256:769d0e17bee2513e9fd0f533b315825de04267b258849efbf5b3788ce4680509"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=mosaic.koplugin.zip
+size=167250

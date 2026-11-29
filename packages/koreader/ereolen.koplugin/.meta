@@ -1,0 +1,18 @@
+# Ereolen plugin for KOReader
+# https://github.com/xdHampus/ereolen.koplugin
+# zenpm:auto-scraped
+id=ereolen
+name=Ereolen
+version=source
+description=KOReader plugin for interacting with eReolen.dk
+author=xdHampus
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/xdHampus/ereolen.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ereolen.koplugin/README.md
+readme_hash=5d61b347647759c75405d9cd3c8b11e039dc614d
+source_type=source
+source_url=https://codeload.github.com/xdHampus/ereolen.koplugin/zip/refs/heads/main

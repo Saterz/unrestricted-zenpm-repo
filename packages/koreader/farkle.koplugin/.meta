@@ -1,0 +1,23 @@
+# Farkle plugin for KOReader
+# https://github.com/t2ym5u/farkle.koplugin
+# zenpm:auto-scraped
+id=farkle
+name=Farkle
+version=1.0.10
+description=KOReader plugin: farkle
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/farkle.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:38Z
+readme_url=packages/koreader/farkle.koplugin/README.md
+readme_hash=a08490ffee6c5ac4ae39c2aa1371f68216f1f0c7
+release_notes_url=packages/koreader/farkle.koplugin/RELEASE_NOTES.md
+release_notes_hash=95846163120921d05dac3d38af3c2c383623c4e083e886bc5a9aa8f9ba0172d9
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.10/farkle.koplugin.zip","size":157602,"digest":"sha256:31b942d82e6b214a93d663ac6b4d285fc889cfe64e42e4f568998371ab531a1e"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.9/farkle.koplugin.zip","size":152427,"digest":"sha256:e8355c16bc3189d8a125f6a08b23a86e4444fe7abcebd5a43ef2d354927a1375"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.8/farkle.koplugin.zip","size":150305,"digest":"sha256:80a4ef3f0837aa4a431ef83c594b952b71d1e0b5a5bed288dd584df17f086351"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.7/farkle.koplugin.zip","size":147848,"digest":"sha256:ac73470b628f70c5e0bd0e7fcf85a31d0839e3af6b6d80a3ec01646042b15dbc"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.6/farkle.koplugin.zip","size":146268,"digest":"sha256:7b2a248931e6323ce4ff817e0a714ed429f846006b06c0c449e540616a999175"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.5/farkle.koplugin.zip","size":135923,"digest":"sha256:9652ffb000585723c68bf8ee5733b7c1cc5e0672ba809abf45610ef62aca2479"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.4/farkle.koplugin.zip","size":128559,"digest":"sha256:57f4e386acfd47c55d76b8573f5507866a271b25863b372bd3128441c0743b6a"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.3/farkle.koplugin.zip","size":125083,"digest":"sha256:65d5115f664892d3bdc1b36d5d3f7909f1ba7ca4898b1b01dd2e0dfb873a2999"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.2/farkle.koplugin.zip","size":120257,"digest":"sha256:8f8de1c165d901961d71200195b3e0b218946d0ef9970f7a8cac87a48c4aa43f"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.1/farkle.koplugin.zip","size":112556,"digest":"sha256:e0aa6a810d7f7bbd7955278d6ea83e00c832ab43456629d55c4cb9205dd85a1d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"farkle.koplugin.zip","url":"https://github.com/t2ym5u/farkle.koplugin/releases/download/v1.0.0/farkle.koplugin.zip","size":104057,"digest":"sha256:72fce66280ed69ee0d06df5f8dca315d7e555d9eb8d4c11061a51e265af5e586"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=farkle.koplugin.zip
+size=157602

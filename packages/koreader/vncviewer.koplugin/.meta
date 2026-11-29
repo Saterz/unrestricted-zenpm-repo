@@ -1,0 +1,18 @@
+# Vncviewer plugin for KOReader
+# https://github.com/archbtww/vncviewer.koplugin
+# zenpm:auto-scraped
+id=vncviewer
+name=Vncviewer
+version=source
+description=Launch https://github.com/hwhw/kindlevncviewer from within KOReader
+author=archbtww
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/archbtww/vncviewer.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/vncviewer.koplugin/README.md
+readme_hash=faaad29a9037d4d42c63af9ada8ebb376378e06f
+source_type=source
+source_url=https://codeload.github.com/archbtww/vncviewer.koplugin/zip/refs/heads/master

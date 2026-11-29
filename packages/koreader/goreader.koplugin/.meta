@@ -1,0 +1,23 @@
+# Goreader plugin for KOReader
+# https://github.com/akendrick/goreader.koplugin
+# zenpm:auto-scraped
+id=goreader
+name=Goreader
+version=0.1.3-beta
+description=GOReader (beta): a Go (weiqi/baduk) plugin for KOReader - play, record, OGS, interactive Go books
+author=akendrick
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/akendrick/goreader.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-02T17:06:54Z
+readme_url=packages/koreader/goreader.koplugin/README.md
+readme_hash=3d25083e0cdf4a01059e9edde504e2e8fad0b931
+release_notes_url=packages/koreader/goreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=a9f0b7a318e9d64f555b8d43a0d4374207211e826b79bef6ded4beaf8627762b
+releases=[{"tag_name":"v0.1.3-beta","assets":[{"name":"goreader.koplugin.zip","url":"https://github.com/akendrick/goreader.koplugin/releases/download/v0.1.3-beta/goreader.koplugin.zip","size":234562,"digest":"sha256:91df5cee3c9b09fa1617780e94184d11289b4fe434c735f31cfd211ba27be1d5"}],"name":"GOReader 0.1.3-beta"},{"tag_name":"v0.1.2-beta","assets":[{"name":"goreader.koplugin.zip","url":"https://github.com/akendrick/goreader.koplugin/releases/download/v0.1.2-beta/goreader.koplugin.zip","size":224677,"digest":"sha256:3c4858e4e7fd4478dc15fd14dfd9cf3a2f18ca8f21695801b9417614b067e11c"}],"name":"GOReader 0.1.2-beta"},{"tag_name":"v0.1.1-beta","assets":[{"name":"goreader.koplugin.zip","url":"https://github.com/akendrick/goreader.koplugin/releases/download/v0.1.1-beta/goreader.koplugin.zip","size":223902,"digest":"sha256:52794fd53a603f9c763a6ed12100d5cf5d278e86676f468dcf4187bb4743f604"}],"name":"GOReader 0.1.1-beta"},{"tag_name":"v0.1.0-beta","assets":[{"name":"goreader.koplugin.zip","url":"https://github.com/akendrick/goreader.koplugin/releases/download/v0.1.0-beta/goreader.koplugin.zip","size":223293,"digest":"sha256:c8621f59e09bcc54f5b83475b15fb29b437bc6ab78fcf451d9ae19412957ee30"}],"name":"GOReader 0.1.0-beta"}]
+source_type=release
+source_asset=goreader.koplugin.zip
+size=234562

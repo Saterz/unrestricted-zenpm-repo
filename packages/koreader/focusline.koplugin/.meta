@@ -1,0 +1,29 @@
+# Focusline plugin for KOReader
+# https://github.com/MRHRTZ/focusline.koplugin
+# zenpm:auto-scraped
+id=focusline
+name=Focusline
+version=0.3.1
+description=Focusline: a reading marker for KOReader that highlights the sentence or word you are reading and moves with you.
+author=MRHRTZ
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/MRHRTZ/focusline.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-29T07:13:40Z
+readme_url=packages/koreader/focusline.koplugin/README.md
+readme_hash=59b7a7edb609499cef669a0cc228dc17b1797ead
+release_notes_url=packages/koreader/focusline.koplugin/RELEASE_NOTES.md
+release_notes_hash=6b3b746bdebeca95e2bdca43be873ff2ef59aa2538d96bce5ef38748e8d50639
+releases=[{"tag_name":"v0.3.1","assets":[{"name":"focusline.koplugin.v0.3.1.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.3.1/focusline.koplugin.v0.3.1.zip","size":520778,"digest":"sha256:cb46fbce83f104e70ce7ec0dbbdb770c6c9104fafa983230cb7a6023d748d5f9"},{"name":"focusline.koplugin.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.3.1/focusline.koplugin.zip","size":520778,"digest":"sha256:cb46fbce83f104e70ce7ec0dbbdb770c6c9104fafa983230cb7a6023d748d5f9"}],"name":"Focusline v0.3.1"},{"tag_name":"v0.3.0","assets":[{"name":"focusline.koplugin.v0.3.0.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.3.0/focusline.koplugin.v0.3.0.zip","size":519718,"digest":"sha256:5fd99697b5413c6b5408dd44b4d0cf435213a695e5186735c85db84f6adbf554"},{"name":"focusline.koplugin.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.3.0/focusline.koplugin.zip","size":519718,"digest":"sha256:5fd99697b5413c6b5408dd44b4d0cf435213a695e5186735c85db84f6adbf554"}],"name":"Focusline v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"focusline.koplugin.v0.2.0.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.2.0/focusline.koplugin.v0.2.0.zip","size":79645,"digest":"sha256:f360722c04e544af1e872969350c0cb84030fe12925e06e7e8f97d78d4de05c0"},{"name":"focusline.koplugin.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.2.0/focusline.koplugin.zip","size":79645,"digest":"sha256:f360722c04e544af1e872969350c0cb84030fe12925e06e7e8f97d78d4de05c0"}],"name":"Focusline v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"focusline.koplugin.v0.1.0.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.1.0/focusline.koplugin.v0.1.0.zip","size":66544,"digest":"sha256:4a122321d290b9f626698d09282674f4df315851df0f65e9327cb3541e4d1a3e"},{"name":"focusline.koplugin.zip","url":"https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.1.0/focusline.koplugin.zip","size":66544,"digest":"sha256:4a122321d290b9f626698d09282674f4df315851df0f65e9327cb3541e4d1a3e"}],"name":"Focusline v0.1.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=focusline.koplugin.v0.3.1.zip
+assets.0.url=https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.3.1/focusline.koplugin.v0.3.1.zip
+assets.0.size=520778
+assets.1.arch=any
+assets.1.asset=focusline.koplugin.zip
+assets.1.url=https://github.com/MRHRTZ/focusline.koplugin/releases/download/v0.3.1/focusline.koplugin.zip
+assets.1.size=520778

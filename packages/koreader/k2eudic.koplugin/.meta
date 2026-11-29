@@ -1,0 +1,23 @@
+# K2Eudic plugin for KOReader
+# https://github.com/chempeng/k2eudic.koplugin
+# zenpm:auto-scraped
+id=k2eudic
+name=K2Eudic
+version=0.3.1
+description=A KOReader plugin to add selected English words and phrases to your Eudic vocabulary notebooks, with Chinese and English interfaces.
+author=chempeng
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/chempeng/k2eudic.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-28T04:28:20Z
+readme_url=packages/koreader/k2eudic.koplugin/README.md
+readme_hash=b5d75cfac5cd54a23eea41ff53035dd4cb44c2f7
+release_notes_url=packages/koreader/k2eudic.koplugin/RELEASE_NOTES.md
+release_notes_hash=b6a305520c0bca8c98fbbb6392041ce8c703b26b41c2ed47e5fbcc0690752940
+releases=[{"tag_name":"v0.3.1","assets":[{"name":"k2eudic-0.3.1.zip","url":"https://github.com/chempeng/k2eudic.koplugin/releases/download/v0.3.1/k2eudic-0.3.1.zip","size":222775,"digest":"sha256:07e249f7d0f228a4a40071ec340a9bc758683df0ee988908f64f5017ea7f534e"}],"name":"v0.3.1"},{"tag_name":"v0.3.0","assets":[{"name":"k2eudic-0.3.0.zip","url":"https://github.com/chempeng/k2eudic.koplugin/releases/download/v0.3.0/k2eudic-0.3.0.zip","size":215348,"digest":"sha256:04cc754aeb939704daec0366b24c6e6dfd10be22f6d7a58c6415ae4b97a3216b"}],"name":"v0.3.0 — KOReader to Eudic"}]
+source_type=release
+source_asset=k2eudic-0.3.1.zip
+size=222775

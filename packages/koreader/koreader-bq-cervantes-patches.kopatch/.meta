@@ -1,0 +1,29 @@
+# Koreader Bq Cervantes Patches patch for KOReader
+# https://github.com/samu-delucas/koreader-bq-cervantes-patches
+# zenpm:auto-scraped
+id=koreader-bq-cervantes-patches
+name=Koreader Bq Cervantes Patches
+version=source
+description=Patches for BQ Cervantes devices running KOReader
+author=samu-delucas
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/samu-delucas/koreader-bq-cervantes-patches
+stars=0
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-bq-cervantes-patches.kopatch/README.md
+readme_hash=38c0c3f3413c65d676c33d479d45f7e9faa07b5a
+source_type=source
+assets.0.arch=any
+assets.0.asset=1-cervantes-frontlight-sync-on-startup.lua
+assets.0.url=https://raw.githubusercontent.com/samu-delucas/koreader-bq-cervantes-patches/master/1-cervantes-frontlight-sync-on-startup.lua
+assets.0.size=527
+assets.1.arch=any
+assets.1.asset=2-cervantes-home-button.lua
+assets.1.url=https://raw.githubusercontent.com/samu-delucas/koreader-bq-cervantes-patches/master/2-cervantes-home-button.lua
+assets.1.size=1724
+assets.2.arch=any
+assets.2.asset=2-cervantes-wifi-fix.lua
+assets.2.url=https://raw.githubusercontent.com/samu-delucas/koreader-bq-cervantes-patches/master/2-cervantes-wifi-fix.lua
+assets.2.size=397

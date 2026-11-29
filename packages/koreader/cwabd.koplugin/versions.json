@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1-6724a1b0b7fc42ff4085279d4d7014589b75406d","assets":[{"name":"cwabd_plugin_v0.1.1.zip","url":"https://github.com/jorrhe/cwabd.koplugin/releases/download/v0.1.1-6724a1b0b7fc42ff4085279d4d7014589b75406d/cwabd_plugin_v0.1.1.zip","size":52505,"digest":"sha256:2825481ced68b17d61566576a94b323d88f1d2a35e20cc8315cc371469034356"}],"name":"cwabd.koplugin v0.1.1"}]
+}

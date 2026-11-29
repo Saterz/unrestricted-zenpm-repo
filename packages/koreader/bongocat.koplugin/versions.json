@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1","assets":[{"name":"bongocat.koplugin.zip","url":"https://github.com/33Mic/bongocat.koplugin/releases/download/v1/bongocat.koplugin.zip","size":48676,"digest":"sha256:1e42228c6556a64ba2316871283a5f2f8214e8f0368f17682e1165a176508e67"}],"name":"BongoCat - v1.0"}]
+}

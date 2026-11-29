@@ -1,0 +1,18 @@
+# Minimalui plugin for KOReader
+# https://github.com/W-874/minimalui.koplugin
+# zenpm:auto-scraped
+id=minimalui
+name=Minimalui
+version=source
+description=A Minimal or Minilist UI for KOReader with a good experience on Kindle 3, Kindle 4 or modern Kindles.
+author=W-874
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/W-874/minimalui.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/minimalui.koplugin/README.md
+readme_hash=3f03dceb31e3498a22b1047f26062db5a5d6c2a1
+source_type=source
+source_url=https://codeload.github.com/W-874/minimalui.koplugin/zip/refs/heads/main

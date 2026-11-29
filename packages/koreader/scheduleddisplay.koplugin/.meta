@@ -1,0 +1,23 @@
+# Scheduleddisplay plugin for KOReader
+# https://github.com/yEs1do/scheduleddisplay.koplugin
+# zenpm:auto-scraped
+id=scheduleddisplay
+name=Scheduleddisplay
+version=0.2.1
+description=KOReader plugin for scheduled frontlight brightness, warmth, and night mode adjustment, with native device levels, smooth transitions, and automatic correction after wake-up.KOReader 插件：按时间表自动调整前光亮...
+author=yEs1do
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/yEs1do/scheduleddisplay.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-05T13:34:14Z
+readme_url=packages/koreader/scheduleddisplay.koplugin/README.md
+readme_hash=ef012677bdd83c45cac4021d64e80f4e6304365d
+release_notes_url=packages/koreader/scheduleddisplay.koplugin/RELEASE_NOTES.md
+release_notes_hash=9efebcaefae5accf3c8895059d4e462736d667f5fe3f7311656e5b4cf5683463
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"scheduleddisplay.koplugin.zip","url":"https://github.com/yEs1do/scheduleddisplay.koplugin/releases/download/v0.2.1/scheduleddisplay.koplugin.zip","size":10839,"digest":"sha256:bbb4d9e7151fcbe5bd224a435d9d26742da1b3a7c526b182ff27c64fa9ea39d0"}],"name":"自动显示调节 v0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"scheduleddisplay.koplugin.zip","url":"https://github.com/yEs1do/scheduleddisplay.koplugin/releases/download/v0.2.0/scheduleddisplay.koplugin.zip","size":10525,"digest":"sha256:7df322c622acd3d9ec9db5e491b717f5c4ca00847d2c8397925c2fe10d61d0c0"}],"name":"自动显示调节 v0.2.0"},{"tag_name":"v0.1.1","assets":[{"name":"scheduleddisplay.koplugin.zip","url":"https://github.com/yEs1do/scheduleddisplay.koplugin/releases/download/v0.1.1/scheduleddisplay.koplugin.zip","size":7897,"digest":"sha256:5ea54f269e9c971bd5d0405a5441ffc7ab279fe23460b5f737031ebc90d6a8b2"}],"name":"自动显示调节 v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"scheduleddisplay.koplugin.zip","url":"https://github.com/yEs1do/scheduleddisplay.koplugin/releases/download/v0.1.0/scheduleddisplay.koplugin.zip","size":5531,"digest":"sha256:ae2f12fc36b6508d43fbb240eb119814f83c13bda880a2289bf1deefbb53ad30"}],"name":"自动显示调节 v0.1.0"},{"tag_name":"v0.0.1","assets":[{"name":"scheduleddisplay.koplugin.zip","url":"https://github.com/yEs1do/scheduleddisplay.koplugin/releases/download/v0.0.1/scheduleddisplay.koplugin.zip","size":7316,"digest":"sha256:8b1b10c339682fa17c6e9c30ff5d988e9d6ee99a517b06acbbd0f7d7a83140f5"}],"name":"自动显示调节 v0.0.1"}]
+source_type=release
+source_asset=scheduleddisplay.koplugin.zip
+size=10839

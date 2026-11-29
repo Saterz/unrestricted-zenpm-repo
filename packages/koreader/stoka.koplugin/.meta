@@ -1,0 +1,16 @@
+# Stoka plugin for KOReader
+# https://github.com/notmarek/stoka.koplugin
+# zenpm:auto-scraped
+id=stoka
+name=Stoka
+version=source
+description=
+author=notmarek
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/notmarek/stoka.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/notmarek/stoka.koplugin/zip/refs/heads/master

@@ -1,0 +1,22 @@
+# Dither256 plugin for KOReader
+# https://github.com/4285f4/dither256.koplugin
+# zenpm:auto-scraped
+id=dither256
+name=Dither256
+version=1.1.0
+description=
+author=4285f4
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/4285f4/dither256.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-18T06:24:46Z
+readme_url=packages/koreader/dither256.koplugin/README.md
+readme_hash=a5f7ec4e3e2debfd3f49fa99e28d87d1a92f020f
+release_notes_url=packages/koreader/dither256.koplugin/RELEASE_NOTES.md
+release_notes_hash=a8f57da8e4116f6fdc813474fdae3d3c5cda50895b2027ea362410245f341839
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/4285f4/dither256.koplugin/zipball/v1.1.0"}],"name":"v1.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/4285f4/dither256.koplugin/zip/refs/heads/main

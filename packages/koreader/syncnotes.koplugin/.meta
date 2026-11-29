@@ -1,0 +1,18 @@
+# Syncnotes plugin for KOReader
+# https://github.com/denialbb/syncnotes.koplugin
+# zenpm:auto-scraped
+id=syncnotes
+name=Syncnotes
+version=source
+description=KOReader plugin: sync markdown notes from a GitHub repo over Wi-Fi
+author=denialbb
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/denialbb/syncnotes.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/syncnotes.koplugin/README.md
+readme_hash=1f74af06dc4d9b66a86b9da2fcd7879aa6f3557f
+source_type=source
+source_url=https://codeload.github.com/denialbb/syncnotes.koplugin/zip/refs/heads/main

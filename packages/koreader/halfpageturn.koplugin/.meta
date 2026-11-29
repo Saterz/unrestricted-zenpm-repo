@@ -1,0 +1,23 @@
+# Halfpageturn plugin for KOReader
+# https://github.com/victorchauvet31-beep/Halfpageturn.koplugin
+# zenpm:auto-scraped
+id=halfpageturn
+name=Halfpageturn
+version=1.0.0
+description=KOReader plugin: two-step half-page turns for sheet music, like forScore. Per-page activation, draggable divider, flash-free partial refresh.
+author=victorchauvet31-beep
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/victorchauvet31-beep/Halfpageturn.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-29T19:51:05Z
+readme_url=packages/koreader/halfpageturn.koplugin/README.md
+readme_hash=3c6166815ab8728efcbaebe8f2177dabc399e0f5
+release_notes_url=packages/koreader/halfpageturn.koplugin/RELEASE_NOTES.md
+release_notes_hash=1265695b3b0709b48aebcb3211fa323fc0f54e4061cefdbd69514f3411275fa7
+releases=[{"tag_name":"V1.0.0","assets":[{"name":"halfpageturn.koplugin.zip","url":"https://github.com/victorchauvet31-beep/Halfpageturn.koplugin/releases/download/V1.0.0/halfpageturn.koplugin.zip","size":11484,"digest":"sha256:6eb408527caa35cedad2998c196baa5b673fa21358ef3711c7afbf76a5a2b2fd"}],"name":"Half page turn"}]
+source_type=release
+source_asset=halfpageturn.koplugin.zip
+size=11484

@@ -1,0 +1,18 @@
+# Musicplayer plugin for KOReader
+# https://github.com/TRF223/musicplayer.koplugin
+# zenpm:auto-scraped
+id=musicplayer
+name=Musicplayer
+version=source
+description=Play music with mplayer from KOReader's file browser. Tap a song, the folder becomes the playlist. Made for the Kindle Keyboard (K3).
+author=TRF223
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/TRF223/musicplayer.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/musicplayer.koplugin/README.md
+readme_hash=009d696249696ffe18e8a19133ff5c7207464504
+source_type=source
+source_url=https://codeload.github.com/TRF223/musicplayer.koplugin/zip/refs/heads/main

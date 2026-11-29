@@ -1,0 +1,18 @@
+# Grep plugin for KOReader
+# https://github.com/5ecret99/grep.koplugin
+# zenpm:auto-scraped
+id=grep
+name=Grep
+version=source
+description=
+author=5ecret99
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/5ecret99/grep.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/grep.koplugin/README.md
+readme_hash=6fdf567e48d4638a1ce7af2f1686679f95ba2a43
+source_type=source
+source_url=https://codeload.github.com/5ecret99/grep.koplugin/zip/refs/heads/main

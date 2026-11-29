@@ -1,0 +1,18 @@
+# Koreader Plugin Screenlock plugin for KOReader
+# https://github.com/fahim-ahmed05/koreader-plugin-screenlock
+# zenpm:auto-scraped
+id=koreader-plugin-screenlock
+name=Koreader Plugin Screenlock
+version=source
+description=Simple KOReader plugin that adds a password prompt when the device wakes from sleep.
+author=fahim-ahmed05
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fahim-ahmed05/koreader-plugin-screenlock
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-plugin-screenlock.koplugin/README.md
+readme_hash=e95ff4d5f6b8bb924a99132044255baf3731db3c
+source_type=source
+source_url=https://codeload.github.com/fahim-ahmed05/koreader-plugin-screenlock/zip/refs/heads/main

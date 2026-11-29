@@ -1,0 +1,18 @@
+# Autosuspend Fork plugin for KOReader
+# https://github.com/fvelsg/autosuspend-fork.koplugin
+# zenpm:auto-scraped
+id=autosuspend-fork
+name=Autosuspend Fork
+version=source
+description=This is an alternative to the default autosuspend plugin with some changes to make the disable function works properly on kindles
+author=fvelsg
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fvelsg/autosuspend-fork.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/autosuspend-fork.koplugin/README.md
+readme_hash=a611fd35a2cee87120af697f3ad2dc4a400d3922
+source_type=source
+source_url=https://codeload.github.com/fvelsg/autosuspend-fork.koplugin/zip/refs/heads/main

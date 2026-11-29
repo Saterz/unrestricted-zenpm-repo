@@ -1,0 +1,18 @@
+# Excludehistory plugin for KOReader
+# https://github.com/jperon/excludehistory.koplugin
+# zenpm:auto-scraped
+id=excludehistory
+name=Excludehistory
+version=source
+description=KOReader plugin to exclude books from history/statistics
+author=jperon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jperon/excludehistory.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/excludehistory.koplugin/README.md
+readme_hash=d4248f756e02801d9ea12b9940708b5dc637ca2f
+source_type=source
+source_url=https://codeload.github.com/jperon/excludehistory.koplugin/zip/refs/heads/master

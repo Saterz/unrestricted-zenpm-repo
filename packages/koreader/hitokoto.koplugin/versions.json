@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.0.1","assets":[{"name":"hitokoto.koplugin.zip","url":"https://github.com/AronnaxM/hitokoto.koplugin/releases/download/v0.0.1/hitokoto.koplugin.zip","size":889290,"digest":"sha256:4c60f02303e900f08f78b1249b32d85847a866ae992957f0e98f6ebb4c8a67f3"}],"name":"Plugin Release"}]
+}

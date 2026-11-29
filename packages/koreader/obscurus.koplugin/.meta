@@ -1,0 +1,23 @@
+# Obscurus plugin for KOReader
+# https://github.com/jopidovba-a11y/Obscurus.koplugin
+# zenpm:auto-scraped
+id=obscurus
+name=Obscurus
+version=1.1
+description=Custom dashboard for koreader
+author=jopidovba-a11y
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/Obscurus.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T03:41:54Z
+readme_url=packages/koreader/obscurus.koplugin/README.md
+readme_hash=22fc8c03ae82b4952f22fc2b4563dd1b0f5dd839
+release_notes_url=packages/koreader/obscurus.koplugin/RELEASE_NOTES.md
+release_notes_hash=286777abac264f8d67fed260f77d55f56646d30f4963f67b62c0b5673fd3be9e
+releases=[{"tag_name":"v1.1","assets":[{"name":"obscurusv1.1.zip","url":"https://github.com/jopidovba-a11y/Obscurus.koplugin/releases/download/v1.1/obscurusv1.1.zip","size":72068,"digest":"sha256:549ea971a1a1b6681c40842eb5796bdf2a3ea3bc6da75575a54cfcc5e45a8d75"}]},{"tag_name":"v1.0","assets":[{"name":"Obscurus.zip","url":"https://github.com/jopidovba-a11y/Obscurus.koplugin/releases/download/v1.0/Obscurus.zip","size":71645,"digest":"sha256:a6293196888ef37652646dfeb5219132d0b0e60cc3be6b1fbf4bfe30e6a0fde4"}],"name":"v1.0"}]
+source_type=release
+source_asset=obscurusv1.1.zip
+size=72068

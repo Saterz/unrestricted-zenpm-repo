@@ -1,0 +1,23 @@
+# Magnets plugin for KOReader
+# https://github.com/t2ym5u/magnets.koplugin
+# zenpm:auto-scraped
+id=magnets
+name=Magnets
+version=1.3.5
+description=KOReader plugin: magnets
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/magnets.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:21Z
+readme_url=packages/koreader/magnets.koplugin/README.md
+readme_hash=73307d292c08f57f5ae8ea357b1fee2a70b7b2c0
+release_notes_url=packages/koreader/magnets.koplugin/RELEASE_NOTES.md
+release_notes_hash=ce1aa12db16fa57592a5152c5961fb69ebccb3f1eaa3d0d8cd43a1b36d7cb743
+releases=[{"tag_name":"v1.3.5","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.3.5/magnets.koplugin.zip","size":168129,"digest":"sha256:f359ff565978b89ef4e6a1eed0cf268a6e99a99fb0e5f7addc49803c049dbc6e"}],"name":"v1.3.5"},{"tag_name":"v1.3.4","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.3.4/magnets.koplugin.zip","size":163014,"digest":"sha256:c6bcfed93d6b227795e7d9fdb7bb124c1b59f27362f9d080780e53a3c206519b"}],"name":"v1.3.4"},{"tag_name":"v1.3.3","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.3.3/magnets.koplugin.zip","size":160892,"digest":"sha256:0d45d41a6b519c70dc8d9af3dbbef2ce06c867268bd3d9a861d4572bd5c70289"}],"name":"v1.3.3"},{"tag_name":"v1.3.2","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.3.2/magnets.koplugin.zip","size":158433,"digest":"sha256:b0a0d95b7d7a92d10422aa376acd510d924b30b62a55ed2fa6cb22232b3ae1a9"}],"name":"v1.3.2"},{"tag_name":"v1.3.1","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.3.1/magnets.koplugin.zip","size":156849,"digest":"sha256:e86d897938e914177a3b82a13fbae686238325e3a2482eb4f37714add1db4ad8"}],"name":"v1.3.1"},{"tag_name":"v1.3.0","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.3.0/magnets.koplugin.zip","size":146495,"digest":"sha256:959bacacc1d629b72aeac1fe312bd02323df327a0c99d4204117e04a3cf5c6f1"}],"name":"v1.3.0"},{"tag_name":"v1.2.1","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.2.1/magnets.koplugin.zip","size":144618,"digest":"sha256:d6498e3d3cbc4df57db1b35788a0245b5b9bb9e949d7d32e7a33ea0cedd31c10"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.2.0/magnets.koplugin.zip","size":137253,"digest":"sha256:4aa3ceca928c5f13c829216755f37c6cb165438f0eba37a3be2058dbd64677ea"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.1.0/magnets.koplugin.zip","size":132187,"digest":"sha256:c26980039e958007769e8d3f32e135b00a447ff6bce70430db4dcf4920f29d20"}],"name":"v1.1.0"},{"tag_name":"v1.0.4","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.0.4/magnets.koplugin.zip","size":125402,"digest":"sha256:fca764e0023d31e290283cc46db22cdb4f0a65c4eaa5dddbf43a9e433e405f14"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.0.3/magnets.koplugin.zip","size":120573,"digest":"sha256:534ef92c091f5e032a36cd7dad15e7b92bc4904dc5e8b67ad02470fd5a8b6a66"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.0.2/magnets.koplugin.zip","size":112871,"digest":"sha256:80b084e4d15d463808bcfe73b6a1042017b8b4cfc8ec943dcb153aebde6cb83a"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.0.1/magnets.koplugin.zip","size":105334,"digest":"sha256:370bc3ba762975adc67838852026b8077b2aa51bd1a4a71ec924992c0a835f55"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"magnets.koplugin.zip","url":"https://github.com/t2ym5u/magnets.koplugin/releases/download/v1.0.0/magnets.koplugin.zip","size":104110,"digest":"sha256:9362b21093edbcb878152e83f1396f6b6c9b17d970683b9e5f3a3cd5dff2c6ff"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=magnets.koplugin.zip
+size=168129

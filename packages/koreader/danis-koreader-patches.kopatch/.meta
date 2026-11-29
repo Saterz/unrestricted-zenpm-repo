@@ -1,0 +1,29 @@
+# Danis Koreader Patches patch for KOReader
+# https://github.com/dani84bs/danis-koreader-patches
+# zenpm:auto-scraped
+id=danis-koreader-patches
+name=Danis Koreader Patches
+version=source
+description=
+author=dani84bs
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/dani84bs/danis-koreader-patches
+stars=0
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/danis-koreader-patches.kopatch/README.md
+readme_hash=9480a37f629b1544e98b4c5bba434e3321065c03
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-beforesleep.lua
+assets.0.url=https://raw.githubusercontent.com/dani84bs/danis-koreader-patches/main/2-beforesleep.lua
+assets.0.size=7008
+assets.1.arch=any
+assets.1.asset=2-profiles-network-condition.lua
+assets.1.url=https://raw.githubusercontent.com/dani84bs/danis-koreader-patches/main/2-profiles-network-condition.lua
+assets.1.size=7932
+assets.2.arch=any
+assets.2.asset=2-sendevent-broadcast-fallback.lua
+assets.2.url=https://raw.githubusercontent.com/dani84bs/danis-koreader-patches/main/2-sendevent-broadcast-fallback.lua
+assets.2.size=3666

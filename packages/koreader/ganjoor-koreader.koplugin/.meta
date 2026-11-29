@@ -1,0 +1,18 @@
+# Ganjoor Koreader plugin for KOReader
+# https://github.com/shahri7ar/Ganjoor-KOreader
+# zenpm:auto-scraped
+id=ganjoor-koreader
+name=Ganjoor Koreader
+version=source
+description=پلاگین شعر فارسی
+author=shahri7ar
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/shahri7ar/Ganjoor-KOreader
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ganjoor-koreader.koplugin/README.md
+readme_hash=2ab26f8b2a7cf8d1e8de099cda0688700ee73600
+source_type=source
+source_url=https://codeload.github.com/shahri7ar/Ganjoor-KOreader/zip/refs/heads/main

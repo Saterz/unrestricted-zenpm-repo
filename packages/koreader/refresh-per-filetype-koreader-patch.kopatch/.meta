@@ -1,0 +1,25 @@
+# Refresh Per Filetype Koreader Patch patch for KOReader
+# https://github.com/jopidovba-a11y/Refresh-per-filetype---Koreader-patch
+# zenpm:auto-scraped
+id=refresh-per-filetype-koreader-patch
+name=Refresh Per Filetype Koreader Patch
+version=patch1.0
+description=A koreader patch that remembers the "Full refresh rate" setting per file type.
+author=jopidovba-a11y
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/Refresh-per-filetype---Koreader-patch
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-10-07T03:36:05Z
+readme_url=packages/koreader/refresh-per-filetype-koreader-patch.kopatch/README.md
+readme_hash=1ba29717316ab1ab778d44056671f2241b5989ea
+release_notes_url=packages/koreader/refresh-per-filetype-koreader-patch.kopatch/RELEASE_NOTES.md
+release_notes_hash=4b354cb6cf945a6ebea93dc60b83f22e3dd22c72ed60be7b236ecb616d6b05af
+releases=[{"tag_name":"patch1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jopidovba-a11y/Refresh-per-filetype---Koreader-patch/zipball/patch1.0"}],"name":"2-refresh-per-filetype.lua"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-refresh-per-filetype.lua
+assets.0.url=https://raw.githubusercontent.com/jopidovba-a11y/Refresh-per-filetype---Koreader-patch/main/2-refresh-per-filetype.lua
+assets.0.size=2470

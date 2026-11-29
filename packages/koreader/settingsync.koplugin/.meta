@@ -1,0 +1,18 @@
+# Settingsync plugin for KOReader
+# https://github.com/Cusanity/settingsync.koplugin
+# zenpm:auto-scraped
+id=settingsync
+name=Settingsync
+version=source
+description=
+author=Cusanity
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Cusanity/settingsync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/settingsync.koplugin/README.md
+readme_hash=2ce0b4ac5fb86ca0202c8b215ae9c473e7bd6b32
+source_type=source
+source_url=https://codeload.github.com/Cusanity/settingsync.koplugin/zip/refs/heads/master

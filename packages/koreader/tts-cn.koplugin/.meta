@@ -1,0 +1,18 @@
+# Tts Cn plugin for KOReader
+# https://github.com/RC-APC/tts_cn.koplugin
+# zenpm:auto-scraped
+id=tts-cn
+name=Tts Cn
+version=source
+description=一个用于kindle3的多音色读书插件（需后端配置）
+author=RC-APC
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/RC-APC/tts_cn.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tts-cn.koplugin/README.md
+readme_hash=531eb924032cb427133d8b690645057d22df8d45
+source_type=source
+source_url=https://codeload.github.com/RC-APC/tts_cn.koplugin/zip/refs/heads/main

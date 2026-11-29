@@ -1,0 +1,29 @@
+# Calibre To Koreader Metadataexporter plugin for KOReader
+# https://github.com/AvatoAvenue/calibre-to-koreader_metadataexporter
+# zenpm:auto-scraped
+id=calibre-to-koreader-metadataexporter
+name=Calibre To Koreader Metadataexporter
+version=1.0
+description=Extracts Calibre metadata (series, series index, language) from PDF files into KOReader metadata
+author=AvatoAvenue
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AvatoAvenue/calibre-to-koreader_metadataexporter
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-03T00:56:07Z
+readme_url=packages/koreader/calibre-to-koreader-metadataexporter.koplugin/README.md
+readme_hash=6060301c0cef498698d2bfaaa40442f9b22d79d9
+release_notes_url=packages/koreader/calibre-to-koreader-metadataexporter.koplugin/RELEASE_NOTES.md
+release_notes_hash=097d6199594e0f1a5424f9dd8297d71809dc65618178d18dfbbdaa399ff0ed6a
+releases=[{"tag_name":"1.0","assets":[{"name":"pdfmeta.zip","url":"https://github.com/AvatoAvenue/calibre-to-koreader_metadataexporter/releases/download/1.0/pdfmeta.zip","size":10612,"digest":"sha256:441409ae98e12159a3921870adbfb1e5cc182781d2191c48783b029bc33b2470"},{"name":"calibre_mod.zip","url":"https://github.com/AvatoAvenue/calibre-to-koreader_metadataexporter/releases/download/1.0/calibre_mod.zip","size":21225,"digest":"sha256:72e5d682228d6b11a80f096b4ceb98d4da96ea939a24e95f558dc18ce2a024eb"}],"name":"1.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=pdfmeta.zip
+assets.0.url=https://github.com/AvatoAvenue/calibre-to-koreader_metadataexporter/releases/download/1.0/pdfmeta.zip
+assets.0.size=10612
+assets.1.arch=any
+assets.1.asset=calibre_mod.zip
+assets.1.url=https://github.com/AvatoAvenue/calibre-to-koreader_metadataexporter/releases/download/1.0/calibre_mod.zip
+assets.1.size=21225

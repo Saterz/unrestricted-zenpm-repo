@@ -1,0 +1,23 @@
+# Netwalk plugin for KOReader
+# https://github.com/t2ym5u/netwalk.koplugin
+# zenpm:auto-scraped
+id=netwalk
+name=Netwalk
+version=1.1.7
+description=KOReader plugin: netwalk
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/netwalk.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:51Z
+readme_url=packages/koreader/netwalk.koplugin/README.md
+readme_hash=4a7338dd873a0e210e581ea5b0e65793a16735bf
+release_notes_url=packages/koreader/netwalk.koplugin/RELEASE_NOTES.md
+release_notes_hash=a8c644d1dce31cc08d3aac48c437b0e41314fd93c194c0ae95de02ba3c809ed3
+releases=[{"tag_name":"v1.1.7","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.7/netwalk.koplugin.zip","size":142194,"digest":"sha256:88ca0010ee941d2a6bd265ed4dd79ce52a7c135a839a738661f935f225ca8d13"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.6/netwalk.koplugin.zip","size":137069,"digest":"sha256:78942a857cd4a33c286e50fcfe28b73e52e18f1bf4625c1e7b20bfc14281d746"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.5/netwalk.koplugin.zip","size":134942,"digest":"sha256:92cda1c767eab15ebd43a5a10ba7626da9bb3f4f0ca3bccf315da5879f36d197"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.4/netwalk.koplugin.zip","size":132481,"digest":"sha256:b391c898b2ef687600151deddd1add428e6005edd7b7e2b2b33e4c213d7853ca"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.3/netwalk.koplugin.zip","size":130899,"digest":"sha256:af1e5f57fd8b36e90d97a3fb0db7644e84d0fc5a3c15a19e789a176c28749633"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.2/netwalk.koplugin.zip","size":120548,"digest":"sha256:20fe09b5cec209d2811261442aa8f096fa0c6374b7ece383d6162e6ee57f95c1"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.1/netwalk.koplugin.zip","size":113182,"digest":"sha256:9f8c9b200228627c5ef7fb580f08d68675da796d18ef377434e20881ca638eb2"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.1.0/netwalk.koplugin.zip","size":112417,"digest":"sha256:0a4870e5f957ff9828037b340087ee02ae8d74680982e926e3a9823081e904ae"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.0.3/netwalk.koplugin.zip","size":108123,"digest":"sha256:0e2aa7917fcd38ac7fd3d7a2555e3cede416c03c042afafc5c8240a0d8d01d56"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.0.2/netwalk.koplugin.zip","size":103292,"digest":"sha256:4e0f4ac5c9f1c11880bcc0764ef8cfc5df0a07e93f8d91e55fe962cb88893edc"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.0.1/netwalk.koplugin.zip","size":95590,"digest":"sha256:fe0fe57aa2f2ffa15177aa50a677ea63cd6afb2af983fafcb91d4bb47b22a792"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"netwalk.koplugin.zip","url":"https://github.com/t2ym5u/netwalk.koplugin/releases/download/v1.0.0/netwalk.koplugin.zip","size":87083,"digest":"sha256:0dfd53a05fb539de5762a15328f79d631b9477b2032520bdaa17ffce5b7dd9a4"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=netwalk.koplugin.zip
+size=142194

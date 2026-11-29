@@ -1,0 +1,18 @@
+# Readerbrowser plugin for KOReader
+# https://github.com/reinowis/readerbrowser.koplugin
+# zenpm:auto-scraped
+id=readerbrowser
+name=Readerbrowser
+version=source
+description=Browse the web in reader or text mode inside KOReader
+author=reinowis
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/reinowis/readerbrowser.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readerbrowser.koplugin/README.md
+readme_hash=aec817ab18e7a69147af19da29e09b3c9bea0742
+source_type=source
+source_url=https://codeload.github.com/reinowis/readerbrowser.koplugin/zip/refs/heads/main

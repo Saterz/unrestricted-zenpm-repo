@@ -1,0 +1,18 @@
+# Copyparty plugin for KOReader
+# https://github.com/noame19/copyparty.koplugin
+# zenpm:auto-scraped
+id=copyparty
+name=Copyparty
+version=source
+description=Turn your KOReader device into a file server (HTTP + WebDAV + FTP) using bundled copyparty Python script.
+author=noame19
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/noame19/copyparty.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/copyparty.koplugin/README.md
+readme_hash=2f65b7b895713038b3127a96dbcbea15e088a41c
+source_type=source
+source_url=https://codeload.github.com/noame19/copyparty.koplugin/zip/refs/heads/main

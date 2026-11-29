@@ -1,0 +1,18 @@
+# Bilicomics plugin for KOReader
+# https://github.com/moooyo/bilicomics.koplugin
+# zenpm:auto-scraped
+id=bilicomics
+name=Bilicomics
+version=source
+description=
+author=moooyo
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/moooyo/bilicomics.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bilicomics.koplugin/README.md
+readme_hash=01fe657da4be511ab48de2b2cf12e44e9aee0c86
+source_type=source
+source_url=https://codeload.github.com/moooyo/bilicomics.koplugin/zip/refs/heads/main

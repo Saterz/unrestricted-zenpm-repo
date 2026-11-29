@@ -1,0 +1,18 @@
+# Karako Extended plugin for KOReader
+# https://github.com/daviesgeek/KaraKo-Extended
+# zenpm:auto-scraped
+id=karako-extended
+name=Karako Extended
+version=source
+description=Use Karakeep on your Kobo eReader
+author=daviesgeek
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/daviesgeek/KaraKo-Extended
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/karako-extended.koplugin/README.md
+readme_hash=29c39fc65cbfb90620d9f229667bd19c249de098
+source_type=source
+source_url=https://codeload.github.com/daviesgeek/KaraKo-Extended/zip/refs/heads/main

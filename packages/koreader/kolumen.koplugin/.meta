@@ -1,0 +1,23 @@
+# Kolumen plugin for KOReader
+# https://github.com/xmb03/kolumen.koplugin
+# zenpm:auto-scraped
+id=kolumen
+name=Kolumen
+version=1.1.0
+description=KOReader plugin for continuous real-time brightness control via vertical swipe gestures
+author=xmb03
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/xmb03/kolumen.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-03T14:39:00Z
+readme_url=packages/koreader/kolumen.koplugin/README.md
+readme_hash=6626df4e3cb0aa34e17e8c2d80dba057019a92e4
+release_notes_url=packages/koreader/kolumen.koplugin/RELEASE_NOTES.md
+release_notes_hash=8c8362d6d33ef76582de961ba158bffce3d89484bd8dbbc2ec4e4cd547459a75
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"kolumen.koplugin.zip","url":"https://github.com/xmb03/kolumen.koplugin/releases/download/v1.1.0/kolumen.koplugin.zip","size":26871,"digest":"sha256:70bb2ae2bacdae4339121da93a17e607508fab3fccb7d9c0e5a971bd450fefa4"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=kolumen.koplugin.zip
+size=26871

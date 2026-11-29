@@ -1,69 +1,54 @@
-# syncthing.koplugin
+# Syncthing KOReader Plugin
 
-A [KOReader](https://koreader.rocks/) plugin that runs [Syncthing](https://syncthing.net/) directly on your e-reader (Kindle or Kobo), letting you sync books and files over your local network without a computer.
+Run Syncthing from within KOReader. This plugin adds a menu item to start and stop the Syncthing service in the *Network* section of the KOReader menu.
 
-## Features
-
-- Start / stop Syncthing from the KOReader tools menu
-- Auto-download — detects device architecture (ARM / ARM64) and fetches the correct binary from GitHub releases
-- Connection info — shows the Web UI URL so you can configure sync from a browser on another device
-- Sync status — quick view of folder sync progress
-- Automatically enables Wi-Fi if needed
-- Opens firewall on Kindle (`iptables`); no-op on Kobo where it isn't needed
+Tested on Kobo Sage. It probably works on other devices if the dependencies (mainly [start-stop-daemon](https://busybox.net/downloads/BusyBox.html#start_stop_daemon), [ifconfig](https://busybox.net/downloads/BusyBox.html#ifconfig)) are available, but Kindle likely needs some firewall rules.
 
 ## Installation
 
-### Via Updates Manager (recommended)
+1. Copy this repository (at least *_meta.lua* and *main.lua*) into the *plugins/syncthing.koplugin* directory of your KOReader installation. 
+2. Download a Syncthing binary appropriate for your device from [the Syncthing website](https://syncthing.net/downloads/#base-syncthing) (most likely ARM (32-bit) for many e-readers). Extract the archive and copy the *syncthing* binary to the *plugins/syncthing.koplugin* directory.
 
-If you already have the [Updates Manager](https://github.com/advokatb/updatesmanager.koplugin) plugin installed, add this to your `KOReader/settings/updatesmanager_config.json`:
+Done! Restart KOReader and you should find the Syncthing option in the *Network* section under the gear icon in the top menu. After starting Syncthing, you can use the web GUI to configure it (see the [next section](#configuration)).
 
-```json
-{
-  "plugins": [
-    {
-      "owner": "bps",
-      "repo": "syncthing.koplugin",
-      "description": "Syncthing plugin"
-    }
-  ]
-}
-```
+## Configuration
 
-Then check for updates in **☰ → Tools → Updates Manager → Plugins → Check for Updates**.
+By default, the Syncthing GUI is only available on the localhost through <https://localhost:8384>. To access the GUI from a different device, there are two options.
 
-### Manual
+1. (Preferred) Use SSH port forwarding to connect through SSH. Start the SSH Server in KOReader and connect using this command:
 
-1. Download the latest release ZIP from [Releases](https://github.com/bps/syncthing.koplugin/releases).
-2. Extract the `syncthing.koplugin` folder into your KOReader `plugins/` directory:
-   - **Kobo:** `/mnt/onboard/.adds/koreader/plugins/`
-   - **Kindle:** `/mnt/us/koreader/plugins/`
-3. Restart KOReader.
-4. Open the menu: **☰ → Tools → Syncthing → Download binary**.
-5. Once downloaded: **☰ → Tools → Syncthing → Start Syncthing**.
-6. Open the Syncthing Web UI in a browser on another device (the URL is shown in *Connection info*).
+   ```sh
+   ssh -L18384:127.0.0.1:8384 root@<your device ip>
+   ```
 
-## Directory layout
+   This forwards your local port 18384 to the e-readers port 8384 on localhost where Syncthing is listening. As long as the SSH session is open, you can access the GUI through <https://localhost:18384>.
 
-```
-syncthing.koplugin/
-├── main.lua          # plugin entry point
-├── _meta.lua         # version metadata (used by Updates Manager)
-├── cacert.pem        # Mozilla CA bundle (for Kobo, which lacks a system CA store)
-├── bin/
-│   └── syncthing     # binary (auto-downloaded or user-provided, not checked in)
-├── LICENSE
-└── README.md
-```
+2. Update the *gui* > *address* element in *settings/syncthing/config.xml* to have Syncthing listen on 0.0.0.0:8384:
+   
+   ```xml
+       <gui enabled="true">
+           <address>0.0.0.0:8384</address>
+       </gui>
+   ```
 
-Syncthing's config, keys, and index database are stored under KOReader's settings directory (`settings/syncthing/`), not inside the plugin, so they survive plugin updates.
+   This will make the Syncthing GUI available to all devices on the network, so make sure you set a username and strong password in the GUI!
 
-## Notes
+The Syncthing configuration files, log files and other data are all stored in *settings/syncthing* in the KOReader directory.
 
-- The Syncthing binary is *not* included — the plugin downloads it on first use (**☰ → Tools → Syncthing → Download binary**). If auto-download fails (no HTTPS support, rate-limited, etc.), you can [install it manually](https://syncthing.net/downloads/): download the Linux ARM or ARM64 build, extract the `syncthing` binary to `syncthing.koplugin/bin/syncthing`, and `chmod +x` it.
-- Syncthing's `--home` is set to `settings/syncthing/` under KOReader's data directory. It stores `config.xml`, TLS keys, and the index database. Back it up if you want to preserve your device ID and folder configs.
-- The Web UI listens on `0.0.0.0:8384` (all interfaces). The first time you open it, Syncthing will prompt you to set a password. *Do that* — anyone on your network can reach the UI otherwise.
-- Syncthing can use significant CPU and battery. Stop it when you're done syncing.
+## Troubleshooting
 
-## License
+- The Syncthing menu item does not appear after installation.
 
-This project is licensed under the [GNU Affero General Public License v3.0](LICENSE), the same license used by KOReader.
+  First, restart KOReader. If that doesn't help, check if you correctly installed the Syncthing binary. The *syncthing.koplugin* directory should contain (at least) three files: *_meta.lua*, *main.lua* and *syncthing*. Finally, it may be the case that your device does not have the *start-stop-daemon* command available, which we use to run Syncthing as a background process.
+
+- Syncthing stops after a moment: the checkbox uncheks itself after reopening the menu.
+  
+  This means that Syncthing is unable to start up. Have a look at the Syncthing log files at *settings/syncthing/syncthing.log* to find out why Syncthing is unable to start.
+
+- Syncthing is unable to connect to discovery servers.
+
+  Your device may be missing the appropriate CA certificates. Copy the `/etc/ssl/certs/ca-certificates.crt` from any recent Linux installation to the same location on your device. ([Source](https://anarc.at/hardware/tablet/kobo-clara-hd/#install-syncthing), works on Kobo.)
+
+---
+
+This code is primarily based on [SSH.koplugin](https://github.com/koreader/koreader/tree/master/plugins/SSH.koplugin), available under the [AGPL-3.0 license](https://github.com/koreader/koreader/blob/master/COPYING).

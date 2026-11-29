@@ -1,0 +1,22 @@
+# Mangapinch plugin for KOReader
+# https://github.com/LoShady/MangaPinch.koplugin
+# zenpm:auto-scraped
+id=mangapinch
+name=Mangapinch
+version=1.0.0
+description=KOReader plugin to search and download Italian manga as CBZ files.
+author=LoShady
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/LoShady/MangaPinch.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-26T10:35:51Z
+readme_url=packages/koreader/mangapinch.koplugin/README.md
+readme_hash=3eadb8082f36545dc2d8c6cef9679d16823d1a74
+release_notes_url=packages/koreader/mangapinch.koplugin/RELEASE_NOTES.md
+release_notes_hash=41db5fbd11179ab372efa95cd6580f05e4ecff1e31c9f2c3520bdeaae442d3d3
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/LoShady/MangaPinch.koplugin/zipball/v1.0.0"}],"name":"MangaPinch v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/LoShady/MangaPinch.koplugin/zip/refs/heads/main

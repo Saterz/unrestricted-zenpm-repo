@@ -1,0 +1,18 @@
+# Koreader Break Timer plugin for KOReader
+# https://github.com/jwillikers/koreader-break-timer
+# zenpm:auto-scraped
+id=koreader-break-timer
+name=Koreader Break Timer
+version=source
+description=A break timer for KOReader
+author=jwillikers
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jwillikers/koreader-break-timer
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-break-timer.koplugin/README.md
+readme_hash=0a3df9a544df83eaae5596c9e35aa49fbac85f2e
+source_type=source
+source_url=https://codeload.github.com/jwillikers/koreader-break-timer/zip/refs/heads/main

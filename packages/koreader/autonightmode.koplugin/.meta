@@ -1,0 +1,22 @@
+# Autonightmode plugin for KOReader
+# https://github.com/rayanestefani8-collab/autonightmode.koplugin
+# zenpm:auto-scraped
+id=autonightmode
+name=Autonightmode
+version=1.1.0
+description=Plugin for [KOReader](https://github.com/koreader/koreader) that automatically enables and disables night mode at configurable times, with support for light temperature and brightness control.
+author=rayanestefani8-collab
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/rayanestefani8-collab/autonightmode.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-29T13:47:44Z
+readme_url=packages/koreader/autonightmode.koplugin/README.md
+readme_hash=79fc65a96ff62904a213595563a2d53d23bd5d4c
+release_notes_url=packages/koreader/autonightmode.koplugin/RELEASE_NOTES.md
+release_notes_hash=ebe915cfa306143ed072f3631e9f3cd9641ca5938e7ec618bdf8193d459f0eb2
+releases=[{"tag_name":"1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rayanestefani8-collab/autonightmode.koplugin/zipball/1.1.0"}],"name":"Versão 1.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/rayanestefani8-collab/autonightmode.koplugin/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"kolumen.koplugin.zip","url":"https://github.com/xmb03/kolumen.koplugin/releases/download/v1.1.0/kolumen.koplugin.zip","size":26871,"digest":"sha256:70bb2ae2bacdae4339121da93a17e607508fab3fccb7d9c0e5a971bd450fefa4"}],"name":"v1.1.0"}]
+}

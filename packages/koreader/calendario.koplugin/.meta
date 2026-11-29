@@ -1,0 +1,22 @@
+# Calendario plugin for KOReader
+# https://github.com/dejalavidavolar/calendario.koplugin
+# zenpm:auto-scraped
+id=calendario
+name=Calendario
+version=calendario
+description=Plugin de calendario para koreader
+author=dejalavidavolar
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dejalavidavolar/calendario.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T21:29:13Z
+readme_url=packages/koreader/calendario.koplugin/README.md
+readme_hash=9e475836a153494df0823e47f9a7f9c1a24eca7b
+release_notes_url=packages/koreader/calendario.koplugin/RELEASE_NOTES.md
+release_notes_hash=93910ee6b0f857560cc3117d8ce38ce79f2447922275d16ee9050ceb13cd17fb
+releases=[{"tag_name":"calendario","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/dejalavidavolar/calendario.koplugin/zipball/calendario"}]}]
+source_type=source
+source_url=https://codeload.github.com/dejalavidavolar/calendario.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Readstreak plugin for KOReader
+# https://github.com/progremir/readstreak
+# zenpm:auto-scraped
+id=readstreak
+name=Readstreak
+version=source
+description=KOReader reading stats: WebDAV sync target and dashboard
+author=progremir
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/progremir/readstreak
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readstreak.koplugin/README.md
+readme_hash=1bf4f9a46db70247de026a64bcf831eb10f87df6
+source_type=source
+source_url=https://codeload.github.com/progremir/readstreak/zip/refs/heads/main

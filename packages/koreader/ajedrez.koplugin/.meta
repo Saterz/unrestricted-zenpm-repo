@@ -1,0 +1,18 @@
+# Ajedrez plugin for KOReader
+# https://github.com/dejalavidavolar/ajedrez.koplugin
+# zenpm:auto-scraped
+id=ajedrez
+name=Ajedrez
+version=source
+description=Plugin de ajedrez para koreader
+author=dejalavidavolar
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dejalavidavolar/ajedrez.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ajedrez.koplugin/README.md
+readme_hash=f32d8d8ccc9eeef20f705a52ad9a84b5e7157666
+source_type=source
+source_url=https://codeload.github.com/dejalavidavolar/ajedrez.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Ko Adarkroom plugin for KOReader
+# https://github.com/AnkioTomas/ko-adarkroom
+# zenpm:auto-scraped
+id=ko-adarkroom
+name=Ko Adarkroom
+version=1.1.2
+description=小黑屋 A Dark Room 的 KOReader 插件 / 月读扩展，纯离线 · A Dark Room ported to Lua for KOReader & moon (offline, e-ink)
+author=AnkioTomas
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/AnkioTomas/ko-adarkroom
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-30T15:44:52Z
+readme_url=packages/koreader/ko-adarkroom.koplugin/README.md
+readme_hash=2d5cfdda470ab4d7353d4263e5378eb4a5e9ebca
+release_notes_url=packages/koreader/ko-adarkroom.koplugin/RELEASE_NOTES.md
+release_notes_hash=dfca6034e3a86633440db7f0cd0f2aada5548091e33667632ea6af726a5f1e0a
+releases=[{"tag_name":"v1.1.2","assets":[{"name":"adarkroom.koplugin-1.1.2.zip","url":"https://github.com/AnkioTomas/ko-adarkroom/releases/download/v1.1.2/adarkroom.koplugin-1.1.2.zip","size":142414,"digest":"sha256:32709be7af79d3b14830406414f066b708ce6fbba2a730599b02c62843f794e5"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"adarkroom.koplugin-1.1.1.zip","url":"https://github.com/AnkioTomas/ko-adarkroom/releases/download/v1.1.1/adarkroom.koplugin-1.1.1.zip","size":142416,"digest":"sha256:83bfd278ca1b16b6ac93870caa81cda4164b62971cec313cf89624f93ea24635"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"adarkroom.koplugin-1.1.0.zip","url":"https://github.com/AnkioTomas/ko-adarkroom/releases/download/v1.1.0/adarkroom.koplugin-1.1.0.zip","size":142224,"digest":"sha256:f688c813b0741fa50d3c9974fe00c3760f6ace3b16c8276b5179ff78b339526b"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"adarkroom.koplugin.zip","url":"https://github.com/AnkioTomas/ko-adarkroom/releases/download/v1.0.2/adarkroom.koplugin.zip","size":133307,"digest":"sha256:09a7613e7e3680cebfc1d74dc6f6c4c7fa79e18a5bb9432e65384be9c553e338"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"adarkroom.koplugin.zip","url":"https://github.com/AnkioTomas/ko-adarkroom/releases/download/v1.0.1/adarkroom.koplugin.zip","size":133307,"digest":"sha256:1668c59420cf2024520845c9bbbf401c73d5b498294d92de28a6ad5875ba351d"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"adarkroom.koplugin.zip","url":"https://github.com/AnkioTomas/ko-adarkroom/releases/download/v1.0.0/adarkroom.koplugin.zip","size":131540,"digest":"sha256:218060afd86877959b9c59ce69b7cd95932c4d3ff5bbdccd7835dc4427e34fa1"}],"name":"v1.0.0 · 小黑屋首个版本"}]
+source_type=release
+source_asset=adarkroom.koplugin-1.1.2.zip
+size=142414

@@ -1,0 +1,23 @@
+# Reddle plugin for KOReader
+# https://github.com/DroidThug/reddle.koplugin
+# zenpm:auto-scraped
+id=reddle
+name=Reddle
+version=0.0.1
+description=Reddle for Reddit — a read-only Reddit client for KOReader. Anonymous or signed in, threaded comments, offline archive, e-ink friendly.
+author=DroidThug
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/DroidThug/reddle.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-23T19:51:11Z
+readme_url=packages/koreader/reddle.koplugin/README.md
+readme_hash=f3fb47775131f547b4697ab193984c3f2d31ee2c
+release_notes_url=packages/koreader/reddle.koplugin/RELEASE_NOTES.md
+release_notes_hash=3f761b4240e05d6fd3ec0949f7c973ad7aba7af826bfcd8ee25b822862329f1f
+releases=[{"tag_name":"v0.0.1","assets":[{"name":"reddle.koplugin.zip","url":"https://github.com/DroidThug/reddle.koplugin/releases/download/v0.0.1/reddle.koplugin.zip","size":129539,"digest":"sha256:0df05c636afc00d717491e22dceb5d09c5ffd8683b684f0b1c5557e3f91a454e"}],"name":"v0.0.1"}]
+source_type=release
+source_asset=reddle.koplugin.zip
+size=129539

@@ -1,0 +1,23 @@
+# Hitokoto plugin for KOReader
+# https://github.com/AronnaxM/hitokoto.koplugin
+# zenpm:auto-scraped
+id=hitokoto
+name=Hitokoto
+version=0.0.1
+description=KOReader plugin that displays Hitokoto on your sleep screen.
+author=AronnaxM
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AronnaxM/hitokoto.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-10T12:20:21Z
+readme_url=packages/koreader/hitokoto.koplugin/README.md
+readme_hash=16aa0eeaf7c5e21e3b322d8122aba30a043251f8
+release_notes_url=packages/koreader/hitokoto.koplugin/RELEASE_NOTES.md
+release_notes_hash=93e89471d90cfefe54e9ffcebb2e5158895ffd33fe1f8928326af3b62524790a
+releases=[{"tag_name":"v0.0.1","assets":[{"name":"hitokoto.koplugin.zip","url":"https://github.com/AronnaxM/hitokoto.koplugin/releases/download/v0.0.1/hitokoto.koplugin.zip","size":889290,"digest":"sha256:4c60f02303e900f08f78b1249b32d85847a866ae992957f0e98f6ebb4c8a67f3"}],"name":"Plugin Release"}]
+source_type=release
+source_asset=hitokoto.koplugin.zip
+size=889290

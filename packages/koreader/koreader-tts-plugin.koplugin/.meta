@@ -1,0 +1,23 @@
+# Koreader Tts Plugin plugin for KOReader
+# https://github.com/maiquocthinh/koreader-tts-plugin
+# zenpm:auto-scraped
+id=koreader-tts-plugin
+name=Koreader Tts Plugin
+version=0.0.1
+description=An OpenAI-compatible Text-to-Speech plugin for KOReader, powered by a native Rust core.
+author=maiquocthinh
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/maiquocthinh/koreader-tts-plugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-12T17:47:25Z
+readme_url=packages/koreader/koreader-tts-plugin.koplugin/README.md
+readme_hash=dcee47a285cf6191cc0516628179f327d57440c9
+release_notes_url=packages/koreader/koreader-tts-plugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=2c4223e6d690f686e829b6e3ce1791c2628aa5bbea329a225bbd70e765779ffb
+releases=[{"tag_name":"0.0.1","assets":[{"name":"koreader_tts.koplugin.zip","url":"https://github.com/maiquocthinh/koreader-tts-plugin/releases/download/0.0.1/koreader_tts.koplugin.zip","size":5415787,"digest":"sha256:1fff00e68f6f80d0dcdea37a771536e1a77e02ee87bb6a39b9508383890acb86"}],"name":"0.0.1"}]
+source_type=release
+source_asset=koreader_tts.koplugin.zip
+size=5415787

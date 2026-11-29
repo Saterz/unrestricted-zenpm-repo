@@ -1,0 +1,18 @@
+# Shuangpin plugin for KOReader
+# https://github.com/Owaranai/Shuangpin.koplugin
+# zenpm:auto-scraped
+id=shuangpin
+name=Shuangpin
+version=source
+description=Koreader用小鹤双拼
+author=Owaranai
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Owaranai/Shuangpin.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/shuangpin.koplugin/README.md
+readme_hash=861f0f7bf78c8893cba59d18ec8b22efebac4c09
+source_type=source
+source_url=https://codeload.github.com/Owaranai/Shuangpin.koplugin/zip/refs/heads/main

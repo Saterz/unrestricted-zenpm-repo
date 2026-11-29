@@ -1,0 +1,22 @@
+# Libgen Opds plugin for KOReader
+# https://github.com/b-/libgen-opds.koplugin
+# zenpm:auto-scraped
+id=libgen-opds
+name=Libgen Opds
+version=main_2024-08-18-master_2024-07-29
+description=Control libgen-opds from within KOReader
+author=b-
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/b-/libgen-opds.koplugin
+stars=12
+updated_at=2026-11-29T10:54:23Z
+published_at=2024-08-18T10:52:26Z
+readme_url=packages/koreader/libgen-opds.koplugin/README.md
+readme_hash=5af24db52f63c3788596e7e073f4c7716b25d8b6
+release_notes_url=packages/koreader/libgen-opds.koplugin/RELEASE_NOTES.md
+release_notes_hash=c35187815b4370e22ef6a557e2ab41325e8afc02c1925af1ecd2f7bc7e11d5a3
+releases=[{"tag_name":"main_2024-08-18-master_2024-07-29","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/b-/libgen-opds.koplugin/zipball/main_2024-08-18-master_2024-07-29"}],"name":"main_2024-08-18-master_2024-07-29"},{"tag_name":"main_2024-08-06-master_2024-07-29","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/b-/libgen-opds.koplugin/zipball/main_2024-08-06-master_2024-07-29"}],"name":"main_2024-08-06-master_2024-07-29"},{"tag_name":"main_2024-07-29-master_2024-07-29","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/b-/libgen-opds.koplugin/zipball/main_2024-07-29-master_2024-07-29"}],"name":"main_2024-07-29-master_2024-07-29"}]
+source_type=source
+source_url=https://codeload.github.com/b-/libgen-opds.koplugin/zip/refs/heads/main

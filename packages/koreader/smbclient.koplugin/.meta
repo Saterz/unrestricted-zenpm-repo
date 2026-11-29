@@ -1,0 +1,18 @@
+# Smbclient plugin for KOReader
+# https://github.com/tonybenoy/smbclient.koplugin
+# zenpm:auto-scraped
+id=smbclient
+name=Smbclient
+version=source
+description=KOReader plugin: pure-Lua SMB client (SMB 2.0.2-3.1.1, NTLMv2, signing, encryption) to browse shares and download books
+author=tonybenoy
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/tonybenoy/smbclient.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/smbclient.koplugin/README.md
+readme_hash=86e0cdeb5f80c88486f5bf9284e97773c9014047
+source_type=source
+source_url=https://codeload.github.com/tonybenoy/smbclient.koplugin/zip/refs/heads/main

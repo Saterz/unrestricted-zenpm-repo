@@ -1,0 +1,23 @@
+# Watersort plugin for KOReader
+# https://github.com/appy013-tdl/watersort.koplugin
+# zenpm:auto-scraped
+id=watersort
+name=Watersort
+version=watersort-v1.1
+description=An e-ink optimized, monochrome Water Sort Puzzle plugin built natively for KOReader.
+author=appy013-tdl
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/appy013-tdl/watersort.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-23T09:59:35Z
+readme_url=packages/koreader/watersort.koplugin/README.md
+readme_hash=e42fe510bdae042aff8d9869333a202dab4c06f8
+release_notes_url=packages/koreader/watersort.koplugin/RELEASE_NOTES.md
+release_notes_hash=39ec3df7313b2cdc169be4ac5f810b0eeee858d1ec0f16cb42b53ee8bf3c4d3e
+releases=[{"tag_name":"watersort-v1.1","assets":[{"name":"watersort.koplugin.zip","url":"https://github.com/appy013-tdl/watersort.koplugin/releases/download/watersort-v1.1/watersort.koplugin.zip","size":7999,"digest":"sha256:88d34718f1a75af933226251471cfa4075d8b58ff342879c500ec457b10e2dcf"}],"name":"v1.1.0"},{"tag_name":"koreader-plugin","assets":[{"name":"watersort.koplugin.zip","url":"https://github.com/appy013-tdl/watersort.koplugin/releases/download/koreader-plugin/watersort.koplugin.zip","size":6732,"digest":"sha256:b566e31b305f99eace4cef896d3c9a1db370f8ac6eb79213d120c66fc3e2452e"}],"name":"v1.0"}]
+source_type=release
+source_asset=watersort.koplugin.zip
+size=7999

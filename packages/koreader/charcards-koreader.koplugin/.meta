@@ -1,0 +1,18 @@
+# Charcards.Koreader plugin for KOReader
+# https://github.com/poostoon/charcards.koreader
+# zenpm:auto-scraped
+id=charcards-koreader
+name=Charcards.Koreader
+version=source
+description=
+author=poostoon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/poostoon/charcards.koreader
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/charcards-koreader.koplugin/README.md
+readme_hash=8721337412205835f74edfb20634700e15396d6e
+source_type=source
+source_url=https://codeload.github.com/poostoon/charcards.koreader/zip/refs/heads/main

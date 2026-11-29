@@ -1,0 +1,23 @@
+# Koreader Sdr Backup plugin for KOReader
+# https://github.com/komadorirobin/koreader-sdr-backup.koplugin
+# zenpm:auto-scraped
+id=koreader-sdr-backup
+name=Koreader Sdr Backup
+version=1.1.6
+description=Back up and restore KOReader SDR reading state over the local network
+author=komadorirobin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/komadorirobin/koreader-sdr-backup.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-28T18:27:11Z
+readme_url=packages/koreader/koreader-sdr-backup.koplugin/README.md
+readme_hash=aea55997cdb71f6369cd013009f7920baef3cfbc
+release_notes_url=packages/koreader/koreader-sdr-backup.koplugin/RELEASE_NOTES.md
+release_notes_hash=a038663212b48891b22ef83e2030112fd5609a85391b8c4caf44daa38b722033
+releases=[{"tag_name":"v1.1.6","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.6/sdrbackup.koplugin.zip","size":12741,"digest":"sha256:e07f36496be6d251dd0ec3185fe215f0eca59eb81fd48d61fccf270d1b67246a"}],"name":"SDR Backup v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.5/sdrbackup.koplugin.zip","size":12564,"digest":"sha256:de86ed98276e4610ed408024d2d9a8db667e24e97ff568869d8d368f19099b6e"}],"name":"SDR Backup v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.4/sdrbackup.koplugin.zip","size":12349,"digest":"sha256:1c972c96d22d68855a4635eb662217f38f2e60de2421134c709728b4d4bcf0c1"}],"name":"SDR Backup v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.3/sdrbackup.koplugin.zip","size":12327,"digest":"sha256:11880ae35addc097c4dbc58854c94e5bfee38340d7ce223e5059b276df296054"}],"name":"SDR Backup v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.2/sdrbackup.koplugin.zip","size":11883,"digest":"sha256:b27bf146910170a223eb51f7cb4cbb957e9b67512b2f903dd7869a71a89c4943"}],"name":"SDR Backup v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.1/sdrbackup.koplugin.zip","size":11854,"digest":"sha256:b4b34622cf81dc8647f435b382dea6c59aea975a1adc883ef7868aeff2b72e06"}],"name":"SDR Backup v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"sdrbackup.koplugin.zip","url":"https://github.com/komadorirobin/koreader-sdr-backup.koplugin/releases/download/v1.1.0/sdrbackup.koplugin.zip","size":11479,"digest":"sha256:c781a7dbaeedbdc54e12f25fb3bb4e5e71e876dd4a254648a6b411335d31c71e"}],"name":"SDR Backup v1.1.0"}]
+source_type=release
+source_asset=sdrbackup.koplugin.zip
+size=12741

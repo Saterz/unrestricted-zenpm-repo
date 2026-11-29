@@ -1,0 +1,23 @@
+# Zhihudaily plugin for KOReader
+# https://github.com/jsfaint/zhihudaily.koplugin
+# zenpm:auto-scraped
+id=zhihudaily
+name=Zhihudaily
+version=0.2.1
+description=
+author=jsfaint
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jsfaint/zhihudaily.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-18T05:59:59Z
+readme_url=packages/koreader/zhihudaily.koplugin/README.md
+readme_hash=fe6862fe9288f4c7dfe04a7309f74f7c3e1c767d
+release_notes_url=packages/koreader/zhihudaily.koplugin/RELEASE_NOTES.md
+release_notes_hash=44630ef49d330dfc8048739800cc9484eb366620c0c656801a46e0bcf4f60a2f
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"zhihudaily.koplugin-0.2.1.zip","url":"https://github.com/jsfaint/zhihudaily.koplugin/releases/download/v0.2.1/zhihudaily.koplugin-0.2.1.zip","size":19154,"digest":"sha256:2d060b74d6b2e633763ab402eb6414b5180a0b2173895703a2d9520a62c2ab69"}],"name":"zhihudaily.koplugin 0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"zhihudaily.koplugin-0.2.0.zip","url":"https://github.com/jsfaint/zhihudaily.koplugin/releases/download/v0.2.0/zhihudaily.koplugin-0.2.0.zip","size":18404,"digest":"sha256:2c6435e97b16f602af1aa6d22fb3592b9289cf974286dccb42c6414698ab3c44"}],"name":"v0.2.0"}]
+source_type=release
+source_asset=zhihudaily.koplugin-0.2.1.zip
+size=19154

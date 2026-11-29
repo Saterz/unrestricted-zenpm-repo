@@ -1,0 +1,23 @@
+# Send2Ereader plugin for KOReader
+# https://github.com/jadehawk/send2ereader.koplugin
+# zenpm:auto-scraped
+id=send2ereader
+name=Send2Ereader
+version=0.1.1.1
+description=Send books from KOReader or receive books through a Send2Ereader server. Create or join a transfer session, share its code or QR code, and browse the session's books in a cover grid or list.
+author=jadehawk
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/jadehawk/send2ereader.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-03T07:12:22Z
+readme_url=packages/koreader/send2ereader.koplugin/README.md
+readme_hash=efcc01512b44b8e9371e22321cbe8fd139322482
+release_notes_url=packages/koreader/send2ereader.koplugin/RELEASE_NOTES.md
+release_notes_hash=52d36b70f430541633fb13b02c02b32ec30fc2caa583c1d77da3dcaea0f2d72a
+releases=[{"tag_name":"v0.1.1.1","assets":[{"name":"send2ereader.koplugin.zip","url":"https://github.com/jadehawk/send2ereader.koplugin/releases/download/v0.1.1.1/send2ereader.koplugin.zip","size":46465,"digest":"sha256:28d609335d1aeaf388cbddd702d3af5393d2965f20b35afee6302a135dfaa327"}],"name":"v0.1.1.1"},{"tag_name":"v0.1.1","assets":[{"name":"send2ereader.koplugin.zip","url":"https://github.com/jadehawk/send2ereader.koplugin/releases/download/v0.1.1/send2ereader.koplugin.zip","size":45799,"digest":"sha256:5fee67aa4f1966d5e9b944a2dc13c352f10beb409cfe5a59bb8f1a2159d11738"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"send2ereader.koplugin.zip","url":"https://github.com/jadehawk/send2ereader.koplugin/releases/download/v0.1.0/send2ereader.koplugin.zip","size":40835,"digest":"sha256:c6bf8e0f9194916247340b0769d1a7cc66d3ab4dac06030b48c85f54ad3e37b7"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=send2ereader.koplugin.zip
+size=46465

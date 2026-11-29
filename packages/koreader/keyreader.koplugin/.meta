@@ -1,0 +1,18 @@
+# Keyreader plugin for KOReader
+# https://github.com/sypianski/keyreader
+# zenpm:auto-scraped
+id=keyreader
+name=Keyreader
+version=source
+description=Physical keyboard kit for KOReader: key remap, command palette, word search, vim-style visual selection
+author=sypianski
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/sypianski/keyreader
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/keyreader.koplugin/README.md
+readme_hash=60c536832f780c25ae702c1f69ec1971ad53f05e
+source_type=source
+source_url=https://codeload.github.com/sypianski/keyreader/zip/refs/heads/main

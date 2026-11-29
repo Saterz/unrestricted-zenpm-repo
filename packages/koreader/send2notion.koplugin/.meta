@@ -1,0 +1,23 @@
+# Send2Notion plugin for KOReader
+# https://github.com/omer-faruq/send2notion.koplugin
+# zenpm:auto-scraped
+id=send2notion
+name=Send2Notion
+version=1.1.0
+description=Send quick notes and highlights from KOReader to a Notion page.
+author=omer-faruq
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/omer-faruq/send2notion.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-25T13:21:04Z
+readme_url=packages/koreader/send2notion.koplugin/README.md
+readme_hash=30586b440e1cc571c7f5be88e338b8e4a7c3406a
+release_notes_url=packages/koreader/send2notion.koplugin/RELEASE_NOTES.md
+release_notes_hash=71bf6bc5212c78875f4c2d9e6281fe80c0676f3bd877aee5364313b8d51986fe
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"send2notion.koplugin.zip","url":"https://github.com/omer-faruq/send2notion.koplugin/releases/download/v1.1.0/send2notion.koplugin.zip","size":34791,"digest":"sha256:711d1a45ea349a3d8caa06b403c93301a8004a5b0841adb0841d7d7f6caba496"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"send2notion.koplugin.zip","url":"https://github.com/omer-faruq/send2notion.koplugin/releases/download/v1.0.0/send2notion.koplugin.zip","size":19733,"digest":"sha256:048473bd7d404b2515749d48c0a9d5ec8998d6c228af07c4d33fa209236b2d66"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=send2notion.koplugin.zip
+size=34791

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"calibreshelf.koplugin.zip","url":"https://github.com/ahmetcanaltun/calibreshelf.koplugin/releases/download/v1.0.0/calibreshelf.koplugin.zip","size":44795,"digest":"sha256:5701f10f71ab2de3c28ed98f365d7e5134b9eff48ffe420229f9262de26d421c"}],"name":"v1.0.0"}]
+}

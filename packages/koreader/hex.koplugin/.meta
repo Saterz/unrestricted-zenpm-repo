@@ -1,0 +1,23 @@
+# Hex plugin for KOReader
+# https://github.com/t2ym5u/hex.koplugin
+# zenpm:auto-scraped
+id=hex
+name=Hex
+version=1.1.7
+description=KOReader plugin: hex
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/hex.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:58Z
+readme_url=packages/koreader/hex.koplugin/README.md
+readme_hash=6798230e8b3dd8add99921c3c7936c4d5a0f0c2d
+release_notes_url=packages/koreader/hex.koplugin/RELEASE_NOTES.md
+release_notes_hash=88a0323aeb7339540291777cd9e2e2ea2fdb61598f3cfa1b7eef802e2d3b7901
+releases=[{"tag_name":"v1.1.7","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.7/hex.koplugin.zip","size":147016,"digest":"sha256:aca6e0fa9ec53c294e7e4c5ea7ccd01adbe26ab1c7f4075ae5b9df8482fd3879"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.6/hex.koplugin.zip","size":141828,"digest":"sha256:bf4e81f84dfb92cd40e4524cfa26dbb0cc8a4035ec39cb0c4e78cb5a3c4b18a8"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.5/hex.koplugin.zip","size":139712,"digest":"sha256:3078b0ac0c59ec5e7e4c4ec45f9ba3c7c9554417173f522d632ff25aae2ebc40"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.4/hex.koplugin.zip","size":137258,"digest":"sha256:926e05dda45a0c29a37e7df261a10e6398e199a95c6e0e4c73f5d22a64e752b8"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.3/hex.koplugin.zip","size":135684,"digest":"sha256:057b19a6c232d5093d104a30ce47f8f2c005cf076d846c5be9bb36d1dc25a3e3"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.2/hex.koplugin.zip","size":125367,"digest":"sha256:403f57498c58430fbb035458d379d56c5a1af7026d587c7eaa400f323bc3c657"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.1/hex.koplugin.zip","size":118021,"digest":"sha256:fd4d51bd7b15d767a02eac5ec5a3376396566e585da77a654dc492b088d8b220"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.1.0/hex.koplugin.zip","size":117262,"digest":"sha256:b5a81f9cb8d198784bb61592373905a1b79336c8ed15dba1176fc6f9b24e474f"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.0.3/hex.koplugin.zip","size":113172,"digest":"sha256:c7527c0fb06182bee686b6a091109187f0c1ae098d2a7e18b181599eab85d342"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.0.2/hex.koplugin.zip","size":108358,"digest":"sha256:465a62c3e803a08f9f43fb5ac728301b9541b2e8b7f5240694806e4e6aa3cfea"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.0.1/hex.koplugin.zip","size":100672,"digest":"sha256:d2b53186b18f55d953f3e04c92ff3d38a8ef6c630d59dadddfa482d91570251b"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"hex.koplugin.zip","url":"https://github.com/t2ym5u/hex.koplugin/releases/download/v1.0.0/hex.koplugin.zip","size":92205,"digest":"sha256:32519b38fb36bde86d5e057e7fa0cb972a3b31a2cf57a354082b6d2d5462112a"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=hex.koplugin.zip
+size=147016

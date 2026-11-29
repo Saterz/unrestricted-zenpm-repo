@@ -1,0 +1,18 @@
+# Betterwifi plugin for KOReader
+# https://github.com/Saterz/betterwifi.koplugin
+# zenpm:auto-scraped
+id=betterwifi
+name=Betterwifi
+version=source
+description=
+author=Saterz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Saterz/betterwifi.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/betterwifi.koplugin/README.md
+readme_hash=2d33e29e7ef3ca170add95f4214d624c27ed52bf
+source_type=source
+source_url=https://codeload.github.com/Saterz/betterwifi.koplugin/zip/refs/heads/main

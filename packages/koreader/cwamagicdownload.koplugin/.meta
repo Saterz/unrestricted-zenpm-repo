@@ -1,0 +1,18 @@
+# Cwamagicdownload plugin for KOReader
+# https://github.com/kelvinalfaro/cwamagicdownload.koplugin
+# zenpm:auto-scraped
+id=cwamagicdownload
+name=Cwamagicdownload
+version=source
+description=KOReader plugin for syncing Calibre-Web-Automated OPDS shelves into local folders
+author=kelvinalfaro
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/kelvinalfaro/cwamagicdownload.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/cwamagicdownload.koplugin/README.md
+readme_hash=38bf7813990892af9178a90e485faf9b34581569
+source_type=source
+source_url=https://codeload.github.com/kelvinalfaro/cwamagicdownload.koplugin/zip/refs/heads/main

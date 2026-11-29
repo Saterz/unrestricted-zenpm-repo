@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"koplugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/androidhome.koplugin/zipball/koplugin"}],"name":"AndroidHome V0.0.1","prerelease":true}]
+}

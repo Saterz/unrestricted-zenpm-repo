@@ -1,0 +1,23 @@
+# Droogtionary plugin for KOReader
+# https://github.com/kar1walsh/droogtionary.koplugin
+# zenpm:auto-scraped
+id=droogtionary
+name=Droogtionary
+version=1.0.0
+description=KOReader plugin that underlines the Nadsat slang in A Clockwork Orange. Tap a word to see its meaning.
+author=kar1walsh
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/kar1walsh/droogtionary.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T22:34:57Z
+readme_url=packages/koreader/droogtionary.koplugin/README.md
+readme_hash=dee35812521b58d5ac58cde8fe948b75188819b1
+release_notes_url=packages/koreader/droogtionary.koplugin/RELEASE_NOTES.md
+release_notes_hash=ef872a9ae4fbc6ed13988217e8da69adc79f306b047860d6f5773b3f1f828187
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"Droogtionary_v1.0.0.zip","url":"https://github.com/kar1walsh/droogtionary.koplugin/releases/download/v1.0.0/Droogtionary_v1.0.0.zip","size":18789,"digest":"sha256:54a6c536b6922072f083ed227c5252abd5b152a7d96f29f9d4d448083b9cfde9"}],"name":"Droogtionary v1.0.0"}]
+source_type=release
+source_asset=Droogtionary_v1.0.0.zip
+size=18789

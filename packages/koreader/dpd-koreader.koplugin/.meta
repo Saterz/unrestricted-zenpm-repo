@@ -1,0 +1,23 @@
+# Dpd Koreader plugin for KOReader
+# https://github.com/digitalpalidictionary/dpd-koreader
+# zenpm:auto-scraped
+id=dpd-koreader
+name=Dpd Koreader
+version=0.3.3
+description=Digital Pāḷi Dictionary for KOReader — long-press any Pāḷi word while reading on your e-reader to see its DPD entry
+author=digitalpalidictionary
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/digitalpalidictionary/dpd-koreader
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-11T07:26:47Z
+readme_url=packages/koreader/dpd-koreader.koplugin/README.md
+readme_hash=34d867548c556941869373f24d55554b01e0a8b2
+release_notes_url=packages/koreader/dpd-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=848f6ca13c4584c550273c5b70b37ab85511ec85b0fce2d532203da0ccea17be
+releases=[{"tag_name":"v0.3.3","assets":[{"name":"dpd-koplugin-0.3.3.zip","url":"https://github.com/digitalpalidictionary/dpd-koreader/releases/download/v0.3.3/dpd-koplugin-0.3.3.zip","size":1391703,"digest":"sha256:b3de149f41b7e5168124847b0ccdff82ad1e449c057b209f5059336dd9b8f071"}],"name":"v0.3.3 — Pāḷi from English"},{"tag_name":"v0.3.2","assets":[{"name":"dpd-koplugin-0.3.2.zip","url":"https://github.com/digitalpalidictionary/dpd-koreader/releases/download/v0.3.2/dpd-koplugin-0.3.2.zip","size":1398517,"digest":"sha256:27ea0ea4787e20178819a6387345bbc4623faad712fb293d33f95ba57f8e3ca2"}],"name":"v0.3.2 — Reliability and keyboard fixes"},{"tag_name":"v0.3.1","assets":[{"name":"dpd-koplugin-0.3.1.zip","url":"https://github.com/digitalpalidictionary/dpd-koreader/releases/download/v0.3.1/dpd-koplugin-0.3.1.zip","size":1390207,"digest":"sha256:237775ce61372318363fc7d0cc0a15d9d91ed40c807dd9f0e0727d461864db32"}],"name":"v0.3.1 — Easier updates, clearer entries, better navigation"},{"tag_name":"v0.3.0","assets":[{"name":"dpd-koplugin-0.3.0.zip","url":"https://github.com/digitalpalidictionary/dpd-koreader/releases/download/v0.3.0/dpd-koplugin-0.3.0.zip","size":1368594,"digest":"sha256:06e871322ce92acbc9a481c55dde34d5ce14fbb966489ec4f6d4943ef807b088"}],"name":"v0.3.0"}]
+source_type=release
+source_asset=dpd-koplugin-0.3.3.zip
+size=1391703

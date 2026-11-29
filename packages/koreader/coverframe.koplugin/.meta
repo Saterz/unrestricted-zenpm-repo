@@ -1,0 +1,18 @@
+# Coverframe plugin for KOReader
+# https://github.com/Mangust1/coverframe.koplugin
+# zenpm:auto-scraped
+id=coverframe
+name=Coverframe
+version=source
+description=KOReader sleep-screen plugin: your current book's cover, framed on the wall of a scene image. Vibe-coded.
+author=Mangust1
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Mangust1/coverframe.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/coverframe.koplugin/README.md
+readme_hash=bb7d2fe79dae917ea65eaa482c659209bbd6daa7
+source_type=source
+source_url=https://codeload.github.com/Mangust1/coverframe.koplugin/zip/refs/heads/master

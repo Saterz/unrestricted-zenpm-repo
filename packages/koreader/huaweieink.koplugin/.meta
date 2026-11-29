@@ -1,0 +1,18 @@
+# Huaweieink plugin for KOReader
+# https://github.com/unneao/huaweieink.koplugin
+# zenpm:auto-scraped
+id=huaweieink
+name=Huaweieink
+version=source
+description=KOReader 华为墨水屏全刷插件（MatePad Paper / HMW-W09）
+author=unneao
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/unneao/huaweieink.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/huaweieink.koplugin/README.md
+readme_hash=e8165c1810b0dca2bbabcc3cb8f5e481833e6430
+source_type=source
+source_url=https://codeload.github.com/unneao/huaweieink.koplugin/zip/refs/heads/main

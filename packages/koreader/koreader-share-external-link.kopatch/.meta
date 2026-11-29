@@ -1,0 +1,25 @@
+# Koreader Share External Link patch for KOReader
+# https://github.com/Kageetai/koreader-share-external-link
+# zenpm:auto-scraped
+id=koreader-share-external-link
+name=Koreader Share External Link
+version=1.0.0
+description=Share external links from KOReader through Android's native share menu.
+author=Kageetai
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Kageetai/koreader-share-external-link
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-10-21T10:24:42Z
+readme_url=packages/koreader/koreader-share-external-link.kopatch/README.md
+readme_hash=b8a2b4eb2b4668295f9d96d67c8d7bf64c12d024
+release_notes_url=packages/koreader/koreader-share-external-link.kopatch/RELEASE_NOTES.md
+release_notes_hash=1561c42224440375fa929d25f8a91c96313d117b60ef5c499cd1c91021aed1b0
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Kageetai/koreader-share-external-link/zipball/v1.0.0"}],"name":"v1.0.0 — Share external links"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-share-external-link.lua
+assets.0.url=https://raw.githubusercontent.com/Kageetai/koreader-share-external-link/main/2-share-external-link.lua
+assets.0.size=1045

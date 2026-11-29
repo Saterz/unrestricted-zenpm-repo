@@ -1,0 +1,23 @@
+# Koreader Comic Display plugin for KOReader
+# https://github.com/Akrota/koreader-comic-display
+# zenpm:auto-scraped
+id=koreader-comic-display
+name=Koreader Comic Display
+version=0.2.0
+description=Comic Display for KOReader: fast refresh against ghosting (dithering), dark borders and a clock for comics
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-comic-display
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-25T07:39:39Z
+readme_url=packages/koreader/koreader-comic-display.koplugin/README.md
+readme_hash=cc6c3e6ef12412a883186ebfb20b2ac5048ec10c
+release_notes_url=packages/koreader/koreader-comic-display.koplugin/RELEASE_NOTES.md
+release_notes_hash=4064ea01db74afa2de7b6351a6c213e3432c403794f04b493ebcc50d9266492c
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"comicdisplay.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-display/releases/download/v0.2.0/comicdisplay.koplugin.zip","size":13767,"digest":"sha256:ec295697d445415c7455a0988695ad4d647de2f86551679f91a782e669a7485b"}],"name":"koreader-comic-display 0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"comicdisplay.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-display/releases/download/v0.1.0/comicdisplay.koplugin.zip","size":13662,"digest":"sha256:f0569f78801448dcf314ce92d651f77f40ef17b045583b410c175b4e04f9fa0d"}],"name":"koreader-comic-display 0.1.0"}]
+source_type=release
+source_asset=comicdisplay.koplugin.zip
+size=13767

@@ -1,0 +1,18 @@
+# Iconbrowser plugin for KOReader
+# https://github.com/rachelmgaldino/iconbrowser.koplugin
+# zenpm:auto-scraped
+id=iconbrowser
+name=Iconbrowser
+version=source
+description=KOReader plugin for looking up Nerd Font icon names — paginated, searchable catalogue with favorites. Ported out of bookshelf's internal picker into a standalone plugin.
+author=rachelmgaldino
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/rachelmgaldino/iconbrowser.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/iconbrowser.koplugin/README.md
+readme_hash=8dd82807647c8a2f0c5a00e8b04725a9a66c8cbb
+source_type=source
+source_url=https://codeload.github.com/rachelmgaldino/iconbrowser.koplugin/zip/refs/heads/main

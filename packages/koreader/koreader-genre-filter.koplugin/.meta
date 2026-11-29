@@ -1,0 +1,22 @@
+# Koreader Genre Filter plugin for KOReader
+# https://github.com/Lana-Code3/koreader-genre-filter
+# zenpm:auto-scraped
+id=koreader-genre-filter
+name=Koreader Genre Filter
+version=0.1.0
+description=KOReader plugin: search your library by genre/tag with include/exclude lists, reading status (incl. native Kobo status) and title/description words. Multiple options to view covers.
+author=Lana-Code3
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Lana-Code3/koreader-genre-filter
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-01T13:34:54Z
+readme_url=packages/koreader/koreader-genre-filter.koplugin/README.md
+readme_hash=00a6f9441b00f92ef725737b950e7e5c22b8772c
+release_notes_url=packages/koreader/koreader-genre-filter.koplugin/RELEASE_NOTES.md
+release_notes_hash=5a53b4afd1b514af783575be909da482bae04dcebdedfc2278bfebf624d5fbe1
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Lana-Code3/koreader-genre-filter/zipball/v0.1.0"}],"name":"Version 0.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/Lana-Code3/koreader-genre-filter/zip/refs/heads/main

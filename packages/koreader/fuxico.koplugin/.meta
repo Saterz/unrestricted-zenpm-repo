@@ -1,0 +1,18 @@
+# Fuxico plugin for KOReader
+# https://github.com/Faniquito-Labs/fuxico.koplugin
+# zenpm:auto-scraped
+id=fuxico
+name=Fuxico
+version=source
+description=Fuxico: plugin do KOReader com todo o fuxico do livro até onde você leu. Quem é esse personagem, o que rolou até aqui e onde você parou, sem spoiler.
+author=Faniquito-Labs
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Faniquito-Labs/fuxico.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/fuxico.koplugin/README.md
+readme_hash=14375ee22080c8858a5151c18c6580307a3ca0ee
+source_type=source
+source_url=https://codeload.github.com/Faniquito-Labs/fuxico.koplugin/zip/refs/heads/main

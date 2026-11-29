@@ -1,0 +1,16 @@
+# Arborr Kindle plugin for KOReader
+# https://github.com/Kiker-Innovations/arborr-kindle
+# zenpm:auto-scraped
+id=arborr-kindle
+name=Arborr Kindle
+version=source
+description=Arborr para Kindle — plugin do KOReader que sincroniza destaques, progresso e tempo de leitura com a trilha de estudos
+author=Kiker-Innovations
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Kiker-Innovations/arborr-kindle
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/Kiker-Innovations/arborr-kindle/zip/refs/heads/main

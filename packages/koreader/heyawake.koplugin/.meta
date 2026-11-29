@@ -1,0 +1,23 @@
+# Heyawake plugin for KOReader
+# https://github.com/t2ym5u/heyawake.koplugin
+# zenpm:auto-scraped
+id=heyawake
+name=Heyawake
+version=1.1.5
+description=KOReader plugin: heyawake
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/heyawake.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:14:46Z
+readme_url=packages/koreader/heyawake.koplugin/README.md
+readme_hash=6b9af6cd5360769d8603858b4f2ba4384ed20e0b
+release_notes_url=packages/koreader/heyawake.koplugin/RELEASE_NOTES.md
+release_notes_hash=059a88da1fe8a314a67f053d939404dbba3107bb52aa1f462372d7eabd7361f8
+releases=[{"tag_name":"v1.1.5","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.1.5/heyawake.koplugin.zip","size":154492,"digest":"sha256:ea70fa8cb753d98c2004faca493d345b87d6b3c871519667726ed4252270b220"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.1.4/heyawake.koplugin.zip","size":149367,"digest":"sha256:a90eb1ef2c1b4e7880afe1c8f590079c97221ead80be0b1e42868df3ef5fc011"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.1.3/heyawake.koplugin.zip","size":147243,"digest":"sha256:1726f25b1af4819714962df34c33afb5985f170660baedd94dcef5f743c8da59"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.1.2/heyawake.koplugin.zip","size":144775,"digest":"sha256:9586c37b866ca3a587974ad71c82ce1679e348cf3f05f7bbf8441cdc7826e9a8"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.1.1/heyawake.koplugin.zip","size":143188,"digest":"sha256:739950bea25abd39a6f13b51bf5bf927a05ded14b7972a9e16791cb6fd04c5f9"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.1.0/heyawake.koplugin.zip","size":132826,"digest":"sha256:6d12e36c1336285577d4c82cfcb26b4c51030c74d0546dc1bc2f5e027761f5c9"}],"name":"v1.1.0"},{"tag_name":"v1.0.5","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.0.5/heyawake.koplugin.zip","size":130220,"digest":"sha256:84f5c9fa0c31f8f71160759f40b13a123fc99ffeae21ccc1c6b222c0f414a617"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.0.4/heyawake.koplugin.zip","size":122848,"digest":"sha256:ff2f3f1c23ce742285f5eeaf385d4752a4cf8d4821697169d717915cb0b4c955"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.0.3/heyawake.koplugin.zip","size":119354,"digest":"sha256:dee457cc0adbae260447a3052453397e1d44017cb441f3b246fa4e5de8dc2598"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.0.2/heyawake.koplugin.zip","size":114521,"digest":"sha256:dd66de9825de757673d01ff52bdbd0ca4c20ec3a9aed39be50a1674e99f209d7"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.0.1/heyawake.koplugin.zip","size":106811,"digest":"sha256:d9c5ebb8b07f7def9d88d435dda981a55a3d51b3f409aa38230fc80a4718c9b0"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"heyawake.koplugin.zip","url":"https://github.com/t2ym5u/heyawake.koplugin/releases/download/v1.0.0/heyawake.koplugin.zip","size":98299,"digest":"sha256:20342a21cba869add4e83e6693f311fba3fd5894c7a5aa2ed5ee7cb8b9ebfdc6"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=heyawake.koplugin.zip
+size=154492

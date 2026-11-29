@@ -1,0 +1,23 @@
+# Shelfmark plugin for KOReader
+# https://github.com/SyntaxSorcerer7/shelfmark.koplugin
+# zenpm:auto-scraped
+id=shelfmark
+name=Shelfmark
+version=0.1.1
+description=Search Shelfmark, request books and browse cached activity from KOReader
+author=SyntaxSorcerer7
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SyntaxSorcerer7/shelfmark.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-23T17:58:50Z
+readme_url=packages/koreader/shelfmark.koplugin/README.md
+readme_hash=4b30550660a248dd6e8ee389b8ee1084f51408a4
+release_notes_url=packages/koreader/shelfmark.koplugin/RELEASE_NOTES.md
+release_notes_hash=48eff5dab3121a0c42e41af9cf2683638c92051d0a225153072c111ac16b2414
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"shelfmark.koplugin-v0.1.1.zip","url":"https://github.com/SyntaxSorcerer7/shelfmark.koplugin/releases/download/v0.1.1/shelfmark.koplugin-v0.1.1.zip","size":28004,"digest":"sha256:ff3400bdbdfd3eef51b81b26c532f42abdb6a72a94d9b53edd28a4b9c3a63e5c"}],"name":"Shelfmark for KOReader v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"shelfmark.koplugin-v0.1.0.zip","url":"https://github.com/SyntaxSorcerer7/shelfmark.koplugin/releases/download/v0.1.0/shelfmark.koplugin-v0.1.0.zip","size":27668,"digest":"sha256:e77b1f2d7e9b40cd0ef8f3c08816accc6c3bf4102d51a825169403601cd4ab9f"}],"name":"Shelfmark for KOReader v0.1.0"}]
+source_type=release
+source_asset=shelfmark.koplugin-v0.1.1.zip
+size=28004

@@ -1,0 +1,18 @@
+# Notionkosync plugin for KOReader
+# https://github.com/GuerraSa/NotionKoSync.koplugin
+# zenpm:auto-scraped
+id=notionkosync
+name=Notionkosync
+version=source
+description=Sync koreader highlights with Notion, and track reading progress
+author=GuerraSa
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/GuerraSa/NotionKoSync.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/notionkosync.koplugin/README.md
+readme_hash=359818554d7d30b28b2ce8c94f84258a9fe69c68
+source_type=source
+source_url=https://codeload.github.com/GuerraSa/NotionKoSync.koplugin/zip/refs/heads/main

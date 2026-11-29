@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"korekindle.koplugin.zip","url":"https://github.com/DHaizon/korekindle.koplugin/releases/download/v1.0.0/korekindle.koplugin.zip","size":4812,"digest":"sha256:1dac63c3567c22162ed211ca55b81a2dbcd2e5aab59247e539e991d3357534a0"}],"name":"korekindle"}]
+}

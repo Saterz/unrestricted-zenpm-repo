@@ -1,0 +1,18 @@
+# Inkwell plugin for KOReader
+# https://github.com/tiagoCristiano/inkwell.koplugin
+# zenpm:auto-scraped
+id=inkwell
+name=Inkwell
+version=source
+description=inkwell.koplugin
+author=tiagoCristiano
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tiagoCristiano/inkwell.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/inkwell.koplugin/README.md
+readme_hash=d1f0b46bb7ea3f2e7efd4102ca055d210973bc86
+source_type=source
+source_url=https://codeload.github.com/tiagoCristiano/inkwell.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Gloss plugin for KOReader
+# https://github.com/sdice9/gloss.koplugin
+# zenpm:auto-scraped
+id=gloss
+name=Gloss
+version=source
+description=KOReader plugin for learning a focused set of vocabulary whilst reading.
+author=sdice9
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/sdice9/gloss.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/gloss.koplugin/README.md
+readme_hash=c7205e73c84a1c50ccf6c03418cd292580bdbf69
+source_type=source
+source_url=https://codeload.github.com/sdice9/gloss.koplugin/zip/refs/heads/main

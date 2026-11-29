@@ -1,0 +1,23 @@
+# Randomizer plugin for KOReader
+# https://github.com/t2ym5u/randomizer.koplugin
+# zenpm:auto-scraped
+id=randomizer
+name=Randomizer
+version=1.0.8
+description=KOReader plugin: randomizer
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/randomizer.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:16:27Z
+readme_url=packages/koreader/randomizer.koplugin/README.md
+readme_hash=c364a4b8e9159d21ef0f0112f6ef41c4d1a6d9dc
+release_notes_url=packages/koreader/randomizer.koplugin/RELEASE_NOTES.md
+release_notes_hash=e006514473ecf46048fc8a90d770b1a8f5d5d0592725b0758951bf11f0e15848
+releases=[{"tag_name":"v1.0.8","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.8/randomizer.koplugin.zip","size":155843,"digest":"sha256:f8402a297af1a51255a8f7d10ebf9a9074d83c97a86a1604e35e467a06b08c0b"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.7/randomizer.koplugin.zip","size":150706,"digest":"sha256:e2a748d8a4e2d98f6c99bace8d5a51b6b01d2cabadcd72676b9920528bf231d9"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.6/randomizer.koplugin.zip","size":148569,"digest":"sha256:2f0083957b4371b7a6a3c64b0156c95f5632a3585c3af90d3b12719e0a42dd23"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.5/randomizer.koplugin.zip","size":146107,"digest":"sha256:e5025f5acfde959915011da4e09f3be69f437f96c5243ec78fdd902c4551ce8e"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.4/randomizer.koplugin.zip","size":144512,"digest":"sha256:9d770d749a63d827c91c1dc7fe1c573f711c43c278eb14ddd8f4562adf2e4fe5"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.3/randomizer.koplugin.zip","size":134119,"digest":"sha256:c48e6ffa7de5357bbc04f030fbf7b934c45c5bce439b83acca945ee225c50bdd"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.2/randomizer.koplugin.zip","size":126741,"digest":"sha256:3d3f8a6022242673bd1039ef481c0f2fdf2b79b2c01f838e9f44a274cf5b7c2c"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.1/randomizer.koplugin.zip","size":123383,"digest":"sha256:b7e432fd1c477631b71a73c3884eabad4348c3bd43285a6cacdb70c4b9d3ced5"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"randomizer.koplugin.zip","url":"https://github.com/t2ym5u/randomizer.koplugin/releases/download/v1.0.0/randomizer.koplugin.zip","size":122912,"digest":"sha256:4dee8943d1f95c44f6bdba4a423125fd3175390f06f134883ca3b8c0830e09a1"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=randomizer.koplugin.zip
+size=155843

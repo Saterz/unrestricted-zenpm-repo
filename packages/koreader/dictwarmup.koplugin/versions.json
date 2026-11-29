@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"1.0.1","assets":[{"name":"dictwarmup.koplugin.zip","url":"https://github.com/limploomp/dictwarmup.koplugin/releases/download/1.0.1/dictwarmup.koplugin.zip","size":5364,"digest":"sha256:ac07d953768494fbf0a1774d457428cdbdc512ff57bf68114a031d436382543c"}],"name":"v 1.0.1"},{"tag_name":"1.0.0","assets":[{"name":"dictwarmup.koplugin.zip","url":"https://github.com/limploomp/dictwarmup.koplugin/releases/download/1.0.0/dictwarmup.koplugin.zip","size":4946,"digest":"sha256:d1f29c338cfa11cd0fd780afa63f3ab9cc11b08d6a255ee1db21d0cd6c03eb1d"}],"name":"v 1.0.0"}]
+}

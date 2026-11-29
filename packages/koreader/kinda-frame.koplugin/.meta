@@ -1,0 +1,18 @@
+# Kinda Frame plugin for KOReader
+# https://github.com/tyler-void/kinda-frame
+# zenpm:auto-scraped
+id=kinda-frame
+name=Kinda Frame
+version=source
+description=Turn a jailbroken Kindle into an e-ink picture frame that's still a reader: a KOReader plugin fetches a fresh frame on every sleep from a small self-hosted server (generative art, photos, daily wea...
+author=tyler-void
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/tyler-void/kinda-frame
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kinda-frame.koplugin/README.md
+readme_hash=eb242fa89d80235544242b1b6d7ac7e29abb5b52
+source_type=source
+source_url=https://codeload.github.com/tyler-void/kinda-frame/zip/refs/heads/main

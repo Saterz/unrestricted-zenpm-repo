@@ -1,0 +1,23 @@
+# Usbdebug plugin for KOReader
+# https://github.com/anyin233/usbdebug.koplugin
+# zenpm:auto-scraped
+id=usbdebug
+name=Usbdebug
+version=0.1.0
+description=Zero-exit USB SSH debug bridge for jailbroken Kindles running KOReader (CDC-ECM/NCM + FunctionFS fallback, MTP bootstrapper, screenshot/touch CLI & AI Agent Skill)
+author=anyin233
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/anyin233/usbdebug.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-18T14:52:08Z
+readme_url=packages/koreader/usbdebug.koplugin/README.md
+readme_hash=29e8e4a2e9746b31fce333278072cde7488385e5
+release_notes_url=packages/koreader/usbdebug.koplugin/RELEASE_NOTES.md
+release_notes_hash=fe8b171dfc0846b36a16aa13a127904b5d04540c696b5c04932e4065abb36e5b
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"usbdebug.koplugin.zip","url":"https://github.com/anyin233/usbdebug.koplugin/releases/download/v0.1.0/usbdebug.koplugin.zip","size":2779469,"digest":"sha256:e943cd372832f8fe59d5ff3f1f15e85f97610b0dcf2e2d3eb36120817fba232d"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=usbdebug.koplugin.zip
+size=2779469

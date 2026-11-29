@@ -1,0 +1,23 @@
+# Folderlock plugin for KOReader
+# https://github.com/William9923/folderlock.koplugin
+# zenpm:auto-scraped
+id=folderlock
+name=Folderlock
+version=0.5.1
+description=folderlock.koplugin adds password protection to folders in KOReader's File Manager
+author=William9923
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/William9923/folderlock.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-05T09:57:29Z
+readme_url=packages/koreader/folderlock.koplugin/README.md
+readme_hash=9ae39338a423893391ac75089ac0048e29e1fbda
+release_notes_url=packages/koreader/folderlock.koplugin/RELEASE_NOTES.md
+release_notes_hash=31c9fe31e1310e29c635c1e31ba10f181cb197e72c88f19790e65cd3a4303b23
+releases=[{"tag_name":"0.5.1","assets":[{"name":"folderlock.koplugin-0.5.1.zip","url":"https://github.com/William9923/folderlock.koplugin/releases/download/0.5.1/folderlock.koplugin-0.5.1.zip","size":7724,"digest":"sha256:2fbd60633ba37312cd7d1081f259a1e751d3bd5ee974c2a498700d30169f2d59"}],"name":"0.5.1"},{"tag_name":"0.5.0-alpha","assets":[{"name":"folderlock.koplugin-0.5.0-alpha.zip","url":"https://github.com/William9923/folderlock.koplugin/releases/download/0.5.0-alpha/folderlock.koplugin-0.5.0-alpha.zip","size":7749,"digest":"sha256:6a54122cd8f589d4657699fd84a228010e92b3d8c9d5642ecff97576a9cfafe0"}],"name":"0.5.0-alpha"},{"tag_name":"0.3.0","assets":[{"name":"folderlock.koplugin-0.3.0.zip","url":"https://github.com/William9923/folderlock.koplugin/releases/download/0.3.0/folderlock.koplugin-0.3.0.zip","size":7090,"digest":"sha256:977f1436ae003755e46f21b5dbc022c681a1a9f24102e148f3c0090384f5f1e1"}],"name":"0.3.0"},{"tag_name":"0.2.1","assets":[{"name":"folderlock.koplugin-0.2.1.zip","url":"https://github.com/William9923/folderlock.koplugin/releases/download/0.2.1/folderlock.koplugin-0.2.1.zip","size":6927,"digest":"sha256:4f185fc31cc917721551e86536701ce9a30d44584687dc2642d5988260e2fbab"}],"name":"0.2.1"},{"tag_name":"0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/William9923/folderlock.koplugin/zipball/0.2.0"}],"name":"0.2.0"},{"tag_name":"0.1.0","assets":[{"name":"folderlock.koplugin-0.1.0.zip","url":"https://github.com/William9923/folderlock.koplugin/releases/download/0.1.0/folderlock.koplugin-0.1.0.zip","size":3343,"digest":"sha256:38f58453dbdeee955c94e4140b848a91e240c0f032c427663126345efbed33ce"}],"name":"0.1.0"}]
+source_type=release
+source_asset=folderlock.koplugin-0.5.1.zip
+size=7724

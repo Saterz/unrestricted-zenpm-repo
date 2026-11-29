@@ -1,0 +1,18 @@
+# Paperboy plugin for KOReader
+# https://github.com/eszn/paperboy.koplugin
+# zenpm:auto-scraped
+id=paperboy
+name=Paperboy
+version=source
+description=Paperboy: a Reddit, Hacker News and RSS/Atom reader for KOReader on e-ink (Kobo, Kindle). Paged threads, collapsible comments, offline EPUB.
+author=eszn
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/eszn/paperboy.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/paperboy.koplugin/README.md
+readme_hash=edee7d0a335ce988ef13afe31d90880a96e15927
+source_type=source
+source_url=https://codeload.github.com/eszn/paperboy.koplugin/zip/refs/heads/main

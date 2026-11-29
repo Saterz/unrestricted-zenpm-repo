@@ -1,0 +1,23 @@
+# Whoami plugin for KOReader
+# https://github.com/t2ym5u/whoami.koplugin
+# zenpm:auto-scraped
+id=whoami
+name=Whoami
+version=1.1.8
+description=KOReader plugin: whoami
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/whoami.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:56:45Z
+readme_url=packages/koreader/whoami.koplugin/README.md
+readme_hash=2cef6cdffbd20f764b8cb8dbf8364cf9312debe1
+release_notes_url=packages/koreader/whoami.koplugin/RELEASE_NOTES.md
+release_notes_hash=1b69d3c86a800d4d4578e607218dea6465b00e6e837b5119b840e45840445697
+releases=[{"tag_name":"v1.1.8","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.8/whoami.koplugin.zip","size":261771,"digest":"sha256:0b915b34597be1929afd4f3773ebbbf54b44122938102d19011757cd6e0879dc"}],"name":"v1.1.8"},{"tag_name":"v1.1.7","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.7/whoami.koplugin.zip","size":256618,"digest":"sha256:c16a31ddec618ede74957f2c8b9910eae13de1037794f7d613548b4c49f5dd2c"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.6/whoami.koplugin.zip","size":254494,"digest":"sha256:ead10d842d30c10022d3587071a06daa71976b37488e1b22f0ddb90e3d19acb1"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.5/whoami.koplugin.zip","size":252036,"digest":"sha256:775beb81917864aad974b8a84a2e64c53d2630a7b7725e352c53f209207713ae"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.4/whoami.koplugin.zip","size":250454,"digest":"sha256:3e9b256c91b8a8fb75f67aac19e0fd275374b7477e9652d53f8429fa66e28aca"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.3/whoami.koplugin.zip","size":242308,"digest":"sha256:c38e90af495802a1c93516e686d03242f4591693e9c8109b1073b58074c23925"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.2/whoami.koplugin.zip","size":240007,"digest":"sha256:ee0cc0828d1e783bcbee1dfc860e819922a157080d0e592b2f8fc318d309cf32"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.1/whoami.koplugin.zip","size":232643,"digest":"sha256:165cdfe813875faab5b5cbddb85294a46ed2e869df21826e8926d673128d8118"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.1.0/whoami.koplugin.zip","size":229161,"digest":"sha256:207ad187b4e8c0929e20705b5ef223d7d56d1e284f8ccfeb0bd3eff36f7aad2c"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.0.2/whoami.koplugin.zip","size":223522,"digest":"sha256:93cb3b113a17bc07024a15a0e094dd821d629f287c87cd23562501978acde1b4"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.0.1/whoami.koplugin.zip","size":215819,"digest":"sha256:cd646b0fd95f3ba81aaff1e8bd319bb967b433951dd62875ea6efa52231277a7"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"whoami.koplugin.zip","url":"https://github.com/t2ym5u/whoami.koplugin/releases/download/v1.0.0/whoami.koplugin.zip","size":207490,"digest":"sha256:b3056df23a43f2326d9ec29c18a7a3ce87e22cf0b6e90b675604d1e7f75525bd"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=whoami.koplugin.zip
+size=261771

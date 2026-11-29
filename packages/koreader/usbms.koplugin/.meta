@@ -1,0 +1,23 @@
+# Usbms plugin for KOReader
+# https://github.com/jtorregrosa/usbms.koplugin
+# zenpm:auto-scraped
+id=usbms
+name=Usbms
+version=1.0.0
+description=A KOReader plugin designed for jailbroken Kindle devices (including Kindle Paperwhite 2) that adds native USB mass storage support. Easily transfer books and manage files directly without exiting K...
+author=jtorregrosa
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/jtorregrosa/usbms.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-16T15:49:20Z
+readme_url=packages/koreader/usbms.koplugin/README.md
+readme_hash=b0c78c804fb1d9c48fc7fa4b6958a4e8c29da1d6
+release_notes_url=packages/koreader/usbms.koplugin/RELEASE_NOTES.md
+release_notes_hash=342c545981f7e7eb22a5c46d9ebefb3c6258b565858213ae463cf0e403ce1f0e
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"usbms.koplugin-v1.0.0.zip","url":"https://github.com/jtorregrosa/usbms.koplugin/releases/download/v1.0.0/usbms.koplugin-v1.0.0.zip","size":1168703,"digest":"sha256:ec9658d3093f49f026c86b98b971d0f63e2a375279aaba3a886013923d73e343"}],"name":"usbms.koplugin v1.0.0"}]
+source_type=release
+source_asset=usbms.koplugin-v1.0.0.zip
+size=1168703

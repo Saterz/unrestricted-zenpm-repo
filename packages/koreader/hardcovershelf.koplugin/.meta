@@ -1,0 +1,18 @@
+# Hardcovershelf plugin for KOReader
+# https://github.com/rachelmgaldino/hardcovershelf.koplugin
+# zenpm:auto-scraped
+id=hardcovershelf
+name=Hardcovershelf
+version=source
+description=KOReader plugin for browsing your Hardcover.app shelf, changing a book's status, and searching the catalog to add new books, all without opening a document first.
+author=rachelmgaldino
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/rachelmgaldino/hardcovershelf.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/hardcovershelf.koplugin/README.md
+readme_hash=8a6b03639967d7e6533c67d6de2fc8b2e5871e5f
+source_type=source
+source_url=https://codeload.github.com/rachelmgaldino/hardcovershelf.koplugin/zip/refs/heads/main

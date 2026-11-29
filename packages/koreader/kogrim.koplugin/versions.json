@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.2.0","assets":[{"name":"kogrim.koplugin-v0.2.0.zip","url":"https://github.com/sam-don/kogrim.koplugin/releases/download/v0.2.0/kogrim.koplugin-v0.2.0.zip","size":96633,"digest":"sha256:1a4f46aab237f6f6e5acf09b65a813429a513e4a0fa395109895571c0de960a5"}],"name":"v0.2.0"}]
+}

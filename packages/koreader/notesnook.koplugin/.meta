@@ -1,0 +1,23 @@
+# Notesnook plugin for KOReader
+# https://github.com/echoriiku/notesnook.koplugin
+# zenpm:auto-scraped
+id=notesnook
+name=Notesnook
+version=1.0.0
+description=A plugin for KOReader that exports books to Notesnook as structured HTML notes.
+author=echoriiku
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/echoriiku/notesnook.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-10T01:44:21Z
+readme_url=packages/koreader/notesnook.koplugin/README.md
+readme_hash=5b8559bceb3c3d674b45f111e1f36917c6639a74
+release_notes_url=packages/koreader/notesnook.koplugin/RELEASE_NOTES.md
+release_notes_hash=e1e77de51bf6d977d0b2229e6e2a3298c0d6e13c7f84e59ed29ea7c7bc856d86
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"notesnook.koplugin-v1.0.0.zip","url":"https://github.com/echoriiku/notesnook.koplugin/releases/download/v1.0.0/notesnook.koplugin-v1.0.0.zip","size":28007,"digest":"sha256:028b0d354bd68b75466c23df550511e020b200e94fc9154a21257984ad2e7a1c"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=notesnook.koplugin-v1.0.0.zip
+size=28007

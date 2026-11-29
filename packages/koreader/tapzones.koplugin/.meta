@@ -1,0 +1,18 @@
+# Tapzones plugin for KOReader
+# https://github.com/lvxueqikou-ctrl/tapzones.koplugin
+# zenpm:auto-scraped
+id=tapzones
+name=Tapzones
+version=source
+description=KOReader 4x5 custom tap zones for page turning
+author=lvxueqikou-ctrl
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lvxueqikou-ctrl/tapzones.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tapzones.koplugin/README.md
+readme_hash=52d0b46818dcffa81fbeea4b6a1a2a21e848030f
+source_type=source
+source_url=https://codeload.github.com/lvxueqikou-ctrl/tapzones.koplugin/zip/refs/heads/main

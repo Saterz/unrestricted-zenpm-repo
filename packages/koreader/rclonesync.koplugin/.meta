@@ -1,0 +1,23 @@
+# Rclonesync plugin for KOReader
+# https://github.com/FlorianSchroevers/rclonesync.koplugin
+# zenpm:auto-scraped
+id=rclonesync
+name=Rclonesync
+version=1.0.0
+description=KOReader plugin: sync a folder from any rclone remote (copy or mirror), in the background on Wi-Fi connect
+author=FlorianSchroevers
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/FlorianSchroevers/rclonesync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-26T16:04:57Z
+readme_url=packages/koreader/rclonesync.koplugin/README.md
+readme_hash=5a44bdfad3ec5d1bc25d18819d7f3b7d223985de
+release_notes_url=packages/koreader/rclonesync.koplugin/RELEASE_NOTES.md
+release_notes_hash=5002323bee96d6b04a3adb6d47bb6c8c5f97e5a4952475ad3d59671d9e5c0d3f
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"rclonesync.koplugin.zip","url":"https://github.com/FlorianSchroevers/rclonesync.koplugin/releases/download/v1.0.0/rclonesync.koplugin.zip","size":12124,"digest":"sha256:d036c1c2128cc5a7f0b0fcc5a239f205efbdfdf36deae4ea3622ebc6ecc1c511"}],"name":"rclone sync v1.0.0"}]
+source_type=release
+source_asset=rclonesync.koplugin.zip
+size=12124

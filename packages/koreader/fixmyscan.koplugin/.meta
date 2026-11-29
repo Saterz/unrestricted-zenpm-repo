@@ -1,0 +1,18 @@
+# Fixmyscan plugin for KOReader
+# https://github.com/fightme-cmd/fixmyscan.koplugin
+# zenpm:auto-scraped
+id=fixmyscan
+name=Fixmyscan
+version=source
+description=KOReader plugin: turn a scanned PDF or DjVu into a clean, searchable PDF with FixMyScan
+author=fightme-cmd
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fightme-cmd/fixmyscan.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/fixmyscan.koplugin/README.md
+readme_hash=83453a0377222adebc0b3b614fc29b3fa9c2b9f7
+source_type=source
+source_url=https://codeload.github.com/fightme-cmd/fixmyscan.koplugin/zip/refs/heads/main

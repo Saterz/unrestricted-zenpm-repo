@@ -1,0 +1,18 @@
+# Pdftranslationpopup plugin for KOReader
+# https://github.com/rubyxs/pdftranslationpopup.koplugin
+# zenpm:auto-scraped
+id=pdftranslationpopup
+name=Pdftranslationpopup
+version=source
+description=KOReader plugin for tappable PDF popup notes, Chinese translations, movable dots, and OpenMoji faces
+author=rubyxs
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/rubyxs/pdftranslationpopup.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pdftranslationpopup.koplugin/README.md
+readme_hash=32656ed82835cdef78f4281e7d2aca89fab469df
+source_type=source
+source_url=https://codeload.github.com/rubyxs/pdftranslationpopup.koplugin/zip/refs/heads/main

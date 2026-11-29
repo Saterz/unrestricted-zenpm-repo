@@ -1,0 +1,23 @@
+# Moodlesync plugin for KOReader
+# https://github.com/alocan2002/moodlesync.koplugin
+# zenpm:auto-scraped
+id=moodlesync
+name=Moodlesync
+version=1.0.1
+description=KOReader plugin that syncs your Moodle course files to your e-reader. Pick your courses, get PDFs, assignments and a readable course overview offline. Includes a preset for ISIS (TU Berlin).
+author=alocan2002
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/alocan2002/moodlesync.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T18:14:00Z
+readme_url=packages/koreader/moodlesync.koplugin/README.md
+readme_hash=169b4c9e8a11a110463b42e959b48ee05b963a36
+release_notes_url=packages/koreader/moodlesync.koplugin/RELEASE_NOTES.md
+release_notes_hash=acda1bb2e191b4705c759173b2c6b1d2758843cc4311e139b4445dd2d4d6a2f6
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"moodlesync.koplugin-1.0.1.zip","url":"https://github.com/alocan2002/moodlesync.koplugin/releases/download/v1.0.1/moodlesync.koplugin-1.0.1.zip","size":27893,"digest":"sha256:f1d1504eae3570e8c6cef636a3d941568a4dc1a71982b94cc19f6730f936b986"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"moodlesync.koplugin-1.0.0.zip","url":"https://github.com/alocan2002/moodlesync.koplugin/releases/download/v1.0.0/moodlesync.koplugin-1.0.0.zip","size":27370,"digest":"sha256:2436bb770ba161496861d412ea45f67a8ce8229421d6e84ccbe8a16ec336ec12"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=moodlesync.koplugin-1.0.1.zip
+size=27893

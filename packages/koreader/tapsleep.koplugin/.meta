@@ -1,0 +1,23 @@
+# Tapsleep plugin for KOReader
+# https://github.com/optimus-ook-prime-gluk/tapsleep.koplugin
+# zenpm:auto-scraped
+id=tapsleep
+name=Tapsleep
+version=source
+description=KOReader plugin: sleep your e-reader without the power button. Shows your sleep-screen image, turns off the light, tap twice to wake.
+author=optimus-ook-prime-gluk
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/optimus-ook-prime-gluk/tapsleep.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=2.0.0
+prerelease_published_at=2026-11-18T09:05:58Z
+readme_url=packages/koreader/tapsleep.koplugin/README.md
+readme_hash=05fde16977258e910c185796c0e8b54562d23279
+prerelease_notes_url=packages/koreader/tapsleep.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=b227da47b4577827f4647dfb8a615924bddc1de58e89646384e6cde2e6e7dd02
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"tapsleep.koplugin-v2.0.0.zip","url":"https://github.com/optimus-ook-prime-gluk/tapsleep.koplugin/releases/download/v2.0.0/tapsleep.koplugin-v2.0.0.zip","size":8771,"digest":"sha256:248ae3091acfc564f19c9137436d389923c1a2f8fae0318330049f8751ff720d"}],"name":"Tap Sleep v2.0.0 (beta)","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/optimus-ook-prime-gluk/tapsleep.koplugin/zip/refs/heads/main

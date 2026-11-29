@@ -1,0 +1,23 @@
+# Liarsdice plugin for KOReader
+# https://github.com/t2ym5u/liarsdice.koplugin
+# zenpm:auto-scraped
+id=liarsdice
+name=Liarsdice
+version=1.0.10
+description=KOReader plugin: liarsdice
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/liarsdice.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:55:02Z
+readme_url=packages/koreader/liarsdice.koplugin/README.md
+readme_hash=0d9832b0f0b669b7d5c1dcc52f028c97017b4484
+release_notes_url=packages/koreader/liarsdice.koplugin/RELEASE_NOTES.md
+release_notes_hash=3d4794b7f9a066bee632a59a0568c0667612fbf73c0a0047f8accb408ea51044
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.10/liarsdice.koplugin.zip","size":174710,"digest":"sha256:d4cea8af8739fd0f6d1d0e8fedcf06a992a0e25078f69ef4d7b976e2ca32b5f0"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.9/liarsdice.koplugin.zip","size":169314,"digest":"sha256:fccd376e7aabe4b419ff33aa3f39dc86b6709f2c1653ec254795ec2d05d5bf45"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.8/liarsdice.koplugin.zip","size":167188,"digest":"sha256:3d005c5bd1f21d1835c67db3d7ce531daebc5ef0f3625053ae952cbd830f28b8"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.7/liarsdice.koplugin.zip","size":164725,"digest":"sha256:77c73e5ddc46c3a6f3c771197881e3ea6ceceb47e4cf8a1cca04f0598506cbd7"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.6/liarsdice.koplugin.zip","size":163135,"digest":"sha256:c2565858866838b6ca9418ba869396a25ddd2f0b557729f6dca01256231eb34a"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.5/liarsdice.koplugin.zip","size":152764,"digest":"sha256:4b07ae6a79813fb46b02f7981b722ebb81cee09c54f1d1afa9255c5584892d6f"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.4/liarsdice.koplugin.zip","size":145382,"digest":"sha256:d094d850f10d540b92fa75ef4e8fbe093e739bd6d30bb295a84bed3fac4da391"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.3/liarsdice.koplugin.zip","size":141883,"digest":"sha256:c9f859f52c75f565ec3230990989f7e6cacea46a9bace5bd17b16738499f2ce2"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.2/liarsdice.koplugin.zip","size":137044,"digest":"sha256:348df9193c257a28bb577fe9b24e0e7876a15ee8cf1ced578db8b20c124546d7"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.1/liarsdice.koplugin.zip","size":129337,"digest":"sha256:ce9c343f83c1774771e64d5bd57efa4b277ca0f1e6490a030cfa729636e64be5"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"liarsdice.koplugin.zip","url":"https://github.com/t2ym5u/liarsdice.koplugin/releases/download/v1.0.0/liarsdice.koplugin.zip","size":120975,"digest":"sha256:5a5f9ab796871259aa6a18928682f3aeac5a4e597bd9fe8563750881422f8db3"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=liarsdice.koplugin.zip
+size=174710

@@ -1,0 +1,16 @@
+# Statistics plugin for KOReader
+# https://github.com/OGKevin/statistics.koplugin
+# zenpm:auto-scraped
+id=statistics
+name=Statistics
+version=source
+description=Soft fork of https://github.com/koreader/koreader/tree/master/plugins/statistics.koplugin
+author=OGKevin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/OGKevin/statistics.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/OGKevin/statistics.koplugin/zip/refs/heads/main

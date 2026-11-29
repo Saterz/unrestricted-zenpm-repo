@@ -1,133 +1,113 @@
-# KOReader Patches & Plugins
+# Visual Overhaul Suite (VOS) – Patches for KOReader
 
-My user patches and plugins for [KOReader](https://github.com/koreader/koreader). Everything here is free and open source.
+Some of the patches I created for KOReader (works with both Coverbrowser and Project: Title plugin).
 
-**Contents:** [Patches](#patches) · [Plugins](#plugins)
+**NOTE: If you want to use any of these patches, first you MUST install the `2--disable-all-CB-widgets.lua` for Coverbrowser or `2--disable-all-PT-widgets.lua` for Project: Title. Otherwise the patches may not work properly.**
 
-## Patches
+All the .lua files should go into `koreader/patches` and all the .svg files should go into `koreader/icons` folder of your e-reader.
 
-Copy the `.lua` file into `koreader/patches/` and restart KOReader.
+All these patches are tested on KOReader 2025.10 "Ghost" and Project: Title v3.5 and works perfectly.
 
-### [2-exclude-folders](2-exclude-folders.lua)
+## 🞂 How to install a user patch ?
+Please [check the guide here.](https://koreader.rocks/user_guide/#L2-userpatches)
 
-Keep selected folders or files out of Reading History and Statistics.
+## Screenshot of final look
 
-<picture><img src="screenshots/2-exclude-folders-1.png" width="300"></picture>
-<picture><img src="screenshots/2-exclude-folders-2.png" width="300"></picture>
 
-- **Long-press** a folder or file in File Manager to exclude it.
-- **Tools → Exclude Folders & Files** shows the full list, where you can add or remove entries.
-- **Tools → Exclude this book…** excludes the book you are reading.
-- Folders match by partial name (`Manga` excludes every path containing it), files match exactly. Matching is case-sensitive.
-- A file inside an excluded folder is greyed out, because the exclusion comes from the folder.
-- Excluded entries disappear from History the next time you open it, and from Statistics after the book is reopened.
+<img width="720" height="990" alt="Overall Look" src="https://github.com/user-attachments/assets/e5952980-8bfd-4a3e-bb01-b9032201be01" />
 
-### [2-incognito](2-incognito.lua)
 
-Open a book without leaving any trace. **Long-press** a file in File Manager → **Open Incognito**.
+## 🞂 [2--disable-all-CB-widgets.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2--disable-all-CB-widgets.lua)
 
-<picture><img src="screenshots/2-incognito.png" width="500"></picture>
+This patch disables all the progress and status related widgets from **COVERBROWSER** such as, progress bar, status icons and collection icons from the book's cover, giving us a clean cover. This helps to draw the new widgets with ease.
 
-Nothing is saved: no history, statistics, progress, document settings, highlights, notes or `.sdr` folders.
+You **MUST** install this first if you are using default KOReader interface that is **Coverbrowser** plugin and if you want to use any of the other patches in this repo.
 
-> [!TIP]
-> Prefer a plugin? [incognito.koplugin](https://github.com/Craftwork2720/incognito.koplugin) does the same and shows an icon while saving is blocked.
 
-### [2-hide-status-bar](2-hide-status-bar.lua)
+## 🞂 [2--disable-all-PT-widgets.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2--disable-all-PT-widgets.lua)
 
-Hides the whole status bar (footer and, in CRE documents, the alt status bar), with optional auto-hide in night mode.
+This patch disables all the progress and status related widgets from **PROJECT: TITLE** such as, progress bar, percent read, pages read and status icon from the book's cover, giving us a clean cover. This helps to draw the new widgets with ease.
 
-<picture><img src="screenshots/2-hide-status-bar2.png" width="500"></picture>
+You **MUST** install this first if you are using **Project: Title** plugin and if you want to use any of the other patches in this repo.
 
-- **Config → Status bar → Hide status bar**: toggle, remembered between books.
-- **Config → Status bar → Hide status bar in night mode**: hides it automatically in night mode.
-- **Gestures / Profiles → Reader**: *Hide status bar* and *Show status bar* (temporary, not remembered) and *Toggle status bar visibility* (remembered).
 
-The menu options only appear while a book is open.
+## 🞂 [2--rounded-corners.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2--rounded-corners.lua)
 
-### [2-physical-page-count](2-physical-page-count.lua)
+<img width="720" height="325" alt="Rounded corners to book covers" src="https://github.com/user-attachments/assets/ed550b96-a4dc-4354-9e91-c38195d9596f" />
 
-Make the page counter match a printed edition. Enter the number of pages in the physical book and KOReader sets the characters-per-page value for you.
+This patch adds rounded corners to book covers in mosaic menu view. 
 
-<picture><img src="screenshots/2-physical-page-count.png" width="500"></picture>
+Download the icons `rounded.corner.bl.svg`, `rounded.corner.tl.svg`, `rounded.corner.br.svg` and `rounded.corner.tr.svg` from my icons folder and place the icons in `koreader/icons` in your e-reader.
 
-Find it in **Navigation → Match printed page numbers…**, or as a gesture / profile action. Works in reflowable books (epub, fb2, txt…).
 
-### [2-filemanager-title-hide](2-filemanager-title-hide.lua)
+## 🞂 [2-new-status-icons.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-new-status-icons.lua)
 
-Removes the large "KOReader" title from File Manager without leaving empty space. The current path stays visible.
+<img width="561" height="174" alt="Custom status icons in black and white" src="https://github.com/user-attachments/assets/4da6bebf-3519-4e68-890d-7590c8bce622" />
 
-### [2-filemanager-subtitle-margin](2-filemanager-subtitle-margin.lua)
+<img width="561" height="174" alt="Custom status icons in colour" src="https://github.com/user-attachments/assets/3f9bbe07-61ee-4e80-a4b9-5115948997ca" />
 
-Adds side padding to the path in the File Manager title bar, so it no longer overlaps the buttons.
 
-<picture><img src="screenshots/title_hide_margin.png" width="500"></picture>
+A set of new custom icons for displaying the status of a book (reading, abandonded, finished) in black and white and in colour.
 
-> [!NOTE]
-> The back arrow comes from a separate patch by sebdelsol: [2-browser-up-folder.lua](https://github.com/sebdelsol/KOReader.patches/blob/main/2-browser-up-folder.lua).
+Just copy the respective `dogear.abandoned.svg`, `dogear.reading.svg` and `dogear.complete.svg` to your e-reader's `koreader/icons` folder.
 
-### [1-gettext-translate](1-gettext-translate.lua)
 
-Add your own translations for any string in a community patch or plugin, without touching official KOReader files.
+## 🞂 [2-pages-badge.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-pages-badge.lua)
 
-1. Set your language at the top of the file:
+<img width="720" height="143" alt="Pages Badge" src="https://github.com/user-attachments/assets/24cd6798-1615-4276-8ed6-d631f0016202" />
 
-   ```lua
-   local LANGUAGE = "pt_BR"  -- "pl", "pt_BR", "de", "fr", "es"...
-   ```
 
-2. Add your strings to the table for that language. Polish and Brazilian Portuguese are included. For another language, copy a table and register it in `catalogs`:
+This patch adds the page number of a book to its cover on the bottom left as a small rounded badge. 
 
-   ```lua
-   pt_BR = {
-       ["My English string"] = "Minha string em português",
-   },
-   ```
+**IMPORTANT:** This patch parses the page number from Project Title's database or from the title of the file, in the following formats `P(123)` or `p(123)`. So make sure your book's title contains the page number in this format if you are using coverbrowser. (I'll work on improving page detection mechanism for coverbrowser soon)
 
-> [!NOTE]
-> Only strings wrapped in `_("...")` can be translated. Official KOReader translations are never overwritten.
+**NOTE:** Page number's font size, color, backgroud color, border thickness, rounded corner radius can be adjusted to your liking in the .lua file.
 
-## Plugins
 
-Extract the plugin folder into `koreader/plugins/` and restart KOReader.
+## 🞂 [2-percent-badge.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-percent-badge.lua)
 
-### [Meguru](https://github.com/Craftwork2720/meguru)
+<img width="720" height="143" alt="Progress badge" src="https://github.com/user-attachments/assets/04b70470-d8a2-4fe8-b6f2-d981630bcf3f" />
 
-Manga reader for `.cbz` files with OPDS streaming (Komga, Suwayomi, Kavita).
 
-[![Download meguru.koplugin.zip](https://img.shields.io/badge/Download-meguru.koplugin.zip-735DA8?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328)](https://github.com/Craftwork2720/meguru/releases/latest/download/meguru.koplugin.zip)
+This patch adds the progress percentage of a book as a badge in the top right corner of the cover.
 
-### [dufs.koplugin](https://github.com/Craftwork2720/dufs.koplugin)
+Copy the `2-percent-badge.lua` to `koreader/patches` and copy the `percent.badge.svg` to `koreader/icons` folder of your e-reader. You can choose coloured or bw icons based on your device/liking.
 
-Manage the files on your e-reader from any browser on the same network.
+**NOTE:** Percent badge's size, location, text size can be adjusted to your liking in the .lua file.
 
-[![Download dufs.koplugin.zip](https://img.shields.io/badge/Download-dufs.koplugin.zip-00a89c?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328)](https://github.com/Craftwork2720/dufs.koplugin/releases/latest/download/dufs.koplugin.zip)
 
-### [pagenumbercrop.koplugin](https://github.com/Craftwork2720/pagenumbercrop.koplugin)
+## 🞂 [2-series-indicator.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-series-indicator.lua)
 
-Removes page numbers from the bottom of manga pages (CBZ) when Page Crop is set to **auto**.
+<img width="720" height="143" alt="Series indicator" src="https://github.com/user-attachments/assets/6d2a812e-2793-474f-8e08-e1a6e731616b" />
 
-[![Download pagenumbercrop.koplugin.zip](https://img.shields.io/badge/Download-pagenumbercrop.koplugin.zip-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328)](https://github.com/Craftwork2720/pagenumbercrop.koplugin/releases/latest/download/pagenumbercrop.koplugin.zip)
-### [mupdftwopage.koplugin](https://github.com/Craftwork2720/mupdftwopage.koplugin)
+This patch adds a small rectangular indicator to the top right of the book cover to mean that the book is part of a series.
 
-Two-page view for the stock MuPDF reader. Shows two pages side by side.
+## [2-series-badge-numbered.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-series-badge-numbered.lua)
+<img width="480" height="140" alt="msrdc_nTY5fVGvfJ" src="https://github.com/user-attachments/assets/56539347-a408-434c-bfb0-41290449bf24" />
 
-[![Download mupdftwopage.koplugin.zip](https://img.shields.io/badge/Download-mupdftwopage.koplugin.zip-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328)](https://github.com/Craftwork2720/mupdftwopage.koplugin/releases/latest/download/mupdftwopage.koplugin.zip)
+This patch adds a small rounded series badge to the top right of the book cover to show the series number.
 
-### [foldermemory.koplugin](https://github.com/Craftwork2720/foldermemory.koplugin)
+## 🞂 [2-new-progress-bar.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-new-progress-bar.lua)
 
-Remembers per-folder settings (sort, display mode, grid, book status filter) and restores them automatically.
+<img width="480" height="150" alt="image" src="https://github.com/user-attachments/assets/8ccd0634-3135-44c9-a939-0cad2957da01" />
 
-[![Download foldermemory.koplugin.zip](https://img.shields.io/badge/Download-foldermemory.koplugin.zip-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328)](https://github.com/Craftwork2720/foldermemory.koplugin/releases/latest/download/foldermemory.koplugin.zip)
+This patch adds a clean rounded rectangular progress bar to the bottom of the cover. This disables the default progress bar of Project: Title.
 
-### [incognito.koplugin](https://github.com/Craftwork2720/incognito.koplugin)
 
-Open a book in incognito mode. Nothing from the session is saved.
+## 🞂 [2-new-collections-star.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-new-collections-star.lua)
 
-[![Download incognito.koplugin.zip](https://img.shields.io/badge/Download-incognito.koplugin.zip-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=1f2328)](https://github.com/Craftwork2720/incognito.koplugin/releases/latest/download/incognito.koplugin.zip)
+<img width="480" height="150" alt="Screenshot_20251108-223521" src="https://github.com/user-attachments/assets/82803dcd-4fdb-48ba-9120-be9e320aefb5" />
 
-<p align="center">
-  Enjoying these? A coffee helps me keep them going ☕
-  <br><br>
-  <a href="https://ko-fi.com/Y8Y01JS8SV" target="_blank"><img height="36" src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Buy Me a Coffee at ko-fi.com"></a>
-</p>
+This adds a star in a black circle to left top corner of the book to indicate that the book is part of a collection
+
+
+## 🞂 [2-faded-finished-books.lua](https://github.com/SeriousHornet/KOReader.patches/blob/main/2-faded-finished-books.lua)
+
+<img width="720" height="325" alt="Faded look to finished books" src="https://github.com/user-attachments/assets/a7b3903c-51a2-439d-a990-296871325148" />
+
+This adds a faded look to the finished books. Adjust the fading amount to your liking by editing the .lua file.
+
+---
+
+Credits to @joshuacant, @sebdelsol and u/medinauta as I borrowed much of their code and structure.
+

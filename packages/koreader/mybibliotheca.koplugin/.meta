@@ -1,0 +1,22 @@
+# Mybibliotheca plugin for KOReader
+# https://github.com/pickles4evaaaa/mybibliotheca.koplugin
+# zenpm:auto-scraped
+id=mybibliotheca
+name=Mybibliotheca
+version=2.0.1
+description=A KOReader plugin that allows users to push their highlights and notes to MyBibliotheca.org
+author=pickles4evaaaa
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/pickles4evaaaa/mybibliotheca.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-11T18:52:15Z
+readme_url=packages/koreader/mybibliotheca.koplugin/README.md
+readme_hash=bf4ff411309b3f106b19dff956f212c1918abce6
+release_notes_url=packages/koreader/mybibliotheca.koplugin/RELEASE_NOTES.md
+release_notes_hash=3e12ede891b48f9a428d17872eeccf9c9216775e3e14f8d38f00e43aadc8b3b6
+releases=[{"tag_name":"2.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/pickles4evaaaa/mybibliotheca.koplugin/zipball/2.0.1"}],"name":"2.1.0"},{"tag_name":"1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/pickles4evaaaa/mybibliotheca.koplugin/zipball/1.0.0"}],"name":"V1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/pickles4evaaaa/mybibliotheca.koplugin/zip/refs/heads/main

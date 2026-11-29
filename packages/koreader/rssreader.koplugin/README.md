@@ -1,5 +1,143 @@
 # RSS Reader Plugin
 
+This is a fork of [omer-faruq/rssreader.koplugin](https://github.com/omer-faruq/rssreader.koplugin). It adds an
+**offline card reader**: a sync loads your feeds into a local cache, and you read them on cards and in a fast
+reader without Wi-Fi. Read and star marks go back to the server at the next sync. The classic view of the
+upstream plugin is still available. Its documentation starts at [The classic view](#the-classic-view).
+
+<p align="center">
+  <img src="docs/images/overview.png" width="720" alt="The card reader: home screen, large cards and an article in the quick reader">
+</p>
+<p align="center"><em>From left to right: the home screen, a card list with large cards and an article in the quick reader.</em></p>
+
+## Offline card reader
+
+**RSS Reader** in the KOReader main menu now opens the card reader. Use **≡ > Classic view** to open the
+classic view. The card reader works with **FreshRSS** accounts and **local** feeds. Other account types are
+available in the classic view only.
+
+The pictures in this README show the demo mode of the emulator. Their text is from public-domain books of
+[Project Gutenberg](https://www.gutenberg.org) (Moby-Dick, Pride and Prejudice and others).
+
+### Navigation and cards
+
+<p align="center">
+  <img src="docs/images/views.gif" width="364" alt="Home screen, folder and the four card styles">
+</p>
+<p align="center"><em>The home screen, the folder "Classics" and one card list in the four card styles.</em></p>
+
+- The home screen shows the folders and feeds of the active account with their unread counts. The virtual
+  feeds **All unread**, **Today** and **Starred** come first. With more than one account, the last row
+  **All accounts** opens the account overview.
+- The header shows the path. Tap a part of the path to go back to that level. The header also has buttons
+  for unread only, sort order and sync.
+- Tap a feed to open its card list. There are four card styles: **Large**, **Compact**, **Text** and
+  **Minimal**. Unread cards are bold, starred cards have a star.
+- Hold a card for more actions: **Mark read** / **Mark unread**, **Star** / **Unstar**, **Save as EPUB**,
+  **Reload article**, **Remove from cache**, **Copy link** and **QR code**.
+- The menu (≡) has **Synchronize**, **Mark all in current path as read**, **Reload articles in current
+  path**, **Display**, **Settings**, **Manage feeds / OPML**, **Clear cache**, **Classic view** and **Quit**.
+
+### Reading
+
+<p align="center">
+  <img src="docs/images/quick-reader.gif" width="364" alt="Moby-Dick, chapter 1, in the quick reader">
+</p>
+<p align="center"><em>A tap on the card opens Moby-Dick, chapter 1, in the quick reader. Each swipe up shows the next page.</em></p>
+
+Use **Settings > Open articles in** to select the reader:
+- **Quick reader** (default): a light reader made for RSS articles. It keeps short paragraphs together on
+  one page, shows a banner image, the author, the time and the reading time. It measures your reading
+  speed and writes your reading time into the KOReader reading statistics.
+- **KOReader reader**: the article opens as an HTML page in the normal KOReader reader, with all its
+  features. The pages stay out of the KOReader history.
+
+Controls of the quick reader:
+
+| Input | Action |
+|---|---|
+| Tap right half, swipe up, page forward key | Next page |
+| Tap left half, swipe down, page back key | Previous page |
+| Swipe left / swipe right | Next / previous article |
+| Back key or Back button | Back to the cards |
+| Tap the status line | Show page, time left, percent or article number |
+| Last page: tap forward | Next unread article |
+
+### Reader settings
+
+<p align="center">
+  <img src="docs/images/reader-settings.gif" width="364" alt="Reader settings: font size, line spacing, font">
+</p>
+<p align="center"><em>A new font size, line spacing and font in the reader settings. The article shows each change.</em></p>
+
+The gear icon in the title bar of the quick reader opens the reader settings:
+- **Font**: the fonts of KOReader, or **Default (serif)**.
+- **Font size** (12 to 40) and **Line spacing** (1.0 to 2.5).
+- **Top margin**: the space between the title bar and the text.
+- **Footer buttons**: the Back, page back and page forward buttons above the status line. Turn them off
+  to get more space for the text.
+- **Open articles in**: the reader mode. The new mode applies to the next article that opens.
+- **Brightness**: the frontlight dialog of KOReader, on devices with a frontlight.
+
+The quick reader shows a new font, font size, line spacing, top margin or footer setting immediately.
+
+### Sync and cache
+- **⟳** or **≡ > Synchronize** syncs the current path. At the root, it syncs all accounts. Turn on **Sync
+  everything** to always sync all accounts.
+- A sync first sends the queued read and star marks. FreshRSS gets them in blocks of up to 100 articles per
+  request. Then the sync loads the feed tree, the articles and the images.
+- **Mode**: **Preload** loads all unread articles of each feed during the sync. **Cache only** loads a card
+  list from the server when you open it, in blocks (**Block size**), and keeps what you open.
+- **Max. cache size** (25 MB to unlimited) limits the stored text and images. When the cache is full, the
+  oldest articles drop out first. Starred articles always stay. **Keep read articles** keeps read articles
+  for a number of days.
+- **Thumbnails**, **Article images**, **Fetch preview image from article page** and **Parallel downloads**
+  control the image downloads. Images that another article already has are copied, not downloaded again.
+- Without a connection, the reader shows what is in the cache. Marks you make offline wait in a queue.
+
+### Image proxy (optional)
+If you run your own [imgproxy](https://imgproxy.net), the sync can download each image through it. The
+proxy resizes the image to the screen width and sends a JPEG. This makes downloads much smaller, and the
+device can also show AVIF, HEIC and WebP images. Add this block to `rssreader_configuration.lua`:
+
+```lua
+image_proxy = {
+    url = "https://img.example.org",
+    username = "proxy_user",     -- HTTP Basic Auth in front of imgproxy (recommended)
+    password = "proxy_password",
+},
+```
+
+Only the proxy gets the login. If the proxy fails during a sync, the rest of the sync downloads directly.
+
+### Storage
+All data of the card reader is in one SQLite database, `<KOReader data folder>/rssreader_offline.sqlite3`,
+and the images are in `<KOReader data folder>/rssreader_offline/`. The reading list ("List") of the classic
+view, the read state of local feeds and the sanitizer quota are also in this database now. At the first
+start, the plugin copies the old JSON files into the database and renames them to `*.migrated`.
+
+### Tested devices
+The plugin was tested on a Kindle Paperwhite 4 with KOReader v2026.07.1, also together with the SimpleUI
+plugin.
+
+### Development
+- Design documents: [docs/specs](docs/specs).
+- Tests: run `spec/setup_env.sh` one time, then `spec/run.sh` (busted with LuaJIT, in WSL or Linux).
+- Emulator: `spec/emulator/run.sh` starts KOReader with the plugin and local test feeds. See
+  [spec/emulator/README.md](spec/emulator/README.md). `RSSREADER_EMU_DEMO=1` and
+  `spec/emulator/make_gifs.sh` make the GIFs above. The picture at the top puts three of these
+  demo frames next to each other.
+
+### Credits
+- The upstream plugin: [omer-faruq/rssreader.koplugin](https://github.com/omer-faruq/rssreader.koplugin)
+  (GPL-3.0).
+- The card layout and parts of the reader are adapted from
+  [quickrss.koplugin](https://github.com/qewer33/quickrss.koplugin) (MIT, (c) 2026 qewer33).
+
+## The classic view
+
+The sections below come from the upstream project. They describe the account setup and the classic view.
+
 The KOReader **RSS Reader** plugin lets you follow RSS feeds from a single screen. For everyday use you only need to define your account and pick the local feeds you care about.
 
 https://github.com/user-attachments/assets/9fa52ff9-2e5a-47f1-a207-db5e2cd80d7e
@@ -18,7 +156,6 @@ The plugin supports several account types:
 - **CommaFeed**: Self-hosted or cloud-based RSS aggregator (**Recommended**)
 - **FreshRSS**: Self-hosted RSS aggregator
 - **Miniflux**: Self-hosted minimalist RSS aggregator with native API support
-- **Feedbin**: Hosted RSS service at [feedbin.com](https://feedbin.com), signed in with your Feedbin email and password
 - **Fever API**: Generic API compatible with other services
 
 ### Why CommaFeed is Recommended
@@ -31,11 +168,11 @@ CommaFeed offers the most comprehensive feature set for RSS reading on KOReader:
 - ✅ **Starring** – Star/unstar articles, synced through CommaFeed's API
 - ✅ **Tags** – Browse articles by tag and edit a story's tags directly, synced through CommaFeed's API
 
-Other services like NewsBlur, FreshRSS, and Miniflux are fully supported with similar features. FreshRSS and Feedbin additionally support starring. Miniflux provides native API support with folder/category organization and mark as read functionality.
+Other services like NewsBlur, FreshRSS, and Miniflux are fully supported with similar features. FreshRSS additionally supports favourites (starring). Miniflux provides native API support with folder/category organization and mark as read functionality.
 
 ## Files You Need to Edit
 - **`rssreader_configuration.sample.lua` → rename to `rssreader_configuration.lua`**: Describe your accounts and per-account preferences.
-  - Provide the name, service type (`local`, `newsblur`, `commafeed`, `freshrss`, `miniflux`, `feedbin`, `fever`), login details, and options.
+  - Provide the name, service type (`local`, `newsblur`, `commafeed`, `freshrss`, `miniflux`, `fever`), login details, and options.
   - Add as many entries as you like, even multiple accounts for the same service type.
   - Use the `active` field to temporarily disable or re-enable an account.
   - After editing, reload the plugin inside KOReader to see your changes in the account list.
@@ -69,7 +206,7 @@ By default RSS Reader opens on the account list. You can make it open directly o
 - Coming back from an opened article still returns you to the list you were reading from, not to the startup feed
 
 ## Virtual "All Feeds" Aggregated Views
-NewsBlur, CommaFeed, Miniflux, Feedbin, and Fever API accounts include special virtual feeds that aggregate stories from all your subscriptions:
+NewsBlur, CommaFeed, Miniflux, and Fever API accounts include special virtual feeds that aggregate stories from all your subscriptions:
 - **★ All Feeds** – View all stories from all subscribed feeds in a single chronological list
 - **★ All Unread** – View only unread stories from all feeds combined
 - Stories are prefixed with their feed name (max 5 characters) for easy identification
@@ -80,7 +217,6 @@ NewsBlur, CommaFeed, Miniflux, Feedbin, and Fever API accounts include special v
 - **NewsBlur**: Virtual feeds appear at the top of the root feed list (requires premium subscription for full access)
 - **CommaFeed**: Virtual feeds appear at the top of both the root feed list and inside each category/folder
 - **Miniflux**: Virtual feeds appear at the top of both the root feed list and inside each category/folder
-- **Feedbin**: Virtual feeds (★ All Feeds, ★ All Unread, ★ Starred) appear at the top of the root feed list only, since Feedbin cannot list stories by tag. Feedbin tags show up as folders, and a feed with several tags appears in each of them. Feedbin has no unread-count endpoint, so the plugin remembers which feed each unread story belongs to and looks up at most 100 new stories each time the account opens (stories you browse are remembered too). Until it has caught up, counts are a lower bound and show as e.g. **(12+)**; with a large unread backlog that takes a few opens
 - **Fever API**: Only virtual feeds are supported (★ All Feeds, ★ All Unread). Individual feeds and folders are not shown due to API limitations.
 
 ### Settings
@@ -92,15 +228,14 @@ NewsBlur, CommaFeed, Miniflux, Feedbin, and Fever API accounts include special v
 - **CommaFeed & Miniflux**: Virtual feeds support "Mark all as read" functionality. Long-press a virtual feed to mark all stories in that view as read.
 - **Fever API**: Long-press a virtual feed → **Mark all as read**. After a confirmation, every subscribed feed is marked as read one by one, so this can take a while with many subscriptions.
 - **FreshRSS**: Long-press **All Unread** or **Starred** → **Mark all as read**. *Today (Unread)* cannot be marked as read in bulk.
-- **Feedbin**: Long-press a virtual feed → **Mark all as read**. After a confirmation, **★ All Feeds** and **★ All Unread** mark every unread story in the account read, and **★ Starred** marks your unread starred stories read.
 - **NewsBlur**: Virtual feeds cannot be marked as read in bulk. Use individual feeds for "Mark all as read" functionality.
 
-## Starring Articles (CommaFeed, FreshRSS, Feedbin)
-CommaFeed, FreshRSS and Feedbin accounts support starring/unstarring individual articles, synced through their APIs (FreshRSS calls them favourites and keeps them as the `user/-/state/com.google/starred` tag):
+## Starring Articles (CommaFeed, FreshRSS)
+CommaFeed and FreshRSS accounts support starring/unstarring individual articles, synced through their APIs (FreshRSS calls them favourites and keeps them as the `user/-/state/com.google/starred` tag):
 - Long-press a story → **Star** / **Unstar** (next to **Add to List**), or use the star button in the story preview toolbar
 - Starred stories show a ★ prefix in the title
-- A starred virtual feed aggregates every starred article across your subscriptions: **★ Starred** at the top of the root feed list on CommaFeed and Feedbin, **Starred** among the special feeds on FreshRSS
-- On FreshRSS and Feedbin that feed also lists articles you have already read, since a favourite stays a favourite after reading; the other FreshRSS special feeds stay filtered to unread
+- A starred virtual feed aggregates every starred article across your subscriptions: **★ Starred** at the top of the root feed list on CommaFeed, **Starred** among the special feeds on FreshRSS
+- On FreshRSS that feed also lists articles you have already read, since a favourite stays a favourite after reading; the other FreshRSS special feeds stay filtered to unread
 - Not yet available for NewsBlur, Miniflux, or Fever API accounts
 
 ## Tags (CommaFeed)
@@ -110,7 +245,7 @@ CommaFeed accounts support browsing and editing per-article tags:
 - Long-press **★ Tags** → **Refresh tags** to force a re-fetch; the tag list is also refreshed automatically whenever you re-enter the account from the account list
 - Long-press a story → **Edit Tags** to set its tags as a comma-separated list (this replaces the story's existing tags)
 - A story's current tags, if any, are shown in its long-press popup
-- Not yet available for NewsBlur, FreshRSS, Miniflux, Feedbin, or Fever API accounts
+- Not yet available for NewsBlur, FreshRSS, Miniflux, or Fever API accounts
 
 ## Reading List (Story Queue)
 The plugin includes a temporary reading list that lets you queue stories for later reading or batch saving:
@@ -145,48 +280,6 @@ The tap action setting also applies to stories in the reading list:
 - **Show preview** – Opens the story preview screen
 - **Open directly** – Opens the story immediately
 - **Save only** – Downloads the story to your save folder and removes it from the list
-
-## Offline Mode
-Download the stories of the feeds you choose in one go, then read them with Wi-Fi off. This is made for devices that are slow to get online. Open it from the **Offline** row of the account list; the number next to it is how many downloaded stories are still unread.
-
-### Choosing Feeds
-- **Offline** → **Choose feeds…** lists your accounts, local ones included. Open an account and its folders, and tap a feed to tick (✓) or untick it. Virtual feeds such as **★ All Unread**, FreshRSS's special feeds and CommaFeed tags can be picked too
-- Folders and accounts show how many feeds are ticked inside them
-- Long-press a folder to **Tick all feeds** or **Untick all feeds** in it, subfolders included. Tick all leaves out the folder's virtual feeds (★ All Feeds / ★ All Unread), which would only download the same stories twice
-- The selection is saved on every tap and kept for next time. **Selected feeds** lists everything ticked (tap one to untick it), and **Clear all** starts over
-- Picking from a remote account needs a connection, since its feed list is loaded from the server
-
-### Downloading
-**Download last selection** (in Offline) or **Download…** (in the picker) shows the options before starting. Tapping a row changes its value. Every row opens with the value you used last time:
-- **Stories per feed**: 5, 10, 20 or 50
-- **Only unread**: skip stories already read on the server, or read in Offline Mode
-- **Content**: *full article* goes through your sanitizers, like opening a story. *Feed text only* saves the text the feed itself carries: much faster, no page fetch, but some feeds only carry a summary
-- **Download images**: on or off. With images off, the article is saved without them
-- **Previous downloads**: *Delete all*, *Delete read only* or *Keep all*. Old stories are only deleted once the feed's new story list has loaded, so a feed that fails keeps what it had
-- **Turn Wi-Fi off when done** (devices that can toggle Wi-Fi)
-
-With *full article*, a feed's articles are first fetched three at a time in the background ("Fetching articles: 4 / 20"), then saved one by one with their images. Instaparser and Instapaper calls stay at least 2 s apart across the workers (`seconds_between_calls`). Diffbot and FiveFilters on RapidAPI never run in parallel (Diffbot's free plan allows about one call per 10 seconds, and RapidAPI counts a monthly quota): a story that needs them is fetched afterwards, one at a time, through your whole sanitizer chain as usual. For the most speed, put Instaparser before Diffbot in your sanitizer order.
-
-The progress message shows the feed and story being downloaded; tap it to cancel. Whatever was already downloaded is kept.
-
-### Reading Offline
-- Tap a feed in **Offline** to see its downloaded stories (bold = unread), and tap a story to open it. It works without any connection
-- The way back from an article (button, Back key, end of the article) returns to this list, and **Next** opens the next downloaded story
-- Long-press a story to mark it read or unread, or delete it. Long-press a feed to mark all its stories read, delete all its downloads, or remove it from the selection
-
-### Syncing Read States
-Stories you read or mark in Offline Mode are marked on the server too:
-- **Read-state sync: automatic** (default): it happens when the device comes online, before a download, and before you open the account. It runs quietly and shows a short message. It asks first only when it would take more than 20 requests to the server
-- **Read-state sync: manual**: nothing is sent until you tap **Sync read states (N pending)** in Offline
-- Changes that could not be sent stay pending and are tried again next time
-- CommaFeed, FreshRSS, Miniflux, NewsBlur and Feedbin send up to 100 stories per request; Fever API sends one request per story
-- Local feeds need no sync: reading the downloaded copy marks the story read in the feed too
-
-### Gestures and Profiles
-Three actions can be assigned to a gesture or used in a Profile:
-- **RSS Reader: offline list** opens Offline Mode
-- **RSS Reader: download selected feeds** starts a download without the dialog, with the values used last time. Together with *Turn Wi-Fi off when done*, a single gesture connects, downloads and disconnects
-- **RSS Reader: sync offline read states** sends the pending read states
 
 ## Tap Action on Feed Items
 Configure what happens when you tap a story in the feed list:
@@ -252,7 +345,7 @@ already downloaded — the feed entry, the article HTML, and the images in the
 asset cache — so richer metadata never costs an extra request.
 
 - **Author(s)** – the entry's own byline (`author`/`creator`, which CommaFeed,
-  Feedbin, Fever, FreshRSS, Miniflux and NewsBlur all provide) on the first line, and the
+  Fever, FreshRSS, Miniflux and NewsBlur all provide) on the first line, and the
   feed title on the second. Entries that omit a byline fall back to the article
   markup (`<meta name="author">`, `article:author`, `rel="author"`,
   `itemprop="author"`); guesses that look like a date, a URL or a sentence are
@@ -280,10 +373,7 @@ asset cache — so richer metadata never costs an extra request.
 ## Content Sanitizers
 Sanitizers fetch and normalize full-page article HTML before it is shown in KOReader. When you open a story the plugin iterates over the active sanitizers in the order configured under `sanitizers` in `rssreader_configuration.lua`. Each sanitizer tries to produce cleaned HTML; if it fails (for example, by returning empty content or hitting an error) the plugin automatically falls back to the next sanitizer in the list, and eventually to the original feed content if none succeed.
 
-- **Feedbin** – `type = "feedbin"`. Uses the full-article extraction Feedbin runs for every entry (Mercury Parser), through a pre-signed link that comes with each story, so it needs **no token and has no quota**. It only applies to stories from a Feedbin account; for any other story it is skipped without a request and the next sanitizer is tried. Like the other sanitizers it ships inactive: set `active = true` on its entry, which has `order = 0` so Feedbin stories try it first; in testing an extraction took about **0.2 s**. Since it counts as a successful sanitize, images follow `download_images_when_sanitize_successful`
-- **Instaparser** – Uses the Instaparser Article API to extract clean article content. Requires an API token from [instaparser.com](https://instaparser.com/). The free tier provides **1,000 requests per month**. Set the token in the sanitizer configuration entry. In measurements over Turkish news and blog feeds it answered in **1.4–4.4 s** (median 2.9 s), which makes it a good first entry. The Trial plan allows **1 call per second**; one article at a time never gets there, but Offline Mode's parallel downloads would, so the plugin spaces Instaparser calls **2 s** apart across all of them. Set `seconds_between_calls` in the Instaparser entry to change that (for a paid plan, say), or `0` to turn the spacing off. A call that is rate-limited anyway is retried once.
-- **Instapaper** – `type = "instapaper"`. Uses Instapaper's own article parser through its API v2, with a **personal access token** in `token` (create an application, then an access token, at [instapaper.com/developers/applications](https://www.instapaper.com/developers/applications)). The API only parses articles that are saved in the account, so each story takes three calls: the link is saved as a bookmark, its parsed text is read back, and the bookmark is deleted again. Parsing is free for personal use (your token, your application) up to Instaparser's free credit; after that Instapaper answers `402` and the next sanitizer is tried. A `402`, a refused token (`401`) or a suspended application (`403`) pauses this sanitizer for an hour, so the stories after it do not each spend a save and a delete finding out again; restarting KOReader clears the pause. Parse calls are spaced like Instaparser's (`seconds_between_calls`, default **2 s**, shared across Offline Mode's workers), and a rate-limited save or parse is retried once.
-  A link that is **already saved** in the account comes back as the existing bookmark, not a new one, and it is never deleted: a bookmark that is archived, liked, in a folder, tagged, partly read, or was saved more than two minutes before the request, is kept. A link you saved moments ago and never touched cannot be told apart from the temporary copy, so **use a separate Instapaper account for this sanitizer** if you also read with Instapaper. The temporary bookmark can briefly show up in Instapaper's apps while a story is being fetched.
+- **Instaparser** – Uses the Instaparser Article API to extract clean article content. Requires an API token from [instaparser.com](https://instaparser.com/). The free tier provides **1,000 requests per month**. Set the token in the sanitizer configuration entry. In measurements over Turkish news and blog feeds it answered in **1.4–4.4 s** (median 2.9 s) and tolerated back-to-back calls without rate limiting, which makes it a good first entry.
 - **Diffbot** – Uses the Diffbot Analyze API to extract article bodies. Diffbot requires a token tied to a work e-mail domain and the free tier currently grants **10,000 credits per month**. Set the token in the sanitizer configuration entry.
   Diffbot extracts server-side and sends nothing until it is finished, so it is considerably slower than Instaparser: measured over the same Turkish feeds it took **3.6–23.4 s** (median 9.1 s) per article. It is also rate-limited far below its credit budget — the free `kgfree` plan allows roughly one call every 10 s and answers `429` with a `Retry-After` — so six back-to-back articles produced one success and five rejections. The plugin honours `Retry-After` once (up to 12 s) before falling through to the next sanitizer.
   Two knobs matter here. `timeout` (milliseconds, default **30000**) is Diffbot's own budget for fetching the target page; without enough of it Diffbot gives up and returns `errorCode 500` on slow sites. The socket budget is derived from it automatically. Both are ceilings, not delays: a page Diffbot extracts in 3 s still opens in 3 s.
@@ -292,7 +382,7 @@ Sanitizers fetch and normalize full-page article HTML before it is shown in KORe
 
 Mix and match the sanitizers to suit your feeds. Keep the most reliable option first so it is attempted before the fallbacks — and bear in mind that order costs time as well as accuracy, because every sanitizer that fails is waited out before the next one is tried. Putting a slow sanitizer such as Diffbot ahead of a fast one such as Instaparser delays every article by the first one's failure, so if you run both, ordering Instaparser first is usually the better default.
 
-Note that Diffbot, Instaparser, Instapaper and the RapidAPI variant all send the URL of every article you open to a third-party service, and their keys are stored in plain text in `rssreader_configuration.lua`.
+Note that Diffbot, Instaparser and the RapidAPI variant all send the URL of every article you open to a third-party service, and their keys are stored in plain text in `rssreader_configuration.lua`.
 
 ### Mark All as Read
 - **Long-press any feed title** to open the contextual menu.
@@ -328,7 +418,15 @@ The exported OPML file includes:
 - All feeds with their titles and URLs
 - Standard OPML 2.0 format compatible with most RSS readers
 
-**Note**: Only local accounts are included in the export. NewsBlur, CommaFeed, FreshRSS, Miniflux, and Feedbin accounts are managed by their respective services and are not exported.
+**Note**: Only local accounts are included in the export. NewsBlur, CommaFeed, FreshRSS, and Miniflux accounts are managed by their respective services and are not exported.
+
+## Languages
+The plugin follows KOReader's interface language. It has its own translations for German, English, French and Spanish in `l10n/<language>/rssreader.po`. Texts without a translation there use KOReader's own translation, or stay in English.
+
+To add or update a language:
+1. Run `python l10n/update.py`. It collects all texts of the plugin into `l10n/rssreader.pot` and adds new texts to every `rssreader.po` file.
+2. For a new language, first create `l10n/<code>/rssreader.po` (copy the header of an existing file and change `Language`), then run the script.
+3. Fill in the empty `msgstr` entries. Keep placeholders such as `%d`, `%s` and `%1` unchanged.
 
 ## Ready-to-Use Defaults
 - If you need a template, use `rssreader_configuration.sample.lua` and rename it to `rssreader_configuration.lua` after customizing.

@@ -1,0 +1,18 @@
+# Sketchplugin plugin for KOReader
+# https://github.com/TMotDev/sketchPlugin
+# zenpm:auto-scraped
+id=sketchplugin
+name=Sketchplugin
+version=source
+description=Sketch plugin for koreader
+author=TMotDev
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/TMotDev/sketchPlugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/sketchplugin.koplugin/README.md
+readme_hash=4210d7f8ab074f6b4898679f3cb66b81641d70b0
+source_type=source
+source_url=https://codeload.github.com/TMotDev/sketchPlugin/zip/refs/heads/main

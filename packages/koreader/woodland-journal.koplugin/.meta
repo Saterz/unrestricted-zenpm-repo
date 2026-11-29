@@ -1,0 +1,18 @@
+# Woodland Journal plugin for KOReader
+# https://github.com/harshvardhaniimi/woodland-journal
+# zenpm:auto-scraped
+id=woodland-journal
+name=Woodland Journal
+version=source
+description=A reading dashboard for KOReader on Kobo: tree rings for the current book, a week of reading against a goal, books in progress and an optional offline Goodreads shelf. An add-on for SimpleUI's home...
+author=harshvardhaniimi
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/harshvardhaniimi/woodland-journal
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/woodland-journal.koplugin/README.md
+readme_hash=75534e4cb3c73fdc61d993e1555b8cb839482b2a
+source_type=source
+source_url=https://codeload.github.com/harshvardhaniimi/woodland-journal/zip/refs/heads/master

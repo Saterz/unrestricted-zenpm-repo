@@ -1,22 +1,18 @@
 # Highlightsync plugin for KOReader
-# https://github.com/gitalexcampos/highlightsync.koplugin
+# https://github.com/Cusanity/highlightsync.koplugin
 # zenpm:auto-scraped
 id=highlightsync
 name=Highlightsync
-version=0.7.2
+version=source
 description=A KOReader plugin to sync highlights, notes, and bookmarks across multiple devices using cloud storage like WebDAV or Dropbox.
-author=gitalexcampos
+author=Cusanity
 category=productivity
 platforms=koreader
 dependencies=
-source=https://github.com/gitalexcampos/highlightsync.koplugin
-stars=244
-updated_at=2026-11-24T09:01:04Z
-published_at=2026-02-12T16:16:50Z
+source=https://github.com/Cusanity/highlightsync.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
 readme_url=packages/koreader/highlightsync.koplugin/README.md
-readme_hash=7154407acef77864a4a6ae2d9cf90547c4e101d1
-release_notes_url=packages/koreader/highlightsync.koplugin/RELEASE_NOTES.md
-release_notes_hash=2c8b37822bd9cafe5b3a0a3b689968a61cca0fdc26f094a6515fd5528a3e4588
-releases=[{"tag_name":"0.7.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.7.2"}],"name":"0.7.2"},{"tag_name":"0.7.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.7.1"}],"name":"0.7.1"},{"tag_name":"0.7","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.7"}],"name":"0.7"},{"tag_name":"0.6","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.6"}],"name":"0.6"},{"tag_name":"0.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.5"}],"name":"0.5"},{"tag_name":"0.4","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.4"}],"name":"0.4"},{"tag_name":"0.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.3"}],"name":"0.3"},{"tag_name":"0.2.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.2.1"}],"name":"0.2.1"},{"tag_name":"0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.2"}],"name":"0.2 Beta"},{"tag_name":"0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/gitalexcampos/highlightsync.koplugin/zipball/0.1"}],"name":"0.1"}]
+readme_hash=70b6a027768be4ae51748dd50d7be6914ee3108a
 source_type=source
-source_url=https://codeload.github.com/gitalexcampos/highlightsync.koplugin/zip/refs/heads/master
+source_url=https://codeload.github.com/Cusanity/highlightsync.koplugin/zip/refs/heads/master

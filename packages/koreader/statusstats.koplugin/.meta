@@ -1,0 +1,23 @@
+# Statusstats plugin for KOReader
+# https://github.com/LK4D4/statusstats.koplugin
+# zenpm:auto-scraped
+id=statusstats
+name=Statusstats
+version=0.1.3
+description=KOReader plugin that shows current-session and today's reading stats in the status bar.
+author=LK4D4
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/LK4D4/statusstats.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-20T07:15:23Z
+readme_url=packages/koreader/statusstats.koplugin/README.md
+readme_hash=ae2167559e75b7589b3828d40ab04f24d6c56d35
+release_notes_url=packages/koreader/statusstats.koplugin/RELEASE_NOTES.md
+release_notes_hash=e2cd3c4db4cc0e4360032ac6c262d7e8615d50ec7627307fa3f669f9be1f4500
+releases=[{"tag_name":"v0.1.3","assets":[{"name":"statusstats.koplugin.zip","url":"https://github.com/LK4D4/statusstats.koplugin/releases/download/v0.1.3/statusstats.koplugin.zip","size":5417,"digest":"sha256:14d0b0c5643a963fb6f833be5ea180f00c0e317252004324234a4ddf5818bd84"}],"name":"v0.1.3"},{"tag_name":"v0.1.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/LK4D4/statusstats.koplugin/zipball/v0.1.2"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/LK4D4/statusstats.koplugin/zipball/v0.1.1"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/LK4D4/statusstats.koplugin/zipball/v0.1.0"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=statusstats.koplugin.zip
+size=5417

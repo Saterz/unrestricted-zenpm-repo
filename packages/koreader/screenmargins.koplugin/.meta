@@ -1,0 +1,23 @@
+# Screenmargins plugin for KOReader
+# https://github.com/maerlin/screenmargins.koplugin
+# zenpm:auto-scraped
+id=screenmargins
+name=Screenmargins
+version=0.1.0
+description=A KOReader plugin to edit the viewport in an attempt to 'fix' some devices with the screen misaligned under the bezels.
+author=maerlin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/maerlin/screenmargins.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-13T14:58:26Z
+readme_url=packages/koreader/screenmargins.koplugin/README.md
+readme_hash=c456be47916cdb0279d9eb5bf65d589f9f652367
+release_notes_url=packages/koreader/screenmargins.koplugin/RELEASE_NOTES.md
+release_notes_hash=b3747866f2646b6af466bea110eb3b662f7621eb4f483f4bbcc8bf81421aa5d7
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"screenmargins.koplugin-v0.1.0.zip","url":"https://github.com/maerlin/screenmargins.koplugin/releases/download/v0.1.0/screenmargins.koplugin-v0.1.0.zip","size":8500,"digest":"sha256:80d69a42bea2b03fa73b54ac4597691763147d965a23661387500aeefd031e1c"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=screenmargins.koplugin-v0.1.0.zip
+size=8500

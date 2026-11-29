@@ -1,0 +1,23 @@
+# Koreader Wifi While Charging plugin for KOReader
+# https://github.com/Akrota/koreader-wifi-while-charging
+# zenpm:auto-scraped
+id=koreader-wifi-while-charging
+name=Koreader Wifi While Charging
+version=0.1.0
+description=Wi-Fi while charging: keep Wi-Fi on while the e-reader is plugged in (KOReader plugin)
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-wifi-while-charging
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:28:52Z
+readme_url=packages/koreader/koreader-wifi-while-charging.koplugin/README.md
+readme_hash=fdf7b0d4e6dfc13b487bec189b1ddaf76b2e20db
+release_notes_url=packages/koreader/koreader-wifi-while-charging.koplugin/RELEASE_NOTES.md
+release_notes_hash=a24e1a9c1fdbd681385874fb9964deed7edc02920d4fe031f1ee4d79c2d8bbd5
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"wifiwhilecharging.koplugin.zip","url":"https://github.com/Akrota/koreader-wifi-while-charging/releases/download/v0.1.0/wifiwhilecharging.koplugin.zip","size":5004,"digest":"sha256:1dbb06e2870829ed56f4bb49ca7f7fb92791b0f307d37220ea88d4b554c9ae9e"}],"name":"koreader-wifi-while-charging 0.1.0"}]
+source_type=release
+source_asset=wifiwhilecharging.koplugin.zip
+size=5004

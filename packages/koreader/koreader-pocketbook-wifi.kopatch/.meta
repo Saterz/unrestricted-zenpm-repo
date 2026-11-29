@@ -1,0 +1,37 @@
+# Koreader Pocketbook Wifi patch for KOReader
+# https://github.com/apastuszak/koreader-pocketbook-wifi
+# zenpm:auto-scraped
+id=koreader-pocketbook-wifi
+name=Koreader Pocketbook Wifi
+version=source
+description=KOReader userpatches for PocketBook: proper Wi-Fi power-off, silent connect, footer status icon
+author=apastuszak
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/apastuszak/koreader-pocketbook-wifi
+stars=1
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-pocketbook-wifi.kopatch/README.md
+readme_hash=84fd35219996186f8fe474df8880866e09158583
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-bookorbit-wifi-cycle.lua
+assets.0.url=https://raw.githubusercontent.com/apastuszak/koreader-pocketbook-wifi/main/patches/2-bookorbit-wifi-cycle.lua
+assets.0.size=10691
+assets.1.arch=any
+assets.1.asset=2-menu-footer-wifi-icon.lua
+assets.1.url=https://raw.githubusercontent.com/apastuszak/koreader-pocketbook-wifi/main/patches/2-menu-footer-wifi-icon.lua
+assets.1.size=2405
+assets.2.arch=any
+assets.2.asset=2-pocketbook-net-diag.lua
+assets.2.url=https://raw.githubusercontent.com/apastuszak/koreader-pocketbook-wifi/main/patches/2-pocketbook-net-diag.lua
+assets.2.size=2806
+assets.3.arch=any
+assets.3.asset=2-pocketbook-wifi-off.lua
+assets.3.url=https://raw.githubusercontent.com/apastuszak/koreader-pocketbook-wifi/main/patches/2-pocketbook-wifi-off.lua
+assets.3.size=1970
+assets.4.arch=any
+assets.4.asset=2-pocketbook-wifi-silent-connect.lua
+assets.4.url=https://raw.githubusercontent.com/apastuszak/koreader-pocketbook-wifi/main/patches/2-pocketbook-wifi-silent-connect.lua
+assets.4.size=8312

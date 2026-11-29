@@ -1,0 +1,29 @@
+# Suwayomi Koreader plugin for KOReader
+# https://github.com/sas-web/suwayomi-koreader
+# zenpm:auto-scraped
+id=suwayomi-koreader
+name=Suwayomi Koreader
+version=0.1.3
+description=Read your Suwayomi manga library in KOReader: cover mosaic, resume, chapter chaining, prefetching, progress sync.
+author=sas-web
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/sas-web/suwayomi-koreader
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-26T20:20:48Z
+readme_url=packages/koreader/suwayomi-koreader.koplugin/README.md
+readme_hash=06ed44bc84b6ef13987604d8c77e90d7fc787420
+release_notes_url=packages/koreader/suwayomi-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=944fe40ec87430a734741132dcc0aef33c3e77043dd15ae76eebf45f410dc642
+releases=[{"tag_name":"v0.1.3","assets":[{"name":"suwayomi-vpn-addon-v0.1.3.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.3/suwayomi-vpn-addon-v0.1.3.zip","size":24545,"digest":"sha256:b5c86808ed56e982257398fe7a95b8509783e6a6c8c69284750df9065464860d"},{"name":"suwayomi.koplugin-v0.1.3.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.3/suwayomi.koplugin-v0.1.3.zip","size":49674,"digest":"sha256:a850ef77a7943053f233c5b84a8b3c4e14bacfd445cf45bb60b2f80a6a9d25a7"}],"name":"v0.1.3 — a summary on the series screen"},{"tag_name":"v0.1.2","assets":[{"name":"suwayomi-vpn-addon-v0.1.2.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.2/suwayomi-vpn-addon-v0.1.2.zip","size":24545,"digest":"sha256:3e2d3520329e36704a516bb596248bf65c874a40ec5081e9acab2bc0af8c0856"},{"name":"suwayomi.koplugin-v0.1.2.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.2/suwayomi.koplugin-v0.1.2.zip","size":46741,"digest":"sha256:ddcd4d9cf0683852e2760125e81750b55cfa0c1bb6ebb2c3f819f674671626e0"}],"name":"v0.1.2 — no more freezes when the Wi-Fi wakes up, crash fix"},{"tag_name":"v0.1.1","assets":[{"name":"suwayomi-vpn-addon-v0.1.1.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.1/suwayomi-vpn-addon-v0.1.1.zip","size":22126,"digest":"sha256:aa6e3f3c4549e60f9f30d9580786add6522c33a8096d21c70c7c52485c613ae8"},{"name":"suwayomi.koplugin-v0.1.1.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.1/suwayomi.koplugin-v0.1.1.zip","size":45142,"digest":"sha256:3841258576241d9d9d457e8522121fbe4273a617604e1fc47284d8b842759b87"}],"name":"v0.1.1 — ask the server to download missing chapters"},{"tag_name":"v0.1.0","assets":[{"name":"suwayomi-vpn-addon-v0.1.0.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.0/suwayomi-vpn-addon-v0.1.0.zip","size":22126,"digest":"sha256:0fcfa7b4e53835f5b363d92f25c5bec8fa7769825025a61bdf7e1a732cb6a25c"},{"name":"suwayomi.koplugin-v0.1.0.zip","url":"https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.0/suwayomi.koplugin-v0.1.0.zip","size":40025,"digest":"sha256:8c31b90f3ae0109c36177acc3228366271f14dd9eebd87ad96b42003a9d2ee3c"}],"name":"v0.1.0 — first public release"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=suwayomi-vpn-addon-v0.1.3.zip
+assets.0.url=https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.3/suwayomi-vpn-addon-v0.1.3.zip
+assets.0.size=24545
+assets.1.arch=any
+assets.1.asset=suwayomi.koplugin-v0.1.3.zip
+assets.1.url=https://github.com/sas-web/suwayomi-koreader/releases/download/v0.1.3/suwayomi.koplugin-v0.1.3.zip
+assets.1.size=49674

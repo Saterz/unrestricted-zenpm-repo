@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"colourtemp.koplugin.zip","url":"https://github.com/glaucon1984/colourtemp.koplugin/releases/download/v1.1.0/colourtemp.koplugin.zip","size":24838,"digest":"sha256:652ad79fa259e8cb39328da9b84de505f383026d78ebb9189f14d8e07432f043"}],"name":"v1.1.0"}]
+}

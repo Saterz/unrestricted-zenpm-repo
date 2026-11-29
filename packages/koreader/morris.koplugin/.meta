@@ -1,0 +1,23 @@
+# Morris plugin for KOReader
+# https://github.com/t2ym5u/morris.koplugin
+# zenpm:auto-scraped
+id=morris
+name=Morris
+version=1.0.10
+description=KOReader plugin: morris
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/morris.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:55:25Z
+readme_url=packages/koreader/morris.koplugin/README.md
+readme_hash=3430b073e8dbd3cf9b6ce31b64b275b0e6e4a475
+release_notes_url=packages/koreader/morris.koplugin/RELEASE_NOTES.md
+release_notes_hash=b69f22666edd3a029957e064381e667891669cc6e87656d0ca10919cd6b85dd5
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.10/morris.koplugin.zip","size":147095,"digest":"sha256:164d73345c67c67166d33da7a690ed49611bddd56a615a6bcdb754da99a0c623"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.9/morris.koplugin.zip","size":141912,"digest":"sha256:1b621ef6ac1dc2cdf5913bd0cc972b11bc0b7952877b7fafcb24a42f0acb10fc"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.8/morris.koplugin.zip","size":139787,"digest":"sha256:cd2158839cb7c760fa35a795f82d7ca30f0ea93c0163c361eb6ad9b0977316b3"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.7/morris.koplugin.zip","size":137328,"digest":"sha256:c4a8271c42c8f4c3cffd0ddb888f449290ff09cf71441518f492f0b80465f76e"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.6/morris.koplugin.zip","size":135747,"digest":"sha256:715467ed1ad2d36936f38cef645b9614b183f710edd4fe5555d1862be4616173"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.5/morris.koplugin.zip","size":125398,"digest":"sha256:27ca491c9809b4503616e101cf0adf9bc7a0563b9bfed6b9821de4f9c1384794"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.4/morris.koplugin.zip","size":118035,"digest":"sha256:df4844bf6e2cec9811db11d9ea7e817524dc9d7ee2d7a5d412fbac8bb94861b9"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.3/morris.koplugin.zip","size":114555,"digest":"sha256:7d8db68ea4a064e55adc9b431301a25bcd17be20509f79815f9e38078dc5d049"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.2/morris.koplugin.zip","size":109730,"digest":"sha256:fc173aca97bb020f03fa520104165c363095feaa1ab6c97d4ffc4533e618c59d"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.1/morris.koplugin.zip","size":102030,"digest":"sha256:c8561dd322523e1da9ef54026c90055e46c587f593f315a726c1e2aab9e263f0"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"morris.koplugin.zip","url":"https://github.com/t2ym5u/morris.koplugin/releases/download/v1.0.0/morris.koplugin.zip","size":93532,"digest":"sha256:d287a4857a01bf2c99d3ded250a8df9b8d2ede0e976103531072076a59ace248"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=morris.koplugin.zip
+size=147095

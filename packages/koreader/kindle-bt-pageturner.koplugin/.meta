@@ -1,0 +1,23 @@
+# Kindle Bt Pageturner plugin for KOReader
+# https://github.com/migpbor/kindle-bt-pageturner
+# zenpm:auto-scraped
+id=kindle-bt-pageturner
+name=Kindle Bt Pageturner
+version=1.1.0
+description=KOReader plugin that turns Bluetooth earbuds into a page turner on jailbroken Kindles.
+author=migpbor
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/migpbor/kindle-bt-pageturner
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-20T23:10:22Z
+readme_url=packages/koreader/kindle-bt-pageturner.koplugin/README.md
+readme_hash=06c00da671a106ee74461b5278f1af98ff7df0eb
+release_notes_url=packages/koreader/kindle-bt-pageturner.koplugin/RELEASE_NOTES.md
+release_notes_hash=45e6f825f1701e674dfc45f5a1dc70fe67d4c93561d0bf9776b7d348e0abe9bf
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"btpageturner.koplugin.zip","url":"https://github.com/migpbor/kindle-bt-pageturner/releases/download/v1.1.0/btpageturner.koplugin.zip","size":3152,"digest":"sha256:96a04b1300bcc60f09b53f6c3a9527a85bad104cdd38107239233fdd1b0a18ec"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"btpageturner.koplugin.zip","url":"https://github.com/migpbor/kindle-bt-pageturner/releases/download/v1.0.1/btpageturner.koplugin.zip","size":2685,"digest":"sha256:6a97258c1169c06ab276f9797410a92514a3f4d288027ffd4e1772c60d6a4faa"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"btpageturner.koplugin.zip","url":"https://github.com/migpbor/kindle-bt-pageturner/releases/download/v1.0.0/btpageturner.koplugin.zip","size":2641,"digest":"sha256:6828988a7b7bdce994c7d83f54763c8c010f6962a0e344111ddfc960a8ea584c"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=btpageturner.koplugin.zip
+size=3152

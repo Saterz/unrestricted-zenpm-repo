@@ -1,0 +1,23 @@
+# Wikopedia plugin for KOReader
+# https://github.com/critterforks/wiKOpedia.koplugin
+# zenpm:auto-scraped
+id=wikopedia
+name=Wikopedia
+version=WiKOpedia-v1.1
+description=WiKOpedia - A better way to encyclopedia.
+author=critterforks
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/critterforks/wiKOpedia.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T19:52:16Z
+readme_url=packages/koreader/wikopedia.koplugin/README.md
+readme_hash=52c54f3b011fb69a8627ff805abcf5e417016dd6
+release_notes_url=packages/koreader/wikopedia.koplugin/RELEASE_NOTES.md
+release_notes_hash=bbab566a3f567d64986c899a9713c7a0c37390ed37b016e6c7368d00a7465acc
+releases=[{"tag_name":"WiKOpedia-v1.1","assets":[{"name":"wikopedia_koplugin.zip","url":"https://github.com/critterforks/wiKOpedia.koplugin/releases/download/WiKOpedia-v1.1/wikopedia_koplugin.zip","size":79837,"digest":"sha256:a30d302a664dbe1301c7256af0deb27b9499ec46711bce2e2b9488e475713df0"}],"name":"WiKOpedia v1.1"},{"tag_name":"WiKOpedia-v1.0","assets":[{"name":"wikopedia_koplugin.zip","url":"https://github.com/critterforks/wiKOpedia.koplugin/releases/download/WiKOpedia-v1.0/wikopedia_koplugin.zip","size":75484,"digest":"sha256:fc67957b2acc6ed345540f0ba97e16467bf06a2d9e98be551389d8cb5474f1f2"}],"name":"WiKOpedia v1.0"}]
+source_type=release
+source_asset=wikopedia_koplugin.zip
+size=79837

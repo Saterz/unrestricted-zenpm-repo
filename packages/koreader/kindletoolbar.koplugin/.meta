@@ -1,0 +1,23 @@
+# Kindletoolbar plugin for KOReader
+# https://github.com/nessnos/kindletoolbar.koplugin
+# zenpm:auto-scraped
+id=kindletoolbar
+name=Kindletoolbar
+version=1.4.1
+description=
+author=nessnos
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/nessnos/kindletoolbar.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-03T13:23:33Z
+readme_url=packages/koreader/kindletoolbar.koplugin/README.md
+readme_hash=549a3193a0abeb542ecbef8a64848b12e14d7aa1
+release_notes_url=packages/koreader/kindletoolbar.koplugin/RELEASE_NOTES.md
+release_notes_hash=bd2bf54e55fad71d1c0db82d1ad935461361248e6291bb7a7b0a21cdbd711e2e
+releases=[{"tag_name":"v1.4.1","assets":[{"name":"kindletoolbar.koplugin-v1.4.1.zip","url":"https://github.com/nessnos/kindletoolbar.koplugin/releases/download/v1.4.1/kindletoolbar.koplugin-v1.4.1.zip","size":25091,"digest":"sha256:ae8bf9c3954b9d35f5ba24eda89437584b27394d29621384593015845628b203"}],"name":"Kindle-style toolbar v1.4.1: swipe down for KOReader's menu while the toolbar is open"},{"tag_name":"v1.4.0","assets":[{"name":"kindletoolbar.koplugin-v1.4.0.zip","url":"https://github.com/nessnos/kindletoolbar.koplugin/releases/download/v1.4.0/kindletoolbar.koplugin-v1.4.0.zip","size":24815,"digest":"sha256:dbf571bddc9b3349420da4af66d8abcc658666ddc42bf26a367f7deb33223f80"}],"name":"Kindle-style toolbar v1.4.0: KindleOS gestures and a status bar that matches your home screen"},{"tag_name":"v1.2.3","assets":[{"name":"kindletoolbar.koplugin.zip","url":"https://github.com/nessnos/kindletoolbar.koplugin/releases/download/v1.2.3/kindletoolbar.koplugin.zip","size":22946,"digest":"sha256:a52ec4ce830cb71aa9531b253d4403f861eda6c091cc5d84ddb5d9c25cd6e779"}],"name":"Kindle-style toolbar v1.2.3: KindleOS back arrow, choose where it opens"},{"tag_name":"v1.2.2","assets":[{"name":"kindletoolbar.koplugin.zip","url":"https://github.com/nessnos/kindletoolbar.koplugin/releases/download/v1.2.2/kindletoolbar.koplugin.zip","size":22939,"digest":"sha256:22483e91b4925519f28560d6f53e0f474c0943528a78f724eb81a487e3a08a40"}],"name":"Kindle-style toolbar v1.2.2: KindleOS back arrow, smaller status bar, choose where it opens"},{"tag_name":"v1.1.0","assets":[{"name":"kindletoolbar.koplugin.zip","url":"https://github.com/nessnos/kindletoolbar.koplugin/releases/download/v1.1.0/kindletoolbar.koplugin.zip","size":21535,"digest":"sha256:ad5e76f6adb591b54d63c6b27c4f4abe2cb035b3586a92f6b5acb1d658b3cc2b"}],"name":"Kindle-style toolbar v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"kindletoolbar.koplugin.zip","url":"https://github.com/nessnos/kindletoolbar.koplugin/releases/download/v1.0.0/kindletoolbar.koplugin.zip","size":20527,"digest":"sha256:ad192d8a812e3cf2710b6def021109c94c1eb37cb66153f970b96db684839088"}],"name":"Kindle-style toolbar v1.0.0 — first release"}]
+source_type=release
+source_asset=kindletoolbar.koplugin-v1.4.1.zip
+size=25091

@@ -1,0 +1,23 @@
+# Myexport plugin for KOReader
+# https://github.com/Wolfazzo/myexport.koplugin
+# zenpm:auto-scraped
+id=myexport
+name=Myexport
+version=1.1
+description=Plugin for exporting highlights in various formats (JSON, Markdown, text)
+author=Wolfazzo
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/myexport.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-26T12:55:40Z
+readme_url=packages/koreader/myexport.koplugin/README.md
+readme_hash=125d874087cfc4e56d7ecefa4c2b2917abca6412
+release_notes_url=packages/koreader/myexport.koplugin/RELEASE_NOTES.md
+release_notes_hash=c4f97d919d5356b3f7dae15ce3e5698e29ea545594d6565cdd49843944460b24
+releases=[{"tag_name":"v1.1","assets":[{"name":"myexport.koplugin.zip","url":"https://github.com/Wolfazzo/myexport.koplugin/releases/download/v1.1/myexport.koplugin.zip","size":10124,"digest":"sha256:dfc578a3ddb2c06b0b9fc02d29bcfbb36a60dc9ce878cf22c594c2d5fe66b000"}],"name":"Myexport"}]
+source_type=release
+source_asset=myexport.koplugin.zip
+size=10124

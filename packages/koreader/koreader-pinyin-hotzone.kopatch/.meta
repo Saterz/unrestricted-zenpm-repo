@@ -1,0 +1,21 @@
+# Koreader Pinyin Hotzone patch for KOReader
+# https://github.com/Leo12025/KOReader-pinyin-hotzone
+# zenpm:auto-scraped
+id=koreader-pinyin-hotzone
+name=Koreader Pinyin Hotzone
+version=source
+description=# KOReader 中文拼音键盘「热区预测」补丁
+author=Leo12025
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Leo12025/KOReader-pinyin-hotzone
+stars=0
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-pinyin-hotzone.kopatch/README.md
+readme_hash=a89f273933a4f68810eec46439ce9fc44ea0c902
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-zh-pinyin-hotzone.lua
+assets.0.url=https://raw.githubusercontent.com/Leo12025/KOReader-pinyin-hotzone/main/2-zh-pinyin-hotzone.lua
+assets.0.size=6119

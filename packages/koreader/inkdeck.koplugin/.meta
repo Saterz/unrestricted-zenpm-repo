@@ -1,0 +1,33 @@
+# Inkdeck plugin for KOReader
+# https://github.com/louiskl/inkdeck
+# zenpm:auto-scraped
+id=inkdeck
+name=Inkdeck
+version=0.1.0
+description=Interactive home dashboard for old e-readers – a KOReader plugin. Weather, calendar, news, smart home, photo frame. Runs on the device, no server.
+author=louiskl
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/louiskl/inkdeck
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-14T19:38:25Z
+readme_url=packages/koreader/inkdeck.koplugin/README.md
+readme_hash=e9b0e7e6fc8f2016b291a701770e9c563c92efc3
+release_notes_url=packages/koreader/inkdeck.koplugin/RELEASE_NOTES.md
+release_notes_hash=f57419fbb675861bccad60d510419017625cbd5ba7e6f1f64d38213ede1a12b2
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"inkdeck-0.1.0-full.zip","url":"https://github.com/louiskl/inkdeck/releases/download/v0.1.0/inkdeck-0.1.0-full.zip","size":440127,"digest":"sha256:76d6ea2ff8f2cdd6ac9d895e5a7e697fbc79cd298c59c8975482639f0e1e5ec8"},{"name":"inkdeck-0.1.0-plugin.zip","url":"https://github.com/louiskl/inkdeck/releases/download/v0.1.0/inkdeck-0.1.0-plugin.zip","size":57808,"digest":"sha256:6311d29d3ad39835a480b530672d717d06939fb8c6106728bffde202b319118a"},{"name":"inkdeck-repo-v0.1.zip","url":"https://github.com/louiskl/inkdeck/releases/download/v0.1.0/inkdeck-repo-v0.1.zip","size":680128,"digest":"sha256:d7441580731229d2808c0bf672fe83bd317dcb24b7cd313b9e37f2f66c554547"}],"name":"Pre Release ready to run"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=inkdeck-0.1.0-full.zip
+assets.0.url=https://github.com/louiskl/inkdeck/releases/download/v0.1.0/inkdeck-0.1.0-full.zip
+assets.0.size=440127
+assets.1.arch=any
+assets.1.asset=inkdeck-0.1.0-plugin.zip
+assets.1.url=https://github.com/louiskl/inkdeck/releases/download/v0.1.0/inkdeck-0.1.0-plugin.zip
+assets.1.size=57808
+assets.2.arch=any
+assets.2.asset=inkdeck-repo-v0.1.zip
+assets.2.url=https://github.com/louiskl/inkdeck/releases/download/v0.1.0/inkdeck-repo-v0.1.zip
+assets.2.size=680128

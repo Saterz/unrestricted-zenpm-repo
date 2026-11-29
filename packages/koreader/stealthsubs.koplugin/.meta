@@ -1,0 +1,23 @@
+# Stealthsubs plugin for KOReader
+# https://github.com/t2ym5u/stealthsubs.koplugin
+# zenpm:auto-scraped
+id=stealthsubs
+name=Stealthsubs
+version=1.0.4
+description=KOReader plugin: stealthsubs
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/stealthsubs.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:17:16Z
+readme_url=packages/koreader/stealthsubs.koplugin/README.md
+readme_hash=dc31da87f1edf4cb58e8e56e7fb5356af4a66e81
+release_notes_url=packages/koreader/stealthsubs.koplugin/RELEASE_NOTES.md
+release_notes_hash=72b172d094c8e30c23eb5da9a7589e9045e06776cf7b37dbfff9af55fa194892
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"stealthsubs.koplugin.zip","url":"https://github.com/t2ym5u/stealthsubs.koplugin/releases/download/v1.0.4/stealthsubs.koplugin.zip","size":156259,"digest":"sha256:f45acb075a5df5a19539d15283bd0eaff0170482d69e37750dbd526b27ca7b19"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"stealthsubs.koplugin.zip","url":"https://github.com/t2ym5u/stealthsubs.koplugin/releases/download/v1.0.3/stealthsubs.koplugin.zip","size":151117,"digest":"sha256:248a605aba07f6da12047408dfbbda2b5305abff7eb8ccc6f54d998cde0c9fca"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"stealthsubs.koplugin.zip","url":"https://github.com/t2ym5u/stealthsubs.koplugin/releases/download/v1.0.2/stealthsubs.koplugin.zip","size":148981,"digest":"sha256:48b2a035df6755ed178682485e053901e714f6c18d252942ebabd67908948df5"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"stealthsubs.koplugin.zip","url":"https://github.com/t2ym5u/stealthsubs.koplugin/releases/download/v1.0.1/stealthsubs.koplugin.zip","size":146503,"digest":"sha256:980b22e39f03ff3a55708def48a73125ae62a56212229e72d8fe6e00092ffc1a"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"stealthsubs.koplugin.zip","url":"https://github.com/t2ym5u/stealthsubs.koplugin/releases/download/v1.0.0/stealthsubs.koplugin.zip","size":144890,"digest":"sha256:bf2eee22854ee428c8684bb2e51421928f65a441de5068da61bd7d564f70b7a2"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=stealthsubs.koplugin.zip
+size=156259

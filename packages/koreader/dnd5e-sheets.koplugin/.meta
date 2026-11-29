@@ -1,0 +1,23 @@
+# Dnd5E Sheets plugin for KOReader
+# https://github.com/dmaglio/dnd5e-sheets.koplugin
+# zenpm:auto-scraped
+id=dnd5e-sheets
+name=Dnd5E Sheets
+version=1.1.1
+description=D&D 5e character sheets (2014 and 2024 rules) for KOReader: fill in the sheet, track the session, roll dice.
+author=dmaglio
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dmaglio/dnd5e-sheets.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-07T12:00:01Z
+readme_url=packages/koreader/dnd5e-sheets.koplugin/README.md
+readme_hash=4cf745d2aaab1a6d53b986d9662de57762dd7522
+release_notes_url=packages/koreader/dnd5e-sheets.koplugin/RELEASE_NOTES.md
+release_notes_hash=1acb371a765c1d38c0162a5a26659aba8b4ba80d7b55f8faf755af889cc8277a
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"dnd5e.koplugin-v1.1.1.zip","url":"https://github.com/dmaglio/dnd5e-sheets.koplugin/releases/download/v1.1.1/dnd5e.koplugin-v1.1.1.zip","size":414778,"digest":"sha256:f5aa37646f302cb24921666ec8d3ff6efc46cce2c91287b4008c0f1c22dbf470"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"dnd5e.koplugin-v1.1.0.zip","url":"https://github.com/dmaglio/dnd5e-sheets.koplugin/releases/download/v1.1.0/dnd5e.koplugin-v1.1.0.zip","size":414775,"digest":"sha256:84562a7a0f4939c82034766d1a9aec0f42210caf45207c0930068905658a3fc3"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"dnd5e.koplugin-v1.0.0.zip","url":"https://github.com/dmaglio/dnd5e-sheets.koplugin/releases/download/v1.0.0/dnd5e.koplugin-v1.0.0.zip","size":40997,"digest":"sha256:bed07b65822426c94514658d1fb5ec63b5ae1f0a59578ee85f8cb20d629d5732"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=dnd5e.koplugin-v1.1.1.zip
+size=414778

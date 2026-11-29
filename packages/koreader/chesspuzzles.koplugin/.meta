@@ -1,0 +1,23 @@
+# Chesspuzzles plugin for KOReader
+# https://github.com/t2ym5u/chesspuzzles.koplugin
+# zenpm:auto-scraped
+id=chesspuzzles
+name=Chesspuzzles
+version=1.2.3
+description=KOReader plugin: chesspuzzles
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/chesspuzzles.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:25Z
+readme_url=packages/koreader/chesspuzzles.koplugin/README.md
+readme_hash=fed77b56ce3707c3338f52666443e2aad0b3c266
+release_notes_url=packages/koreader/chesspuzzles.koplugin/RELEASE_NOTES.md
+release_notes_hash=b544ffbf111b56c2087bd52d57767f6ce69a481db42cb7242752e6eb867ccd39
+releases=[{"tag_name":"v1.2.3","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.2.3/chesspuzzles.koplugin.zip","size":664190,"digest":"sha256:a4f32b36eb11d6ee318dc3f80ad5cd08ae0c39f5c8e980383d265d6ba0ae0b17"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.2.2/chesspuzzles.koplugin.zip","size":659009,"digest":"sha256:627fa34bb1aa856f34c4947038a7aeb794ab2f0a218557be73d79811574eeac5"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.2.1/chesspuzzles.koplugin.zip","size":656873,"digest":"sha256:c7421aaffd5089eb5017aaed22bef002ac6ed2f2718097487e09f43957e17b8a"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.2.0/chesspuzzles.koplugin.zip","size":654405,"digest":"sha256:64b25bc0318d02740520212f6250cad60ad8cbadbe2658944984253f51a6b7cf"}],"name":"v1.2.0"},{"tag_name":"v1.1.6","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.6/chesspuzzles.koplugin.zip","size":643949,"digest":"sha256:921df0687e78c60332d0f59e2750b2d6f3104a6b36cfef843ba6507c8c8e6b11"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.5/chesspuzzles.koplugin.zip","size":642560,"digest":"sha256:a9303db87ed4113fb3ae693d6eb99bd79291fc91660eae2e0f1f46952bf6da16"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.4/chesspuzzles.koplugin.zip","size":642319,"digest":"sha256:b075e4bf01a5f3da9792c63fe4973b13480f96ee8b66cbbc625371eedaa77dbe"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.3/chesspuzzles.koplugin.zip","size":631922,"digest":"sha256:5b5bc433304b5689703fe8b12e2c808b151d1c4947772410a400e8c63e3e2823"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.2/chesspuzzles.koplugin.zip","size":624524,"digest":"sha256:d6799841ed2a99eea5e050cd91dc3794b2d2f5638e162df6d935227ba8bc60b6"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.1/chesspuzzles.koplugin.zip","size":620769,"digest":"sha256:dcea2b78e4cf2eaa9fbd2e496a656e7087f40afd7a2e2ab3e4d2bfc35a5e2391"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.1.0/chesspuzzles.koplugin.zip","size":615909,"digest":"sha256:417c909281f252093354e646e2b25fef7aa2a552f7e762a3cb7a8078c564f1d3"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.0.1/chesspuzzles.koplugin.zip","size":598971,"digest":"sha256:c751416ddcf45a6c1bf04463c7c0bf0b6a3877578bd10fe771d7a76556575a64"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"chesspuzzles.koplugin.zip","url":"https://github.com/t2ym5u/chesspuzzles.koplugin/releases/download/v1.0.0/chesspuzzles.koplugin.zip","size":590580,"digest":"sha256:c49487e5722c73085602c6baefb5819e1df0178c557a767dbcb9445dbfac2e44"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=chesspuzzles.koplugin.zip
+size=664190

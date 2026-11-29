@@ -1,0 +1,24 @@
+# v1.1.10 · 2026-11-24
+
+Extract `dice.koplugin.zip` into your KOReader `plugins/` folder.
+The `common/` subdirectory is bundled in the archive.
+
+# v1.1.9 · 2026-11-24
+
+Extract `dice.koplugin.zip` into your KOReader `plugins/` folder.
+The `common/` subdirectory is bundled in the archive.
+
+# v1.1.8 · 2026-11-24
+
+Extract `dice.koplugin.zip` into your KOReader `plugins/` folder.
+The `common/` subdirectory is bundled in the archive.
+
+# v1.1.7 · 2026-11-18
+
+Extract `dice.koplugin.zip` into your KOReader `plugins/` folder.
+The `common/` subdirectory is bundled in the archive.
+
+# v1.1.6 · 2026-11-12
+
+Extract `dice.koplugin.zip` into your KOReader `plugins/` folder.
+The `common/` subdirectory is bundled in the archive.

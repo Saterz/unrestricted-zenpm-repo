@@ -1,0 +1,18 @@
+# Pokewordle plugin for KOReader
+# https://github.com/superespaditas/pokewordle.koplugin
+# zenpm:auto-scraped
+id=pokewordle
+name=Pokewordle
+version=source
+description=Cual es ese pokemon?!!
+author=superespaditas
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/superespaditas/pokewordle.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pokewordle.koplugin/README.md
+readme_hash=2c3bed31937adc10bcf5072ec9366373e8f569d2
+source_type=source
+source_url=https://codeload.github.com/superespaditas/pokewordle.koplugin/zip/refs/heads/main

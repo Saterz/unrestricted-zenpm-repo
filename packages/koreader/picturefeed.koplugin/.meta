@@ -1,0 +1,18 @@
+# Picturefeed plugin for KOReader
+# https://github.com/zackify/picturefeed.koplugin
+# zenpm:auto-scraped
+id=picturefeed
+name=Picturefeed
+version=source
+description=Render live camera / video feed images in koreader, useful for security cams and checking for packages while reading
+author=zackify
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/zackify/picturefeed.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/picturefeed.koplugin/README.md
+readme_hash=c8bd7f5a44f9bc59d15bf3bf116a18765ac583c2
+source_type=source
+source_url=https://codeload.github.com/zackify/picturefeed.koplugin/zip/refs/heads/main

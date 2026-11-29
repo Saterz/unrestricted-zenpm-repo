@@ -1,0 +1,23 @@
+# Koreader Android Dithering patch for KOReader
+# https://github.com/Sirence/koreader-android-dithering
+# zenpm:auto-scraped
+id=koreader-android-dithering
+name=Koreader Android Dithering
+version=1.0
+description=enable dithering for koreader on android
+author=Sirence
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Sirence/koreader-android-dithering
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-24T15:12:18Z
+release_notes_url=packages/koreader/koreader-android-dithering.kopatch/RELEASE_NOTES.md
+release_notes_hash=a8f538acdb67c57d2591eb902d9ab00a2707bae61043f09a1d441d53ba13344f
+releases=[{"tag_name":"1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Sirence/koreader-android-dithering/zipball/1.0"}]}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-image-dithering.lua
+assets.0.url=https://raw.githubusercontent.com/Sirence/koreader-android-dithering/main/2-image-dithering.lua
+assets.0.size=8584

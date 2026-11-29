@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"InkShare-v1.0.0-release-ready.zip","url":"https://github.com/zacharykim88/inkshare.koplugin/releases/download/v1.0.0/InkShare-v1.0.0-release-ready.zip","size":12586,"digest":"sha256:8a59ad2162f693ab8487f5f870e4c9ced05912c91a74c438d2d096bcb0253acc"}],"name":"墨享 InkShare v1.0.0"}]
+}

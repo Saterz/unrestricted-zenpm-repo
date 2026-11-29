@@ -1,0 +1,22 @@
+# Babel plugin for KOReader
+# https://github.com/Jouskaio/babel.koplugin
+# zenpm:auto-scraped
+id=babel
+name=Babel
+version=1.14.0
+description=Babel for KOReader: sends your reading statistics to your Babel server
+author=Jouskaio
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Jouskaio/babel.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-15T22:12:12Z
+readme_url=packages/koreader/babel.koplugin/README.md
+readme_hash=ab718633983f873f4ffc215df508fd075655049f
+release_notes_url=packages/koreader/babel.koplugin/RELEASE_NOTES.md
+release_notes_hash=77ea46b2e73db946e31b05b901cc7337ea285bf7803d7a73f0aa45e6906ba359
+releases=[{"tag_name":"v1.14.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.14.0"}],"name":"Babel for KOReader 1.14.0"},{"tag_name":"v1.13.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.13.0"}],"name":"Babel for KOReader 1.13.0"},{"tag_name":"v1.12.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.12.0"}],"name":"Babel for KOReader 1.12.0"},{"tag_name":"v1.11.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.11.1"}],"name":"Babel for KOReader 1.11.1"},{"tag_name":"v1.11.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.11.0"}],"name":"Babel for KOReader 1.11.0"},{"tag_name":"v1.9.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.9.1"}],"name":"Babel for KOReader 1.9.1"},{"tag_name":"v1.9.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.9.0"}],"name":"Babel for KOReader 1.9.0"},{"tag_name":"v1.8.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.8.1"}],"name":"Babel for KOReader 1.8.1"},{"tag_name":"v1.8.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.8.0"}],"name":"Babel for KOReader 1.8.0"},{"tag_name":"v1.7.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.7.0"}],"name":"Babel for KOReader 1.7.0"},{"tag_name":"v1.6.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.6.2"}],"name":"Babel for KOReader 1.6.2"},{"tag_name":"v1.6.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.6.1"}],"name":"Babel for KOReader 1.6.1"},{"tag_name":"v1.6.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.6.0"}],"name":"Babel for KOReader 1.6.0"},{"tag_name":"v1.5.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.5.0"}],"name":"Babel for KOReader 1.5.0"},{"tag_name":"v1.4.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.4.0"}],"name":"Babel for KOReader 1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.3.0"}],"name":"Babel for KOReader 1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.2.0"}],"name":"Babel for KOReader 1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Jouskaio/babel.koplugin/zipball/v1.1.0"}],"name":"Babel for KOReader 1.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/Jouskaio/babel.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Calendarsleepscreen plugin for KOReader
+# https://github.com/laosongi/calendarsleepscreen.koplugin
+# zenpm:auto-scraped
+id=calendarsleepscreen
+name=Calendarsleepscreen
+version=1.0
+description=koreader-plugin koreader kindle
+author=laosongi
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/laosongi/calendarsleepscreen.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-18T14:36:22Z
+readme_url=packages/koreader/calendarsleepscreen.koplugin/README.md
+readme_hash=ad4115486e0b8e9a5668fc4d99d80d2a34d27738
+release_notes_url=packages/koreader/calendarsleepscreen.koplugin/RELEASE_NOTES.md
+release_notes_hash=7d89e7bd703a75b9a3ec50eba4db42fdef8835c1da669ebcf7fa124b1ccf0e75
+releases=[{"tag_name":"v1.0","assets":[{"name":"calendarsleepscreen.koplugin.v1.0.zip","url":"https://github.com/laosongi/calendarsleepscreen.koplugin/releases/download/v1.0/calendarsleepscreen.koplugin.v1.0.zip","size":15636,"digest":"sha256:9d944eef1f94b206cdbac9cbc47bc3da3a1cb3eb7e0ed0bbf323a6bce2d6a747"}],"name":"v1.0"}]
+source_type=release
+source_asset=calendarsleepscreen.koplugin.v1.0.zip
+size=15636

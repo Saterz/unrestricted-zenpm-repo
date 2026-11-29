@@ -1,0 +1,18 @@
+# Mangareader plugin for KOReader
+# https://github.com/Arias800/mangareader.koplugin
+# zenpm:auto-scraped
+id=mangareader
+name=Mangareader
+version=source
+description=KOReader plugin to read manga
+author=Arias800
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Arias800/mangareader.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/mangareader.koplugin/README.md
+readme_hash=9f7ded16d8b1552aba9442a040b9f72a8ce8fa28
+source_type=source
+source_url=https://codeload.github.com/Arias800/mangareader.koplugin/zip/refs/heads/master

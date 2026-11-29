@@ -1,0 +1,29 @@
+# Xray Timeline Patch patch for KOReader
+# https://github.com/Pixxel123/xray-timeline-patch
+# zenpm:auto-scraped
+id=xray-timeline-patch
+name=Xray Timeline Patch
+version=2.0.3
+description=Scrolling timeline with a character presence map for the KOReader X-Ray plugin
+author=Pixxel123
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Pixxel123/xray-timeline-patch
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-09-10T14:36:00Z
+readme_url=packages/koreader/xray-timeline-patch.kopatch/README.md
+readme_hash=c04208888c8fa772357ae8ca450add4aa101fcee
+release_notes_url=packages/koreader/xray-timeline-patch.kopatch/RELEASE_NOTES.md
+release_notes_hash=4971d657612a714bfad3e4adbf68794510806a277b64bfef6913c59cf4682595
+releases=[{"tag_name":"v2.0.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Pixxel123/xray-timeline-patch/zipball/v2.0.3"}],"name":"v2.0.3"},{"tag_name":"v2.0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Pixxel123/xray-timeline-patch/zipball/v2.0.2"}],"name":"v2.0.2"},{"tag_name":"v2.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Pixxel123/xray-timeline-patch/zipball/v2.0.1"}],"name":"v2.0.1"},{"tag_name":"v2.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Pixxel123/xray-timeline-patch/zipball/v2.0.0"}],"name":"v2.0.0"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Pixxel123/xray-timeline-patch/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-xray-fetch-window-guard.lua
+assets.0.url=https://raw.githubusercontent.com/Pixxel123/xray-timeline-patch/main/patches/2-xray-fetch-window-guard.lua
+assets.0.size=2915
+assets.1.arch=any
+assets.1.asset=2-xray-timeline-presence-map.lua
+assets.1.url=https://raw.githubusercontent.com/Pixxel123/xray-timeline-patch/main/patches/2-xray-timeline-presence-map.lua
+assets.1.size=45348

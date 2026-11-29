@@ -1,0 +1,18 @@
+# Readingspeedinspector plugin for KOReader
+# https://github.com/AndyHazz/readingspeedinspector.koplugin
+# zenpm:auto-scraped
+id=readingspeedinspector
+name=Readingspeedinspector
+version=source
+description=KOReader plugin: shows how reading speed and time-remaining estimates are calculated, with a per-page histogram and stats breakdown
+author=AndyHazz
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/AndyHazz/readingspeedinspector.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readingspeedinspector.koplugin/README.md
+readme_hash=f88f002b7c109214489c7057442685487d647363
+source_type=source
+source_url=https://codeload.github.com/AndyHazz/readingspeedinspector.koplugin/zip/refs/heads/main

@@ -1,0 +1,22 @@
+# Dualread plugin for KOReader
+# https://github.com/fiksr/dualread.koplugin
+# zenpm:auto-scraped
+id=dualread
+name=Dualread
+version=1.0.0
+description=Bilingual Parallel Language Reader & Vocabulary Companion for KOReader (Kindle/Kobo)
+author=fiksr
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/dualread.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-07T17:15:36Z
+readme_url=packages/koreader/dualread.koplugin/README.md
+readme_hash=37f350a5f4f1fda4c9c47f2da9a3b5f0a71f62df
+release_notes_url=packages/koreader/dualread.koplugin/RELEASE_NOTES.md
+release_notes_hash=7e70735a9ca354ea8f3ea3a52115fa1e3ae5c6bafc10fffcc62fd7fd073e7754
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/fiksr/dualread.koplugin/zipball/v1.0.0"}],"name":"v1.0.0 - Initial Release with Gemini 3.x Support"}]
+source_type=source
+source_url=https://codeload.github.com/fiksr/dualread.koplugin/zip/refs/heads/main

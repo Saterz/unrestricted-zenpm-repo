@@ -1,0 +1,22 @@
+# Autowords plugin for KOReader
+# https://github.com/khhf/autowords.koplugin
+# zenpm:auto-scraped
+id=autowords
+name=Autowords
+version=1.1.0
+description=KOReader 插件：根据页面文字数量(文字密度)自动翻页，阅读速度可校准
+author=khhf
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/khhf/autowords.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-09T05:33:17Z
+readme_url=packages/koreader/autowords.koplugin/README.md
+readme_hash=9ffda1c1717f86dbf03c76ea725b61d042c3a9c2
+release_notes_url=packages/koreader/autowords.koplugin/RELEASE_NOTES.md
+release_notes_hash=056a267eeb7ee3fe2590fc1bb20bce04a2a24cb0bed199a5ddf32d3715c569b8
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/khhf/autowords.koplugin/zipball/v1.1.0"}],"name":"AutoWords v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/khhf/autowords.koplugin/zipball/v1.0.0"}],"name":"AutoWords v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/khhf/autowords.koplugin/zip/refs/heads/main

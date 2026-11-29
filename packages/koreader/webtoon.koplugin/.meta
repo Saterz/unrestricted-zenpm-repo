@@ -1,0 +1,23 @@
+# Webtoon plugin for KOReader
+# https://github.com/binoy-d/webtoon.koplugin
+# zenpm:auto-scraped
+id=webtoon
+name=Webtoon
+version=0.4.0
+description=Webtoons on e-ink, one panel at a time: a KOReader plugin with panel-snap scrolling + a converter for Kindle, Kobo and PocketBook
+author=binoy-d
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/binoy-d/webtoon.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-14T22:28:51Z
+readme_url=packages/koreader/webtoon.koplugin/README.md
+readme_hash=5d973f37374505239dd62533088706403cb7ae86
+release_notes_url=packages/koreader/webtoon.koplugin/RELEASE_NOTES.md
+release_notes_hash=91c43f59924534cca8b97bb7cc970d64690740245a3ec0abb3ce808559893444
+releases=[{"tag_name":"v0.4.0","assets":[{"name":"webtoon.koplugin.zip","url":"https://github.com/binoy-d/webtoon.koplugin/releases/download/v0.4.0/webtoon.koplugin.zip","size":19610,"digest":"sha256:4ce86816f71f88a18803837ab044aacddb8c7304d01ee02576caf275fda72d36"}],"name":"v0.4.0: one tap for more episodes"},{"tag_name":"v0.3.0","assets":[{"name":"webtoon.koplugin.zip","url":"https://github.com/binoy-d/webtoon.koplugin/releases/download/v0.3.0/webtoon.koplugin.zip","size":17691,"digest":"sha256:15bae768b519a1710eea8fee0951f99d01180c0497ec930d0a6a3d5f2e767fd4"}],"name":"v0.3.0: smarter scrolling"},{"tag_name":"v0.2.1","assets":[{"name":"webtoon.koplugin.zip","url":"https://github.com/binoy-d/webtoon.koplugin/releases/download/v0.2.1/webtoon.koplugin.zip","size":15493,"digest":"sha256:7a8bc9149f6e6585ac61dd2127cefcf0d3a0cbca84551e28e8d799ad1efffa6a"}],"name":"v0.2.1: day mode for webtoons"},{"tag_name":"v0.2.0","assets":[{"name":"webtoon.koplugin.zip","url":"https://github.com/binoy-d/webtoon.koplugin/releases/download/v0.2.0/webtoon.koplugin.zip","size":15061,"digest":"sha256:6cb56fc200b06671439aa7f34d7a82170291b0750f88885d2dc25bb3d530191d"}],"name":"v0.2.0: find and download webtoons on the device"}]
+source_type=release
+source_asset=webtoon.koplugin.zip
+size=19610

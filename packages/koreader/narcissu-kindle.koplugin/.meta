@@ -1,0 +1,23 @@
+# Narcissu Kindle plugin for KOReader
+# https://github.com/thatnameistaken/narcissu-kindle
+# zenpm:auto-scraped
+id=narcissu-kindle
+name=Narcissu Kindle
+version=1.0
+description=Narcissu port for E-Ink Kindles (requires KOReader)
+author=thatnameistaken
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/thatnameistaken/narcissu-kindle
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-09T13:09:38Z
+readme_url=packages/koreader/narcissu-kindle.koplugin/README.md
+readme_hash=e3c10c00a529f084b47c1ebe3a70ad835d255b2e
+release_notes_url=packages/koreader/narcissu-kindle.koplugin/RELEASE_NOTES.md
+release_notes_hash=2007526c58c27c73bc563411554aebb2dc4ddb9ba26966df4eefe76341433c15
+releases=[{"tag_name":"v1.0","assets":[{"name":"narcissu-kindle.zip","url":"https://github.com/thatnameistaken/narcissu-kindle/releases/download/v1.0/narcissu-kindle.zip","size":506584768,"digest":"sha256:b0cad1d5470da0e8abbe8f5943f0c563eb05730287eca5a9cc1dc94cc7513364"}],"name":"v1.0"}]
+source_type=release
+source_asset=narcissu-kindle.zip
+size=506584768

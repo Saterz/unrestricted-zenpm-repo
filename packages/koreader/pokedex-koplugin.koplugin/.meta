@@ -1,0 +1,16 @@
+# Pokedex Koplugin plugin for KOReader
+# https://github.com/CalebLinGit/pokedex-koplugin
+# zenpm:auto-scraped
+id=pokedex-koplugin
+name=Pokedex Koplugin
+version=source
+description=KOReader plugin: long-press a Pokémon name to see its artwork and flavor text
+author=CalebLinGit
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/CalebLinGit/pokedex-koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/CalebLinGit/pokedex-koplugin/zip/refs/heads/master

@@ -1,0 +1,16 @@
+# Beforesleep plugin for KOReader
+# https://github.com/dani84bs/BeforeSleep.koplugin
+# zenpm:auto-scraped
+id=beforesleep
+name=Beforesleep
+version=source
+description=
+author=dani84bs
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dani84bs/BeforeSleep.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/dani84bs/BeforeSleep.koplugin/zip/refs/heads/main

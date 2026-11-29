@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"cardstation.koplugin.zip","url":"https://github.com/alfajrd/cardstation.koplugin/releases/download/v1.0.0/cardstation.koplugin.zip","size":69263,"digest":"sha256:6cd2166779f995e51dba7d54e91b6ced09d5a1273b04ebc4d4d0e95f168f1cc3"}],"name":"v1.0.0"}]
+}

@@ -1,0 +1,23 @@
+# Note Templates plugin for KOReader
+# https://github.com/Kageetai/note-templates.koplugin
+# zenpm:auto-scraped
+id=note-templates
+name=Note Templates
+version=0.1.1
+description=
+author=Kageetai
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Kageetai/note-templates.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T10:08:55Z
+readme_url=packages/koreader/note-templates.koplugin/README.md
+readme_hash=4b92063449a87d65abd10fa2f2dcd1a1f6467010
+release_notes_url=packages/koreader/note-templates.koplugin/RELEASE_NOTES.md
+release_notes_hash=1aa4c326e308a4c3f666b53b9f161de76543918d950ba4f475a8a0fc093a5368
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"note-templates-v0.1.1.zip","url":"https://github.com/Kageetai/note-templates.koplugin/releases/download/v0.1.1/note-templates-v0.1.1.zip","size":7601,"digest":"sha256:17308a7bad74125327cc5a38b666372e6787ed5f73052ef16b8fbd3e79ab612d"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"note-templates-v0.1.0.zip","url":"https://github.com/Kageetai/note-templates.koplugin/releases/download/v0.1.0/note-templates-v0.1.0.zip","size":6944,"digest":"sha256:539c2989c07d64b85c22838da795aeda403e64bf5b5c006ec58fd2b4ce129bb8"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=note-templates-v0.1.1.zip
+size=7601

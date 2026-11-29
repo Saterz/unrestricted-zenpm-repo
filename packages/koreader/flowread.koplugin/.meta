@@ -1,0 +1,22 @@
+# Flowread plugin for KOReader
+# https://github.com/ankitchouhan1020/flowread
+# zenpm:auto-scraped
+id=flowread
+name=Flowread
+version=0.1.10
+description=A focused speed-reading plugin for KOReader
+author=ankitchouhan1020
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ankitchouhan1020/flowread
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-07T17:51:21Z
+readme_url=packages/koreader/flowread.koplugin/README.md
+readme_hash=811f6d143c165423f6e10c96531f924180533c2d
+release_notes_url=packages/koreader/flowread.koplugin/RELEASE_NOTES.md
+release_notes_hash=b13556459ff1d0ed0cf27a11694baa9aab4aefe33c944c39f145ee305e2f2b5b
+releases=[{"tag_name":"v0.1.10","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ankitchouhan1020/flowread/zipball/v0.1.10"}],"name":"FlowRead v0.1.10"},{"tag_name":"v0.1.4","assets":[{"name":"flowread.koplugin.zip","url":"https://github.com/ankitchouhan1020/flowread/releases/download/v0.1.4/flowread.koplugin.zip","size":32700,"digest":"sha256:1c170b0cb3b906272f7f92d5679eb26bb10a19e23796db5c0ebc3f9158bea4fa"}],"name":"v0.1.4 – Fix epub crash"},{"tag_name":"v0.1.3","assets":[{"name":"flowread.koplugin.zip","url":"https://github.com/ankitchouhan1020/flowread/releases/download/v0.1.3/flowread.koplugin.zip","size":31913,"digest":"sha256:a9a90fd19f33aa13707f0732f686721a9f56e1f44ef4dd833f914effbf065c50"}],"name":"v0.1.3 – Modular structure & InputContainer UI"},{"tag_name":"v0.1.2","assets":[{"name":"flowread.koplugin.zip","url":"https://github.com/ankitchouhan1020/flowread/releases/download/v0.1.2/flowread.koplugin.zip","size":29851,"digest":"sha256:c1389750697325ae7d58accedfa87ad76cc2d2b187d86c5580cf0d8dc7aa8124"}],"name":"FlowRead v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"flowread.koplugin.zip","url":"https://github.com/ankitchouhan1020/flowread/releases/download/v0.1.1/flowread.koplugin.zip","size":29896,"digest":"sha256:d4d0e5d34385828193522757ad8f2ea28018f819ce36bafc644680de0be627ac"}],"name":"FlowRead v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"flowread.koplugin.zip","url":"https://github.com/ankitchouhan1020/flowread/releases/download/v0.1.0/flowread.koplugin.zip","size":29670,"digest":"sha256:f8c77023d7ef33af7374274d811939d092993395d94f91641870989c7af696e7"}],"name":"FlowRead v0.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/ankitchouhan1020/flowread/zip/refs/heads/main

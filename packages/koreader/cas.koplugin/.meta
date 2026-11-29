@@ -1,0 +1,18 @@
+# Cas plugin for KOReader
+# https://github.com/pnhuy/cas.koplugin
+# zenpm:auto-scraped
+id=cas
+name=Cas
+version=source
+description=Computer Algebra System plugin for koreader
+author=pnhuy
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/pnhuy/cas.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/cas.koplugin/README.md
+readme_hash=c3f18152ea54983feeee7350b7982f29904a9ce9
+source_type=source
+source_url=https://codeload.github.com/pnhuy/cas.koplugin/zip/refs/heads/main

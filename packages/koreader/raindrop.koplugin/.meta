@@ -1,0 +1,18 @@
+# Raindrop plugin for KOReader
+# https://github.com/Pixel3ro/raindrop.koplugin
+# zenpm:auto-scraped
+id=raindrop
+name=Raindrop
+version=source
+description=KOReader plugin to download / read raindrop readlater pages
+author=Pixel3ro
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Pixel3ro/raindrop.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/raindrop.koplugin/README.md
+readme_hash=0a6ae5dfcfc0b5e41fda8d23661802ab24179e2d
+source_type=source
+source_url=https://codeload.github.com/Pixel3ro/raindrop.koplugin/zip/refs/heads/master

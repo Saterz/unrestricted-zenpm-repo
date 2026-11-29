@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2026.11.1","assets":[{"name":"arxiv.koplugin-v2026.11.1.zip","url":"https://github.com/pirafrank/arxiv.koplugin/releases/download/v2026.11.1/arxiv.koplugin-v2026.11.1.zip","size":12857,"digest":"sha256:d08b58cce96defb19afc1dac7ae229c87941347a4d554786aa36f140376a7098"}],"name":"arxiv.koplugin v2026.11.1"}]
+}

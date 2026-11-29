@@ -1,0 +1,16 @@
+# Roller plugin for KOReader
+# https://github.com/Syakhisk/roller.koplugin
+# zenpm:auto-scraped
+id=roller
+name=Roller
+version=source
+description=
+author=Syakhisk
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Syakhisk/roller.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/Syakhisk/roller.koplugin/zip/refs/heads/master

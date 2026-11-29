@@ -1,0 +1,18 @@
+# Reading Atlas plugin for KOReader
+# https://github.com/amycardoso/reading-atlas
+# zenpm:auto-scraped
+id=reading-atlas
+name=Reading Atlas
+version=source
+description=Reading insights for KOReader, as drop-in micro-modules for bookshelf.koplugin
+author=amycardoso
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/amycardoso/reading-atlas
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/reading-atlas.koplugin/README.md
+readme_hash=9e8c5fbdf282dd39e77af6bb7f614574841d6cd8
+source_type=source
+source_url=https://codeload.github.com/amycardoso/reading-atlas/zip/refs/heads/main

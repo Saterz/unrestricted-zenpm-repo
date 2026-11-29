@@ -1,0 +1,18 @@
+# Rss plugin for KOReader
+# https://github.com/dejalavidavolar/rss.koplugin
+# zenpm:auto-scraped
+id=rss
+name=Rss
+version=source
+description=Plugin de noticias para koreader
+author=dejalavidavolar
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/dejalavidavolar/rss.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/rss.koplugin/README.md
+readme_hash=3f0a4325cd9123c8cda021e1010ed6d577861862
+source_type=source
+source_url=https://codeload.github.com/dejalavidavolar/rss.koplugin/zip/refs/heads/main

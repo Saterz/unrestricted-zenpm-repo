@@ -1,0 +1,22 @@
+# Square plugin for KOReader
+# https://github.com/arduinodude456/square.koplugin
+# zenpm:auto-scraped
+id=square
+name=Square
+version=koplugin3
+description=Jump 'n' run Game for KOReader. Fast Graphics. Geometry Dash.
+author=arduinodude456
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/arduinodude456/square.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-21T07:53:16Z
+readme_url=packages/koreader/square.koplugin/README.md
+readme_hash=ce3c0e6ff6e211e25b508671ea4c06703d8188c6
+release_notes_url=packages/koreader/square.koplugin/RELEASE_NOTES.md
+release_notes_hash=897189a6f7f15995e35d073109edfadb9c151859b2cc1641536d7edaaf1eabf1
+releases=[{"tag_name":"koplugin3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/square.koplugin/zipball/koplugin3"}],"name":"Square.koplugin"},{"tag_name":"koplugin2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/square.koplugin/zipball/koplugin2"}],"name":"square.koplugin"},{"tag_name":"koplugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/square.koplugin/zipball/koplugin"}],"name":"square.koplugin"}]
+source_type=source
+source_url=https://codeload.github.com/arduinodude456/square.koplugin/zip/refs/heads/main

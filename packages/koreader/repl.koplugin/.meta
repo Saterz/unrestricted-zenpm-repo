@@ -1,0 +1,16 @@
+# Repl plugin for KOReader
+# https://github.com/consoleaf/repl.koplugin
+# zenpm:auto-scraped
+id=repl
+name=Repl
+version=source
+description=REPL plugin for `kopl`
+author=consoleaf
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/consoleaf/repl.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/consoleaf/repl.koplugin/zip/refs/heads/master

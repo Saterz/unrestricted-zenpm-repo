@@ -1,0 +1,18 @@
+# Vnc plugin for KOReader
+# https://github.com/hwhw/vnc.koplugin
+# zenpm:auto-scraped
+id=vnc
+name=Vnc
+version=source
+description=A VNC server as well as a VNC client as a KOReader plugin. Works (supposedly) whereever KOReader works, given network connections are otherwise possible.
+author=hwhw
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/hwhw/vnc.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/vnc.koplugin/README.md
+readme_hash=893e41b6054660ea16d2ea51e009a6b1b1afca36
+source_type=source
+source_url=https://codeload.github.com/hwhw/vnc.koplugin/zip/refs/heads/main

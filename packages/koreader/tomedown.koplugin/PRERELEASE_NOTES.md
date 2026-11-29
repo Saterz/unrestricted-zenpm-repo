@@ -1,174 +1,56 @@
-# v1.1.0-beta.3 · 2026-10-26
+# v3.1.0-beta.8 · 2026-11-28
 
-**Tomedown 1.1.0-beta.3, the third beta of the per book edition.**
+### Beta Pre-Release: Highlight Separators (Global & Per-Book) (#55)
 
-The second beta gave the two copies beside each file a fixed job. This one repairs the cards that ran the first beta, where those copies were still being rotated, and makes sure a cloud copy written elsewhere cannot take the parked notes with it. The everyday promise does not change: preserve on, off, on behaves like a file you keep editing and saving.
+- **Configurable highlight separators** (*Settings → Notes & highlights → Highlight separator* and per-book under *Current book → Format & layout → Notes & highlights → Highlight separator*):
+  - **None** *(default)*: blank line between highlights (`---` only between chapters).
+  - **Line (`---`)**: horizontal rule `---` between highlights, automatically promoting `#` chapter headings to `##` to preserve visual hierarchy.
+  - **Dots (`· · ·`)**: light typographic `· · ·` divider between highlights, keeping `---` for chapter breaks.
+  - **Editorial + Dots (`· · ·`)**: folds page/date/color metadata directly inside the blockquote (`> — *p. 3 · 23 Nov 2026 | 22:17 · Yellow*`) with `· · ·` between highlights.
+  - **Editorial + Line (`---`)**: combines inline quote attribution with `---` between highlights and `##` chapter headings.
+- **100% cross-profile & merge compatibility**: works across **Obsidian**, **Standard (GitHub / HTML)**, and **CommonMark**, with full support for `Inline`, `Callout ([!note])`, and `Footnotes` personal notes as well as `Keep my notes` (`preserve`) merges.
+- **Includes everything from `v3.1.0-beta.7`**: InkAway eraser fidelity, highlight-first sorting, unified multi-word EPUB/PDF annotations, stable anchor IDs, automatic orphan SVG cleanup, direct TOC chapter lookup, and highlight color labels & custom aliases (#53).
 
-A beta, and it behaves like one: it replaces 1.0.0 in the plugin folder (going back means installing the 1.0.0 zip again). What it needs is a week of real reading, and a note from you the moment something feels off.
+You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
 
-## Highlights
+# v3.1.0-beta.7 · 2026-11-28
 
-- **The notes the first beta hid come back.** The first beta rotated every copy into `.bak.1`, so a card that ran it can hold the notes behind a newer copy without a zone, where the second beta did not look. The first export now swaps the two slots once, undoes a rename the filesystem refuses, and puts back a copy left in `.bak.swap` by an interrupted swap. Nothing is overwritten on the way.
-- **Preserve on, off, on works like a text file.** Turn preserve off and the zoned file, notes included, is parked as `<name>.md.bak` while the plain export takes its place. Turn it on and that copy becomes the base of the next export: your notes are back. Every note you added is there, one you deleted stays deleted. Ten times in a row, if you like.
-- **A copy written elsewhere no longer takes the parked notes.** If the cloud copy was replaced by another writer (a second Tomedown, a sync app resolving a conflict) and this device still has notes parked in `.bak`, the two zones are joined instead of one replacing the other. The cloud text keeps its place and its order, and the paragraphs that exist only in `.bak` follow it. What the rewrite replaces is kept as the safety copy first.
-- **The queued upload repairs the copies first.** When the connection comes back before an export runs, the flush was writing `.bak.1` straight away. Now it fixes the first beta's slots and folds the parked notes in before it writes.
+### Beta Pre-Release: Eraser Fidelity, Highlight-First Ordering & Per-Book Color Aliases (#55)
 
-## Changed
+- **InkAway eraser fidelity inside handwritten notes**: `kind = "erase"` strokes inside `Book notes` (`.inkaway`) now remove/split prior erased strokes so erased letters never reappear in exported SVGs, while preserving strokes drawn afterwards.
+- **Handwritten notes sorted under their linked highlight**: when a handwritten note shares the same page and timestamp as a text highlight, the text highlight always appears first with the handwritten note directly underneath it.
+- **`Color aliases` in `Current book`**: added `Color aliases` directly under `Current book > Format & layout > Notes & highlights` alongside `Highlight color`.
+- **Includes everything from `v3.1.0-beta.6`**: unified multi-word EPUB/PDF annotations, stable anchor IDs, automatic orphan SVG cleanup, direct TOC chapter lookup, and highlight color labels (#53).
 
-- A note reworded in the cloud is recognized by its first line and is not copied twice.
-- If the join between the two zones cannot be made, the export is held back and nothing is written, the way a copy that cannot be written already works.
-- The README and the roadmap describe the recovery, including its one price: a note deleted in Obsidian while this device still had it parked comes back, visible and easy to delete again.
+You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
 
-## What to try first
+# v3.1.0-beta.6 · 2026-11-28
 
-On a book with notes, turn preserve off, look at `<book>.md.bak`, turn it on and export: the notes are back. Do it twice more. If you ran 1.1.0-beta.1, this first export is also the one that puts the two copies back in the right slots.
+### Beta Pre-Release: Unified InkAway Annotations & Complete Tool Fidelity (#55)
 
-## Installing
+- **Natural unified EPUB & PDF annotations**: multi-word handwritten notes, arrows, shapes, dots, and margin marks drawn together on an EPUB or PDF page are now reconstructed in exact 2D layout and exported as a single cohesive SVG annotation instead of splitting word-by-word, while independent margin notes far apart vertically stay separate.
+- **Stable drawing IDs & automatic orphan cleanup**: reflowable EPUB notes keep stable anchor-based filenames and Obsidian block IDs across font/window resizes, and stale drawing files are automatically pruned on re-export.
+- **Complete InkAway tool support**: translucent highlighter/marker/watercolor opacity, eraser-split strokes (`breaks`), sticker & paint-bucket `fill_color` interiors + outlines, flood-fill runs, symmetry modes (`vert`/`horiz`/`quad`), rich-text bullets/checkboxes, and multi-page `Book notes` chapter continuations.
+- **Includes all features from `v3.1.0-beta.5`**: direct TOC chapter lookup for PDFs & EPUBs, CReEngine offscreen safety, and optional highlight color labels & custom aliases (#53).
 
-Download `tomedown.koplugin-v1.1.0-beta.3.zip` from the **Assets** section at the bottom of this page (not the *Source code* archive), unzip it into `koreader/plugins/` and restart KOReader.
+You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
 
-The beta is also opt-in inside KOReader: *Settings → Updates → Developer*, with *Beta Releases* ticked, will offer it. Without that tick nothing changes, the background check stays on stable releases and nobody gets nudged towards it.
+# v3.1.0-beta.5 · 2026-11-28
 
-README, full tutorial, quickstart sheets and Obsidian guide sheets: https://github.com/imanubdesigner/tomedown.koplugin
+### Beta Pre-Release: Safe TOC Chapter Lookup & Crash Fix (#55)
 
-# v1.1.0-beta.2 · 2026-10-26
+- **Fixed crash when exporting/indexing closed EPUBs with handwritten notes**: prevents KOReader's CReEngine (`libkoreader-cre.so`) from calling `getToc()` on an unrendered offscreen `CreDocument` during Index/Digest/batch exports.
+- **In-memory TOC caching & XPointer lookup**: caches the live Table of Contents when closing a book so delayed auto-exports on close and subsequent exports resolve EPUB `DocFragment` chapters without re-opening documents, and opens closed fixed-layout PDFs at most once per session.
+- **Includes all features from `v3.1.0-beta.4`**: direct TOC chapter lookup for InkAway & stylus notes and optional highlight color labels & custom aliases (#53).
 
-**Tomedown 1.1.0-beta.2, the second beta of the per book edition.**
+You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.
 
-The first beta asked a new question: should preserve be a choice for each book? This one repairs the weakest part of the answer, the backups. Two copies sat next to every file, and the rules deciding which held what could still lose the one with your notes inside. Now each copy has a single job, and the one that matters always comes back.
+# v3.1.0-beta.4 · 2026-11-28
 
-A beta, and it behaves like one: it replaces 1.0.0 in the plugin folder (going back means installing the 1.0.0 zip again). What it needs is a week of real reading, and a note from you the moment something feels off.
+### Beta Pre-Release: Chapter Association for Handwritten Notes (#55)
 
-## Highlights
+- **Direct Table of Contents (TOC) chapter lookup for InkAway & stylus notes**: handwritten notes on PDFs and EPUBs are now automatically grouped under their actual book chapters using KOReader's Table of Contents (live reader TOC, custom handmade TOC, or embedded document TOC when exporting closed books), even in chapters without any text highlights.
+- **Reflowable EPUB & Book notes chapter alignment**: prioritizes XPointer document order (`DocFragment`) over shifted reflow page numbers and aligns InkAway `Book notes` chapter pages directly inside their matching chapter section.
+- **Includes all features from `v3.1.0-beta.3`**: InkAway handwritten notes support and optional highlight color labels & custom aliases (#53).
 
-- **Turning preserve off parks your file.** The zoned file, notes included, is kept as `<name>.md.bak` while the plain export takes its place. Turn preserve on again and that copy becomes the base of the next export, so your notes are back in the file. It makes no difference whether the plain file on disk is one Tomedown wrote or one you left there: the parked copy is the one that counts. On, off, on, off, on: every note you kept returns each time, one you deleted stays deleted, one you added is kept.
-- **The second copy is a safety net.** `<name>.md.bak.1` now holds only text that could not come back by itself: something typed into the plain file while preserve was off (that file is regenerated), a block edited inside its comments, a cloud copy that moved on. It has one slot and never takes the place of `.bak`.
-- **A copy that fails stops the write.** If either slot cannot be written (a full card, a read-only folder), the export leaves the file exactly as it is and reports `the backup copy could not be written, file left as it is`. Nothing is traded for a rewrite, and the next export tries again.
-
-## Changed
-
-- A rename refused by the filesystem (some mounts on the Kindle card) no longer fails the copy: the content is written in place, with a warning in the log.
-- A cloud copy that is still the very file Tomedown uploaded last is not kept as `.bak.1`, so an ordinary export does not fill the second slot with your own bytes.
-- The README went through a full pass: shorter where it repeated itself, plainer where it explains the two copies, and a real mistake corrected (a block edited inside its comments goes to `.bak.1`, not `.bak`).
-
-## What to try first
-
-Turn preserve off on a book with notes, look at the `.bak`, turn it on and export: the notes are back. Then do it twice more. Type a line into the plain file while preserve is off, turn it on, and look in `.bak.1`: your line is there, the parked notes are in the file.
-
-## Installing
-
-Download `tomedown.koplugin-v1.1.0-beta.2.zip` from the **Assets** section at the bottom of this page (not the *Source code* archive), unzip it into `koreader/plugins/` and restart KOReader.
-
-The beta is also opt-in inside KOReader: *Settings → Updates → Developer*, with *Beta Releases* ticked, will offer it. Without that tick nothing changes, the background check stays on stable releases and nobody gets nudged towards it.
-
-README, full tutorial, quickstart sheets and Obsidian guide sheets: https://github.com/imanubdesigner/tomedown.koplugin
-
-# v1.1.0-beta.1 · 2026-10-25
-
-**Tomedown 1.1.0-beta.1, the first beta of the per book edition.**
-
-1.1 is about one question: whose notes are kept. Preservation is now decided per book instead of for the whole library, the index has its own switch instead of following whichever book you exported last, and turning preserve off asks first and puts your notes back when you turn it on again. Block IDs arrived too, so a link to a highlight in Obsidian survives the next export.
-
-A beta, and it behaves like one: it replaces 1.0.0 in the plugin folder (going back means installing the 1.0.0 zip again). What it needs is a week of real reading, and a note from you the moment something feels off.
-
-## Highlights
-
-- **A switch for each book.** *Preserve: this book*, in the book's menu under *Export current book*, decides for that book alone. *Preserve: global* stays the default: on, every file follows it and the per file rows are not even built; off, each book goes back to whatever it stored.
-- **A heading for each book.** *Book notes: %1* names that book's zone, and only that book's. Any title you like ("The Witch theory", "Julian Carax Dixit", ...); leave it empty and the zone exports with nothing above it.
-- **The index stopped tagging along.** *Preserve: index* and *Index notes: %1* sit in *Settings → Markdown files*, and exporting one book can no longer rewrite your notes in `00 - Index.md`. Off keeps the file as `00 - Index.md.bak`; on brings it back.
-- **Turning it off asks first.** A box says what is about to happen, because with preserve off the render overwrites the file (no merge, no copy). Confirm and the file you had is kept as `.bak`, so turning preserve on again puts your notes back into the file, as long as the plain file is the one Tomedown wrote last: something you typed meanwhile is never replaced by an older snapshot.
-- **Block IDs on every highlight.** A stable `^hl-…` at the end of each quote, so a link from another note lands on that highlight and survives the next export. Off by default, from *Block IDs for highlights*, with the id taken from the highlight's own creation time. *(Idea proposed by [Tewel](https://codeberg.org/imanubdesigner/tomedown.koplugin/issues/2) on Codeberg)*
-
-## Added
-
-- A *Highlights* group in Settings, with its own icon: *All highlights as Special Highlights*, *Special highlight marker: %1* (callout, or bold for a paragraph-wrapped quote) and *Block IDs for highlights*. The three moved out of *Markdown files*, which had grown too crowded.
-
-## Changed
-
-- Three rows finally read what they do: *Preserve: global* for *Preserve manual edits*, *Notes: %1* for *Personal notes: %1*, and *Export every book's highlights* for *Import all books from history*, which exports and never imports. The global one takes that name to sit next to the other two preserve rows.
-- The rows that need a book (*Export current book*, *Preserve: this book*, *Book notes: %1*) only exist while a book is open: in the file manager they pointed at whatever had been read last, so that menu now starts at *Export only what changed*.
-- New screenshots everywhere, including the menu inside an open book, and the guide sheets follow the new row names.
-
-## Fixed
-
-- **A picked folder no longer gets lost.** It is written to the settings file on the spot; before, it only reached the disk at the next suspend or autosave, so KOReader closing in between sent the next export to the folder you had just left.
-- **A backup can no longer be thrown away by one worth less.** All backups went to a single name, so the next one overwrote the last, and the copy destroyed could be the one holding your notes (turning preserve back on found the plain file Tomedown itself had written and flagged it for backup anyway). There are two slots now, `.bak` and `.bak.1`, the older one rotates back, and a file that is exactly what Tomedown wrote last is not copied at all.
-
-## Still open
-
-On the roadmap after this beta. No promises, no dates, nothing decided:
-
-- **Where the copies live, and how many.** Two slots per file is what this beta ships; one slot only, a `highlights_backup/` folder, or the two we have plus rows to clear them by hand is the question for the Discussion.
-- **Managing the `.bak` copies.** A row to delete a book's own copy, a row that lists every copy in the folder, never a button that deletes them all at once: they may be the only copy of what you wrote by hand.
-- **Spacing that matches the reader**, so the merge respects the blank lines you leave under a heading.
-- **Index speed**, only if a large library ever feels slow.
-
-## What to try first
-
-Flip *Preserve: global* on and off with notes sitting in the books and in the index. Turn *Preserve: this book* off for one book and read the box. Export, type a line in the plain file by hand, switch preserve on again and check your line is still there. Rename *Book notes: %1* on two books and make sure each keeps its own.
-
-## Installing
-
-Download `tomedown.koplugin-v1.1.0-beta.1.zip` from the **Assets** section at the bottom of this page (not the *Source code* archive), unzip it into `koreader/plugins/` and restart KOReader.
-
-The beta is also opt-in inside KOReader: *Settings → Updates → Developer*, with *Beta Releases* ticked, will offer it. Without that tick nothing changes, the background check stays on stable releases and nobody gets nudged towards it.
-
-README, full tutorial, quickstart sheets and Obsidian guide sheets: https://github.com/imanubdesigner/tomedown.koplugin
-
-# v0.8.0-beta.6 · 2026-10-03
-
-> **Last beta before the Vault stable: an index grammar fix and a device check for the new menus.**
-
-Sixth beta of the **Vault** release.
-
-## Highlights
-
-- **Stats line grammar**: a vault with a single book (or a single highlight) now reads `*1 book · 1 highlight — click a title to open its note.*` — no more `1 books · 1 highlights`
-- Nothing else changed in the export: hashes stay valid, so there is nothing to re-export; the index line corrects itself on the next export that writes files
-- README: the index sample shows the rendered status label, and the stale pre-format screenshot is gone
-
-## Beta focus
-
-1. On the Kindle: Settings → **Beta Releases** ON → *Check for updates* → update to beta.6 and restart.
-2. On desktop: reinstall the plugin from the asset below, then restart KOReader.
-3. **Device check this round**: open a highlight's menu on the Kindle screen — the entry *All highlights as Special Highlights* is longer than the old one. If it gets truncated on the e-ink menu, say so in the discussion.
-
-All 758 test assertions green.
-
-*Remotely Save users: set **Abort Sync If Modification Above Percentage** to **100 (disable the protection)** — Tomedown re-exports notes in bulk, which trips the default 50% guard.*
-
-# v0.8.0-beta.5 · 2026-10-02
-
-> **The Vault release is getting close — this beta locks the new export layout. Update, run one export, and every note is rewritten once.**
-
-Fifth beta of the **Vault** release: a cleaner layout for every exported file.
-
-## Highlights
-
-- **Every exported file opens with a horizontal rule** right after the frontmatter — properties, rule, content (book notes and the index alike)
-- **The index shows a stats line above the table** — `*9 books · 53 highlights — click a title to open its note.*`
-- **The book cover is centered** and framed by a rule before the `# **HIGHLIGHTS**` heading
-- **Menu renames**: *Generate the 00 - Index.md (for Obsidian)* and *All highlights as Special Highlights* — same behavior, clearer names
-- **Automatic rewrite**: the render format is part of the stored hash, so the first export after the update rewrites every note — no *Import all books* needed
-- Index covers stay at 90×120 (the table caps the size anyway)
-- README: refreshed menu and Obsidian screenshots
-
-## 0.8.0 recap (betas 1–5)
-
-- Book covers in the exports (frontmatter + `<img>` + index column), Obsidian 1.8.1+
-- Covers upload into their own `covers/` folder, created on the server on the first upload
-- Callouts on export, new index (v2)
-- Special Highlight: its own menu entry plus a dynamic row in the compact highlight menu
-- Status popup: wide (90% of the screen), small font, labels in bold
-- Keywords always valid Obsidian tags (whitelist)
-- Clean export layout: rules, stats line, centered cover
-
-## Beta focus
-
-1. On the Kindle: Settings → **Beta Releases** ON → *Check for updates* → update to beta.5 and restart.
-2. On desktop: reinstall the plugin from the asset below, then restart KOReader.
-3. Export once — everything rewrites — and check in Obsidian: the rule after the properties, the stats line above the index table, the centered cover.
-
-All 757 test assertions green.
-
-*Remotely Save users: set **Abort Sync If Modification Above Percentage** to **100 (disable the protection)** — Tomedown re-exports notes in bulk, which trips the default 50% guard.*
+You can install or update directly in KOReader via **Tomedown > Settings > App & updates > Release channel > Beta > Check for beta updates**.

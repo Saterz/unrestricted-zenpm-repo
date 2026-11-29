@@ -1,0 +1,16 @@
+# Wifisend plugin for KOReader
+# https://github.com/moooyo/wifisend.koplugin
+# zenpm:auto-scraped
+id=wifisend
+name=Wifisend
+version=source
+description=
+author=moooyo
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/moooyo/wifisend.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/moooyo/wifisend.koplugin/zip/refs/heads/main

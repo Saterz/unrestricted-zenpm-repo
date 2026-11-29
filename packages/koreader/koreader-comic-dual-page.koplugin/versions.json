@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.0.7-cdp1","assets":[{"name":"comicdualpage.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-dual-page/releases/download/v0.0.7-cdp1/comicdualpage.koplugin.zip","size":44869,"digest":"sha256:df3eb7c3d3c2674b15111a6e2085ebaeabdc12289cd60888f011fe7aca2ebb57"}],"name":"koreader-comic-dual-page 0.0.7-cdp1"}]
+}

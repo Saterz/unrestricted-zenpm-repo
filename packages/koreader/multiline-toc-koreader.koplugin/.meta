@@ -1,0 +1,18 @@
+# Multiline Toc Koreader plugin for KOReader
+# https://github.com/monk-blade/multiline-toc-koreader
+# zenpm:auto-scraped
+id=multiline-toc-koreader
+name=Multiline Toc Koreader
+version=source
+description=A plugin to enable multi-line TOC(table of content) in koreader.
+author=monk-blade
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/monk-blade/multiline-toc-koreader
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/multiline-toc-koreader.koplugin/README.md
+readme_hash=f1a22f75c9ff16924035ca4a72531afcba0b5055
+source_type=source
+source_url=https://codeload.github.com/monk-blade/multiline-toc-koreader/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Wormhole plugin for KOReader
+# https://github.com/anotherroot/wormhole.koplugin
+# zenpm:auto-scraped
+id=wormhole
+name=Wormhole
+version=0.1.0
+description=
+author=anotherroot
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/anotherroot/wormhole.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-14T11:51:53Z
+readme_url=packages/koreader/wormhole.koplugin/README.md
+readme_hash=6aa880e0b70ce6d7da77955feafcfa03beaf7033
+release_notes_url=packages/koreader/wormhole.koplugin/RELEASE_NOTES.md
+release_notes_hash=7544b982cdde7ce9e28c27de68229330973b5f4018820e0bc2ccae36f41765f0
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"wormhole.koplugin-0.1.0.zip","url":"https://github.com/anotherroot/wormhole.koplugin/releases/download/v0.1.0/wormhole.koplugin-0.1.0.zip","size":8242925,"digest":"sha256:2a44b5c4623fba3a74be881995b68e0e2c88d4bde0dfbddfc13aabbe6fcc44be"}],"name":"Wormhole 0.1.0"}]
+source_type=release
+source_asset=wormhole.koplugin-0.1.0.zip
+size=8242925

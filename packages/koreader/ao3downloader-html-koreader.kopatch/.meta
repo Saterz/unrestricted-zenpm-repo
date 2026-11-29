@@ -1,0 +1,25 @@
+# Ao3Downloader Html.Koreader patch for KOReader
+# https://github.com/vexlar9/ao3downloader-html.koreader.patches
+# zenpm:auto-scraped
+id=ao3downloader-html-koreader
+name=Ao3Downloader Html.Koreader
+version=0.1.0
+description=A KOReader user patch that adds HTML downloads to the AO3 Downloader plugin, for the time AO3 does not offer EPUB downloads.
+author=vexlar9
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/vexlar9/ao3downloader-html.koreader.patches
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-24T12:01:26Z
+readme_url=packages/koreader/ao3downloader-html-koreader.kopatch/README.md
+readme_hash=9352a678d0efbda9e4d45b605d3e1d57e5586b01
+release_notes_url=packages/koreader/ao3downloader-html-koreader.kopatch/RELEASE_NOTES.md
+release_notes_hash=6279c64373b85b107a315c8c9f75881115d541f698df10528a066ff604babac5
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vexlar9/ao3downloader-html.koreader.patches/zipball/v0.1.0"}],"name":"v0.1.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-ao3downloader-html.lua
+assets.0.url=https://raw.githubusercontent.com/vexlar9/ao3downloader-html.koreader.patches/main/2-ao3downloader-html.lua
+assets.0.size=33264

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0","assets":[{"name":"calendarsleepscreen.koplugin.v1.0.zip","url":"https://github.com/laosongi/calendarsleepscreen.koplugin/releases/download/v1.0/calendarsleepscreen.koplugin.v1.0.zip","size":15636,"digest":"sha256:9d944eef1f94b206cdbac9cbc47bc3da3a1cb3eb7e0ed0bbf323a6bce2d6a747"}],"name":"v1.0"}]
+}

@@ -1,0 +1,23 @@
+# Poker24 plugin for KOReader
+# https://github.com/ksaMask123/poker24.koplugin
+# zenpm:auto-scraped
+id=poker24
+name=Poker24
+version=1.5.2
+description=Poker24 — 二十四点扑克牌游戏 KOReader 插件 | 24-Point Card Game Plugin for E-ink Readers
+author=ksaMask123
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/ksaMask123/poker24.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-10T08:24:46Z
+readme_url=packages/koreader/poker24.koplugin/README.md
+readme_hash=37832e2b46bf53b8f410aa1cd5229d768dba8b3d
+release_notes_url=packages/koreader/poker24.koplugin/RELEASE_NOTES.md
+release_notes_hash=1cf0fbf1bca68333bb161031d1a537c4178c58716e0534e12793bac27b05837c
+releases=[{"tag_name":"v1.5.2","assets":[{"name":"poker24.koplugin.zip","url":"https://github.com/ksaMask123/poker24.koplugin/releases/download/v1.5.2/poker24.koplugin.zip","size":11957085,"digest":"sha256:c92eb071cbb02f7550efd567d498294a21b49e0adcd534008fd01dca67a817d1"}],"name":"v1.5.2 换牌点击修复"},{"tag_name":"v1.5.1","assets":[{"name":"poker24.koplugin.zip","url":"https://github.com/ksaMask123/poker24.koplugin/releases/download/v1.5.1/poker24.koplugin.zip","size":11855427,"digest":"sha256:4f67c22714d8d6fe1ec59c833a60ff105cf1111c031895260d10ed393fdf4f4c"}],"name":"Poker24 v1.5.1 — 二十四点扑克牌游戏"}]
+source_type=release
+source_asset=poker24.koplugin.zip
+size=11957085

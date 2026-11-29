@@ -1,0 +1,23 @@
+# Nativeservers plugin for KOReader
+# https://github.com/fiksr/nativeservers.koplugin
+# zenpm:auto-scraped
+id=nativeservers
+name=Nativeservers
+version=1.0.0
+description=Native high-speed Dropbear SSH/SFTP, WebDAV, and HTTP file servers for KOReader (15-25 MB/s)
+author=fiksr
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/nativeservers.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-12T15:06:48Z
+readme_url=packages/koreader/nativeservers.koplugin/README.md
+readme_hash=505e8aaacf9ddb31cf1303810ffcdfe27e385574
+release_notes_url=packages/koreader/nativeservers.koplugin/RELEASE_NOTES.md
+release_notes_hash=6e705f776524e61f07b54c4cd427772fbcb42d2c49e9102987005565beb65169
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"nativeservers.koplugin.zip","url":"https://github.com/fiksr/nativeservers.koplugin/releases/download/v1.0.0/nativeservers.koplugin.zip","size":17176,"digest":"sha256:defa851316fdca9a91bdd6b7a418ea7cbdb9fbc8c30b489b9fd44e2a3aac5cfd"}],"name":"v1.0.0 - Initial Community Release"}]
+source_type=release
+source_asset=nativeservers.koplugin.zip
+size=17176

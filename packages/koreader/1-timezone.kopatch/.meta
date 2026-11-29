@@ -1,0 +1,25 @@
+# 1 Timezone patch for KOReader
+# https://github.com/VirInvictus/1-timezone
+# zenpm:auto-scraped
+id=1-timezone
+name=1 Timezone
+version=1.0.0
+description=A one-file KOReader user patch (Lua) that forces a correct POSIX `TZ` inside the KOReader process (`setenv` + `tzset`), fixing a wrong footer clock, a "Synchronize time" that never seems to help, a...
+author=VirInvictus
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/VirInvictus/1-timezone
+stars=1
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-09-04T01:27:34Z
+readme_url=packages/koreader/1-timezone.kopatch/README.md
+readme_hash=141dcf260a8191698afcb5482176a783bf717050
+release_notes_url=packages/koreader/1-timezone.kopatch/RELEASE_NOTES.md
+release_notes_hash=f9c2eeed3e579709f2c25f5670d194a8e28d2ec86c4bcc9b87389c3a8c948e76
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/VirInvictus/1-timezone/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=1-timezone.lua
+assets.0.url=https://raw.githubusercontent.com/VirInvictus/1-timezone/main/1-timezone.lua
+assets.0.size=1806

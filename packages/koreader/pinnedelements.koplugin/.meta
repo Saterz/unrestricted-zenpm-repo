@@ -1,0 +1,23 @@
+# Pinnedelements plugin for KOReader
+# https://github.com/DHaizon/pinnedelements.koplugin
+# zenpm:auto-scraped
+id=pinnedelements
+name=Pinnedelements
+version=2.0
+description=A KOReader plugin that lets you pin text fragments, images, and book pages while reading — keeping them at hand for quick reference without losing your place.
+author=DHaizon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/DHaizon/pinnedelements.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-02T14:11:06Z
+readme_url=packages/koreader/pinnedelements.koplugin/README.md
+readme_hash=f8206ce8071422c96522bc32dd3226a1e2730d88
+release_notes_url=packages/koreader/pinnedelements.koplugin/RELEASE_NOTES.md
+release_notes_hash=3c2e59ebcb380f0fdc6163327ea49c9fed4a40179ed656680cdbabd40a65bc89
+releases=[{"tag_name":"v2.0","assets":[{"name":"pinnedelements.koplugin.zip","url":"https://github.com/DHaizon/pinnedelements.koplugin/releases/download/v2.0/pinnedelements.koplugin.zip","size":15671,"digest":"sha256:40b008826a99041137694b4c4ab763b2d5be75b5c5d5bdab7402e4a15e0e2a88"}],"name":"PinnedElements v2.0"}]
+source_type=release
+source_asset=pinnedelements.koplugin.zip
+size=15671

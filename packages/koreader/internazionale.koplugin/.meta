@@ -1,0 +1,18 @@
+# Internazionale plugin for KOReader
+# https://github.com/kmfrick/internazionale.koplugin
+# zenpm:auto-scraped
+id=internazionale
+name=Internazionale
+version=source
+description=Plugin KOReader che scarica i numeri di Internazionale per abbonati e li impagina come EPUB per e-ink
+author=kmfrick
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/kmfrick/internazionale.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/internazionale.koplugin/README.md
+readme_hash=27fd838621054edc0c93c9790e28e3525a541ec9
+source_type=source
+source_url=https://codeload.github.com/kmfrick/internazionale.koplugin/zip/refs/heads/main

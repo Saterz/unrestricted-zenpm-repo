@@ -1,0 +1,18 @@
+# Beeminder plugin for KOReader
+# https://github.com/cbrxyz/beeminder.koplugin
+# zenpm:auto-scraped
+id=beeminder
+name=Beeminder
+version=source
+description=🐝 A Koreader extension that automatically logs to Beeminder.
+author=cbrxyz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/cbrxyz/beeminder.koplugin
+stars=5
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/beeminder.koplugin/README.md
+readme_hash=68ee38d2801accb2cb65b46cb424f7430eeb9838
+source_type=source
+source_url=https://codeload.github.com/cbrxyz/beeminder.koplugin/zip/refs/heads/main

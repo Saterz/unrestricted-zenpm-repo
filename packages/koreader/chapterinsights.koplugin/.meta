@@ -1,0 +1,18 @@
+# Chapterinsights plugin for KOReader
+# https://github.com/Bjane658/chapterinsights.koplugin
+# zenpm:auto-scraped
+id=chapterinsights
+name=Chapterinsights
+version=source
+description=
+author=Bjane658
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Bjane658/chapterinsights.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/chapterinsights.koplugin/README.md
+readme_hash=7531e9177dc6bf9dcb3096706a6cca1948f467a8
+source_type=source
+source_url=https://codeload.github.com/Bjane658/chapterinsights.koplugin/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Blithe-Chiang/customkeymapper.koplugin/zipball/v2.2.5"}],"name":"v2.2.5 — 修复休眠/屏保事件"}]
+}

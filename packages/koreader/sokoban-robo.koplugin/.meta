@@ -1,0 +1,23 @@
+# Sokoban Robo plugin for KOReader
+# https://github.com/Robodiskjockey/sokoban_robo.koplugin
+# zenpm:auto-scraped
+id=sokoban-robo
+name=Sokoban Robo
+version=main2
+description=Sokoban game for Koreader but with 3 new worlds and 30+ new levels.
+author=Robodiskjockey
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/Robodiskjockey/sokoban_robo.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-31T22:15:54Z
+readme_url=packages/koreader/sokoban-robo.koplugin/README.md
+readme_hash=5a6e9fef5343a3c4ec413cc65700827b2a7fe805
+release_notes_url=packages/koreader/sokoban-robo.koplugin/RELEASE_NOTES.md
+release_notes_hash=6b1083f5ec8c0c27289299a0565b25c7158548636226ce3e73b8f53ca82f89d8
+releases=[{"tag_name":"main2","assets":[{"name":"sokoban_robo.koplugin-main.zip","url":"https://github.com/Robodiskjockey/sokoban_robo.koplugin/releases/download/main2/sokoban_robo.koplugin-main.zip","size":160531,"digest":"sha256:d4d05e261ef9264137df615cda1d6ba53e169de6c7367f01a660e7072127a670"}],"name":"Sokoban_robo 2.0"},{"tag_name":"Main","assets":[{"name":"sokoban_robo.koplugin.zip","url":"https://github.com/Robodiskjockey/sokoban_robo.koplugin/releases/download/Main/sokoban_robo.koplugin.zip","size":162236,"digest":"sha256:27f5e8c7c598c775989b17f17c1da43e8a781ddc30b5c9be8cf52af8fe58e7bf"}],"name":"Sokoban_robo.koplugin"}]
+source_type=release
+source_asset=sokoban_robo.koplugin-main.zip
+size=160531

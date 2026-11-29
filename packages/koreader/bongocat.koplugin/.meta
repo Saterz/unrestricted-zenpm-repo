@@ -1,0 +1,23 @@
+# Bongocat plugin for KOReader
+# https://github.com/33Mic/bongocat.koplugin
+# zenpm:auto-scraped
+id=bongocat
+name=Bongocat
+version=1
+description=Ever wanted bongo cat on your e-reader? well here you are!
+author=33Mic
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/33Mic/bongocat.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-03-27T19:41:17Z
+readme_url=packages/koreader/bongocat.koplugin/README.md
+readme_hash=dd9425b0404d4d6240135fe2b65eba856e5eb54c
+release_notes_url=packages/koreader/bongocat.koplugin/RELEASE_NOTES.md
+release_notes_hash=f70c4f9eed82c059d9af90bf7959ff3cb002809e90d41799fd08f83c92da698d
+releases=[{"tag_name":"v1","assets":[{"name":"bongocat.koplugin.zip","url":"https://github.com/33Mic/bongocat.koplugin/releases/download/v1/bongocat.koplugin.zip","size":48676,"digest":"sha256:1e42228c6556a64ba2316871283a5f2f8214e8f0368f17682e1165a176508e67"}],"name":"BongoCat - v1.0"}]
+source_type=release
+source_asset=bongocat.koplugin.zip
+size=48676

@@ -1,0 +1,18 @@
+# Kobokitchen plugin for KOReader
+# https://github.com/TechnoDudeX/kobokitchen
+# zenpm:auto-scraped
+id=kobokitchen
+name=Kobokitchen
+version=source
+description=Turn an old Kobo e-reader into a recipe box for the fridge: a KOReader plugin and Mac tools
+author=TechnoDudeX
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/TechnoDudeX/kobokitchen
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kobokitchen.koplugin/README.md
+readme_hash=eef4f3f0006b3194645904cf00745097ece54c1f
+source_type=source
+source_url=https://codeload.github.com/TechnoDudeX/kobokitchen/zip/refs/heads/main

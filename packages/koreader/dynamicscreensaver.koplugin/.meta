@@ -1,0 +1,23 @@
+# Dynamicscreensaver plugin for KOReader
+# https://github.com/fiksr/dynamicscreensaver.koplugin
+# zenpm:auto-scraped
+id=dynamicscreensaver
+name=Dynamicscreensaver
+version=1.0.0
+description=Dynamic e-ink weather, reading pace, and book cover screensaver for KOReader
+author=fiksr
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/dynamicscreensaver.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-12T15:06:41Z
+readme_url=packages/koreader/dynamicscreensaver.koplugin/README.md
+readme_hash=7d703b5f44351a477d727ea9573d6c1ea9fcb6c3
+release_notes_url=packages/koreader/dynamicscreensaver.koplugin/RELEASE_NOTES.md
+release_notes_hash=1d364cb7cab2b4f4292e801592d2b22656e9462171653955aced6b31f1207179
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"dynamicscreensaver.koplugin.zip","url":"https://github.com/fiksr/dynamicscreensaver.koplugin/releases/download/v1.0.0/dynamicscreensaver.koplugin.zip","size":20107,"digest":"sha256:40f81bad534bf5429e41feadc1fa43677d5370b61e0bf20b97c4d48f736369d0"}],"name":"v1.0.0 - Initial Community Release"}]
+source_type=release
+source_asset=dynamicscreensaver.koplugin.zip
+size=20107

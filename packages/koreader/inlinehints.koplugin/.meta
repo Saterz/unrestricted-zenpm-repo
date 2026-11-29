@@ -1,0 +1,23 @@
+# Inlinehints plugin for KOReader
+# https://github.com/omer-faruq/inlinehints.koplugin
+# zenpm:auto-scraped
+id=inlinehints
+name=Inlinehints
+version=1.0.0
+description=A KOReader Plugin to show a short meaning above difficult words as you read, taken from a dictionary you already have installed. Similar to Kindle's Word Wise.
+author=omer-faruq
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/omer-faruq/inlinehints.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-15T19:32:42Z
+readme_url=packages/koreader/inlinehints.koplugin/README.md
+readme_hash=0d64cc00b797458e1fbb005cdb42f4a92a8496a5
+release_notes_url=packages/koreader/inlinehints.koplugin/RELEASE_NOTES.md
+release_notes_hash=ac74c09db75c3e3df78af0522d6b4aa83035f50bfe6837cff26d52665be495d6
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"inlinehints.koplugin.zip","url":"https://github.com/omer-faruq/inlinehints.koplugin/releases/download/v1.0.0/inlinehints.koplugin.zip","size":797169,"digest":"sha256:701d29f51885411ec1adddd96cb4e4a8c707a1c8ae9c9bf0fc044da9b9d7039b"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=inlinehints.koplugin.zip
+size=797169

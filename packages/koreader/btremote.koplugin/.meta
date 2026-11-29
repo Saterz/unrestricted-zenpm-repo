@@ -1,0 +1,18 @@
+# Btremote plugin for KOReader
+# https://github.com/midshipmanorg/btremote.koplugin
+# zenpm:auto-scraped
+id=btremote
+name=Btremote
+version=source
+description=KOReader plugin for Bluetooth page-turner remotes on PocketBook: auto-reconnect via BlueZ, button mapping (short/long press), learning, key log
+author=midshipmanorg
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/midshipmanorg/btremote.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/btremote.koplugin/README.md
+readme_hash=f1a3cb3b6a06dfc1ecd309c4edc141c614ece941
+source_type=source
+source_url=https://codeload.github.com/midshipmanorg/btremote.koplugin/zip/refs/heads/main

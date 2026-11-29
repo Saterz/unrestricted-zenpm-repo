@@ -1,0 +1,23 @@
+# Spotdiff plugin for KOReader
+# https://github.com/t2ym5u/spotdiff.koplugin
+# zenpm:auto-scraped
+id=spotdiff
+name=Spotdiff
+version=1.0.4
+description=KOReader plugin: spotdiff
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/spotdiff.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:17:21Z
+readme_url=packages/koreader/spotdiff.koplugin/README.md
+readme_hash=47aae9c11ba83d1e4c562bca4f0224f1a04f3d48
+release_notes_url=packages/koreader/spotdiff.koplugin/RELEASE_NOTES.md
+release_notes_hash=849d73eb213b75cda4debee3d35426f378c4a2266b00c865d707afff4eadd05d
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"spotdiff.koplugin.zip","url":"https://github.com/t2ym5u/spotdiff.koplugin/releases/download/v1.0.4/spotdiff.koplugin.zip","size":153145,"digest":"sha256:86e7b49fc0854348f398025362b57a011e5a9aad5d6c34529f0f13f12025f032"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"spotdiff.koplugin.zip","url":"https://github.com/t2ym5u/spotdiff.koplugin/releases/download/v1.0.3/spotdiff.koplugin.zip","size":148009,"digest":"sha256:fd661e28b6dd62740719f692fb0de562e30f8e918c19da2cf492f4b1050d1a7f"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"spotdiff.koplugin.zip","url":"https://github.com/t2ym5u/spotdiff.koplugin/releases/download/v1.0.2/spotdiff.koplugin.zip","size":145879,"digest":"sha256:9808e52e3206b2afd9a7f74d2f8ee2107b859cddf87f06412fee19782133f3a2"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"spotdiff.koplugin.zip","url":"https://github.com/t2ym5u/spotdiff.koplugin/releases/download/v1.0.1/spotdiff.koplugin.zip","size":143407,"digest":"sha256:c2306dfa648043696bcb12eac08933757479eefc81a3c8e0a5b729e6552ed7f0"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"spotdiff.koplugin.zip","url":"https://github.com/t2ym5u/spotdiff.koplugin/releases/download/v1.0.0/spotdiff.koplugin.zip","size":141802,"digest":"sha256:2b30adf1ca215f9c9e3f5c18a7521c1bee5919d64e8debea69d2f13ab56b34e2"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=spotdiff.koplugin.zip
+size=153145

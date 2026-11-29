@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2025.11.25","assets":[{"name":"dicttonote.koplugin-2025.11.25.zip","url":"https://github.com/lukas1/dicttonote.koplugin/releases/download/v2025.11.25/dicttonote.koplugin-2025.11.25.zip","size":1871,"digest":"sha256:9207d82683a06d55dfb8b35ff7f1562e4ba0c6086e2141ab3d9462a55aad237d"}],"name":"2025.11.25"}]
+}

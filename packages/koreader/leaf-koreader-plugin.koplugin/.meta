@@ -1,0 +1,23 @@
+# Leaf.Koreader Plugin plugin for KOReader
+# https://github.com/color-hub/leaf.koreader-plugin
+# zenpm:auto-scraped
+id=leaf-koreader-plugin
+name=Leaf.Koreader Plugin
+version=1.0.0
+description=Track your KOReader reading in the Leaf app: time, pages and bookmark sync on their own
+author=color-hub
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/color-hub/leaf.koreader-plugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-27T22:19:59Z
+readme_url=packages/koreader/leaf-koreader-plugin.koplugin/README.md
+readme_hash=539ce2b63b330f6b924c0a104770b1793417d389
+release_notes_url=packages/koreader/leaf-koreader-plugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=fc81d02a9135deb50ea5b9aa42506c2e17087eafb31a66fcab94b787fe0143fb
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"leaf.koplugin.zip","url":"https://github.com/color-hub/leaf.koreader-plugin/releases/download/v1.0.0/leaf.koplugin.zip","size":11614,"digest":"sha256:906fd21e7dfb1270451445558f4758e0917fbe55e7e48899f9e87c56c4fcd699"}],"name":"Leaf v1.0.0"}]
+source_type=release
+source_asset=leaf.koplugin.zip
+size=11614

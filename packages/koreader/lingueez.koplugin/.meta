@@ -1,0 +1,22 @@
+# Lingueez plugin for KOReader
+# https://github.com/lysak-yurii/lingueez.koplugin
+# zenpm:auto-scraped
+id=lingueez
+name=Lingueez
+version=1.0.2
+description=Save words and chapters from your e-reader into your Lingueez vocabulary — auto-translated, language-detected, and synced to the desktop and web app.
+author=lysak-yurii
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/lysak-yurii/lingueez.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-30T15:13:16Z
+readme_url=packages/koreader/lingueez.koplugin/README.md
+readme_hash=bdff4c7a069dc80f3ee406697136558e0a1b12a3
+release_notes_url=packages/koreader/lingueez.koplugin/RELEASE_NOTES.md
+release_notes_hash=27789a2897fbea84acc7e3590990ea9e5a876277791ac2f6c8db4ec998f0849c
+releases=[{"tag_name":"v1.0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/lysak-yurii/lingueez.koplugin/zipball/v1.0.2"}],"name":"Lingueez for KOReader — v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/lysak-yurii/lingueez.koplugin/zipball/v1.0.1"}],"name":"Lingueez for KOReader — v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/lysak-yurii/lingueez.koplugin/zipball/v1.0.0"}],"name":"Lingueez for KOReader — v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/lysak-yurii/lingueez.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Matter plugin for KOReader
+# https://github.com/jenningsb2/matter.koplugin
+# zenpm:auto-scraped
+id=matter
+name=Matter
+version=1.4.0
+description=Download and read articles from your Matter account directly in KOReader
+author=jenningsb2
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jenningsb2/matter.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-13T14:33:42Z
+readme_url=packages/koreader/matter.koplugin/README.md
+readme_hash=d186b172807e7efa792bdd579f6e301081274dd4
+release_notes_url=packages/koreader/matter.koplugin/RELEASE_NOTES.md
+release_notes_hash=6d6f474a9b4b6d349adf0bb70a8c7f9bd2ca68d397193e1bfd0947b225f5f44c
+releases=[{"tag_name":"v1.4.0","assets":[{"name":"matter.koplugin-v1.4.0.zip","url":"https://github.com/jenningsb2/matter.koplugin/releases/download/v1.4.0/matter.koplugin-v1.4.0.zip","size":41928,"digest":"sha256:d2b70e99c31d063b8effbcd86339f04e0537cd2860eb074ffa8f021c63a148b6"}],"name":"v1.4.0"}]
+source_type=release
+source_asset=matter.koplugin-v1.4.0.zip
+size=41928

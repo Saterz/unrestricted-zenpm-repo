@@ -7,7 +7,7 @@
   <strong>Panels+</strong>
   <br>
   <span style="display:block;font-size:1.25rem;">Read manga and comics without losing the page and other panel zooming utilities with no setup required. Read them the way they were intended: <strong>Panel by Panel</strong></span>
-  <br><a href="#what-this-plugin-does">Overview</a> | <a href="#installation">Installation</a> | <a href="#compatibility">Compatibility</a> | <a href="#features">Features</a> | <a href="#prs-and-building">PR's &amp; Building</a><br><br>
+  <br><a href="#what-this-plugin-does">Overview</a> | <a href="#installation">Installation</a> | <a href="#compatibility">Compatibility</a> | <a href="#features">Features</a> | <a href="#prs-and-building">PR's &amp; Building</a> | <a href="https://panelsplus.site">Website</a><br><br>
 <p align="center">
     <a href="https://github.com/KristanLaimon/PanelsPlus/releases/latest"><img src="https://img.shields.io/github/v/release/KristanLaimon/PanelsPlus?style=flat-square&logo=kitsu&logoColor=EE6123&label=LATEST%20RELEASE&labelColor=ffffff&color=333333" alt="Latest Release"></a>
     <a href="https://github.com/KristanLaimon/PanelsPlus/releases"><img src="https://img.shields.io/github/downloads/KristanLaimon/PanelsPlus/total?style=flat-square&logo=fireship&logoColor=EB844E&label=TOTAL%20DOWNLOADS&labelColor=ffffff&color=333333" alt="Total Downloads"></a>
@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-> Want to know what's coming for the next release v1.7.0?, you can check the latest news and builds [here](https://github.com/KristanLaimon/PanelsPlus/releases/tag/v1.7.0-nightly)
+> No nightly builds at the moment.
 
 > Panels+ has an official website!. Here: https://www.panelsplus.site/ | Warning: This is the only official page, any other page aren't from official Panels+ devs and could be malicious.
 
@@ -99,7 +99,7 @@ Panels+ is a KOReader plugin that improves manga and comic reading by replacing 
 
 ### Devices
 <div align="center">
-<img width="95%" height="auto" alt="image" src="https://github.com/user-attachments/assets/9a1643e5-1b29-40f8-8eea-2ce1950972b2" />
+    <img width="95%" height="auto" alt="image" src="https://github.com/user-attachments/assets/9a1643e5-1b29-40f8-8eea-2ce1950972b2" />
 </div>
 
 ### KOReader Plugins Ecosystem
@@ -109,7 +109,7 @@ to panels, but still, mangas and comics aren't 100% panels right?.
 To improve your experience, this plugin has tested/garanteed compatibility with the following:
 
 <div align="center">
-    <img width="95%" height="auto" alt="image" src="https://github.com/user-attachments/assets/3d9778ad-f5d7-477c-a279-67a103812c19" />
+    <img width="99%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e3b7d73e-97d3-493d-80bf-01411d239093" />
 </div>
 
 Download/Repos:
@@ -248,12 +248,8 @@ Configuration is as easy as just using the plugin itself!
       </video>
       <br>
       <sub>
-        Panels+ v1.6.0 running on a Kindle. All features in 1 video.
-        <br><br>
-        This demo includes v1.7.0-nightly ink-away integration which is
-        not released yet until the next stable release of Ink-Away.
-        You can check the status
-        <a href="https://github.com/KristanLaimon/PanelsPlus/releases/tag/v1.7.0-nightly">here</a>.
+        Panels+ v1.6.0 <br></br>
+        <em> All features in 1 video + v1.7.0 Ink-away integration</em>
       </sub>
     </td>
     <td align="center" valign="top" width="50%">
@@ -264,7 +260,8 @@ Configuration is as easy as just using the plugin itself!
       </video>
       <br>
       <sub>
-        Panels+ v1.3.0 (Old, video but the advice is the same).
+        Panels+ v1.3.0. <br></br>
+        <em>(Old video but the advice is the same)</em>
         For a more fluent and immersive navigation, my personal
         recommendation is to set KOReader to
         <strong>landscape (horizontal) rotation</strong> and enable
@@ -333,9 +330,8 @@ Currently supported languages are ***English***, ***Spanish***, ***Simplified Ch
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, testing instructions, project documentation, and contribution guidelines.
 
-Working on another KOReader plugin? The [plugin compatibility guide](docs/PLUGIN-COMPATIBILITY.md)
-explains how to use reference repositories, change compatibility tests, and add
-support for your plugin.
+Are you a KOReader plugin dev and want to integrate Panels+ with your project (or viceversa)? You can read the [plugin compatibility guide](docs/PLUGIN-COMPATIBILITY.md)
+explains how to add/change compatibility tests, support for your plugin and how Panels+ manages testing across multiple external plugins.
 
 ---
 

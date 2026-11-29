@@ -1,0 +1,23 @@
+# Koreader Bigmenu plugin for KOReader
+# https://github.com/mitokm/koreader-bigmenu
+# zenpm:auto-scraped
+id=koreader-bigmenu
+name=Koreader Bigmenu
+version=1.0.6
+description=Big icon home panel and enlarged menus for KOReader — one-tap tiles, system-wide bigger menus via a user patch, OTA self-update. For e-ink readers like Kobo Sage.
+author=mitokm
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/mitokm/koreader-bigmenu
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-27T19:02:44Z
+readme_url=packages/koreader/koreader-bigmenu.koplugin/README.md
+readme_hash=119510f8e1256f4ed77700e727bb83d8fbc87871
+release_notes_url=packages/koreader/koreader-bigmenu.koplugin/RELEASE_NOTES.md
+release_notes_hash=58090016e96b2841ebe34558db92a17897c29edc8abc84de0a81e6b057ba9daa
+releases=[{"tag_name":"v1.0.6","assets":[{"name":"BigMenu-v1.0.6.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.6/BigMenu-v1.0.6.zip","size":12169,"digest":"sha256:74333eff8b155469bad4b09bff2d68c2ff7e2d594802cf57ad5c8f7aeae6d0b0"}],"name":"Big Menu v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"BigMenu-v1.0.5.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.5/BigMenu-v1.0.5.zip","size":12019,"digest":"sha256:5c5a5d488ce1d686ec8c6c03ed2cc07c7166584210d3078f2454e85dbc4a8570"}],"name":"Big Menu v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"BigMenu-v1.0.4.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.4/BigMenu-v1.0.4.zip","size":11640,"digest":"sha256:8616bdcd8667d5d2bbca5de107a3f5bd3e1cedb09deff0c4f8afc61771544541"}],"name":"Big Menu v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"BigMenu-v1.0.3.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.3/BigMenu-v1.0.3.zip","size":11412,"digest":"sha256:6c74f1ac31cc8bc7a4e49e77c621654ccf7ef2617ccd20d80f66a3484ed26910"}],"name":"Big Menu v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"BigMenu-v1.0.2.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.2/BigMenu-v1.0.2.zip","size":10510,"digest":"sha256:eb0394a8b4c23747a6a1d25de9ac8b87eb4720b000534dc2e11c075cb17fe886"}],"name":"Big Menu v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"BigMenu-v1.0.1.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.1/BigMenu-v1.0.1.zip","size":10113,"digest":"sha256:591091cc084728e89e8b0ed45270fcc1de4a6c0aa7ef65011ad1a9d41541aed7"}],"name":"Big Menu v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"BigMenu-v1.0.0.zip","url":"https://github.com/mitokm/koreader-bigmenu/releases/download/v1.0.0/BigMenu-v1.0.0.zip","size":9987,"digest":"sha256:908bfa607ac612f4fe62261d15528d55d164a947a94aaabea4f4288e79684de5"}],"name":"Big Menu v1.0.0"}]
+source_type=release
+source_asset=BigMenu-v1.0.6.zip
+size=12169

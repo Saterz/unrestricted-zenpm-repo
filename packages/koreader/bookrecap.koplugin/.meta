@@ -1,0 +1,22 @@
+# Bookrecap plugin for KOReader
+# https://github.com/fiksr/bookrecap.koplugin
+# zenpm:auto-scraped
+id=bookrecap
+name=Bookrecap
+version=1.0.1
+description=Intelligent zero-spoiler story recap and character memory companion for KOReader
+author=fiksr
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/bookrecap.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-07T17:15:35Z
+readme_url=packages/koreader/bookrecap.koplugin/README.md
+readme_hash=bea4592d99ebbb0399da5e3ac299d37d07fb39b6
+release_notes_url=packages/koreader/bookrecap.koplugin/RELEASE_NOTES.md
+release_notes_hash=b2765ef5f103efe5f3ecc88261f99d33b071286965b90810fe37659a6065dfb9
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/fiksr/bookrecap.koplugin/zipball/v1.0.1"}],"name":"v1.0.1 - Gemini 3.x Compatibility"},{"tag_name":"v1.0.0","assets":[{"name":"bookrecap.koplugin.zip","url":"https://github.com/fiksr/bookrecap.koplugin/releases/download/v1.0.0/bookrecap.koplugin.zip","size":10873,"digest":"sha256:43253743a578be6f9cbbc439a35db05473a85ebdb034821308d81455298ee2c2"}],"name":"v1.0.0 - Initial Community Release"}]
+source_type=source
+source_url=https://codeload.github.com/fiksr/bookrecap.koplugin/zip/refs/heads/main

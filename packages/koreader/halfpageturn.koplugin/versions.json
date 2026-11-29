@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"V1.0.0","assets":[{"name":"halfpageturn.koplugin.zip","url":"https://github.com/victorchauvet31-beep/Halfpageturn.koplugin/releases/download/V1.0.0/halfpageturn.koplugin.zip","size":11484,"digest":"sha256:6eb408527caa35cedad2998c196baa5b673fa21358ef3711c7afbf76a5a2b2fd"}],"name":"Half page turn"}]
+}

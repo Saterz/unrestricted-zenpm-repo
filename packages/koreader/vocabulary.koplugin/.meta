@@ -1,0 +1,23 @@
+# Vocabulary plugin for KOReader
+# https://github.com/nbngoc93/vocabulary.koplugin
+# zenpm:auto-scraped
+id=vocabulary
+name=Vocabulary
+version=1.0.0
+description=Vocabulary Builder for Koreader
+author=nbngoc93
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/nbngoc93/vocabulary.koplugin
+stars=19
+updated_at=2026-11-29T10:54:23Z
+published_at=2022-03-23T13:48:58Z
+readme_url=packages/koreader/vocabulary.koplugin/README.md
+readme_hash=ee2a05d70a7d3ad3969501f32de964147d502b54
+release_notes_url=packages/koreader/vocabulary.koplugin/RELEASE_NOTES.md
+release_notes_hash=27579570635df6eb952e47d09fa72dc77d0d74fb9dc8843a2c62929074be32ff
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"vocabulary.koplugin.zip","url":"https://github.com/nbngoc93/vocabulary.koplugin/releases/download/v1.0.0/vocabulary.koplugin.zip","size":17421}],"name":"Vocabulary Builder KOReader plugin"}]
+source_type=release
+source_asset=vocabulary.koplugin.zip
+size=17421

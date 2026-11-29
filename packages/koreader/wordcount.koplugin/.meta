@@ -1,0 +1,21 @@
+# Wordcount plugin for KOReader
+# https://github.com/kiiot/wordcount.koplugin
+# zenpm:auto-scraped
+id=wordcount
+name=Wordcount
+version=1.7
+description=koreader统计中文插件
+author=kiiot
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/kiiot/wordcount.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-17T05:21:16Z
+release_notes_url=packages/koreader/wordcount.koplugin/RELEASE_NOTES.md
+release_notes_hash=4fd31623dd2d6f94b7c8a227408b165b8b432579a787961168b4890ddf4c2a58
+releases=[{"tag_name":"v1.7","assets":[{"name":"wordcount-v1.7.koplugin.zip","url":"https://github.com/kiiot/wordcount.koplugin/releases/download/v1.7/wordcount-v1.7.koplugin.zip","size":465863,"digest":"sha256:52c0a9ebe1de5e82e6a6891c59ca3c78d43465a03df252068953db66423e44c4"}],"name":"wordcount v1.7"},{"tag_name":"v1.4","assets":[{"name":"wordcount-v1.4.koplugin.zip","url":"https://github.com/kiiot/wordcount.koplugin/releases/download/v1.4/wordcount-v1.4.koplugin.zip","size":445673,"digest":"sha256:3e46e94a876b607166007730e3cda4e13b12496fdfcd668713ae2dbb6ed56108"}],"name":"wordcount v1.4"},{"tag_name":"v1.3","assets":[{"name":"wordcount-v1.3.koplugin.zip","url":"https://github.com/kiiot/wordcount.koplugin/releases/download/v1.3/wordcount-v1.3.koplugin.zip","size":117126,"digest":"sha256:a792851421fe8bbf0b5f093a351b43cc0b67e29d8ba57925e8bc7539be9e2963"}],"name":"wordcount v1.3"},{"tag_name":"v1.2","assets":[{"name":"wordcount-v1.2.koplugin.zip","url":"https://github.com/kiiot/wordcount.koplugin/releases/download/v1.2/wordcount-v1.2.koplugin.zip","size":114473,"digest":"sha256:fa73b65ba9931d9c0d41110bb1e01de602f5312a8a6033b55e637f6f612d5d40"}],"name":"wordcount v1.2"},{"tag_name":"v1.1","assets":[{"name":"wordcount-v1.1.koplugin.zip","url":"https://github.com/kiiot/wordcount.koplugin/releases/download/v1.1/wordcount-v1.1.koplugin.zip","size":328739,"digest":"sha256:d7f4cad05b298c8289ae6b440f562133c3d7b3c749c7e1a93213c4c42099b419"}],"name":"wordcount v1.1"},{"tag_name":"v1.0","assets":[{"name":"wordcount-v1.0.koplugin.zip","url":"https://github.com/kiiot/wordcount.koplugin/releases/download/v1.0/wordcount-v1.0.koplugin.zip","size":197049,"digest":"sha256:5261857324fa42be04e05a878e5514bef4d8af5820b1215815d619f85112103c"}],"name":"wordcount v1.0"}]
+source_type=release
+source_asset=wordcount-v1.7.koplugin.zip
+size=465863

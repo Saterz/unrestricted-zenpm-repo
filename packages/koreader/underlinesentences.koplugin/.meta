@@ -1,0 +1,18 @@
+# Underlinesentences plugin for KOReader
+# https://github.com/nicotapiero/underlinesentences.koplugin
+# zenpm:auto-scraped
+id=underlinesentences
+name=Underlinesentences
+version=source
+description=
+author=nicotapiero
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/nicotapiero/underlinesentences.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/underlinesentences.koplugin/README.md
+readme_hash=60bab03d60b947814a7b4095da221c8aeccfd334
+source_type=source
+source_url=https://codeload.github.com/nicotapiero/underlinesentences.koplugin/zip/refs/heads/main

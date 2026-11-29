@@ -1,0 +1,18 @@
+# Imprint plugin for KOReader
+# https://github.com/monishth/imprint.koplugin
+# zenpm:auto-scraped
+id=imprint
+name=Imprint
+version=source
+description=Maps where your reading went — time spent, revisits and friction — from history KOReader already records
+author=monishth
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/monishth/imprint.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/imprint.koplugin/README.md
+readme_hash=e730b87ae500122c2bb975783daab45b5d24ff35
+source_type=source
+source_url=https://codeload.github.com/monishth/imprint.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Thoughtfulreading plugin for KOReader
+# https://github.com/Lamberjoe/thoughtfulreading.koplugin
+# zenpm:auto-scraped
+id=thoughtfulreading
+name=Thoughtfulreading
+version=source
+description=
+author=Lamberjoe
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Lamberjoe/thoughtfulreading.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.2.1
+prerelease_published_at=2026-11-15T09:38:36Z
+readme_url=packages/koreader/thoughtfulreading.koplugin/README.md
+readme_hash=32217da0f5539b9b84ed39337ae65494adbd08e4
+prerelease_notes_url=packages/koreader/thoughtfulreading.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=2a94b2c48b9f26e4866931b14240ae0ee6cebe1ae82384f17d00c1584f51731a
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"thoughtfulreading-0.2.1.zip","url":"https://github.com/Lamberjoe/thoughtfulreading.koplugin/releases/download/v0.2.1/thoughtfulreading-0.2.1.zip","size":26086,"digest":"sha256:a6a0fc55ea96fc21aa6e388529daf4e3c5b5a65e605f3f21ce6696c23988b1b8"}],"name":"Thoughtful Reading 0.2.1","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/Lamberjoe/thoughtfulreading.koplugin/zip/refs/heads/main

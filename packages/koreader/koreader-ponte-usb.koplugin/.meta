@@ -1,0 +1,23 @@
+# Koreader Ponte Usb plugin for KOReader
+# https://github.com/luizfelipe-zip/koreader-ponte-usb
+# zenpm:auto-scraped
+id=koreader-ponte-usb
+name=Koreader Ponte Usb
+version=1.2
+description=Plugin do KOReader para Kindle: entra em modo USB sem sair do KOReader e volta ao livro quando você ejeta o cabo. (KOReader plugin: USB mass storage on Kindle without leaving KOReader.)
+author=luizfelipe-zip
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/luizfelipe-zip/koreader-ponte-usb
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-16T00:39:28Z
+readme_url=packages/koreader/koreader-ponte-usb.koplugin/README.md
+readme_hash=97807cf677a14aa5232810275fc28c6079ce3994
+release_notes_url=packages/koreader/koreader-ponte-usb.koplugin/RELEASE_NOTES.md
+release_notes_hash=48167f685763e2bc52949c0c26533bb94f49957c0c8de265349e5ba6afd5ce38
+releases=[{"tag_name":"v1.2","assets":[{"name":"usbponte.koplugin.zip","url":"https://github.com/luizfelipe-zip/koreader-ponte-usb/releases/download/v1.2/usbponte.koplugin.zip","size":17937,"digest":"sha256:459c93a9656bf6ba88a68db78662fb0c5ff6abbe83b66a362a8310532d6497dd"}],"name":"Ponte USB v1.2: tela de Modo USB e volta direta ao livro"},{"tag_name":"v1.1","assets":[{"name":"usbponte.koplugin.zip","url":"https://github.com/luizfelipe-zip/koreader-ponte-usb/releases/download/v1.1/usbponte.koplugin.zip","size":15640,"digest":"sha256:ec6403fd18055873f59b690f85d5f75f2b4c573cbff586d030185b2d44f2bc09"}],"name":"Ponte USB v1.1: mais rápida e sem piscar"},{"tag_name":"v1.0","assets":[{"name":"usbponte.koplugin.zip","url":"https://github.com/luizfelipe-zip/koreader-ponte-usb/releases/download/v1.0/usbponte.koplugin.zip","size":12480,"digest":"sha256:3c527453921617bd9d228fc7a32ce07bb7dc5f673307f7b48f17c6ae168a25e8"}],"name":"Ponte USB v1.0"}]
+source_type=release
+source_asset=usbponte.koplugin.zip
+size=17937

@@ -1,0 +1,23 @@
+# Kopdev plugin for KOReader
+# https://github.com/Saterz/kopdev
+# zenpm:auto-scraped
+id=kopdev
+name=Kopdev
+version=source
+description=A utility CLI tool for developing KOReader plugins
+author=Saterz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Saterz/kopdev
+stars=1
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=1.0.0-beta.1
+prerelease_published_at=2026-07-23T17:52:14Z
+readme_url=packages/koreader/kopdev.koplugin/README.md
+readme_hash=55f407126808aeb59b369c22b6979d46fd33fec3
+prerelease_notes_url=packages/koreader/kopdev.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=d970258cba8935ca3fb8000256b8245276db3a2f870933c8c7529fce07695fe4
+releases=[{"tag_name":"v1.0.0-beta.1","assets":[{"name":"kopdev_Windows_arm64.zip","url":"https://github.com/Saterz/kopdev/releases/download/v1.0.0-beta.1/kopdev_Windows_arm64.zip","size":1149822,"digest":"sha256:d6a96e2c53f58623241b7654da82d397e853d2547e80c5afc4dc7d0441a947b5"},{"name":"kopdev_Windows_i386.zip","url":"https://github.com/Saterz/kopdev/releases/download/v1.0.0-beta.1/kopdev_Windows_i386.zip","size":1230039,"digest":"sha256:5ce87814b51f66820b92ebf9e2b88097d9afc548f491c79c2c309eb24e85c3f4"},{"name":"kopdev_Windows_x86_64.zip","url":"https://github.com/Saterz/kopdev/releases/download/v1.0.0-beta.1/kopdev_Windows_x86_64.zip","size":1283844,"digest":"sha256:4ca04bfd75cd67d32d04b56d6aa17af47bd1dfd148e792a69cfaa2693d0111ff"}],"name":"v1.0.0-beta.1","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/Saterz/kopdev/zip/refs/heads/main

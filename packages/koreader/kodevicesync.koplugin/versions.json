@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"kodevicesync.koplugin.zip","url":"https://github.com/theryanmc/kodevicesync.koplugin/releases/download/v1.0.0/kodevicesync.koplugin.zip","size":8932,"digest":"sha256:4f563e351cd927504847f47f5491e4ca4b5ea2af5e0408c09bdfa4bea99284ac"}],"name":"v1.0.0"}]
+}

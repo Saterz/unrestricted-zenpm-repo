@@ -1,0 +1,23 @@
+# Boldonic plugin for KOReader
+# https://github.com/SkyWalker541/Boldonic
+# zenpm:auto-scraped
+id=boldonic
+name=Boldonic
+version=1.1.0
+description=Boldonic — KOReader plugin that re-renders EPUBs with bolded leading characters of each word for easier reading. Three-tab dashboard (Convert, Settings, About), persistent conversion log, cross-fol...
+author=SkyWalker541
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SkyWalker541/Boldonic
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-21T00:08:16Z
+readme_url=packages/koreader/boldonic.koplugin/README.md
+readme_hash=86f937d248b06622479a6db4ac76981c964cff63
+release_notes_url=packages/koreader/boldonic.koplugin/RELEASE_NOTES.md
+release_notes_hash=c6ea705cf3fb790b2ce187047613320695d05381e2360bffb5d668a8faa98fbf
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"boldonic.koplugin-1.1.0.zip","url":"https://github.com/SkyWalker541/Boldonic/releases/download/v1.1.0/boldonic.koplugin-1.1.0.zip","size":119063,"digest":"sha256:47750fe61fecc3115b784f1bcae75dda64f706f147efc5e864f556b9c3149cd6"}],"name":"Boldonic v1.1.0"}]
+source_type=release
+source_asset=boldonic.koplugin-1.1.0.zip
+size=119063

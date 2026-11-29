@@ -1,0 +1,16 @@
+# Hello plugin for KOReader
+# https://github.com/Tim-Mer/hello.koplugin
+# zenpm:auto-scraped
+id=hello
+name=Hello
+version=source
+description=Helloworld koreader plugin
+author=Tim-Mer
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Tim-Mer/hello.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/Tim-Mer/hello.koplugin/zip/refs/heads/main

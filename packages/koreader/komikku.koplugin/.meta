@@ -1,0 +1,23 @@
+# Komikku plugin for KOReader
+# https://github.com/li-junlei/komikku.koplugin
+# zenpm:auto-scraped
+id=komikku
+name=Komikku
+version=0.6.0
+description=KOReader plugin for Komga comics, Komikku WebDAV library sync, and GitHub release updates.
+author=li-junlei
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/li-junlei/komikku.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-25T14:01:15Z
+readme_url=packages/koreader/komikku.koplugin/README.md
+readme_hash=3e758fe891a3809769f7f00c113aa05733a41722
+release_notes_url=packages/koreader/komikku.koplugin/RELEASE_NOTES.md
+release_notes_hash=602a0fcd8c03f5442ea58bb77d15854931995ea0417a5af7433dad758f15d1ad
+releases=[{"tag_name":"v0.6.0","assets":[{"name":"komikku-koplugin-0.6.0.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.6.0/komikku-koplugin-0.6.0.zip","size":79716,"digest":"sha256:311b43fc388c59bdaeffcc2ef2c5b510b64d653051a73d5e13a6b321b3487caf"}],"name":"v0.6.0 — 书架稳定性、性能优化与离线更新"},{"tag_name":"v0.5.1","assets":[{"name":"komikku-koplugin-0.5.1.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.5.1/komikku-koplugin-0.5.1.zip","size":69672,"digest":"sha256:22b0b4b82fc1978d9074b4625250ff1589ce8ffdae3626851f99d6696b8608c4"}],"name":"v0.5.1 — 阅读中直接加入书架"},{"tag_name":"v0.5.0","assets":[{"name":"komikku-koplugin-0.5.0.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.5.0/komikku-koplugin-0.5.0.zip","size":68701,"digest":"sha256:3e91851a850dd22e8cdb3a3589c3481deb706898e7088d2dda792ade1b75938a"}],"name":"v0.5.0 — 独立 Komga 客户端与可选同步"},{"tag_name":"v0.4.4","assets":[{"name":"komikku-koplugin-0.4.4.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.4.4/komikku-koplugin-0.4.4.zip","size":64947,"digest":"sha256:7a36056a72dbfd66268a94a2f41e51eebba2b11886a0bf8a832b8b9fb168a577"}],"name":"v0.4.4 — 修复漫画阅读统计屏蔽"},{"tag_name":"v0.4.3","assets":[{"name":"komikku-koplugin-0.4.3.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.4.3/komikku-koplugin-0.4.3.zip","size":63922,"digest":"sha256:6c06046b3892a3dd5325c0afc54d1235bdfa3ce44e343fdf82316242c57784b4"}],"name":"v0.4.3 — Flexible Komga list pagination"},{"tag_name":"v0.4.2","assets":[{"name":"komikku-koplugin-0.4.2.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.4.2/komikku-koplugin-0.4.2.zip","size":63124,"digest":"sha256:08063c64244d32f35104a01d0a0a157a554fb823517895afb7d3b08a2b37817d"}],"name":"v0.4.2 — Exclude comics from reading history and calendar"},{"tag_name":"v0.4.1","assets":[{"name":"komikku-koplugin-0.4.1.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.4.1/komikku-koplugin-0.4.1.zip","size":59805,"digest":"sha256:a096773b568c536a3d1e122043b2f42502408c3fb62d4e9e027e3f446b3d2deb"}],"name":"v0.4.1 — Responsive page downloads with progress"},{"tag_name":"v0.4.0","assets":[{"name":"komikku-koplugin-0.4.0.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.4.0/komikku-koplugin-0.4.0.zip","size":55719,"digest":"sha256:f447bc216ab97c53199a2038cb6d62444d09486d1889ee48877c9efa54827b85"}],"name":"v0.4.0 — Reader contents and cache management"},{"tag_name":"v0.3.2","assets":[{"name":"komikku-koplugin-0.3.2.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.3.2/komikku-koplugin-0.3.2.zip","size":51270,"digest":"sha256:6ca841fe1dfa37542d424b7f20932cda2596dae88f809e62e0ad5a1c64d52ba4"}],"name":"v0.3.2 — Comic degray toggle"},{"tag_name":"v0.3.1","assets":[{"name":"komikku-koplugin-0.3.1.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.3.1/komikku-koplugin-0.3.1.zip","size":49404,"digest":"sha256:1b3b77efb2e45e3f5d7c4d2de13e67b77afb3dd2ea3b3c1537f35e2a67b25682"}],"name":"v0.3.1 — In-app updates without API rate limits"},{"tag_name":"v0.3.0","assets":[{"name":"komikku-koplugin-0.3.0.zip","url":"https://github.com/li-junlei/komikku.koplugin/releases/download/v0.3.0/komikku-koplugin-0.3.0.zip","size":48492,"digest":"sha256:2a09ff0f6794709ced5ad7e16a5bd109594c7d5c70beb9ef39cb7af0ad028d5b"}],"name":"v0.3.0 — GitHub updates with download progress"}]
+source_type=release
+source_asset=komikku-koplugin-0.6.0.zip
+size=79716

@@ -1,0 +1,16 @@
+# Simplemenu plugin for KOReader
+# https://github.com/KodeshKit/simplemenu.koplugin
+# zenpm:auto-scraped
+id=simplemenu
+name=Simplemenu
+version=source
+description=
+author=KodeshKit
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/KodeshKit/simplemenu.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/KodeshKit/simplemenu.koplugin/zip/refs/heads/main

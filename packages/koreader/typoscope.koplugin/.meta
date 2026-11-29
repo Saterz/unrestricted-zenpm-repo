@@ -1,0 +1,23 @@
+# Typoscope plugin for KOReader
+# https://github.com/hashb/typoscope.koplugin
+# zenpm:auto-scraped
+id=typoscope
+name=Typoscope
+version=0.3.0
+description=Koreader plugin for dyslexic readers to help improve their reading experience
+author=hashb
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/hashb/typoscope.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-25T21:15:40Z
+readme_url=packages/koreader/typoscope.koplugin/README.md
+readme_hash=fd0488ac3ea417bb7cc49e600ee27ee534ccb499
+release_notes_url=packages/koreader/typoscope.koplugin/RELEASE_NOTES.md
+release_notes_hash=c31d4e8b66a6a1e25cb12b44c127f5d1a77ab1ff3d2c3e30c859d64a1a7781cf
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"typoscope.koplugin-v0.3.0.zip","url":"https://github.com/hashb/typoscope.koplugin/releases/download/v0.3.0/typoscope.koplugin-v0.3.0.zip","size":10961,"digest":"sha256:3ca7c2d337922bc857411de567e5aa4fa3a8f8c23cf6f47dfc8a5b42c90dddec"}],"name":"Typoscope v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"typoscope.koplugin-v0.2.0.zip","url":"https://github.com/hashb/typoscope.koplugin/releases/download/v0.2.0/typoscope.koplugin-v0.2.0.zip","size":7438,"digest":"sha256:d0383ca0d296e0ced122aaee139313f9e85375632743c8d2b5f0e30f7f321675"}],"name":"Typoscope v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"typoscope.koplugin-v0.1.0.zip","url":"https://github.com/hashb/typoscope.koplugin/releases/download/v0.1.0/typoscope.koplugin-v0.1.0.zip","size":7162,"digest":"sha256:f2ef12cf190e5059d6d9337e691228bcb78ad6087807e2b4ca4dd5c248ff8499"}],"name":"Typoscope v0.1.0"}]
+source_type=release
+source_asset=typoscope.koplugin-v0.3.0.zip
+size=10961

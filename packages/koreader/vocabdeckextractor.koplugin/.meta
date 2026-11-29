@@ -1,0 +1,18 @@
+# Vocabdeckextractor plugin for KOReader
+# https://github.com/jdbway/vocabdeckextractor.koplugin
+# zenpm:auto-scraped
+id=vocabdeckextractor
+name=Vocabdeckextractor
+version=source
+description=AnnotationSync Extractor for VocabDeck (koreader) -- see AnnotationSync.koplugin#93
+author=jdbway
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jdbway/vocabdeckextractor.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/vocabdeckextractor.koplugin/README.md
+readme_hash=7b12df1d91707715d6f0af5e70a4df9ec14bc43a
+source_type=source
+source_url=https://codeload.github.com/jdbway/vocabdeckextractor.koplugin/zip/refs/heads/main

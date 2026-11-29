@@ -1,0 +1,23 @@
+# Legadocomic plugin for KOReader
+# https://github.com/seaneasysaid/legadocomic.koplugin
+# zenpm:auto-scraped
+id=legadocomic
+name=Legadocomic
+version=1.0.6
+description=一个只专注看漫画的KOReader 插件：连接安卓「开源阅读」APP（Legado / 阅读 3.0）的 Web 服务，把书架里的漫画以流式翻页的方式在电纸书上阅读。
+author=seaneasysaid
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/seaneasysaid/legadocomic.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-24T06:34:08Z
+readme_url=packages/koreader/legadocomic.koplugin/README.md
+readme_hash=63a059a721f113a79ca544874a060efe30c4e2bb
+release_notes_url=packages/koreader/legadocomic.koplugin/RELEASE_NOTES.md
+release_notes_hash=7cc9fb3fd80e336975274c85e6b28975723e2137c72b726e0fac460f3c9a3724
+releases=[{"tag_name":"v1.0.6","assets":[{"name":"legadocomic.koplugin-v1.0.6.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.6/legadocomic.koplugin-v1.0.6.zip","size":68455,"digest":"sha256:1c117429d946f35ee2d8c473e291c74ce444570449da295558e499d19bedabc6"}],"name":"v1.0.6--阅读翻页更流畅"},{"tag_name":"v1.0.5","assets":[{"name":"legadocomic.koplugin-v1.0.5.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.5/legadocomic.koplugin-v1.0.5.zip","size":64968,"digest":"sha256:4bba165dd4c1b0ed52dfe31d532fcb02402d98ef79d3de2f227cbffb67330e71"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"legadocomic.koplugin-v1.0.4.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.4/legadocomic.koplugin-v1.0.4.zip","size":35748,"digest":"sha256:324c2cdbb0b10d4d389084f9a674fd53ea16d35b4836ef7f56ae20bcab6484ad"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"legadocomic.koplugin-v1.0.3.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.3/legadocomic.koplugin-v1.0.3.zip","size":35024,"digest":"sha256:0756c8285ae313f4b01ce17964cadfdd26df961e3d1e1612119c63767bc25afb"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"legadocomic.koplugin-v1.0.2.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.2/legadocomic.koplugin-v1.0.2.zip","size":33156,"digest":"sha256:bb319a62cdb29f8cbfaec0b9c1785ee008dc0f70ccf6c4f8ee6bfb8b14832a8c"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"legadocomic.koplugin-v1.0.1.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.1/legadocomic.koplugin-v1.0.1.zip","size":30276,"digest":"sha256:122d144c3804d665bb7bcb78ba51e694110854b668619d5af5a414849de0ee98"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"legadocomic.koplugin-v1.0.0.zip","url":"https://github.com/seaneasysaid/legadocomic.koplugin/releases/download/v1.0.0/legadocomic.koplugin-v1.0.0.zip","size":28639,"digest":"sha256:d3de137427dd8be820b6eb162502fe69d7a689d16a4c4daa109f9d5495c60924"}],"name":"v1.0.0 — legadocomic 漫画阅读插件"}]
+source_type=release
+source_asset=legadocomic.koplugin-v1.0.6.zip
+size=68455

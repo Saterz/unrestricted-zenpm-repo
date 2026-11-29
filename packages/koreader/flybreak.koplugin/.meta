@@ -1,0 +1,23 @@
+# Flybreak plugin for KOReader
+# https://github.com/jopidovba-a11y/flybreak.koplugin
+# zenpm:auto-scraped
+id=flybreak
+name=Flybreak
+version=1.2
+description=Reminder to take a rest while reading
+author=jopidovba-a11y
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/flybreak.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-27T15:05:30Z
+readme_url=packages/koreader/flybreak.koplugin/README.md
+readme_hash=850c5c9901d60db036439cb2766bc9161bde435d
+release_notes_url=packages/koreader/flybreak.koplugin/RELEASE_NOTES.md
+release_notes_hash=50d80f6e667f0355b5e211533c2813c215f67f4b539d561a40a74b3a21dc0d41
+releases=[{"tag_name":"v1.2","assets":[{"name":"flybreak.zip","url":"https://github.com/jopidovba-a11y/flybreak.koplugin/releases/download/v1.2/flybreak.zip","size":34673,"digest":"sha256:2aafdff9ffdb04ca5a0dc513cd7379352d7eefd9135015a22f052ec4e7770cda"}],"name":"v1.2"},{"tag_name":"v1.1","assets":[{"name":"flybreak.zip","url":"https://github.com/jopidovba-a11y/flybreak.koplugin/releases/download/v1.1/flybreak.zip","size":34659,"digest":"sha256:96fd861db7574243d1bb873c4f55330a5adde0d8b5bdb455e651329d2c4d9393"}],"name":"v1.1"},{"tag_name":"v1.0","assets":[{"name":"flybreak.zip","url":"https://github.com/jopidovba-a11y/flybreak.koplugin/releases/download/v1.0/flybreak.zip","size":33303,"digest":"sha256:24a829a2b4624eb2f99ace8a03462a9e4f0853bbf2edd58ca0adf74049991d50"}],"name":"v1.0"}]
+source_type=release
+source_asset=flybreak.zip
+size=34673

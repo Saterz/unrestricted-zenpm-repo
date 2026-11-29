@@ -1,0 +1,18 @@
+# Kobo Anki plugin for KOReader
+# https://github.com/Mob1K7105/kobo-anki
+# zenpm:auto-scraped
+id=kobo-anki
+name=Kobo Anki
+version=source
+description=Anki flashcards on a Kobo e-reader (KOReader plugin + Anki's Rust engine), with two-way AnkiWeb sync
+author=Mob1K7105
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Mob1K7105/kobo-anki
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kobo-anki.koplugin/README.md
+readme_hash=fd1cae4befee67e6e6c37745fffdf3a96347b989
+source_type=source
+source_url=https://codeload.github.com/Mob1K7105/kobo-anki/zip/refs/heads/main

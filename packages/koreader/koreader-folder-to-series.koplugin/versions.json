@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.4.0","assets":[{"name":"ordnerzureihe.koplugin.zip","url":"https://github.com/Akrota/koreader-folder-to-series/releases/download/v0.4.0/ordnerzureihe.koplugin.zip","size":16158,"digest":"sha256:dcf88bd68fcf54d0b2109fe4e9ee06263eb84584d14633c35bba41d872ee6bd4"}],"name":"koreader-folder-to-series 0.4.0"}]
+}

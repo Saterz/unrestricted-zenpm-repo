@@ -1,0 +1,27 @@
+# Opdsnav plugin for KOReader
+# https://github.com/wuyscc/opdsnav.koplugin
+# zenpm:auto-scraped
+id=opdsnav
+name=Opdsnav
+version=0.1.1
+description=A KOReader plugin that automatically seamlessly streams the next or previous item in an OPDS catalog.
+author=wuyscc
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/wuyscc/opdsnav.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-30T00:14:38Z
+prerelease_version=0.1.2-gamma
+prerelease_published_at=2026-05-04T16:39:47Z
+readme_url=packages/koreader/opdsnav.koplugin/README.md
+readme_hash=385834a8a99c0c05c11f5f2efbf160aad47beaf5
+release_notes_url=packages/koreader/opdsnav.koplugin/RELEASE_NOTES.md
+release_notes_hash=fbaca614b3c95388d6e5410dae928534ba5b71ed2865c37b60a255e577b4fd2f
+prerelease_notes_url=packages/koreader/opdsnav.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=504326076e5c96eb8675a4a4e62f1128a2a841b71c6cbf443bd969c833e394f0
+releases=[{"tag_name":"v0.1.2-gamma","assets":[{"name":"opdsnav.koplugin.zip","url":"https://github.com/wuyscc/opdsnav.koplugin/releases/download/v0.1.2-gamma/opdsnav.koplugin.zip","size":7420,"digest":"sha256:8e84d1a413a0bb1e9fc441af678baa827367d86359cf7b77eae841c274bda562"}],"name":"v0.1.2-gamma","prerelease":true},{"tag_name":"v0.1.1","assets":[{"name":"opdsnav.koplugin.zip","url":"https://github.com/wuyscc/opdsnav.koplugin/releases/download/v0.1.1/opdsnav.koplugin.zip","size":6606,"digest":"sha256:52c2ea710c917209705e546afede5d66040335af0d0c4bf3f25fbe69473c3dfb"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"opdsnav.koplugin.zip","url":"https://github.com/wuyscc/opdsnav.koplugin/releases/download/v0.1.0/opdsnav.koplugin.zip","size":6385,"digest":"sha256:c1f76c14af930cdce2ff96066ccec8cb334ddc28624566247374fa4d79366e95"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=opdsnav.koplugin.zip
+size=6606

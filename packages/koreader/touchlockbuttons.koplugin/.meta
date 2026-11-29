@@ -1,0 +1,23 @@
+# Touchlockbuttons plugin for KOReader
+# https://github.com/milh0usec/touchlockbuttons.koplugin
+# zenpm:auto-scraped
+id=touchlockbuttons
+name=Touchlockbuttons
+version=0.1.2
+description=KOReader plugin for Kindle Paperwhite 4 with an on-screen navigation bar, touch locking and Power button controls.
+author=milh0usec
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/milh0usec/touchlockbuttons.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-02T03:17:17Z
+readme_url=packages/koreader/touchlockbuttons.koplugin/README.md
+readme_hash=6fbc8da7f892ef16f720405509c43c125f7bba94
+release_notes_url=packages/koreader/touchlockbuttons.koplugin/RELEASE_NOTES.md
+release_notes_hash=74ca292cb579fae8b3757464bd1d77c883eb7d9f835a5a9ef51cd66b124e3a36
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"touchlockbuttons.koplugin-v0.1.2.zip","url":"https://github.com/milh0usec/touchlockbuttons.koplugin/releases/download/v0.1.2/touchlockbuttons.koplugin-v0.1.2.zip","size":40375,"digest":"sha256:8dd05b5e37352ddf87988ca7edeabd50e2da145e81cc8d98f713bd08c4df1565"}],"name":"TouchLockButtons v0.1.2"}]
+source_type=release
+source_asset=touchlockbuttons.koplugin-v0.1.2.zip
+size=40375

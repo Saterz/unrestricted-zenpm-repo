@@ -1,0 +1,23 @@
+# Wordsearch Robo plugin for KOReader
+# https://github.com/Robodiskjockey/wordsearch_robo.koplugin
+# zenpm:auto-scraped
+id=wordsearch-robo
+name=Wordsearch Robo
+version=wordsearch3
+description=I modded word search with a whole bunch of new words for people's enjoyment. Have fun! Includes: Numbers, and other stuff!
+author=Robodiskjockey
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/Robodiskjockey/wordsearch_robo.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-17T00:22:08Z
+readme_url=packages/koreader/wordsearch-robo.koplugin/README.md
+readme_hash=78bff56b92c56e1496c5bccefd7556cd8af3a87c
+release_notes_url=packages/koreader/wordsearch-robo.koplugin/RELEASE_NOTES.md
+release_notes_hash=6e9e146eb669dd7c7178c0baefb56c96f724cbfe41fcf37210a99f2c67fef3bd
+releases=[{"tag_name":"wordsearch3","assets":[{"name":"wordsearch_robo.koplugin.zip","url":"https://github.com/Robodiskjockey/wordsearch_robo.koplugin/releases/download/wordsearch3/wordsearch_robo.koplugin.zip","size":114350,"digest":"sha256:2fce3802d26c8da62a29a4026bee1418b5e49239ef1d4687471893943510d466"}],"name":"wordsearch_03"},{"tag_name":"Wordsearch_2.0","assets":[{"name":"wordsearch_robo.koplugin-main.zip","url":"https://github.com/Robodiskjockey/wordsearch_robo.koplugin/releases/download/Wordsearch_2.0/wordsearch_robo.koplugin-main.zip","size":97514,"digest":"sha256:e67f46ce1ef1d3a272e84331f95dced06c4e980d2c860cf23a42eaefc5a12fad"}],"name":"Wordsearch_robo 2.0"},{"tag_name":"Wordsearch","assets":[{"name":"wordsearch_robo.koplugin.zip","url":"https://github.com/Robodiskjockey/wordsearch_robo.koplugin/releases/download/Wordsearch/wordsearch_robo.koplugin.zip","size":78151,"digest":"sha256:cb0bdb026da7955f4cbc20d0007ec3644eea8fa821487232b4c6f41d2f973659"}],"name":"Wordsearch_robo.koplugin"}]
+source_type=release
+source_asset=wordsearch_robo.koplugin.zip
+size=114350

@@ -1,0 +1,22 @@
+# Pluginlauncher plugin for KOReader
+# https://github.com/SpeedGP/pluginlauncher.koplugin
+# zenpm:auto-scraped
+id=pluginlauncher
+name=Pluginlauncher
+version=1.0.0
+description=A streamlined app/plugin launcher for KOReader - for those of us who don't read books
+author=SpeedGP
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SpeedGP/pluginlauncher.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-09T23:12:52Z
+readme_url=packages/koreader/pluginlauncher.koplugin/README.md
+readme_hash=f5c96a9845808134767d9942c010c76e6ba77949
+release_notes_url=packages/koreader/pluginlauncher.koplugin/RELEASE_NOTES.md
+release_notes_hash=c49cfb939908cebb3842163632e555e1e771cff83d26b9ee7d0611b44ef9ad49
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/SpeedGP/pluginlauncher.koplugin/zipball/v1.0.0"}],"name":"Relase 1.0"}]
+source_type=source
+source_url=https://codeload.github.com/SpeedGP/pluginlauncher.koplugin/zip/refs/heads/main

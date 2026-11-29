@@ -1,0 +1,23 @@
+# Koreader Zen Page Browser Gesture plugin for KOReader
+# https://github.com/Akrota/koreader-zen-page-browser-gesture
+# zenpm:auto-scraped
+id=koreader-zen-page-browser-gesture
+name=Koreader Zen Page Browser Gesture
+version=0.1.0
+description=Gesture for the ZenOS page browser in KOReader
+author=Akrota
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-zen-page-browser-gesture
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:19:35Z
+readme_url=packages/koreader/koreader-zen-page-browser-gesture.koplugin/README.md
+readme_hash=6c9fe97afae3103166fd3060896661a51f40e371
+release_notes_url=packages/koreader/koreader-zen-page-browser-gesture.koplugin/RELEASE_NOTES.md
+release_notes_hash=5970bb07ba87bd1472c2f35be14a301d97ef7c05963bf30ffc75184fec151541
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"zenbrowsergesture.koplugin.zip","url":"https://github.com/Akrota/koreader-zen-page-browser-gesture/releases/download/v0.1.0/zenbrowsergesture.koplugin.zip","size":2083,"digest":"sha256:18983c49fe1df58d60c3d57c2df020cae453ceeb2249a06c7df97c2f4da8e546"}],"name":"koreader-zen-page-browser-gesture 0.1.0"}]
+source_type=release
+source_asset=zenbrowsergesture.koplugin.zip
+size=2083

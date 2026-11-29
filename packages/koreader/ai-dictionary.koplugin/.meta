@@ -1,0 +1,18 @@
+# Ai Dictionary plugin for KOReader
+# https://github.com/nhanhhunter/AI_Dictionary.koplugin
+# zenpm:auto-scraped
+id=ai-dictionary
+name=Ai Dictionary
+version=source
+description=Dictionary plugin for KO Reader
+author=nhanhhunter
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/nhanhhunter/AI_Dictionary.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ai-dictionary.koplugin/README.md
+readme_hash=4fc74e25fb72fefb633f26d2fd801f00d27d6dd6
+source_type=source
+source_url=https://codeload.github.com/nhanhhunter/AI_Dictionary.koplugin/zip/refs/heads/main

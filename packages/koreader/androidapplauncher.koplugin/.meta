@@ -1,0 +1,23 @@
+# Androidapplauncher plugin for KOReader
+# https://github.com/mewforest/androidapplauncher.koplugin
+# zenpm:auto-scraped
+id=androidapplauncher
+name=Androidapplauncher
+version=0.1.0
+description=Android App Launcher for KOReader — launch installed Android apps from menu or gestures
+author=mewforest
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/mewforest/androidapplauncher.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-01T20:07:36Z
+readme_url=packages/koreader/androidapplauncher.koplugin/README.md
+readme_hash=37ae7019e5e7ad178eb9e6c4a3b4fbd9ea8b8af6
+release_notes_url=packages/koreader/androidapplauncher.koplugin/RELEASE_NOTES.md
+release_notes_hash=078fea9d1bd76329f77283a57ce5bd2c584ab4e99c0281daafd6382246cdfc7c
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"androidapplauncher.koplugin-0.1.0.zip","url":"https://github.com/mewforest/androidapplauncher.koplugin/releases/download/v0.1.0/androidapplauncher.koplugin-0.1.0.zip","size":7021,"digest":"sha256:e8402fcfecc8f1d3bbff558628d3abebb5b7228f4e3318de55460b596676ed4f"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=androidapplauncher.koplugin-0.1.0.zip
+size=7021

@@ -1,0 +1,23 @@
+# Koreader Podcast Player plugin for KOReader
+# https://github.com/mlnunes/koreader-podcast-player
+# zenpm:auto-scraped
+id=koreader-podcast-player
+name=Koreader Podcast Player
+version=0.3.16
+description=KOReader podcast plugin: RSS/Atom feeds, offline downloads, and KinAMP playback.
+author=mlnunes
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/mlnunes/koreader-podcast-player
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-06T16:32:18Z
+readme_url=packages/koreader/koreader-podcast-player.koplugin/README.md
+readme_hash=1d651ee1a14a979a0de9b638d97ffbee87127257
+release_notes_url=packages/koreader/koreader-podcast-player.koplugin/RELEASE_NOTES.md
+release_notes_hash=783076da3a2fbf456fb2889f718847c00aef4bc05965e2a92eb70d092e87276f
+releases=[{"tag_name":"v0.3.16","assets":[{"name":"podcast.koplugin.zip","url":"https://github.com/mlnunes/koreader-podcast-player/releases/download/v0.3.16/podcast.koplugin.zip","size":60970,"digest":"sha256:c181801b38575f990926e6c6c568ad129d252fd5ec712e10652cfcf5882b8266"}],"name":"Podcasts v0.3.16"},{"tag_name":"v0.3.13","assets":[{"name":"podcast.koplugin.zip","url":"https://github.com/mlnunes/koreader-podcast-player/releases/download/v0.3.13/podcast.koplugin.zip","size":56729,"digest":"sha256:f34536ed9ef7a1d10011f1947328d99dab0efbda7b4884e881a0ffd355e13cdb"}],"name":"Podcasts v0.3.13"},{"tag_name":"v0.3.12","assets":[{"name":"podcast.koplugin.zip","url":"https://github.com/mlnunes/koreader-podcast-player/releases/download/v0.3.12/podcast.koplugin.zip","size":56059,"digest":"sha256:36a0f6fa520cf8a2086819cee4ac18dfeb50c4a36e8b06e3620063c03eecb000"}],"name":"Podcasts v0.3.12"},{"tag_name":"v0.3.10","assets":[{"name":"podcast.koplugin.zip","url":"https://github.com/mlnunes/koreader-podcast-player/releases/download/v0.3.10/podcast.koplugin.zip","size":53431,"digest":"sha256:8526abfc9f061248093d5e42fab189f59f201529c8921920ec1bab80077742d0"}],"name":"Podcasts v0.3.10"}]
+source_type=release
+source_asset=podcast.koplugin.zip
+size=60970

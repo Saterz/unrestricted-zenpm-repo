@@ -1,140 +1,274 @@
 # Email to KOReader
 
-Automatically download book attachments from your email directly to your KOReader device.
+Automatically download ebook attachments from your email directly to your KOReader device.
 
-## 🚀 How it works
-The plugin talks to your mailbox over IMAP and streams attachments straight to disk, so even
-large (5MB+) EPUBs download reliably on low-memory e-ink devices such as the Kindle Paperwhite:
+---
 
-* **IMAP Literal Accounting:** Reads exact byte counts to prevent protocol strings from corrupting the EPUB ZIP structure.
-* **Bounded Memory Usage:** Decodes Base64 payloads directly to disk in 8KB mathematically aligned chunks.
-  Attachments sent as plain text (`7bit`/`8bit`, e.g. `.acsm` files from Apple Mail) or
-  `quoted-printable` are streamed to disk line by line.
-* **UI Yielding:** Cooperatively yields to the KOReader UI loop to prevent device watchdog lockups.
-* **Strict RFC MIME Parsing:** Accurately isolates payloads, including attachments in nested
-  multipart emails (text + HTML + attachment), and reads encoded or split filenames
-  (RFC 2047 `=?UTF-8?…?=`, RFC 2231 `filename*=` / `filename*0=`).
-* **Atomic Filesystem Writes:** Safely writes to `.tmp` files and renames them only upon successful verification.
-* **No half books:** if the connection drops or the disk fills up mid-download, the partial file is
-  discarded, an error is shown and the email stays unread, so the next check fetches it again.
+## Version
+**2.0.0**  
+[View Changelog](CHANGELOG.md)
 
-## 📦 Installation
-1. Download the latest version of this repository.
-2. Place the folder into your KOReader `plugins` directory (usually `koreader/plugins/`,
-   on Kobo `.adds/koreader/plugins/`). The folder **must** be named `emailtokoreader.koplugin` —
-   rename it if your download is called `emailtokoreader.koplugin-main`.
-3. Copy `config.example.lua` to `config.lua` and add your email credentials (use an App Password if using Gmail).
-   Alternatively, skip this step and enter them on the device under
-   **Tools > Email to KOReader > Settings** after the restart; saving there creates `config.lua`.
-4. Restart KOReader.
+---
 
-`config.lua` is deliberately not tracked by git, so your credentials stay out of the repository.
+## Features
 
-## ⚙️ Configuration
-Everything can be set from the device under **Tools > Email to KOReader**:
+- 📧 **Email Integration** — Fetch ebook attachments directly from your inbox
+- 📚 **Multiple Formats Supported** — EPUB, PDF, MOBI, AZW3, FB2, DJVU, CBZ, TXT, and more
+- 📁 **Multi-file Downloads** — Handle multiple attachments per email
+- 📬 **Process 10 Emails** — Check up to 10 unread emails per run (newest first)
+- 📏 **5MB Attachment Limit** — Automatic skip for oversized files with notification
+- 🔍 **Email Filtering** — Filter by recipient address (e.g., `your-mail+koreader@gmail.com`)
+- 🔄 **Auto-refresh** — Updates file browser automatically after download
+- ⚙️ **In-App Configuration** — No manual file editing required
+- 🐛 **Debug Mode** — Optional detailed logging for troubleshooting
+- 🔐 **Gmail Support** — Works with Gmail app passwords
 
-* **Settings: *your address*** — edit the email account: email, password, IMAP server, IMAP port,
-  SSL and the mail folder to check.
-* **Download folder** — opens KOReader's folder picker and shows the folder currently in use.
-* **File extensions** — tick the attachment types to download (`.epub`, `.acsm`, `.pdf`, `.mobi`, `.cbz`).
-* **Check Inbox** — lists the books waiting in the mailbox and lets you choose what to download,
-  see [Usage](#-usage).
+---
 
-### Account settings
-The **Settings** dialog shows the current values from `config.lua`:
+## Supported Formats*
 
-* The password is masked; tick **Show password** to check what you typed.
-* **IMAP port** must be a whole number between 1 and 65535.
-* **Use SSL** accepts `true`/`false` (also `yes`/`no`, `on`/`off`, `1`/`0`).
-* **Mail folder / Gmail label** is the folder that gets checked, `INBOX` by default.
+| Category | Extensions |
+|----------|------------|
+| **Ebooks** | EPUB, MOBI, AZW, AZW3, FB2, PDB, PRC |
+| **Documents** | PDF, DJVU, DOC, DOCX, RTF, TXT |
+| **Comics** | CBZ |
+| **Web** | HTML, HTM, CHM |
 
-Invalid input shows an error and keeps the dialog open. **Save** writes the values back to
-`config.lua` and they apply immediately, no restart needed. If the file cannot be written
-(e.g. a read-only filesystem), an error is shown and the previous settings stay active.
+[*] Yet to test all the formats. Feel free to test and report any issues.
 
-> **Note:** saving rewrites `config.lua`, so comments in that file are removed. The file lives
-> inside the plugin folder, so replacing the folder during a plugin update also replaces your
-> account settings — keep a copy or re-enter them afterwards.
+---
 
-#### Using a dedicated folder, `+` addresses and Gmail labels
-Gmail delivers `you+books@gmail.com` and `y.ou@gmail.com` to the same inbox as `you@gmail.com`,
-so they work without any extra setup. To keep books out of your main inbox, create a Gmail filter
-(*To: `you+books@gmail.com`* → *Apply label "Books"*, optionally *Skip the Inbox*) and enter
-`Books` as the mail folder. Nested labels are written with a slash, e.g. `Reading/Books`. Other
-providers work the same way with their own folder names.
+## Documentation
 
-Emails without a matching attachment are never downloaded or marked as read, so the plugin is safe
-to point at a normal inbox; a dedicated folder just keeps the check faster.
+- [Installation Guide](#installation)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [Troubleshooting](#troubleshooting)
+- [Size limit](#size-limits)
+- [Changelog](CHANGELOG.md)
 
-### Download folder and file extensions
-Both are stored in `koreader/settings/emailtokoreader.lua`, outside the plugin folder, so they
-survive plugin updates. The precedence is **menu choice → `config.lua` → built-in default**, which
-means the corresponding `config.lua` entries stay in effect until you change them on the device:
+---
 
-```lua
-download_path = "/mnt/us/books/",  -- Kindle; Kobo "/mnt/onboard/Books/", PocketBook "/mnt/ext1/Books/"
-allowed_extensions = {"epub", "acsm"},
+## Installation
+
+### Step 1: Download the Plugin
+
+Download the latest release from the [Releases page](https://github.com/dumpster-dev/emailtokoreader.koplugin/releases) or clone this repository. 
+
+### Step 2: Copy to KOReader Plugins Folder
+
+Copy the entire `emailtokoreader.koplugin` folder to your device's KOReader plugins directory: 
+
+| Device | Path |
+|--------|------|
+| **Kindle** | `/mnt/us/koreader/plugins/` |
+| **Kobo** | `/.adds/koreader/plugins/` |
+| **Android** | `/sdcard/koreader/plugins/` |
+| **PocketBook** | `/applications/koreader/plugins/` |
+| **reMarkable** | `~/.local/share/koreader/plugins/` |
+
+### Step 3: Restart KOReader
+
+Close and reopen KOReader.  The plugin will appear in **Tools → Email to KOReader**. 
+
+### Folder Structure
+
+After installation, your plugins folder should look like: 
+```
+plugins/
+└── emailtokoreader.koplugin/
+    ├── manifest.lua
+    ├── main.lua
+    ├── config.lua
+    ├── CHANGELOG.md
+    ├── README.md
+    └── LICENSE
 ```
 
-Without a menu choice and without a `download_path` in `config.lua`, books go to KOReader's home
-folder.
+---
 
-Any extension listed in `config.lua` also shows up in the **File extensions** menu, so extra types
-can be added there without editing files on the device.
+## Configuration
 
-> **Note on `.acsm`:** these are Adobe DRM fulfillment tokens, not books. KOReader cannot open them —
-> download them into a folder your device's own Adobe-enabled reader can see, and fulfill them there.
+### Step 1: Get Gmail App Password
 
-## 📶 Wi-Fi
-If the device is offline when you check the inbox, KOReader's usual "turn on Wi-Fi?" handling kicks
-in instead of a name-resolution error, and the inbox check resumes by itself once the device is
-online. Whether you get a prompt or Wi-Fi is enabled silently follows your setting under
-**Network > Action when Wi-Fi is off**.
+> ⚠️ **Important**:  You cannot use your regular Gmail password. You must create an App Password.
 
-## ⚡ Gestures & profiles
-"Check Inbox" is registered as a dispatcher action (*Email to KOReader: check inbox*), so it can be
-bound to a gesture or key under **Taps and gestures**, or added to a profile or QuickMenu, instead of
-going through the menu each time.
+1. Go to your [Google Account Security Settings](https://myaccount.google.com/security)
+2.  Ensure **2-Step Verification** is enabled
+3. Go to [App Passwords](https://myaccount.google.com/apppasswords)
+4. App name:  KOreader
+5. Click **Create**
+6. Note the 16-character password (e.g., `abcd efgh ijkl mnop`)
 
-## 📖 Usage
-Open KOReader's top menu, navigate to **Tools > Email to KOReader**, and tap **Check Inbox**.
-The plugin asks the mail server which books are attached to your unread emails (without downloading
-them yet) and shows them in a window:
+### Step 2: Configure the Plugin
 
-* **One line per book.** All are ticked (✓) to begin with; tap a book to untick it. Unticked books
-  are not downloaded and their email stays unread, so they are offered again next time.
-  **Select all** / **Select none** change every line at once.
-* **Keep downloaded emails unread** — switched on (✓), the emails you download from also stay unread
-  on the server, so other devices checking the same mailbox get them too. Use it on **every** device
-  that shares the mailbox. Each device remembers which emails it already fetched, so nothing is
-  downloaded twice. The choice is remembered.
-* **Download (n)** fetches the ticked books; **Cancel** leaves everything as it is.
+1. Open KOReader
+2. Go to **Tools → Email to KOReader → Configure Settings**
+3. Fill in the fields: 
 
-An email with several books is only marked as read once all of its books have been downloaded in
-one go. If you download just some of them, the email stays unread and all of its books are listed
-again next time.
+| Field | Value |
+|-------|-------|
+| **Email Address** | `your-email@gmail.com` |
+| **App Password** | The 16-character password from Step 1 |
+| **IMAP Server** | `imap.gmail.com` (default) |
+| **IMAP Port** | `993` (default) |
+| **Download Path** | Where to save files (e.g., `/mnt/us/documents/`) |
+| **Allowed Email** | Optional filter (e.g., `your-email+koreader@gmail. com`) |
 
-The gesture / profile action skips the window and downloads every book.
+4.  Tap **Save**
 
-## 🛠️ Troubleshooting
-* **The plugin is missing from the Tools menu:** the folder must be named exactly
-  `emailtokoreader.koplugin` and contain `_meta.lua` and `main.lua` directly (not inside a second
-  nested folder). Recent KOReader versions ignore plugins without `_meta.lua`; versions of this plugin
-  before 1.2.0 did not ship one.
-* **Only unread emails are checked.** An email is marked as read once it has been processed
-  completely, so each email is downloaded once. To fetch one again, mark it as unread.
-* **Several devices on one mailbox:** by default whichever device checks first gets the book,
-  because it marks the email as read. Switch on **Keep downloaded emails unread** in the Check Inbox window on all devices to have every
-  device download it. The emails then stay unread until you open or delete them yourself.
-* **"Login failed":** the message now includes the mail server's reason. Gmail needs an
-  [app password](https://myaccount.google.com/apppasswords), not your normal password.
-* **Duplicates:** existing files are never overwritten. Fetching the same email again saves a copy
-  such as `Book (1).epub`.
-* **"No new unread emails":** the email was already opened (by you, another device or another mail app)
-  or sits in a different folder than the one set under **Settings**.
-* **"No matching attachments":** the attachment type is not ticked under **File extensions**.
-* **"Cannot write to the download folder":** pick an existing folder under **Download folder**; a
-  Kindle path such as `/mnt/us/books/` does not exist on a Kobo.
-* **Downloaded files don't show up:** check the folder shown in the **Download folder** entry.
-  KOReader's file browser hides file types it cannot open, such as `.acsm`; enable
-  **Show unsupported files** in the file browser settings to see them.
+### Step 3: Test Connection
+
+Go to **Tools → Email to KOReader → Test Connection** to verify your settings.
+
+### Other Email Providers
+
+| Provider | IMAP Server | Port |
+|----------|-------------|------|
+| Gmail | `imap.gmail.com` | 993 |
+| Outlook/Hotmail | `outlook.office365.com` | 993 |
+| Yahoo | `imap.mail.yahoo.com` | 993 |
+| iCloud | `imap.mail.me.com` | 993 |
+| ProtonMail | Requires ProtonMail Bridge | 1143 |
+
+> Note: Other providers may also require app-specific passwords. 
+
+---
+
+## Usage
+
+### Sending Books to Your Device
+
+1. **Compose an email** to yourself (or to your filtered address)
+2. **Attach** your ebook file(s) — up to 5MB each
+3. **Send** the email
+
+### Downloading Books
+
+1. Open KOReader
+2. Go to **Tools → Email to KOReader → Check Inbox**
+3. Wait for the download to complete (usually 2-3 minutes)
+4. Your files appear in the configured download folder
+
+### Email Filtering (Recommended)
+
+Use Gmail's plus-addressing to filter which emails the plugin processes:
+
+1. Set **Allowed Email** to: `your-email+koreader@gmail.com`
+2. Send books to: `your-email+koreader@gmail.com`
+
+This way: 
+- ✅ Emails to `your-email+koreader@gmail.com` are processed
+- ❌ Other emails are skipped
+- All emails still arrive in your regular inbox
+
+**Why 5MB?** - Processing time is too high for large attachments and the allm crashes.
+
+### Result Messages
+
+After checking inbox, you'll see: 
+
+```
+Downloaded 2 file(s):
+- My_Book.epub
+- Another_Book.pdf
+
+(3 skipped by filter)
+(1 skipped:  >5MB)
+```
+
+---
+
+## Troubleshooting
+
+### Enable Debug Mode
+
+1. Go to **Tools → Email to KOReader → Toggle Debug Mode**
+2. Run **Check Inbox** again
+3. Check your download folder for `debug_*.txt` files
+4. These files contain the raw email headers for diagnosis
+
+### Common Issues
+
+#### "Login failed"
+- ❌ **Wrong password**: Use Gmail App Password, NOT your regular password
+- ❌ **2FA not enabled**: App Passwords require 2-Step Verification
+- ❌ **IMAP disabled**: Enable IMAP in Gmail Settings → See all settings → Forwarding and POP/IMAP
+
+#### "No new files found"
+- ❌ **Email already read**: Only unread emails are processed
+- ❌ **Wrong filter**: Check your "Allowed Email" setting matches the To:  address
+- ❌ **Unsupported format**: Only supported file types are downloaded
+- ❌ **No attachment**: Email must have file attachments
+
+#### "Connection failed" / "Timeout"
+- ❌ **No internet**:  Ensure WiFi is connected
+- ❌ **Wrong server**:  Verify IMAP server address
+- ❌ **Firewall**: Some networks block IMAP ports
+
+#### "File too large"
+- ❌ **Over 5MB**: Attachments must be under 5MB
+- 💡 **Solution**: Compress the file or use a different transfer method
+
+#### Files Not Appearing
+- Check the **Download Path** in settings
+- Go to **Tools → Email to KOReader → View Download Path** to see where files are saved
+- Manually navigate to that folder in the file browser
+
+### Reset Configuration
+
+If settings are corrupted, delete the config file:
+- Location: `plugins/emailtokoreader.koplugin/config.lua`
+- Delete this file and restart KOReader
+- Reconfigure your settings
+
+---
+
+## Size Limits
+
+| Limit | Value |
+|-------|-------|
+| **Max attachment size** | 5MB |
+| **Max emails per check** | 10 |
+| **Max base64 size** | ~7MB |
+
+Emails with attachments over 5MB are automatically skipped and reported in the results.
+---
+
+## ⚠️ Filename Recommendations
+
+For best compatibility, use **simple filenames**:
+
+| ✅ Do | ❌ Don't |
+|-------|----------|
+| `My_Book.epub` | `My Book:  A "Story".epub` |
+| `Author-Title.pdf` | `Книга—Автор.pdf` |
+| ASCII characters | Special characters, emojis |
+
+---
+
+## Troubleshooting
+
+### Enable Debug Mode
+1. **Tools → Email to KOReader → Toggle Debug Mode**
+2. Run **Check Inbox**
+3. Check download folder for `debug_*.txt` files
+
+### Common Issues
+
+| Problem | Solution |
+|---------|----------|
+| Login failed | Use Gmail App Password, not regular password |
+| No files found | Check email is unread; verify recipient filter |
+| File too large | Attachments must be under 5MB |
+
+## License
+
+MIT License - See [LICENSE](LICENSE) file
+
+---
+
+## Credits
+
+V2.0.0 author: **dumpster-dev**  
+Original author: **marinov752**

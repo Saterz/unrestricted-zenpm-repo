@@ -1,0 +1,23 @@
+# Sendtokoreader plugin for KOReader
+# https://github.com/finlater/sendtokoreader.koplugin
+# zenpm:auto-scraped
+id=sendtokoreader
+name=Sendtokoreader
+version=source
+description=KOReader 邮件收书插件：绑定自己的邮箱，下载电子书附件，支持 QQ、163 和自定义 IMAP。
+author=finlater
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/finlater/sendtokoreader.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.1.0
+prerelease_published_at=2026-10-04T02:33:28Z
+readme_url=packages/koreader/sendtokoreader.koplugin/README.md
+readme_hash=2f4c3b05de1c5326a2ad374fbf1e792a7ff9ce69
+prerelease_notes_url=packages/koreader/sendtokoreader.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=c869e2e3bce7b22e81903b0eaede71ba9039fe2774f80644a3947d7122511ee9
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"sendtokoreader.koplugin-v0.1.0.zip","url":"https://github.com/finlater/sendtokoreader.koplugin/releases/download/v0.1.0/sendtokoreader.koplugin-v0.1.0.zip","size":34240,"digest":"sha256:8bababf105334a81da3225e17d632a164a41c546359fa02f94d0e2bdf1031ac2"}],"name":"v0.1.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/finlater/sendtokoreader.koplugin/zip/refs/heads/main

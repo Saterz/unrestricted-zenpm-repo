@@ -1,0 +1,23 @@
+# Send2Telegram plugin for KOReader
+# https://github.com/omer-faruq/send2telegram.koplugin
+# zenpm:auto-scraped
+id=send2telegram
+name=Send2Telegram
+version=1.2.0
+description=Send quick notes and highlights from KOReader directly to your Telegram bot
+author=omer-faruq
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/omer-faruq/send2telegram.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-03T19:23:33Z
+readme_url=packages/koreader/send2telegram.koplugin/README.md
+readme_hash=bf45564b1ebcc29148a2423f9d861e6665d6101d
+release_notes_url=packages/koreader/send2telegram.koplugin/RELEASE_NOTES.md
+release_notes_hash=8a6e8ffd975433b1f2797c6279cf73e4b103c5ed5698016bda372bf653764e7a
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"send2telegram.koplugin.zip","url":"https://github.com/omer-faruq/send2telegram.koplugin/releases/download/v1.2.0/send2telegram.koplugin.zip","size":31397,"digest":"sha256:a63489d61e66047e72f4891d3cd67f9f1e12b5d2b89392cc7867c7643091049b"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"send2telegram.koplugin.zip","url":"https://github.com/omer-faruq/send2telegram.koplugin/releases/download/v1.1.0/send2telegram.koplugin.zip","size":30986,"digest":"sha256:ec67c67e550d4375737c8c511bd9f863ea7b61638e7279afa8ccafd79a4f2e2b"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"send2telegram.koplugin.zip","url":"https://github.com/omer-faruq/send2telegram.koplugin/releases/download/v1.0.0/send2telegram.koplugin.zip","size":16706,"digest":"sha256:10ae3e5ef613b1ca4b6752b3e01546c7f2a4261a396aacd5f31eafa2141bda47"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=send2telegram.koplugin.zip
+size=31397

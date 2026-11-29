@@ -1,0 +1,23 @@
+# Kremote plugin for KOReader
+# https://github.com/FightingJoey/kremote.koplugin
+# zenpm:auto-scraped
+id=kremote
+name=Kremote
+version=1.0.0
+description=
+author=FightingJoey
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/FightingJoey/kremote.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-27T05:34:47Z
+readme_url=packages/koreader/kremote.koplugin/README.md
+readme_hash=cff7e89a573acb6b0606529c34a9393fada3217a
+release_notes_url=packages/koreader/kremote.koplugin/RELEASE_NOTES.md
+release_notes_hash=3cd0807c66c56405ded5ee4e50bb7210575e15f3496db108926f820de3166544
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"kremote.koplugin.zip","url":"https://github.com/FightingJoey/kremote.koplugin/releases/download/v1.0.0/kremote.koplugin.zip","size":19115,"digest":"sha256:a9a6886ebf7f30c507ae3ebb996271d8f720b6ec0f91dacbccce0e23b6818154"}],"name":"kremote.koplugin v1.0.0"}]
+source_type=release
+source_asset=kremote.koplugin.zip
+size=19115

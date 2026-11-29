@@ -1,0 +1,18 @@
+# Coppermind plugin for KOReader
+# https://github.com/tekofx/coppermind.koplugin
+# zenpm:auto-scraped
+id=coppermind
+name=Coppermind
+version=source
+description=📖 KOReader plugin to search on coppermind.net
+author=tekofx
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tekofx/coppermind.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/coppermind.koplugin/README.md
+readme_hash=88e22dd98b89b46e944f4f54dc30ef4a5fa05b55
+source_type=source
+source_url=https://codeload.github.com/tekofx/coppermind.koplugin/zip/refs/heads/main

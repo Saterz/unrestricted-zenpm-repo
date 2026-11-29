@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"chessuite.koplugin-1.0.0.zip","url":"https://github.com/ThePixelPro366/chessuite.koplugin/releases/download/v1.0.0/chessuite.koplugin-1.0.0.zip","size":13243877,"digest":"sha256:e81478b00ef355f918ecdda16dde2d9477747427cf3f06a0e533d51f7f6cf990"}],"name":"Chessuite 1.0.0"}]
+}

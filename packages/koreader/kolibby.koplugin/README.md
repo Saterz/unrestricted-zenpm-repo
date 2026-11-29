@@ -29,11 +29,9 @@ This makes KOLibby a companion to your main app: browse catalogs, add cards, bor
 3. Open **Loans** or **Holds** for cover art, authors, media/series details, due dates and hold status. **Library cards** provides a view filtered to each card.
 4. Select an eligible ebook loan and choose **Download EPUB**. The finished book opens in KOReader. Fixed-layout downloads include a note about KOReader’s rendering limits before opening. For an eligible audiobook, choose **Download MP3**; the result is one MP3 with ID3v2.3 chapters, author/narrator metadata and cached cover art. Import it into your audio player from the displayed location. KOReader does not play audio itself.
 
-EPUBs include the publisher's description when Libby supplies one, with readable paragraph breaks. The synopsis is also available in Bookshelf after download. For an EPUB downloaded with an older version, select **Download again / resume** to add it; existing files are not rewritten automatically.
-
 Open **KOLibby → Loans**, then select **Download all** above the book list to download eligible EPUB and MP3 loans across every card. **Library cards → [card] → Loans on this card → Download all on this card** limits the queue to one card. KOLibby refreshes the shelf first and skips a completed file for the same checkout, even if the download folder setting has changed. Missing files and replacement checkouts are downloaded. Unsupported, expired and unverified loans are omitted.
 
-Download all downloads up to three loans simultaneously, with sequential resource downloads within each loan. The dialog shows the current cover, overall completion counts and progress for the active loans. Each finished download is recorded immediately; **Cancel all** stops every active download and the remaining queue while keeping finished files and resumable resources. Run it again to continue. Failures are reported at the end while other loans continue; downloaded books are not opened automatically.
+Download all shows the current cover, loan number and per-loan progress. Each finished download is recorded immediately; **Cancel all** stops the queue while keeping finished files and resumable resources. Run it again to continue. Failures are reported at the end while other loans continue; downloaded books are not opened automatically.
 
 Manage cards in any official Libby app linked to the same setup. KOLibby picks up changes at its next synchronization; **Sync now** refreshes immediately. Partner-library cards are marked **Partner card** and, when Libby provides an unambiguous link, show **Partner via [home library]** with the home card’s name. This attribution appears in Loans, Holds, item details and Library cards. Partner checkouts continue to use their own library/card for downloads and borrowing. Loans with the same title on different cards remain distinct. Card failures preserve that card's cached shelf while other cards refresh normally.
 
@@ -45,19 +43,9 @@ Cover art is cached during synchronization and remains available offline; missin
 
 Downloads show the book cover, a progress bar, file counts and saved size. They support cancellation and retry. Previously completed portions are reused when still valid for the current checkout. An existing complete EPUB or MP3 is preserved until a replacement finishes. Audiobook progress reports the current part and byte totals, followed by checking and joining stages.
 
-## Bookshelf integration
-
-KOLibby can supply a shelf source to the optional [Bookshelf plugin](https://github.com/AndyHazz/bookshelf.koplugin). Connect and synchronize KOLibby first, then add or edit a Bookshelf chip and choose **Source / grouping → KOLibby**. Select **Loans** or **Holds**, then **All library cards** or one card. Add multiple chips to keep separate loan, hold or library views.
-
-The chips show cached covers and metadata, including loans that have not been downloaded. Open an existing EPUB through the chip, or select a remote loan for KOLibby's download controls. Hold details offer the existing **Borrow** confirmation when eligible. Audiobooks retain KOLibby's download and MP3-location controls; Bookshelf does not become an audio player. Pull down to synchronize; completed downloads, borrowing and synchronization refresh the source. Shelf browsing uses the local cache and works offline.
-
-Optional Bookshelf template tokens `%kolibby_status`, `%kolibby_library` and `%kolibby_download` expose the due/hold status, library/card label and download state. Add them to Bookshelf's top-panel, cover-caption or list templates as desired.
-
-This uses Bookshelf's documented source interface (version 1), with Bookshelf 6.3.3 used for integration checks. KOLibby remains available under Tools when Bookshelf is absent or its source interface is too old. Existing Bookshelf settings are not changed automatically; readers choose which chips to add.
-
 ## Update KOLibby
 
-Open **KOLibby → Settings → Check for updates**. KOLibby checks the [latest stable GitHub release](https://github.com/kolibby/KOLibby.koplugin/releases/latest), displays its release notes, and offers **Install update**. Installation downloads the runtime ZIP, verifies GitHub's SHA-256 digest and its file manifest, then asks you to restart KOReader. **Later** on the release-notes screen leaves the update uninstalled. **Restart KOReader** restarts automatically on supported platforms. On Android and other platforms without automatic restart, the same button closes KOReader; open it again to use the update. Choose **Later** to keep KOReader open and restart when ready. Your Libby connection, settings and downloaded books are kept.
+Open **KOLibby → Settings → Check for updates**. KOLibby checks the [latest stable GitHub release](https://github.com/kolibby/KOLibby.koplugin/releases/latest), displays its release notes, and offers **Install update**. Installation downloads the runtime ZIP, verifies GitHub's SHA-256 digest and its file manifest, then asks you to restart KOReader. **Later** on the release-notes screen leaves the update uninstalled. On Android, close and reopen KOReader after installation; supported platforms offer KOReader’s native restart prompt. Your Libby connection, settings and downloaded books are kept.
 
 Update checks are manual and use a separate GitHub connection with no Libby credentials. Drafts, prereleases, older versions and GitHub's generated source archives are not installed. If no full release has been published, KOLibby reports that normally. A writable plugin folder is required; Git checkouts are updated through Git instead.
 
@@ -71,8 +59,6 @@ Update checks are manual and use a separate GitHub connection with no Libby cred
 - Loan expiry is checked when opening a download through KOLibby.
 
 Device credentials are stored locally in KOReader's settings directory, separately from shelf metadata, with restrictive permissions where the filesystem supports them. Shared Android storage does not provide a hardware-backed credential vault. **Disconnect this plugin** removes the saved connection and shelf; downloaded books remain in the download folder.
-
-Like KOReader's own network requests, KOLibby does not verify the HTTPS certificates of Libby's servers, so a wrong device clock cannot block it. On a network that intercepts HTTPS, the saved Libby connection could be exposed; use networks you trust. Update downloads from GitHub are always verified.
 
 Libby's service may change, which can affect compatibility. Support can vary by publication, library and KOReader device.
 

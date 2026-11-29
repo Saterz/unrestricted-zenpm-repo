@@ -1,0 +1,18 @@
+# Anemoi plugin for KOReader
+# https://github.com/schembora/anemoi
+# zenpm:auto-scraped
+id=anemoi
+name=Anemoi
+version=source
+description=A KOReader plugin for Bindery
+author=schembora
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/schembora/anemoi
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/anemoi.koplugin/README.md
+readme_hash=89f8042792d44f0efae88a8aa4d0fe4c81d6dba0
+source_type=source
+source_url=https://codeload.github.com/schembora/anemoi/zip/refs/heads/main

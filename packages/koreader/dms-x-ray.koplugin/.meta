@@ -1,0 +1,23 @@
+# Dms X Ray plugin for KOReader
+# https://github.com/dmscode/dms-x-ray.koplugin
+# zenpm:auto-scraped
+id=dms-x-ray
+name=Dms X Ray
+version=0.2.1
+description=划词查询随书 X-Ray 词条，为低性能设备特别优化。X-Ray 数据需自行用 AI 工具生成。
+author=dmscode
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/dmscode/dms-x-ray.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-27T09:20:28Z
+readme_url=packages/koreader/dms-x-ray.koplugin/README.md
+readme_hash=0dcbd6082a382f5f6d79f952f1dc434599bbdec1
+release_notes_url=packages/koreader/dms-x-ray.koplugin/RELEASE_NOTES.md
+release_notes_hash=cfd85b5f6e2348566373cac0108ea869b6caee16c070195a686708c0cecbd013
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"DMS-X-Ray.v0.2.1.zip","url":"https://github.com/dmscode/dms-x-ray.koplugin/releases/download/v0.2.1/DMS-X-Ray.v0.2.1.zip","size":20512,"digest":"sha256:d71fc9de70dc4920e308737df8cb9bf125f46a6783f5c023a3b6e85d463c1e44"}],"name":"v0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"DMS-X-Ray.v0.2.0.zip","url":"https://github.com/dmscode/dms-x-ray.koplugin/releases/download/v0.2.0/DMS-X-Ray.v0.2.0.zip","size":20512,"digest":"sha256:4fe2c5de45ed2560acbc78fc58094f8fa5c4ee1480289835d6cf08ac7590b797"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"DMS-X-Ray.v0.1.0.zip","url":"https://github.com/dmscode/dms-x-ray.koplugin/releases/download/v0.1.0/DMS-X-Ray.v0.1.0.zip","size":15559,"digest":"sha256:61705a8169938f640c3d814eefacc53b3326079306d655eab66466c114dc2622"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=DMS-X-Ray.v0.2.1.zip
+size=20512

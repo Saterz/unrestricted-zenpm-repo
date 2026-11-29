@@ -1,0 +1,21 @@
+# Custom Folder Icon patch for KOReader
+# https://github.com/Wolfazzo/Custom-folder-icon
+# zenpm:auto-scraped
+id=custom-folder-icon
+name=Custom Folder Icon
+version=source
+description=Choose a custom folder icon from dedicated folder
+author=Wolfazzo
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/Custom-folder-icon
+stars=1
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/custom-folder-icon.kopatch/README.md
+readme_hash=7f51c7688b26fadc751f2d0187f88eb695081279
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-custom-folder-icon.lua
+assets.0.url=https://raw.githubusercontent.com/Wolfazzo/Custom-folder-icon/main/2-custom-folder-icon.lua
+assets.0.size=6693

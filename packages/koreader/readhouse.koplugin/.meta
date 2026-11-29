@@ -1,0 +1,18 @@
+# Readhouse plugin for KOReader
+# https://github.com/mm0x1/readhouse.koplugin
+# zenpm:auto-scraped
+id=readhouse
+name=Readhouse
+version=source
+description=KOReader plugin: your Kindle books read aloud by Readhouse and AllTalk
+author=mm0x1
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mm0x1/readhouse.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readhouse.koplugin/README.md
+readme_hash=8b773d163612b702f06c07eba2d8f401813ff0b7
+source_type=source
+source_url=https://codeload.github.com/mm0x1/readhouse.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Koreader Orp Highlighting plugin for KOReader
+# https://github.com/gkgangavarapu/koreader-orp-highlighting
+# zenpm:auto-scraped
+id=koreader-orp-highlighting
+name=Koreader Orp Highlighting
+version=0.2.3
+description=Highlights the Optimal Recognition Point (ORP) of every word in KOReader. Plugin; companion engine builds in koreader-orp-releases.
+author=gkgangavarapu
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/gkgangavarapu/koreader-orp-highlighting
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-14T07:02:59Z
+readme_url=packages/koreader/koreader-orp-highlighting.koplugin/README.md
+readme_hash=6660f7d266de9073dc3acbcd275d2a99c0eeea01
+release_notes_url=packages/koreader/koreader-orp-highlighting.koplugin/RELEASE_NOTES.md
+release_notes_hash=d18a76ec71fc97656f5df3707392db051e4dc646228542118c99fe82d8b1747d
+releases=[{"tag_name":"v0.2.3","assets":[{"name":"orp_highlighting.koplugin.zip","url":"https://github.com/gkgangavarapu/koreader-orp-highlighting/releases/download/v0.2.3/orp_highlighting.koplugin.zip","size":18633,"digest":"sha256:8519eb098296ce8e75d1bd289819b9253971be2d1b46be4a9e1ccb0d176f6149"}],"name":"ORP Highlighting v0.2.3"},{"tag_name":"v0.2.2","assets":[{"name":"orp_highlighting.koplugin.zip","url":"https://github.com/gkgangavarapu/koreader-orp-highlighting/releases/download/v0.2.2/orp_highlighting.koplugin.zip","size":19116,"digest":"sha256:e66ff33b74211675778f89604705778e9d3a12f8e2a888df608397295d53e4d7"}],"name":"ORP Highlighting v0.2.2"},{"tag_name":"v0.2.1","assets":[{"name":"orp_highlighting.koplugin.zip","url":"https://github.com/gkgangavarapu/koreader-orp-highlighting/releases/download/v0.2.1/orp_highlighting.koplugin.zip","size":19002,"digest":"sha256:2aa1b81859072e0047537144b8492e4cebd1bfc83e666f1a69337e7c59b68ce8"}],"name":"ORP Highlighting v0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"orp_highlighting.koplugin.zip","url":"https://github.com/gkgangavarapu/koreader-orp-highlighting/releases/download/v0.2.0/orp_highlighting.koplugin.zip","size":18864,"digest":"sha256:ebad814f3e26f3fdf22c272c2fe8ace7d40d46232d597dbab35fd1245cb044bd"}],"name":"ORP Highlighting v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"orp_highlighting.koplugin.zip","url":"https://github.com/gkgangavarapu/koreader-orp-highlighting/releases/download/v0.1.0/orp_highlighting.koplugin.zip","size":11059,"digest":"sha256:91689cab54ca03d05dac3f9ca1a30b8c10e008152e8c696a5f9cc4f3c625a184"}],"name":"ORP Highlighting v0.1.0"}]
+source_type=release
+source_asset=orp_highlighting.koplugin.zip
+size=18633

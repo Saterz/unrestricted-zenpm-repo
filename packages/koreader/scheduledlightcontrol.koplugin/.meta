@@ -1,0 +1,18 @@
+# Scheduledlightcontrol plugin for KOReader
+# https://github.com/flyswing/scheduledlightcontrol.koplugin
+# zenpm:auto-scraped
+id=scheduledlightcontrol
+name=Scheduledlightcontrol
+version=source
+description=
+author=flyswing
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/flyswing/scheduledlightcontrol.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/scheduledlightcontrol.koplugin/README.md
+readme_hash=85783aaf580b8933ce5a2a7b9cae3ae8af25731c
+source_type=source
+source_url=https://codeload.github.com/flyswing/scheduledlightcontrol.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Pinyinqiehuan plugin for KOReader
+# https://github.com/bailigebai/pinyinqiehuan.koplugin
+# zenpm:auto-scraped
+id=pinyinqiehuan
+name=Pinyinqiehuan
+version=1.0.0
+description=KOReader 拼音切换插件：一键中英文切换、英文大写锁定；基于 Merpyzf/pinyinime.koplugin，保留完整离线拼音词库。
+author=bailigebai
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bailigebai/pinyinqiehuan.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-25T09:49:35Z
+readme_url=packages/koreader/pinyinqiehuan.koplugin/README.md
+readme_hash=b5a4b1d1132b69f8e1c6e8ea769843a5e8bedb88
+release_notes_url=packages/koreader/pinyinqiehuan.koplugin/RELEASE_NOTES.md
+release_notes_hash=982c525268147adcb061fd8ca51e5806a23320f52567205924fa756f466a6261
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"pinyinqiehuan.koplugin-v1.0.0.zip","url":"https://github.com/bailigebai/pinyinqiehuan.koplugin/releases/download/v1.0.0/pinyinqiehuan.koplugin-v1.0.0.zip","size":62888513,"digest":"sha256:41b2a9114882742f46eeb3f026709fa08a4a0bad68a61b623073053ceb0d70b4"}],"name":"v1.0.0 · 拼音切换（中/英）"}]
+source_type=release
+source_asset=pinyinqiehuan.koplugin-v1.0.0.zip
+size=62888513

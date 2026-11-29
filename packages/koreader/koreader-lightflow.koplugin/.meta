@@ -1,0 +1,23 @@
+# Koreader Lightflow plugin for KOReader
+# https://github.com/wtfffffffff511/koreader-lightflow.koplugin
+# zenpm:auto-scraped
+id=koreader-lightflow
+name=Koreader Lightflow
+version=1.5
+description=KOReader的侧边滑动快捷键调整灯光，抬起手后才执行，太不现代了！我模仿Kobo原系统的灯光交互逻辑，在KOreader实现亮度随手指的滑动动态变化，并且支持调整开关以及调整灵敏度。
+author=wtfffffffff511
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/wtfffffffff511/koreader-lightflow.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-05T10:49:49Z
+readme_url=packages/koreader/koreader-lightflow.koplugin/README.md
+readme_hash=d72e915165e1bf28046c90b9b44acf0c3633f1b0
+release_notes_url=packages/koreader/koreader-lightflow.koplugin/RELEASE_NOTES.md
+release_notes_hash=b13dfd3b05a6003f9f6b93d1ad77e848e87bd1970afa2a74940a61c4e8be185e
+releases=[{"tag_name":"v1.5","assets":[{"name":"frontlight_edge_swipe.koplugin.zip","url":"https://github.com/wtfffffffff511/koreader-lightflow.koplugin/releases/download/v1.5/frontlight_edge_swipe.koplugin.zip","size":11479,"digest":"sha256:79fcc4064e65944139d8789b4c73fc1051a8763d37e3819f01ee497ddf298332"}],"name":"KOReader-lightflow"}]
+source_type=release
+source_asset=frontlight_edge_swipe.koplugin.zip
+size=11479

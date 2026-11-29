@@ -1,0 +1,18 @@
+# Koplugin plugin for KOReader
+# https://github.com/idetedi/koplugin
+# zenpm:auto-scraped
+id=koplugin
+name=Koplugin
+version=source
+description=Collection of non-official plugins designed for KOReader
+author=idetedi
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/idetedi/koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koplugin.koplugin/README.md
+readme_hash=a36fe4f7f415406eea312e6c8862de55adcb7790
+source_type=source
+source_url=https://codeload.github.com/idetedi/koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Tsumego plugin for KOReader
+# https://github.com/t2ym5u/tsumego.koplugin
+# zenpm:auto-scraped
+id=tsumego
+name=Tsumego
+version=1.1.7
+description=KOReader plugin: tsumego
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/tsumego.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:17:47Z
+readme_url=packages/koreader/tsumego.koplugin/README.md
+readme_hash=89c22e21e0d610a9bc0c6f5e050017e20ad76aea
+release_notes_url=packages/koreader/tsumego.koplugin/RELEASE_NOTES.md
+release_notes_hash=49d4dd9b9912b5b8daaa0981a590da4083f5a8e3676e2d22c5096c9e2080e6ef
+releases=[{"tag_name":"v1.1.7","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.7/tsumego.koplugin.zip","size":176250,"digest":"sha256:926fe503d11a3e433475c5f7e05564ae0308bead4c7386a64983fe6e46ef39e8"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.6/tsumego.koplugin.zip","size":171123,"digest":"sha256:efc60e8c1a8114bb42e3c16cef7b899a8387a095288c656ca05b02939f73430e"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.5/tsumego.koplugin.zip","size":169001,"digest":"sha256:ff24d33150eb9ba667437ff419636a300af0a4e4c8521afa0f598453add48114"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.4/tsumego.koplugin.zip","size":166541,"digest":"sha256:a9ca61b4a4d41cfe351e95a30cbb76a91494a4a4352ce9244fd80e5e2ae9a886"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.3/tsumego.koplugin.zip","size":164955,"digest":"sha256:7056b4d0e5e506c43f8569c0ca1d53a8b57f483005556abdf2ad07be0d509406"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.2/tsumego.koplugin.zip","size":154601,"digest":"sha256:9fddc00ae10bfd465d451256298c10353686eef9933efdd144e23c46a7ae3cac"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.1/tsumego.koplugin.zip","size":147232,"digest":"sha256:8aa4fd1ebae892f4faf68f8edfe4b5142617d9ea07febb190e81e2c5561790ab"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.1.0/tsumego.koplugin.zip","size":143555,"digest":"sha256:449ef4c86f97d10a4a4031bfd24662d15a4d686b110eac6306417d016f7ebc8a"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.0.2/tsumego.koplugin.zip","size":134122,"digest":"sha256:b973de76c231225b4482f4ee6dc3733d4ed0254a50ad17fdbbc52c8309d8c369"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.0.1/tsumego.koplugin.zip","size":126419,"digest":"sha256:62676b5cf36faa46728227404b2d8c3ef8dc1e28a3cb139c82be1b10e0ea6d5a"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"tsumego.koplugin.zip","url":"https://github.com/t2ym5u/tsumego.koplugin/releases/download/v1.0.0/tsumego.koplugin.zip","size":117911,"digest":"sha256:5836933a58c04956132de74352c4924032a1a4fdabd6a3186434ed716495296b"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=tsumego.koplugin.zip
+size=176250

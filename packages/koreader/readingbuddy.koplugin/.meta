@@ -1,0 +1,23 @@
+# Readingbuddy plugin for KOReader
+# https://github.com/sasalinlin/readingbuddy.koplugin
+# zenpm:auto-scraped
+id=readingbuddy
+name=Readingbuddy
+version=1.1.0
+description=KOReader 插件：只看得到你读过的内容、绝不剧透的 AI 陪读朋友 / An AI reading buddy for KOReader that never spoils
+author=sasalinlin
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/sasalinlin/readingbuddy.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-29T03:59:11Z
+readme_url=packages/koreader/readingbuddy.koplugin/README.md
+readme_hash=a2f8c73529d79741de78a0b5e4a461a9d60cf493
+release_notes_url=packages/koreader/readingbuddy.koplugin/RELEASE_NOTES.md
+release_notes_hash=19e420f3db58822b6e1a87aae206ec2b1e6a00b100708a15222a6e2cbf2c63e2
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"readingbuddy.koplugin-v1.1.0.zip","url":"https://github.com/sasalinlin/readingbuddy.koplugin/releases/download/v1.1.0/readingbuddy.koplugin-v1.1.0.zip","size":41602,"digest":"sha256:b458f863cb866aa3b11929305418319c7e28e0f2febf4ca116836568a386c8a7"}],"name":"Reading Buddy v1.1.0 · 云朵的小屋"},{"tag_name":"v1.0.0","assets":[{"name":"readingbuddy.koplugin-v1.0.0.zip","url":"https://github.com/sasalinlin/readingbuddy.koplugin/releases/download/v1.0.0/readingbuddy.koplugin-v1.0.0.zip","size":26617,"digest":"sha256:3d397030d9f002a7f0beac5c905f82add01162276319396955ac6f1b2149e08c"}],"name":"Reading Buddy v1.0.0"}]
+source_type=release
+source_asset=readingbuddy.koplugin-v1.1.0.zip
+size=41602

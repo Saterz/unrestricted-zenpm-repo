@@ -1,0 +1,23 @@
+# Workbuddy Monitor plugin for KOReader
+# https://github.com/RC-APC/workbuddy_monitor.koplugin
+# zenpm:auto-scraped
+id=workbuddy-monitor
+name=Workbuddy Monitor
+version=1.1.8
+description=把 WorkBuddy 智能体的 积分余额 / 任务进度，实时投到 Kindle / KOReader 墨水屏上，做成一个常驻看板。带Buddy宠物还有人生高性价比指南语录
+author=RC-APC
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/RC-APC/workbuddy_monitor.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-17T02:32:04Z
+readme_url=packages/koreader/workbuddy-monitor.koplugin/README.md
+readme_hash=3e9cad12814c6a7c79464cd8ed16bd37820563b9
+release_notes_url=packages/koreader/workbuddy-monitor.koplugin/RELEASE_NOTES.md
+release_notes_hash=e1cafbac404cc367e6b708461eb99ab66767a413d4fe5b5afeebee75dc109e63
+releases=[{"tag_name":"1.1.8","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.8/workbuddy_monitor.koplugin.zip","size":27191,"digest":"sha256:fc24452eef4f039ff6d19ffa4859337b5bd485c326d89e3f3a9b5f127f0bd97c"}],"name":"workbuddy_monitor.koplugin v1.1.8"},{"tag_name":"1.1.7","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.7/workbuddy_monitor.koplugin.zip","size":27198,"digest":"sha256:4fcc5c02a7150f065c27307d753d41c0588392e6bc318c7331caaf1adc9b55f3"}],"name":"workbuddy_monitor.koplugin v1.1.7"},{"tag_name":"1.1.5","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.5/workbuddy_monitor.koplugin.zip","size":26056,"digest":"sha256:dc32aec489a54310e2d215a084774d6ac42719ab1ef5da7a2521b71858972c10"}],"name":"Workbuddy_monitor.koplugin v1.1.5"},{"tag_name":"1.1.4","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.4/workbuddy_monitor.koplugin.zip","size":24567,"digest":"sha256:2f6d1a980fea2cae645321550f4d277088308c582158a0e0bf6d60ea58374b5f"}],"name":"Workbuddy_monitor.koplugin v1.1.4"},{"tag_name":"1.1.3","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.3/workbuddy_monitor.koplugin.zip","size":24567,"digest":"sha256:2f6d1a980fea2cae645321550f4d277088308c582158a0e0bf6d60ea58374b5f"}],"name":"Workbuddy_monitor.koplugin v1.1.3"},{"tag_name":"1.1.2","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.2/workbuddy_monitor.koplugin.zip","size":23137,"digest":"sha256:c5aab74e380ef7178772c6242abbecbe9e8f972cc8ab0b839648a4255522eb78"}],"name":"Workbuddy_monitor.koplugin 1.1.2"},{"tag_name":"1.1.1","assets":[{"name":"workbuddy_monitor.koplugin.zip","url":"https://github.com/RC-APC/workbuddy_monitor.koplugin/releases/download/1.1.1/workbuddy_monitor.koplugin.zip","size":22751,"digest":"sha256:fb334053b046063fac328fd5a384226196841f231d2d6224108dc5d268b89e55"}],"name":"Workbuddy_monitor.koplugin v1.1.1"}]
+source_type=release
+source_asset=workbuddy_monitor.koplugin.zip
+size=27191

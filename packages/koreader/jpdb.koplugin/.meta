@@ -1,0 +1,18 @@
+# Jpdb plugin for KOReader
+# https://github.com/asayake-b5/jpdb.koplugin
+# zenpm:auto-scraped
+id=jpdb
+name=Jpdb
+version=source
+description=A KOReader plugin for JPDB integration
+author=asayake-b5
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/asayake-b5/jpdb.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/jpdb.koplugin/README.md
+readme_hash=e004d9f7728da8996189a8b7682a8b45e93c2532
+source_type=source
+source_url=https://codeload.github.com/asayake-b5/jpdb.koplugin/zip/refs/heads/main

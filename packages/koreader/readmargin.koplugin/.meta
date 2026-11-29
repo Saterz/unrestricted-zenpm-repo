@@ -1,0 +1,18 @@
+# Readmargin plugin for KOReader
+# https://github.com/mcsamuel/readmargin.koplugin
+# zenpm:auto-scraped
+id=readmargin
+name=Readmargin
+version=source
+description=KOReader plugin that pushes your highlights to ReadMargin. Your highlights finally land somewhere.
+author=mcsamuel
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mcsamuel/readmargin.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readmargin.koplugin/README.md
+readme_hash=1e6ae6b96d2f0dafb78e253cdabf92dd7a9e9731
+source_type=source
+source_url=https://codeload.github.com/mcsamuel/readmargin.koplugin/zip/refs/heads/main

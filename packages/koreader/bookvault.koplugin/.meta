@@ -1,0 +1,18 @@
+# Bookvault plugin for KOReader
+# https://github.com/vitoriadalek/bookvault.koplugin
+# zenpm:auto-scraped
+id=bookvault
+name=Bookvault
+version=source
+description=
+author=vitoriadalek
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/vitoriadalek/bookvault.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bookvault.koplugin/README.md
+readme_hash=443c68d0fcea087c770212a4eb0a1a6b6c5d9388
+source_type=source
+source_url=https://codeload.github.com/vitoriadalek/bookvault.koplugin/zip/refs/heads/main

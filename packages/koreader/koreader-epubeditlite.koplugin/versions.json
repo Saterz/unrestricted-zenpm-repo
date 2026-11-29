@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1","assets":[{"name":"epubeditlite.koplugin.zip","url":"https://github.com/Wolfazzo/koreader-epubeditlite/releases/download/v1.1/epubeditlite.koplugin.zip","size":124629,"digest":"sha256:1db08489b3b846185dad5bcf60378ac540b19336e15185be5626c89d25a22274"}],"name":"epubeditlite"}]
+}

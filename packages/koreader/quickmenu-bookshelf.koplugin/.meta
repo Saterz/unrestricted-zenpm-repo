@@ -1,0 +1,23 @@
+# Quickmenu Bookshelf plugin for KOReader
+# https://github.com/Dukko/quickmenu_bookshelf.koplugin
+# zenpm:auto-scraped
+id=quickmenu-bookshelf
+name=Quickmenu Bookshelf
+version=1.0.0
+description=Bookshelf as a toggleable QuickMenu item: one tap opens the shelf from anywhere. QuickMenu styling.
+author=Dukko
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Dukko/quickmenu_bookshelf.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-08T02:27:41Z
+readme_url=packages/koreader/quickmenu-bookshelf.koplugin/README.md
+readme_hash=2bc8bc4e2ad3f68d49f23eb24f65b6a034e6b241
+release_notes_url=packages/koreader/quickmenu-bookshelf.koplugin/RELEASE_NOTES.md
+release_notes_hash=fd07f4d19f057d8056ca6123dbc791814a6c55a7cc16acf3a143983344dea9f8
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"quickmenu_bookshelf.koplugin.zip","url":"https://github.com/Dukko/quickmenu_bookshelf.koplugin/releases/download/v1.0.0/quickmenu_bookshelf.koplugin.zip","size":2591,"digest":"sha256:193e64738328910c023795d7077d11b7f2fd3f14ddffafadb00b515e17314568"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=quickmenu_bookshelf.koplugin.zip
+size=2591

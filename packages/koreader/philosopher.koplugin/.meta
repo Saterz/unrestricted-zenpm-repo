@@ -1,0 +1,23 @@
+# Philosopher plugin for KOReader
+# https://github.com/W-Boat/philosopher.koplugin
+# zenpm:auto-scraped
+id=philosopher
+name=Philosopher
+version=ersion
+description=This is a plugin for the KOReader that implements a random display of text from the json file.
+author=W-Boat
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/W-Boat/philosopher.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2025-05-10T15:28:10Z
+readme_url=packages/koreader/philosopher.koplugin/README.md
+readme_hash=1a9dbea690a68af5b1d9fa01795ac8dc4472888d
+release_notes_url=packages/koreader/philosopher.koplugin/RELEASE_NOTES.md
+release_notes_hash=1af524cafb928a5c0ac0f339c58592571763ba013ad6fe8eead2506566a41aea
+releases=[{"tag_name":"version","assets":[{"name":"philosopher.koplugin.zip","url":"https://github.com/W-Boat/philosopher.koplugin/releases/download/version/philosopher.koplugin.zip","size":386640}],"name":"V0.1.4"}]
+source_type=release
+source_asset=philosopher.koplugin.zip
+size=386640

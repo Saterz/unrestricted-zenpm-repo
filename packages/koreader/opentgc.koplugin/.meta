@@ -1,0 +1,18 @@
+# Opentgc plugin for KOReader
+# https://github.com/milinami/opentgc.koplugin
+# zenpm:auto-scraped
+id=opentgc
+name=Opentgc
+version=source
+description=Read OpenTGC posts directly from your koreader.
+author=milinami
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/milinami/opentgc.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/opentgc.koplugin/README.md
+readme_hash=abe92bac94bd5ded788b9cde450d985256f3e000
+source_type=source
+source_url=https://codeload.github.com/milinami/opentgc.koplugin/zip/refs/heads/main

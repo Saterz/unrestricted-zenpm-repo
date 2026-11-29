@@ -1,0 +1,18 @@
+# Koreader Kindle Sync plugin for KOReader
+# https://github.com/eliasbuenosdias/koreader-kindle-sync.koplugin
+# zenpm:auto-scraped
+id=koreader-kindle-sync
+name=Koreader Kindle Sync
+version=source
+description=
+author=eliasbuenosdias
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/eliasbuenosdias/koreader-kindle-sync.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-kindle-sync.koplugin/README.md
+readme_hash=373fb85baee518fc1b8c024e25320e94feeb453f
+source_type=source
+source_url=https://codeload.github.com/eliasbuenosdias/koreader-kindle-sync.koplugin/zip/refs/heads/main

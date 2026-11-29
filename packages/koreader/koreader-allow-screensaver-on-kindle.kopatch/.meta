@@ -1,0 +1,21 @@
+# Koreader Allow Screensaver On Kindle patch for KOReader
+# https://github.com/DavidMakin/koreader-allow-screensaver-on-kindle
+# zenpm:auto-scraped
+id=koreader-allow-screensaver-on-kindle
+name=Koreader Allow Screensaver On Kindle
+version=source
+description=Enables screensaver setting to show up in Koreader
+author=DavidMakin
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/DavidMakin/koreader-allow-screensaver-on-kindle
+stars=1
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-allow-screensaver-on-kindle.kopatch/README.md
+readme_hash=be4cbd12dc05447a116acf779165384fd92ce235
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-AllowScreensaverOnKindle.lua
+assets.0.url=https://raw.githubusercontent.com/DavidMakin/koreader-allow-screensaver-on-kindle/main/2-AllowScreensaverOnKindle.lua
+assets.0.size=119

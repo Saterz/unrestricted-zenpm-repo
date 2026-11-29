@@ -1,0 +1,23 @@
+# Scoresheet plugin for KOReader
+# https://github.com/t2ym5u/scoresheet.koplugin
+# zenpm:auto-scraped
+id=scoresheet
+name=Scoresheet
+version=1.0.8
+description=KOReader plugin: scoresheet
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/scoresheet.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:16:40Z
+readme_url=packages/koreader/scoresheet.koplugin/README.md
+readme_hash=1cbb749214dba9afcc98392f899be39d0bd2891a
+release_notes_url=packages/koreader/scoresheet.koplugin/RELEASE_NOTES.md
+release_notes_hash=808bb1747711f52c25b4dc779f73279aa74a8631a5ec5f22396e697c8c1e65af
+releases=[{"tag_name":"v1.0.8","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.8/scoresheet.koplugin.zip","size":165018,"digest":"sha256:d9a794b9596f360e2360b3149e8fbea56c9883f5e0ab0840f78cf21e6b1bb949"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.7/scoresheet.koplugin.zip","size":159883,"digest":"sha256:19f32f7efc6dcdd89363ea19e2507402b9feebae71a00ce399c711202d1b12bd"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.6/scoresheet.koplugin.zip","size":157751,"digest":"sha256:0a3277368c3976617656a152b0089eb7d61b405d457c6aec33290bd95446525b"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.5/scoresheet.koplugin.zip","size":155284,"digest":"sha256:6e7cd6cfa03a75963447f5e0b899de47401e9c9e8cf8f962ac4db1e7f253b5fb"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.4/scoresheet.koplugin.zip","size":153684,"digest":"sha256:5876f949aba24340d197728712b2f2e9f61541c27eaea1e0f2903791f5eaf570"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.3/scoresheet.koplugin.zip","size":143291,"digest":"sha256:8ba0f605a6b9a0799407ca96e8224352c2439e818a8e3da088b8e5060e0627e4"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.2/scoresheet.koplugin.zip","size":135911,"digest":"sha256:12a504b86204021202e03cc5cf27ef3e7ee5b5bbd31819fbd6427be6da039798"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.1/scoresheet.koplugin.zip","size":132552,"digest":"sha256:878e3191463c7ba676e50bc7b1ea7f9728b3cfe5d88f215324aa1de3dab5af83"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"scoresheet.koplugin.zip","url":"https://github.com/t2ym5u/scoresheet.koplugin/releases/download/v1.0.0/scoresheet.koplugin.zip","size":132086,"digest":"sha256:7bf701dadfd98261e199d55dfbd039508606afa9754d1159260080befe79ca36"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=scoresheet.koplugin.zip
+size=165018

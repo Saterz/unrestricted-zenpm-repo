@@ -1,0 +1,23 @@
+# Converter plugin for KOReader
+# https://github.com/t2ym5u/converter.koplugin
+# zenpm:auto-scraped
+id=converter
+name=Converter
+version=1.0.7
+description=KOReader plugin: converter
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/converter.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:14:00Z
+readme_url=packages/koreader/converter.koplugin/README.md
+readme_hash=9a0aad965fa5ada9260649e984b99ff64d6faedc
+release_notes_url=packages/koreader/converter.koplugin/RELEASE_NOTES.md
+release_notes_hash=b92739cbe8c2194249e36b354ad5ee6867eac1c410b8b40831dbd6814e6d7616
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.7/converter.koplugin.zip","size":201192,"digest":"sha256:2d9a986cdc98b3995e8b38665e6ccba98c5bfa60a641e3c51066c8ad3b115603"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.6/converter.koplugin.zip","size":196055,"digest":"sha256:ac30f1844ac72ce75af239af074182323e9e6872b06578357f4c9dd3c6a0b670"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.5/converter.koplugin.zip","size":193925,"digest":"sha256:7d6b79a5539295ef0fb4e84a3f44adcb57880ea8f6a5b569e2b47d0f5a65dcc8"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.4/converter.koplugin.zip","size":191464,"digest":"sha256:abacd2bf58b8a70786c12a4c7b8682e2cac5e4470af41b97fbaf8325a6ede1ae"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.3/converter.koplugin.zip","size":189875,"digest":"sha256:d3cd7eb04286db92b375c99b09560b168eda53c5cd750c5f28fae92bd8cb4872"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.2/converter.koplugin.zip","size":179488,"digest":"sha256:997489eb9952c1aa722c9f52d35d4e8c490de1f8ff9cdd913dcdbcfcc7ac1b3d"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.1/converter.koplugin.zip","size":172105,"digest":"sha256:c1539738e678a95e081658fbb2978b2a86fac8b3bbdad43904e74e4972baf479"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"converter.koplugin.zip","url":"https://github.com/t2ym5u/converter.koplugin/releases/download/v1.0.0/converter.koplugin.zip","size":168622,"digest":"sha256:f71f78d736c747ee598a0424d725dc5b5883a7995d94776718290cf67c3d3eaa"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=converter.koplugin.zip
+size=201192

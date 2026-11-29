@@ -1,0 +1,18 @@
+# Kopad plugin for KOReader
+# https://github.com/sypianski/kopad.koplugin
+# zenpm:auto-scraped
+id=kopad
+name=Kopad
+version=source
+description=KOReader plugin: gamepad controller — page turning, menus, word / sentence selection in EPUB and PDF for highlights, dictionary and AI lookup
+author=sypianski
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/sypianski/kopad.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kopad.koplugin/README.md
+readme_hash=060205d51fd8437b0132341153ef287dcb38a95b
+source_type=source
+source_url=https://codeload.github.com/sypianski/kopad.koplugin/zip/refs/heads/main

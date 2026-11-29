@@ -1,0 +1,18 @@
+# Koreader Peer Sync plugin for KOReader
+# https://github.com/PKrystian/koreader-peer-sync
+# zenpm:auto-scraped
+id=koreader-peer-sync
+name=Koreader Peer Sync
+version=source
+description=A local-network KOReader plugin for peer-to-peer syncing of reading progress, annotations, and ebook files between devices
+author=PKrystian
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/PKrystian/koreader-peer-sync
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-peer-sync.koplugin/README.md
+readme_hash=9fe10a77ba0e5b91939db1e96458d3644ed633de
+source_type=source
+source_url=https://codeload.github.com/PKrystian/koreader-peer-sync/zip/refs/heads/main

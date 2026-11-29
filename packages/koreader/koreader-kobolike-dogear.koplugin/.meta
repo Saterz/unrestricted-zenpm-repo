@@ -1,0 +1,23 @@
+# Koreader Kobolike Dogear plugin for KOReader
+# https://github.com/wtfffffffff511/koreader-kobolike-dogear.koplugin
+# zenpm:auto-scraped
+id=koreader-kobolike-dogear
+name=Koreader Kobolike Dogear
+version=dogear
+description=在koreader中实现类似Kobo原系统的拟物化书签折角，支持调节折角大小
+author=wtfffffffff511
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/wtfffffffff511/koreader-kobolike-dogear.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-05T11:49:43Z
+readme_url=packages/koreader/koreader-kobolike-dogear.koplugin/README.md
+readme_hash=b47fb18be1ca4847cd4791c0ee21754268b41692
+release_notes_url=packages/koreader/koreader-kobolike-dogear.koplugin/RELEASE_NOTES.md
+release_notes_hash=f6b2182b2601a2951d3da0a4fc0f66166ad878437f7bd083d51723dfa0af9b0a
+releases=[{"tag_name":"dogear","assets":[{"name":"dogearstyle.koplugin.zip","url":"https://github.com/wtfffffffff511/koreader-kobolike-dogear.koplugin/releases/download/dogear/dogearstyle.koplugin.zip","size":4384,"digest":"sha256:019992829a59a9474103f17ed79eebdeba9c2784be124f7dbd7ef88180153ab6"}]}]
+source_type=release
+source_asset=dogearstyle.koplugin.zip
+size=4384

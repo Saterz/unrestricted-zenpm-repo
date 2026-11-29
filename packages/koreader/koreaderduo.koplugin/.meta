@@ -1,0 +1,23 @@
+# Koreaderduo plugin for KOReader
+# https://github.com/lidal/KoreaderDuo
+# zenpm:auto-scraped
+id=koreaderduo
+name=Koreaderduo
+version=source
+description=
+author=lidal
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lidal/KoreaderDuo
+stars=0
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.1.0
+prerelease_published_at=2026-09-10T11:31:14Z
+readme_url=packages/koreader/koreaderduo.koplugin/README.md
+readme_hash=895ef1fa2bff920166492df0fd1335dba0d46d79
+prerelease_notes_url=packages/koreader/koreaderduo.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=b1444debf6cdab3368a3e82c1594d2777c076c729ee20ad08be2503bc65cf2d2
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"duo.koplugin-0.1.0.zip","url":"https://github.com/lidal/KoreaderDuo/releases/download/v0.1.0/duo.koplugin-0.1.0.zip","size":229486,"digest":"sha256:c268186570c9fcb83360e179baf5ba7a65581d7c606be27985e251feef1a17b8"}],"name":"Duo 0.1.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/lidal/KoreaderDuo/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Koreaderhistory plugin for KOReader
+# https://github.com/Atelier-Recherche/KoreaderHistory
+# zenpm:auto-scraped
+id=koreaderhistory
+name=Koreaderhistory
+version=1.0.1
+description=
+author=Atelier-Recherche
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Atelier-Recherche/KoreaderHistory
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T14:18:39Z
+readme_url=packages/koreader/koreaderhistory.koplugin/README.md
+readme_hash=42b3c63968f4aa74cbe2adf6d50c46d2201b87b6
+release_notes_url=packages/koreader/koreaderhistory.koplugin/RELEASE_NOTES.md
+release_notes_hash=c0ef19377bbf7c13610296489352018931cf09128730eb142efc8c0efa45ef23
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"athistory.koplugin-1.0.1.zip","url":"https://github.com/Atelier-Recherche/KoreaderHistory/releases/download/v1.0.1/athistory.koplugin-1.0.1.zip","size":2524,"digest":"sha256:f6e7ffbc28054c2e6cd789b2e23d78b83aec1553fcea0f8adcb45e4527a9553e"}],"name":"KOReaderHistory 1.0.1"}]
+source_type=release
+source_asset=athistory.koplugin-1.0.1.zip
+size=2524

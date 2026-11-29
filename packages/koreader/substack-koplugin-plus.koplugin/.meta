@@ -1,0 +1,18 @@
+# Substack.Koplugin Plus plugin for KOReader
+# https://github.com/johnborillo/substack.koplugin-plus
+# zenpm:auto-scraped
+id=substack-koplugin-plus
+name=Substack.Koplugin Plus
+version=source
+description=A reading-first Substack client for KOReader with a streamlined e-ink interface, offline sync, saved posts, publication browsing, local search, reading progress, and secure authentication.
+author=johnborillo
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/johnborillo/substack.koplugin-plus
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/substack-koplugin-plus.koplugin/README.md
+readme_hash=8ec45fc63477f3b905f7a463f63ac9854aa31994
+source_type=source
+source_url=https://codeload.github.com/johnborillo/substack.koplugin-plus/zip/refs/heads/main

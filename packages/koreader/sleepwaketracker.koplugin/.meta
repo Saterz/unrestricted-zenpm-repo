@@ -1,0 +1,23 @@
+# Sleepwaketracker plugin for KOReader
+# https://github.com/right9code/sleepwaketracker.koplugin
+# zenpm:auto-scraped
+id=sleepwaketracker
+name=Sleepwaketracker
+version=1.0
+description=
+author=right9code
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/right9code/sleepwaketracker.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-01-07T09:31:14Z
+readme_url=packages/koreader/sleepwaketracker.koplugin/README.md
+readme_hash=f19bb6815ba01e053d36a75944f3a9925ed44ed1
+release_notes_url=packages/koreader/sleepwaketracker.koplugin/RELEASE_NOTES.md
+release_notes_hash=a464be246bc91d679e0e3342936a69efb790d3303a58f900b618bcb7bf3e8c76
+releases=[{"tag_name":"v1.0","assets":[{"name":"sleepwaketracker-v1.0.zip","url":"https://github.com/right9code/sleepwaketracker.koplugin/releases/download/v1.0/sleepwaketracker-v1.0.zip","size":7166,"digest":"sha256:f2cd3ec4b4af05611dcabeb57a760dcca66152ab2fc1a2be083be8cb27939e49"}],"name":"SleepWakeTracker v1.0"}]
+source_type=release
+source_asset=sleepwaketracker-v1.0.zip
+size=7166

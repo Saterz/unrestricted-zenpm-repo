@@ -1,0 +1,23 @@
+# Koreader Comic Dual Page plugin for KOReader
+# https://github.com/Akrota/koreader-comic-dual-page
+# zenpm:auto-scraped
+id=koreader-comic-dual-page
+name=Koreader Comic Dual Page
+version=0.0.7-cdp1
+description=Comic Dual Page for KOReader (fork of KORComic): double pages with detection and preloading
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-comic-dual-page
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:19:41Z
+readme_url=packages/koreader/koreader-comic-dual-page.koplugin/README.md
+readme_hash=ce7ccfa363cb0b41eed0193fc1968069735cd2bc
+release_notes_url=packages/koreader/koreader-comic-dual-page.koplugin/RELEASE_NOTES.md
+release_notes_hash=427e45078faf3bd87cbb93ff56dd52dd28f04774c8fe34a9aff1bedeb889aa02
+releases=[{"tag_name":"v0.0.7-cdp1","assets":[{"name":"comicdualpage.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-dual-page/releases/download/v0.0.7-cdp1/comicdualpage.koplugin.zip","size":44869,"digest":"sha256:df3eb7c3d3c2674b15111a6e2085ebaeabdc12289cd60888f011fe7aca2ebb57"}],"name":"koreader-comic-dual-page 0.0.7-cdp1"}]
+source_type=release
+source_asset=comicdualpage.koplugin.zip
+size=44869

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.8","assets":[{"name":"batterymonitor.koplugin-v1.0.8.zip","url":"https://github.com/ksaMask123/batterymonitor.koplugin/releases/download/v1.0.8/batterymonitor.koplugin-v1.0.8.zip","size":192803,"digest":"sha256:9872bfd5c27cf95d4dc2efa960f2de2c35ee0b7084383b2d588b62e92d87a96c"}],"name":"BatteryMonitor v1.0.8"},{"tag_name":"v1.0.6","assets":[{"name":"batterymonitor.koplugin.zip","url":"https://github.com/ksaMask123/batterymonitor.koplugin/releases/download/v1.0.6/batterymonitor.koplugin.zip","size":35375,"digest":"sha256:ba3ca726ca483b40d05090505a3b4ccb6a75b066cca0338eed4bba1812dbfa3a"}],"name":"BatteryMonitor v1.0.6"}]
+}

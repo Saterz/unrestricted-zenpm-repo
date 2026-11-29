@@ -1,0 +1,23 @@
+# Karabridge plugin for KOReader
+# https://github.com/encodedLife/karabridge.koplugin
+# zenpm:auto-scraped
+id=karabridge
+name=Karabridge
+version=0.0.1
+description=KOReader plugin for syncing books, highlights, and notes with Karakeep.
+author=encodedLife
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/encodedLife/karabridge.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-13T10:32:41Z
+readme_url=packages/koreader/karabridge.koplugin/README.md
+readme_hash=428e3953c495321706e12a5b6398c371040a8376
+release_notes_url=packages/koreader/karabridge.koplugin/RELEASE_NOTES.md
+release_notes_hash=bffd783fff0d5eaed775d67c95103cd3590d2081ee2f389a3653f867fda5a717
+releases=[{"tag_name":"v0.0.1","assets":[{"name":"karabridge-0.0.1.zip","url":"https://github.com/encodedLife/karabridge.koplugin/releases/download/v0.0.1/karabridge-0.0.1.zip","size":179017,"digest":"sha256:0a49b7cf4bd19753dd7b0062facb9c80466356972e9990d276ef2d4f2a8c1d4f"}],"name":"KaraBridge 0.0.1"}]
+source_type=release
+source_asset=karabridge-0.0.1.zip
+size=179017

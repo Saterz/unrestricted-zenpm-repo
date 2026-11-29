@@ -1,0 +1,23 @@
+# Yiyan plugin for KOReader
+# https://github.com/iamzhangjinpeng/yiyan.koplugin
+# zenpm:auto-scraped
+id=yiyan
+name=Yiyan
+version=1.4.4
+description=Kindle KOReader 一言锁屏壁纸插件：每天最多请求一次一言，生成灰度 PNG 并自动配置屏保。
+author=iamzhangjinpeng
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/iamzhangjinpeng/yiyan.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-07T02:28:42Z
+readme_url=packages/koreader/yiyan.koplugin/README.md
+readme_hash=e8aca7a57bbda339183bb3ae8cc1f60dcf9b6a72
+release_notes_url=packages/koreader/yiyan.koplugin/RELEASE_NOTES.md
+release_notes_hash=9a44ad7da5a5f7c05ed60ff2cede9bc328ce54a098d97fc80aeb1bc4ddf33b5e
+releases=[{"tag_name":"v1.4.4","assets":[{"name":"yiyan.koplugin-v1.4.4-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.4.4/yiyan.koplugin-v1.4.4-install.zip","size":93985,"digest":"sha256:dc9d31ca330866731a31edafd9516b0905add56715d5f042c6811bb86c2ed1b4"}],"name":"一言壁纸 v1.4.4"},{"tag_name":"v1.4.3","assets":[{"name":"yiyan.koplugin-v1.4.3-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.4.3/yiyan.koplugin-v1.4.3-install.zip","size":93716,"digest":"sha256:9231ad676c3647e4ea9e645d66ac1dd97cfe7f237c05b006b1f674049b2aac5f"}],"name":"一言壁纸 v1.4.3"},{"tag_name":"v1.4.2","assets":[{"name":"yiyan.koplugin-v1.4.2-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.4.2/yiyan.koplugin-v1.4.2-install.zip","size":92243,"digest":"sha256:cd5372ff31381eb4d94732f77906bc228d7c683cad61e61bb4184914d50dfb84"}],"name":"一言壁纸 v1.4.2"},{"tag_name":"v1.4.1","assets":[{"name":"yiyan.koplugin-v1.4.1-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.4.1/yiyan.koplugin-v1.4.1-install.zip","size":92184,"digest":"sha256:0673ce2c20e2662550930b76ca92df9cdec37df21a02ac85712ecb21cae4e4ca"}],"name":"一言壁纸 v1.4.1"},{"tag_name":"v1.3.2","assets":[{"name":"yiyan.koplugin-v1.3.2-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.3.2/yiyan.koplugin-v1.3.2-install.zip","size":87221,"digest":"sha256:85b164014a89583364ee739654264d4c17ceafe2175b8f5ad823c3885d8586a1"}],"name":"一言壁纸 v1.3.2"},{"tag_name":"v1.2.9","assets":[{"name":"yiyan.koplugin-v1.2.9-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.2.9/yiyan.koplugin-v1.2.9-install.zip","size":22721,"digest":"sha256:4f88835c5f850e288bd2337d6e36f078a0c6a0121ee5ef14d43414dc2fa414e6"}],"name":"一言壁纸 v1.2.9"},{"tag_name":"v1.2.5","assets":[{"name":"yiyan.koplugin-v1.2.5-install.zip","url":"https://github.com/iamzhangjinpeng/yiyan.koplugin/releases/download/v1.2.5/yiyan.koplugin-v1.2.5-install.zip","size":19956,"digest":"sha256:27d6d32333f0a4b421006e3b05518595765f3ba58cbacac81d95cf8aa24d7fd6"}],"name":"yiyan.koplugin v1.2.5"}]
+source_type=release
+source_asset=yiyan.koplugin-v1.4.4-install.zip
+size=93985

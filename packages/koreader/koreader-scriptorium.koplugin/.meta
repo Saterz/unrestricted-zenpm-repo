@@ -1,0 +1,22 @@
+# Koreader Scriptorium plugin for KOReader
+# https://github.com/rixx/koreader-scriptorium
+# zenpm:auto-scraped
+id=koreader-scriptorium
+name=Koreader Scriptorium
+version=1.1.0
+description=
+author=rixx
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/rixx/koreader-scriptorium
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-29T01:19:06Z
+readme_url=packages/koreader/koreader-scriptorium.koplugin/README.md
+readme_hash=0864396445c8e9d86f268a6d4ac1614b4e134647
+release_notes_url=packages/koreader/koreader-scriptorium.koplugin/RELEASE_NOTES.md
+release_notes_hash=6ae4b725b77472920111b08969d5b7ba835eaa4d29ff44f2881c2cc3855ca13f
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rixx/koreader-scriptorium/zipball/v1.1.0"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rixx/koreader-scriptorium/zipball/v1.0.3"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rixx/koreader-scriptorium/zipball/v1.0.2"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rixx/koreader-scriptorium/zipball/v1.0.1"}],"name":"v1.0.1"}]
+source_type=source
+source_url=https://codeload.github.com/rixx/koreader-scriptorium/zip/refs/heads/main

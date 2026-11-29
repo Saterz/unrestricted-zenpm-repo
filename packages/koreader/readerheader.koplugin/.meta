@@ -1,0 +1,18 @@
+# Readerheader plugin for KOReader
+# https://github.com/kairosmeer/readerheader.koplugin
+# zenpm:auto-scraped
+id=readerheader
+name=Readerheader
+version=source
+description=Reader Header adds a configurable top status bar header to KOReader's reader view. It draws book metadata and reading status at the top of reflowable documents, and adds its options to KOReader's b...
+author=kairosmeer
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/kairosmeer/readerheader.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readerheader.koplugin/README.md
+readme_hash=45578424c87015219004ef156b0475ccd032eef8
+source_type=source
+source_url=https://codeload.github.com/kairosmeer/readerheader.koplugin/zip/refs/heads/main

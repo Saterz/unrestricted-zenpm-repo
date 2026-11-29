@@ -1,0 +1,18 @@
+# Magpie plugin for KOReader
+# https://github.com/blizhan/magpie.koplugin
+# zenpm:auto-scraped
+id=magpie
+name=Magpie
+version=source
+description=View today's Magpie usage, live concurrency, and trends in KOReader.
+author=blizhan
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/blizhan/magpie.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/magpie.koplugin/README.md
+readme_hash=e2adf1df2b5545fc6e62accb0a9ed71d8ee18b2d
+source_type=source
+source_url=https://codeload.github.com/blizhan/magpie.koplugin/zip/refs/heads/main

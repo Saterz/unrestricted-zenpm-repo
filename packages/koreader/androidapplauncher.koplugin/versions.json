@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"androidapplauncher.koplugin-0.1.0.zip","url":"https://github.com/mewforest/androidapplauncher.koplugin/releases/download/v0.1.0/androidapplauncher.koplugin-0.1.0.zip","size":7021,"digest":"sha256:e8402fcfecc8f1d3bbff558628d3abebb5b7228f4e3318de55460b596676ed4f"}],"name":"v0.1.0"}]
+}

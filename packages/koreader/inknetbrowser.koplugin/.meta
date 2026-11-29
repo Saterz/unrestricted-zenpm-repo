@@ -1,0 +1,18 @@
+# Inknetbrowser plugin for KOReader
+# https://github.com/josiahdunn97/inknetbrowser.koplugin
+# zenpm:auto-scraped
+id=inknetbrowser
+name=Inknetbrowser
+version=source
+description=
+author=josiahdunn97
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/josiahdunn97/inknetbrowser.koplugin
+stars=0
+updated_at=2026-11-24T12:17:44Z
+readme_url=packages/koreader/inknetbrowser.koplugin/README.md
+readme_hash=0459f87e279804d23176e7ed1b4962f0bff3b01e
+source_type=source
+source_url=https://codeload.github.com/josiahdunn97/inknetbrowser.koplugin/zip/refs/heads/main

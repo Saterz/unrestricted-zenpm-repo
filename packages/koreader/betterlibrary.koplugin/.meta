@@ -1,0 +1,23 @@
+# Betterlibrary plugin for KOReader
+# https://github.com/bitesized/betterlibrary.koplugin
+# zenpm:auto-scraped
+id=betterlibrary
+name=Betterlibrary
+version=1.0.0
+description=KOReader plugin: a file browser display mode with large covers and the title, author, progress and description
+author=bitesized
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bitesized/betterlibrary.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-31T04:01:28Z
+readme_url=packages/koreader/betterlibrary.koplugin/README.md
+readme_hash=e9b03608c0971a6dc9caba21306ace22ad32de6c
+release_notes_url=packages/koreader/betterlibrary.koplugin/RELEASE_NOTES.md
+release_notes_hash=af88630aafcff87d7b5f983b3ade73f5a2fe7db117444011a76b348bd439e8d4
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"betterlibrary.koplugin-v1.0.0.zip","url":"https://github.com/bitesized/betterlibrary.koplugin/releases/download/v1.0.0/betterlibrary.koplugin-v1.0.0.zip","size":15878,"digest":"sha256:c3acfb31d2e2663b9fa5e153aed2c1e74893543a0b2d2efbc738d8761d9f1425"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=betterlibrary.koplugin-v1.0.0.zip
+size=15878

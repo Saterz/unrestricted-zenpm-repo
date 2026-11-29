@@ -1,0 +1,18 @@
+# Quickpanel plugin for KOReader
+# https://github.com/heliakos/quickpanel.koplugin
+# zenpm:auto-scraped
+id=quickpanel
+name=Quickpanel
+version=source
+description=
+author=heliakos
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/heliakos/quickpanel.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/quickpanel.koplugin/README.md
+readme_hash=4e9fe12a51d9dae336a209736b8657efc378a168
+source_type=source
+source_url=https://codeload.github.com/heliakos/quickpanel.koplugin/zip/refs/heads/main

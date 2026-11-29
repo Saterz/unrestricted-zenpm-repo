@@ -1,0 +1,18 @@
+# Pixelart plugin for KOReader
+# https://github.com/matthewashton-k/pixelart.koplugin
+# zenpm:auto-scraped
+id=pixelart
+name=Pixelart
+version=source
+description=Wanted to try and get this working on my kindle because it looks cool.
+author=matthewashton-k
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/matthewashton-k/pixelart.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pixelart.koplugin/README.md
+readme_hash=2a9d364757f200e3b2e304514d0ebcda0008c224
+source_type=source
+source_url=https://codeload.github.com/matthewashton-k/pixelart.koplugin/zip/refs/heads/main

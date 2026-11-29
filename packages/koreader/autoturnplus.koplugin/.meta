@@ -1,0 +1,18 @@
+# Autoturnplus plugin for KOReader
+# https://github.com/Zwipfy/autoturnplus.koplugin
+# zenpm:auto-scraped
+id=autoturnplus
+name=Autoturnplus
+version=source
+description=An enhanced fork of KOReader's AutoTurn plugin with adaptive timing, visual progress bar and gesture-based time extension.
+author=Zwipfy
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Zwipfy/autoturnplus.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/autoturnplus.koplugin/README.md
+readme_hash=cbb871f6b4e19e27f31187de020aad552f0b362d
+source_type=source
+source_url=https://codeload.github.com/Zwipfy/autoturnplus.koplugin/zip/refs/heads/main

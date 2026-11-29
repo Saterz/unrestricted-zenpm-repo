@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"V1.0.0","assets":[{"name":"glossator.koplugin.zip","url":"https://github.com/NavidArd/glossator/releases/download/V1.0.0/glossator.koplugin.zip","size":420037,"digest":"sha256:5743a47156833b09b354bbfe6745cf014091c4ba215ccae8d25ede861b212773"}],"name":"V1.0.0 Release"}]
+}

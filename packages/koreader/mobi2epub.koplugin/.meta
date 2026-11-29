@@ -1,0 +1,22 @@
+# Mobi2Epub plugin for KOReader
+# https://github.com/EmirErtorer/mobi2epub.koplugin
+# zenpm:auto-scraped
+id=mobi2epub
+name=Mobi2Epub
+version=1.0.0
+description=Local MOBI/AZW3 to EPUB converter for KOReader
+author=EmirErtorer
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/EmirErtorer/mobi2epub.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-02T12:11:34Z
+readme_url=packages/koreader/mobi2epub.koplugin/README.md
+readme_hash=f7f2f40c8e15a606e4cc613984e9c2f720969d61
+release_notes_url=packages/koreader/mobi2epub.koplugin/RELEASE_NOTES.md
+release_notes_hash=47195248a07e204bdd1473c0c6230aeb786c48c6868babc0abaab09e3314c8e9
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/EmirErtorer/mobi2epub.koplugin/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/EmirErtorer/mobi2epub.koplugin/zip/refs/heads/main

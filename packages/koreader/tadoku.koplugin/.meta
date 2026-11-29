@@ -1,0 +1,16 @@
+# Tadoku plugin for KOReader
+# https://github.com/tphLatte/tadoku.koplugin
+# zenpm:auto-scraped
+id=tadoku
+name=Tadoku
+version=source
+description=Automagically log to tadoku
+author=tphLatte
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tphLatte/tadoku.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/tphLatte/tadoku.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Koplugins plugin for KOReader
+# https://github.com/mzimandl/koplugins
+# zenpm:auto-scraped
+id=koplugins
+name=Koplugins
+version=source
+description=My KOReader plugins as a ZenPM repository
+author=mzimandl
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mzimandl/koplugins
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koplugins.koplugin/README.md
+readme_hash=7bb1a957e16a697d42fc15dc7c44ccf4e6a292a6
+source_type=source
+source_url=https://codeload.github.com/mzimandl/koplugins/zip/refs/heads/master

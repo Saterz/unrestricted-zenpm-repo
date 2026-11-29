@@ -1,0 +1,23 @@
+# Reference plugin for KOReader
+# https://github.com/t2ym5u/reference.koplugin
+# zenpm:auto-scraped
+id=reference
+name=Reference
+version=1.0.7
+description=KOReader plugin: reference
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/reference.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:16:31Z
+readme_url=packages/koreader/reference.koplugin/README.md
+readme_hash=ad11e44cdd9123d3ec8c856a6a16eab4106760d1
+release_notes_url=packages/koreader/reference.koplugin/RELEASE_NOTES.md
+release_notes_hash=6c506ed5620c5d4a506e1a17407a7e2d40e119c0e409a6671b9fd714f530380e
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.7/reference.koplugin.zip","size":197287,"digest":"sha256:eb0f4ba8594372035eb41ac9480c037360e8508a7966696b3669b26cbb586d38"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.6/reference.koplugin.zip","size":192149,"digest":"sha256:517b32bd0e5f4068d86853a02f4d6db98adebe3d11273c84c094f46371d36a1e"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.5/reference.koplugin.zip","size":190018,"digest":"sha256:dfcb8de20562a98c936cce930a3b61691cf9204b82cc374330ec23dda2ddbd1a"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.4/reference.koplugin.zip","size":187556,"digest":"sha256:25237319f444402eae9d3dfed10325dd34e0ebd6fbe3228b9ef41fb5ac549947"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.3/reference.koplugin.zip","size":185966,"digest":"sha256:da6e118e182dee3554334b51ba6376633e3d1fee12fa76bb18cc24fb2869c945"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.2/reference.koplugin.zip","size":175575,"digest":"sha256:584c9b8658ab02d0cdd503f8c164b113b249af0b0ca526d831d923a59ed31a54"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.1/reference.koplugin.zip","size":168189,"digest":"sha256:9520e31f216783e01ef7f659828111c48f1341307b5601ccf6c092bb25b15ce3"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"reference.koplugin.zip","url":"https://github.com/t2ym5u/reference.koplugin/releases/download/v1.0.0/reference.koplugin.zip","size":164696,"digest":"sha256:153cb8bab3e3f827f315f738d74235bb641003fde487072a8e3fd2a2a077e88b"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=reference.koplugin.zip
+size=197287

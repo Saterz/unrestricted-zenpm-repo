@@ -1,0 +1,18 @@
+# Drivebooks plugin for KOReader
+# https://github.com/Fabo2303/drivebooks.koplugin
+# zenpm:auto-scraped
+id=drivebooks
+name=Drivebooks
+version=source
+description=Experimental KOReader plugin to browse and download files from a public Google Drive folder
+author=Fabo2303
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Fabo2303/drivebooks.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/drivebooks.koplugin/README.md
+readme_hash=f52431b62b6394702385af82d51d1063f8bd936d
+source_type=source
+source_url=https://codeload.github.com/Fabo2303/drivebooks.koplugin/zip/refs/heads/main

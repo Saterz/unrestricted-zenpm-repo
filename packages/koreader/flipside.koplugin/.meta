@@ -1,0 +1,27 @@
+# Flipside plugin for KOReader
+# https://github.com/EinkLabs/FlipSide
+# zenpm:auto-scraped
+id=flipside
+name=Flipside
+version=1.0.1
+description=Minimalist e-ink vocabulary flashcards and review for KOReader.
+author=EinkLabs
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/EinkLabs/FlipSide
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T13:46:21Z
+prerelease_version=1.0.0-rc.1
+prerelease_published_at=2026-11-15T05:15:58Z
+readme_url=packages/koreader/flipside.koplugin/README.md
+readme_hash=92bd483b8aa3c5200b32992ac9bd0139e61ef9f7
+release_notes_url=packages/koreader/flipside.koplugin/RELEASE_NOTES.md
+release_notes_hash=c6d3ae04b212b25f0657eef8f97f3dafc00c20b1bbeaf966c795b7ad42ab203d
+prerelease_notes_url=packages/koreader/flipside.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=44c25231d5fd5574d5399e5eb1c7c803d39932fc2a4921fe0b39d6334a9eb000
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"FlipSide-1.0.1.zip","url":"https://github.com/EinkLabs/FlipSide/releases/download/v1.0.1/FlipSide-1.0.1.zip","size":327135,"digest":"sha256:9f0c3a85efff68c30a88382d3c06a32baaaf5c92cd08a793ffdf75693e531cc5"}],"name":"FlipSide 1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"FlipSide-1.0.0.zip","url":"https://github.com/EinkLabs/FlipSide/releases/download/v1.0.0/FlipSide-1.0.0.zip","size":326001,"digest":"sha256:dde1c8a7e46a03f40304552f26a850d71217bb12c4bf83daaee28b20c69aacd3"}],"name":"FlipSide 1.0.0"},{"tag_name":"v1.0.0-rc.1","assets":[{"name":"FlipSide-1.0.0-rc.1.zip","url":"https://github.com/EinkLabs/FlipSide/releases/download/v1.0.0-rc.1/FlipSide-1.0.0-rc.1.zip","size":312678,"digest":"sha256:087722cd07a9761d7041ec268c3bbcbc9eea0508021ff76856fb6d29ba3fd104"}],"name":"FlipSide 1.0.0-rc.1","prerelease":true}]
+source_type=release
+source_asset=FlipSide-1.0.1.zip
+size=327135

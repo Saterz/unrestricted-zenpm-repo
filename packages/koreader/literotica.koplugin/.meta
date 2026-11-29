@@ -1,0 +1,18 @@
+# Literotica plugin for KOReader
+# https://github.com/llyram/literotica.koplugin
+# zenpm:auto-scraped
+id=literotica
+name=Literotica
+version=source
+description=
+author=llyram
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/llyram/literotica.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/literotica.koplugin/README.md
+readme_hash=22132c23ac73dc911a22d4a80fb5bb38ee1d958e
+source_type=source
+source_url=https://codeload.github.com/llyram/literotica.koplugin/zip/refs/heads/master

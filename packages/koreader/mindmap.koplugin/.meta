@@ -1,0 +1,22 @@
+# Mindmap plugin for KOReader
+# https://github.com/fiksr/mindmap.koplugin
+# zenpm:auto-scraped
+id=mindmap
+name=Mindmap
+version=1.0.0
+description=AI Character Relationship Web & Plot Timeline for KOReader (Kindle/Kobo)
+author=fiksr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/mindmap.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-07T17:15:37Z
+readme_url=packages/koreader/mindmap.koplugin/README.md
+readme_hash=c38572c55e5a14d92720643a3ee484579d6764c5
+release_notes_url=packages/koreader/mindmap.koplugin/RELEASE_NOTES.md
+release_notes_hash=9d79ad4a58dfee6b003cb87531fe552a4eb1be71157cea12a5078952528f008c
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/fiksr/mindmap.koplugin/zipball/v1.0.0"}],"name":"v1.0.0 - Initial Release with Gemini 3.x Support"}]
+source_type=source
+source_url=https://codeload.github.com/fiksr/mindmap.koplugin/zip/refs/heads/main

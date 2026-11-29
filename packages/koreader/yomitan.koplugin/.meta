@@ -1,0 +1,18 @@
+# Yomitan plugin for KOReader
+# https://github.com/discordimpound/yomitan.koplugin
+# zenpm:auto-scraped
+id=yomitan
+name=Yomitan
+version=source
+description=Query Yomitan from KOReader
+author=discordimpound
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/discordimpound/yomitan.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/yomitan.koplugin/README.md
+readme_hash=ddb8d83bc9699526a702e95f6bb609dd6e6acbbb
+source_type=source
+source_url=https://codeload.github.com/discordimpound/yomitan.koplugin/zip/refs/heads/master

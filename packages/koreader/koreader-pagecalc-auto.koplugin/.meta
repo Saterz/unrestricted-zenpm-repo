@@ -1,0 +1,23 @@
+# Koreader Pagecalc Auto plugin for KOReader
+# https://github.com/ParzivalSan/KOReader-pagecalc-auto
+# zenpm:auto-scraped
+id=koreader-pagecalc-auto
+name=Koreader Pagecalc Auto
+version=1.2
+description=Automatically adjusts KOReader’s Stable Page Numbers to match the physical page count specified in the filename using the p(XXX) format.
+author=ParzivalSan
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ParzivalSan/KOReader-pagecalc-auto
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-30T06:05:02Z
+readme_url=packages/koreader/koreader-pagecalc-auto.koplugin/README.md
+readme_hash=7261e9b6dd709147fa6dd76dc2773fbf4449ab96
+release_notes_url=packages/koreader/koreader-pagecalc-auto.koplugin/RELEASE_NOTES.md
+release_notes_hash=f5db28ff93efcda83792db862f21c9210cf2c8d02af1a5e3da56b64abaefd17a
+releases=[{"tag_name":"v1.2","assets":[{"name":"pagecalc-auto-v1.2.0.koplugin.zip","url":"https://github.com/ParzivalSan/KOReader-pagecalc-auto/releases/download/v1.2/pagecalc-auto-v1.2.0.koplugin.zip","size":1892,"digest":"sha256:3403894afff798d1cd0d31bbeb7a4041f73f4079435e76a82f5aec5cf5493473"}],"name":"v1.2"},{"tag_name":"v1.1","assets":[{"name":"pagecalc-auto.koplugin.zip","url":"https://github.com/ParzivalSan/KOReader-pagecalc-auto/releases/download/v1.1/pagecalc-auto.koplugin.zip","size":2306,"digest":"sha256:370de5846286a5ee4096c7033139cb067aef4cb7c010150bc8be50b50f83137d"}],"name":"v1.1"},{"tag_name":"v1.0","assets":[{"name":"pagecalc-auto.koplugin.zip","url":"https://github.com/ParzivalSan/KOReader-pagecalc-auto/releases/download/v1.0/pagecalc-auto.koplugin.zip","size":1972,"digest":"sha256:9a5f15fc10f9164092852fcbf5bcbe8833162761db92df531a91b7f178fee877"}],"name":"KOReader-Pagecalc-auto v1.0"}]
+source_type=release
+source_asset=pagecalc-auto-v1.2.0.koplugin.zip
+size=1892

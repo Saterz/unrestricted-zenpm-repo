@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"habitreads.koplugin.zip","url":"https://github.com/fiksr/habitreads.koplugin/releases/download/v1.0.0/habitreads.koplugin.zip","size":8370,"digest":"sha256:35faac02e513d97ab714df3f76d339d2e5506b4f44b2e2ddb2f4df433ac15a16"}],"name":"v1.0.0 - Initial Community Release"}]
+}

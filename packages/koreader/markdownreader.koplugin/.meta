@@ -1,0 +1,18 @@
+# Markdownreader plugin for KOReader
+# https://github.com/denialbb/markdownreader.koplugin
+# zenpm:auto-scraped
+id=markdownreader
+name=Markdownreader
+version=source
+description=KOReader plugin: render Markdown (.md) files as formatted HTML on e-ink
+author=denialbb
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/denialbb/markdownreader.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/markdownreader.koplugin/README.md
+readme_hash=8a025981c66eb390031b05a97bc4e284f24036ca
+source_type=source
+source_url=https://codeload.github.com/denialbb/markdownreader.koplugin/zip/refs/heads/main

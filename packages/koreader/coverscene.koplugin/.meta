@@ -1,0 +1,18 @@
+# Coverscene plugin for KOReader
+# https://github.com/DerSchmachtin/coverscene.koplugin
+# zenpm:auto-scraped
+id=coverscene
+name=Coverscene
+version=source
+description=KOReader plugin: sleep screen that places the current book's cover into a background picture, e.g. onto a lectern in a library
+author=DerSchmachtin
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/DerSchmachtin/coverscene.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/coverscene.koplugin/README.md
+readme_hash=e73006b32b9d9187a494837f990a168067b7bbfe
+source_type=source
+source_url=https://codeload.github.com/DerSchmachtin/coverscene.koplugin/zip/refs/heads/main

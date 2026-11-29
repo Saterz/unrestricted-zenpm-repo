@@ -1,0 +1,16 @@
+# Kocloud plugin for KOReader
+# https://github.com/anhnn2010/kocloud.koplugin
+# zenpm:auto-scraped
+id=kocloud
+name=Kocloud
+version=source
+description=Under developing and tesing...
+author=anhnn2010
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/anhnn2010/kocloud.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/anhnn2010/kocloud.koplugin/zip/refs/heads/master

@@ -1,0 +1,23 @@
+# Koreader Comic Panel Zoom plugin for KOReader
+# https://github.com/Akrota/koreader-comic-panel-zoom
+# zenpm:auto-scraped
+id=koreader-comic-panel-zoom
+name=Koreader Comic Panel Zoom
+version=1.11.1-cpz
+description=Comic Panel Zoom for KOReader (fork of JorgeTheFox's plugin)
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-comic-panel-zoom
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:19:39Z
+readme_url=packages/koreader/koreader-comic-panel-zoom.koplugin/README.md
+readme_hash=c782f4256a01272066c83aa6bf9b489e0e915988
+release_notes_url=packages/koreader/koreader-comic-panel-zoom.koplugin/RELEASE_NOTES.md
+release_notes_hash=fd1dd9386ed660472b3137fbb53cf7bb435c0e568bafeae2de21f34ac88effe3
+releases=[{"tag_name":"v1.11.1-cpz","assets":[{"name":"comicpanelzoom.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-panel-zoom/releases/download/v1.11.1-cpz/comicpanelzoom.koplugin.zip","size":35308,"digest":"sha256:fd590728b87f250287f1981f504c0dcf05691cf29f063e10487c7629d18c36a7"}],"name":"koreader-comic-panel-zoom 1.11.1-cpz"}]
+source_type=release
+source_asset=comicpanelzoom.koplugin.zip
+size=35308

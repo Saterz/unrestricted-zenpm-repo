@@ -1,0 +1,22 @@
+# Paperless Export plugin for KOReader
+# https://github.com/jln-lab90/paperless_export.koplugin
+# zenpm:auto-scraped
+id=paperless-export
+name=Paperless Export
+version=1.0.0
+description=Lightweight KOReader plugin to export book clippings and personal notes directly to Paperless-ngx.
+author=jln-lab90
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/jln-lab90/paperless_export.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-23T08:12:37Z
+readme_url=packages/koreader/paperless-export.koplugin/README.md
+readme_hash=c92541bfbcefc1da5b219b7ebc36c6a9eb4a1da5
+release_notes_url=packages/koreader/paperless-export.koplugin/RELEASE_NOTES.md
+release_notes_hash=c6d4b4d65a91a43e2aeb444061e414bf768ec90d7cff7e3eda7cd8b34614ef03
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jln-lab90/paperless_export.koplugin/zipball/v1.0.0"}],"name":"v1.0.0 - Initial Release"}]
+source_type=source
+source_url=https://codeload.github.com/jln-lab90/paperless_export.koplugin/zip/refs/heads/main

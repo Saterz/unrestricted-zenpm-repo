@@ -1,0 +1,22 @@
+# Mopowen plugin for KOReader
+# https://github.com/iceyear/mopowen
+# zenpm:auto-scraped
+id=mopowen
+name=Mopowen
+version=20250409
+description=Energy saving patch for KOReader-Android-Mobiscribe.
+author=iceyear
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/iceyear/mopowen
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2025-04-09T07:33:27Z
+readme_url=packages/koreader/mopowen.koplugin/README.md
+readme_hash=d6ab483ea6f53a24fce03ff07028efcdd63b0776
+release_notes_url=packages/koreader/mopowen.koplugin/RELEASE_NOTES.md
+release_notes_hash=bdd878e925a09fadce466fbb04824f93488fe86477fb0b50c712b7c80ec9da51
+releases=[{"tag_name":"v20250409","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/iceyear/mopowen/zipball/v20250409"}],"name":"v20250409"}]
+source_type=source
+source_url=https://codeload.github.com/iceyear/mopowen/zip/refs/heads/main

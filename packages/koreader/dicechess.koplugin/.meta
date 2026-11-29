@@ -1,0 +1,18 @@
+# Dicechess plugin for KOReader
+# https://github.com/DerSchmachtin/dicechess.koplugin
+# zenpm:auto-scraped
+id=dicechess
+name=Dicechess
+version=source
+description=KOReader plugin: Wuerfelschach (Dice Chess), a two-player pass-and-play chess variant on a 6x8 board
+author=DerSchmachtin
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/DerSchmachtin/dicechess.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/dicechess.koplugin/README.md
+readme_hash=918affc27d10cba3eda693f6ca96282bd8fc45a9
+source_type=source
+source_url=https://codeload.github.com/DerSchmachtin/dicechess.koplugin/zip/refs/heads/main

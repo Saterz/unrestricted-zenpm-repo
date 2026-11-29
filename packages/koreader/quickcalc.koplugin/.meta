@@ -1,0 +1,23 @@
+# Quickcalc plugin for KOReader
+# https://github.com/t2ym5u/quickcalc.koplugin
+# zenpm:auto-scraped
+id=quickcalc
+name=Quickcalc
+version=1.0.7
+description=KOReader plugin: quickcalc
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/quickcalc.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:16:36Z
+readme_url=packages/koreader/quickcalc.koplugin/README.md
+readme_hash=952c135b0a379e7b466410c28df2f57dfcb1eb08
+release_notes_url=packages/koreader/quickcalc.koplugin/RELEASE_NOTES.md
+release_notes_hash=a06002352fb47c854eedff5a9015730e9046421ec84176da5a829998aa5eb49f
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.7/quickcalc.koplugin.zip","size":179782,"digest":"sha256:29f20b4b01860a4519e12acfad1482553636d1376191f7072492fdbd580e479c"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.6/quickcalc.koplugin.zip","size":174641,"digest":"sha256:7146aff417ef668c8b977e0ccdd08f07e2180c8f7bf0b1e68eeeb808995b4668"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.5/quickcalc.koplugin.zip","size":172509,"digest":"sha256:d477585e864f985dcbca6f4fd79eb60826015e298fb056afe71c80a91102c674"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.4/quickcalc.koplugin.zip","size":170044,"digest":"sha256:54d8cd6a99317aee64d9ad1760b337e5260110557726550626b67cd7aaabb534"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.3/quickcalc.koplugin.zip","size":168456,"digest":"sha256:f9370ea7fd1095ab8142b40db7eefd0c9b334f3bf2507dfa1bed7ee1d8d5b0c1"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.2/quickcalc.koplugin.zip","size":158066,"digest":"sha256:3323fd0b7dc085bc3c21bffff883eea09fa64d82c260a600377fdcc44c432253"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.1/quickcalc.koplugin.zip","size":150690,"digest":"sha256:414e8d98e5baaddee45ea50d34e4d8d340cb4dffa0343d6938cb6360069d755b"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"quickcalc.koplugin.zip","url":"https://github.com/t2ym5u/quickcalc.koplugin/releases/download/v1.0.0/quickcalc.koplugin.zip","size":147233,"digest":"sha256:6e9e79593ae288e25dedb5285ba464d468b09f90b87c1bcc0d17f55aa6e7ba2d"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=quickcalc.koplugin.zip
+size=179782

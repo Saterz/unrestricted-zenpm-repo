@@ -1,0 +1,23 @@
+# Substack plugin for KOReader
+# https://github.com/Impossible-Ad587/substack.koplugin
+# zenpm:auto-scraped
+id=substack
+name=Substack
+version=2.5
+description=Read Substack on your Kindle/Kobo: sync publications as EPUBs and read through an Inbox. KOReader plugin.
+author=Impossible-Ad587
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Impossible-Ad587/substack.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-18T09:27:40Z
+readme_url=packages/koreader/substack.koplugin/README.md
+readme_hash=0f38bd95a9ad70fd3c42b3b5787bdc067bba5294
+release_notes_url=packages/koreader/substack.koplugin/RELEASE_NOTES.md
+release_notes_hash=dcae7d05f6e962d9aee237a657a31fb4998440e4ced58ee37c85b88ffc04f208
+releases=[{"tag_name":"v2.5","assets":[{"name":"substack.koplugin-v2.5.zip","url":"https://github.com/Impossible-Ad587/substack.koplugin/releases/download/v2.5/substack.koplugin-v2.5.zip","size":76869,"digest":"sha256:42603475085dadb6f1591b1656e7999d1c2111b5ca2e601d4eaf191cc5f8b1a7"}],"name":"v2.5"},{"tag_name":"v2.4","assets":[{"name":"substack.koplugin-v2.4.zip","url":"https://github.com/Impossible-Ad587/substack.koplugin/releases/download/v2.4/substack.koplugin-v2.4.zip","size":68735,"digest":"sha256:02d7fb28803a9ca1a68bd166c339b4fb2689f16142549efa4862145ebebe93fd"}],"name":"v2.4"}]
+source_type=release
+source_asset=substack.koplugin-v2.5.zip
+size=76869

@@ -1,0 +1,23 @@
+# Koreader Backgammon plugin for KOReader
+# https://github.com/bahadirefeoglu/koreader-backgammon
+# zenpm:auto-scraped
+id=koreader-backgammon
+name=Koreader Backgammon
+version=1.0.0
+description=Two-player backgammon for e-ink readers, as a KOReader plugin
+author=bahadirefeoglu
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/bahadirefeoglu/koreader-backgammon
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-15T21:08:00Z
+readme_url=packages/koreader/koreader-backgammon.koplugin/README.md
+readme_hash=4106f6f835e31115ced3f5ed87509488f1d6f665
+release_notes_url=packages/koreader/koreader-backgammon.koplugin/RELEASE_NOTES.md
+release_notes_hash=32a43af828f458e491e16e70e1c6c6469530d2c6c6ab8d12d5a4c22c8a90b647
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"backgammon.koplugin.zip","url":"https://github.com/bahadirefeoglu/koreader-backgammon/releases/download/v1.0.0/backgammon.koplugin.zip","size":13597,"digest":"sha256:63c516f0ca72f4c63c8468bd5f7aae1b1a1be02bd4320543f7de6b2ff8fcc4d2"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=backgammon.koplugin.zip
+size=13597

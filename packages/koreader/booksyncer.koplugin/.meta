@@ -1,0 +1,18 @@
+# Booksyncer plugin for KOReader
+# https://github.com/PriyanshuPansari/booksyncer.koplugin
+# zenpm:auto-scraped
+id=booksyncer
+name=Booksyncer
+version=source
+description=
+author=PriyanshuPansari
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/PriyanshuPansari/booksyncer.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/booksyncer.koplugin/README.md
+readme_hash=b688a5a91a53bd3e17009ead35dfa55ddff58725
+source_type=source
+source_url=https://codeload.github.com/PriyanshuPansari/booksyncer.koplugin/zip/refs/heads/main

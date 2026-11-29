@@ -1,0 +1,16 @@
+# Readerquest plugin for KOReader
+# https://github.com/KitanaCode/ReaderQuest.koplugin
+# zenpm:auto-scraped
+id=readerquest
+name=Readerquest
+version=source
+description=A plugin that creates a gameified reading experience with cute badges!
+author=KitanaCode
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/KitanaCode/ReaderQuest.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/KitanaCode/ReaderQuest.koplugin/zip/refs/heads/main

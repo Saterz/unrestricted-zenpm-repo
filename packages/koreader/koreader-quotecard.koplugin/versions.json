@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"quotecard.koplugin.zip","url":"https://github.com/Stream-L/koreader-quotecard/releases/download/v0.1.0/quotecard.koplugin.zip","size":16836,"digest":"sha256:f2fd9e57b12b6a9ed442ccc28ef59e3cc824644c58c0eb9e8366fb436bb91a83"}],"name":"v0.1.0 · 书摘卡"}]
+}

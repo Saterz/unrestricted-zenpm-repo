@@ -1,0 +1,29 @@
+# Windows98 plugin for KOReader
+# https://github.com/hytaoist/windows98.koplugin
+# zenpm:auto-scraped
+id=windows98
+name=Windows98
+version=1.0.0
+description=Windows 98 theme for KOReader and SimpleUI
+author=hytaoist
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/hytaoist/windows98.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-06T05:30:01Z
+readme_url=packages/koreader/windows98.koplugin/README.md
+readme_hash=057249ff804035d837193336b26ffaab0ecf9b78
+release_notes_url=packages/koreader/windows98.koplugin/RELEASE_NOTES.md
+release_notes_hash=75e0a5936e5d75ee299176f4581d4b1029ea13a51f905bda6433a3f4d014494f
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"windows98-v1.0.0.koplugin.zip","url":"https://github.com/hytaoist/windows98.koplugin/releases/download/v1.0.0/windows98-v1.0.0.koplugin.zip","size":180613,"digest":"sha256:5876376efd76e97289e8199853db3ed01d8e4419e8962e0b4b08d8262e2af10a"},{"name":"windows98-v1.0.0.zip","url":"https://github.com/hytaoist/windows98.koplugin/releases/download/v1.0.0/windows98-v1.0.0.zip","size":997875,"digest":"sha256:4a32379fd22465098b18568977b96cd6014f1e72859bd9669791cc30d2edb4db"}],"name":"Windows 98 for KOReader v1.0.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=windows98-v1.0.0.koplugin.zip
+assets.0.url=https://github.com/hytaoist/windows98.koplugin/releases/download/v1.0.0/windows98-v1.0.0.koplugin.zip
+assets.0.size=180613
+assets.1.arch=any
+assets.1.asset=windows98-v1.0.0.zip
+assets.1.url=https://github.com/hytaoist/windows98.koplugin/releases/download/v1.0.0/windows98-v1.0.0.zip
+assets.1.size=997875

@@ -1,0 +1,23 @@
+# Audiobook Cn Tts plugin for KOReader
+# https://github.com/RC-APC/audiobook-cn-tts.koplugin
+# zenpm:auto-scraped
+id=audiobook-cn-tts
+name=Audiobook Cn Tts
+version=0.2.8-cn-tts
+description=A KOReader plugin for audiobooks via cloud TTS. 一个通过云端tts听书的kindle插件
+author=RC-APC
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/RC-APC/audiobook-cn-tts.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-02T09:22:28Z
+readme_url=packages/koreader/audiobook-cn-tts.koplugin/README.md
+readme_hash=a99e071bb0983840b508ecbfa109f61d704680ea
+release_notes_url=packages/koreader/audiobook-cn-tts.koplugin/RELEASE_NOTES.md
+release_notes_hash=29dc789fb2d2ad3e215b5be9f5946425164ab455c907036194b4ef54691b144b
+releases=[{"tag_name":"v0.2.8-cn-tts","assets":[{"name":"audiobook-good-voice.zip","url":"https://github.com/RC-APC/audiobook-cn-tts.koplugin/releases/download/v0.2.8-cn-tts/audiobook-good-voice.zip","size":245342218,"digest":"sha256:3512fdcdd19e7f683e85a1ea75664b291ce502d799ab585ff7bcb1476f3d3af3"}],"name":"0.2.8-cn-tts"}]
+source_type=release
+source_asset=audiobook-good-voice.zip
+size=245342218

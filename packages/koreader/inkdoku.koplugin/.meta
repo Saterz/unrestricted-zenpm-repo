@@ -1,0 +1,22 @@
+# Inkdoku plugin for KOReader
+# https://github.com/xkhanhs/inkdoku.koplugin
+# zenpm:auto-scraped
+id=inkdoku
+name=Inkdoku
+version=1.1.1
+description=Sudoku plugin for KOReader, tuned for e-ink touch screens (English & Vietnamese)
+author=xkhanhs
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/xkhanhs/inkdoku.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-17T01:58:51Z
+readme_url=packages/koreader/inkdoku.koplugin/README.md
+readme_hash=1a8e80bdfb9f11d93c965e06ea2abdb3bd968500
+release_notes_url=packages/koreader/inkdoku.koplugin/RELEASE_NOTES.md
+release_notes_hash=034b38770d8008941d24a4eca5940c54e78eb605650909c21a2f11b5d9c23b4e
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/xkhanhs/inkdoku.koplugin/zipball/v1.1.1"}],"name":"Inkdoku v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/xkhanhs/inkdoku.koplugin/zipball/v1.1.0"}],"name":"Inkdoku v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/xkhanhs/inkdoku.koplugin/zipball/v1.0.0"}],"name":"Inkdoku v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/xkhanhs/inkdoku.koplugin/zip/refs/heads/main

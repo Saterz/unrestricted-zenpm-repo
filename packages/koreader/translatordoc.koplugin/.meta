@@ -1,0 +1,23 @@
+# Translatordoc plugin for KOReader
+# https://github.com/rayanestefani8-collab/translatordoc.koplugin
+# zenpm:auto-scraped
+id=translatordoc
+name=Translatordoc
+version=2.0.0
+description=KOReader plugin to translate EPUB, HTML and TXT documents using Google Translate or DeepL
+author=rayanestefani8-collab
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/rayanestefani8-collab/translatordoc.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-11T22:35:44Z
+readme_url=packages/koreader/translatordoc.koplugin/README.md
+readme_hash=e401b49b799106552a87937f66249d5a2fce1e01
+release_notes_url=packages/koreader/translatordoc.koplugin/RELEASE_NOTES.md
+release_notes_hash=e9a525a320638de533c20950bd28a8e611ba91040ca3759bbcea66f0cf4aa5fa
+releases=[{"tag_name":"2.0.0","assets":[{"name":"translator.koplugin.zip","url":"https://github.com/rayanestefani8-collab/translatordoc.koplugin/releases/download/2.0.0/translator.koplugin.zip","size":9678,"digest":"sha256:5a5871fbf1e5e0307062d6fd72fecc228d63b399b72b13f6e8d0a05b17106c75"}],"name":"bug fix for KoReader/07"},{"tag_name":"1.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rayanestefani8-collab/translatordoc.koplugin/zipball/1.2.0"}],"name":"1.2.0 - Corrections and improvements"}]
+source_type=release
+source_asset=translator.koplugin.zip
+size=9678

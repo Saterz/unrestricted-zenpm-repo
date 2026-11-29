@@ -1,0 +1,18 @@
+# Piclo plugin for KOReader
+# https://github.com/jipsierksma/piclo.koplugin
+# zenpm:auto-scraped
+id=piclo
+name=Piclo
+version=source
+description=
+author=jipsierksma
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jipsierksma/piclo.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/piclo.koplugin/README.md
+readme_hash=8d5a893789227203daff934e05307745fc0e127e
+source_type=source
+source_url=https://codeload.github.com/jipsierksma/piclo.koplugin/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"0.0.1","assets":[{"name":"koreader_tts.koplugin.zip","url":"https://github.com/maiquocthinh/koreader-tts-plugin/releases/download/0.0.1/koreader_tts.koplugin.zip","size":5415787,"digest":"sha256:1fff00e68f6f80d0dcdea37a771536e1a77e02ee87bb6a39b9508383890acb86"}],"name":"0.0.1"}]
+}

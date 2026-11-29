@@ -1,0 +1,18 @@
+# Koreader Autorotate plugin for KOReader
+# https://github.com/Atelier-Recherche/KOReader-Autorotate
+# zenpm:auto-scraped
+id=koreader-autorotate
+name=Koreader Autorotate
+version=source
+description=Plugin KOReader — orientation système / rotation auto (Android)
+author=Atelier-Recherche
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Atelier-Recherche/KOReader-Autorotate
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-autorotate.koplugin/README.md
+readme_hash=106dcf22b8d8c0b7c115bd2917123fac13b1fa7d
+source_type=source
+source_url=https://codeload.github.com/Atelier-Recherche/KOReader-Autorotate/zip/refs/heads/main

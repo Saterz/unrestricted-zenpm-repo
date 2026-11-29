@@ -1,0 +1,18 @@
+# Booksync plugin for KOReader
+# https://github.com/enneaa/booksync.koplugin
+# zenpm:auto-scraped
+id=booksync
+name=Booksync
+version=source
+description=
+author=enneaa
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/enneaa/booksync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/booksync.koplugin/README.md
+readme_hash=3e67046f85217123d3de824dcadcfea26424eea3
+source_type=source
+source_url=https://codeload.github.com/enneaa/booksync.koplugin/zip/refs/heads/main

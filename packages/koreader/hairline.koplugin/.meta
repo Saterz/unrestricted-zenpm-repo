@@ -1,0 +1,18 @@
+# Hairline plugin for KOReader
+# https://github.com/sypianski/hairline.koplugin
+# zenpm:auto-scraped
+id=hairline
+name=Hairline
+version=source
+description=Minimal, flush-bottom progress bar for KOReader. Inspired by Crosspoint mode for xteink 4.
+author=sypianski
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/sypianski/hairline.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/hairline.koplugin/README.md
+readme_hash=6456c78ccbff352555926ef0c506572c10bec553
+source_type=source
+source_url=https://codeload.github.com/sypianski/hairline.koplugin/zip/refs/heads/main

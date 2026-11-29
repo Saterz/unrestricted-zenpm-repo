@@ -1,0 +1,23 @@
+# Wallpaperscreensaver plugin for KOReader
+# https://github.com/fisalazarm/wallpaperScreensaver.koplugin
+# zenpm:auto-scraped
+id=wallpaperscreensaver
+name=Wallpaperscreensaver
+version=1.0
+description=A Plugin that automatically saves the cover of the book you're reading as an image.
+author=fisalazarm
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/fisalazarm/wallpaperScreensaver.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-15T03:55:38Z
+readme_url=packages/koreader/wallpaperscreensaver.koplugin/README.md
+readme_hash=868f1707ce5a656113f5acc9b77de6ea2c99ede3
+release_notes_url=packages/koreader/wallpaperscreensaver.koplugin/RELEASE_NOTES.md
+release_notes_hash=2649d30468207c47fd208f724a45f5bf7796c1a0352c14eb6d778f5c571abaa2
+releases=[{"tag_name":"v1.0","assets":[{"name":"wallpaperScreensaver.koplugin.zip","url":"https://github.com/fisalazarm/wallpaperScreensaver.koplugin/releases/download/v1.0/wallpaperScreensaver.koplugin.zip","size":5351,"digest":"sha256:6d81f2fdbfc205a7558498ef1fb4a64f14f4ef787df8fec79c1f7222335eef8f"}],"name":"Release"}]
+source_type=release
+source_asset=wallpaperScreensaver.koplugin.zip
+size=5351

@@ -1,0 +1,33 @@
+# My Kopatches patch for KOReader
+# https://github.com/rmmr111/My-Kopatches
+# zenpm:auto-scraped
+id=my-kopatches
+name=My Kopatches
+version=source
+description=A small collection of patches I currently use with KOReader on my ereaders. These are personal customizations that I'm sharing in case others find them useful.
+author=rmmr111
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/rmmr111/My-Kopatches
+stars=0
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/my-kopatches.kopatch/README.md
+readme_hash=2fb39b2667787f461315fdf0fbbbe091f9099ec7
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-clean-bar.lua
+assets.0.url=https://raw.githubusercontent.com/rmmr111/My-Kopatches/main/2-clean-bar.lua
+assets.0.size=258352
+assets.1.arch=any
+assets.1.asset=2-ocultar-prefixo-novo.lua
+assets.1.url=https://raw.githubusercontent.com/rmmr111/My-Kopatches/main/2-ocultar-prefixo-novo.lua
+assets.1.size=296
+assets.2.arch=any
+assets.2.asset=2-physical-page-count.lua
+assets.2.url=https://raw.githubusercontent.com/rmmr111/My-Kopatches/main/2-physical-page-count.lua
+assets.2.size=7910
+assets.3.arch=any
+assets.3.asset=2-physical-page-statistics.lua
+assets.3.url=https://raw.githubusercontent.com/rmmr111/My-Kopatches/main/2-physical-page-statistics.lua
+assets.3.size=11225

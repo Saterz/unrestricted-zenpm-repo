@@ -1,0 +1,22 @@
+# Book Receipt plugin for KOReader
+# https://github.com/ksaMask123/book-receipt.koplugin
+# zenpm:auto-scraped
+id=book-receipt
+name=Book Receipt
+version=0.2.5
+description=KOReader 墨水屏阅读小票插件：胶片票根、墨痕壁纸、留台单，三样式六票型，手势调出与锁屏展示。
+author=ksaMask123
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ksaMask123/book-receipt.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-10T15:35:20Z
+readme_url=packages/koreader/book-receipt.koplugin/README.md
+readme_hash=5ca0cec578ab0ea0e9f2af25fc9408e808160df9
+release_notes_url=packages/koreader/book-receipt.koplugin/RELEASE_NOTES.md
+release_notes_hash=ad17ec573fc0f14145066d61e300c4bb57fa1a9f69571743e3a820e863098749
+releases=[{"tag_name":"v0.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ksaMask123/book-receipt.koplugin/zipball/v0.2.5"}],"name":"v0.2.5"},{"tag_name":"v0.2.4","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ksaMask123/book-receipt.koplugin/zipball/v0.2.4"}],"name":"v0.2.4 单书票错书修复 + 站台按钮恢复可用"},{"tag_name":"v0.2.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ksaMask123/book-receipt.koplugin/zipball/v0.2.3"}],"name":"Book Receipt v0.2.3"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ksaMask123/book-receipt.koplugin/zipball/v0.2.0"}],"name":"Book Receipt v0.2.0"}]
+source_type=source
+source_url=https://codeload.github.com/ksaMask123/book-receipt.koplugin/zip/refs/heads/master

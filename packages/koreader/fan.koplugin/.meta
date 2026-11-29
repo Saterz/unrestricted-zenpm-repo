@@ -1,0 +1,29 @@
+# Fan plugin for KOReader
+# https://github.com/fenny013/fan.koplugin
+# zenpm:auto-scraped
+id=fan
+name=Fan
+version=0.3.0
+description=A plugin for reading fanfiction in KOReader
+author=fenny013
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fenny013/fan.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-18T17:30:52Z
+readme_url=packages/koreader/fan.koplugin/README.md
+readme_hash=ed9aa45f6c0d6683f7982e4387d2826988a3e66e
+release_notes_url=packages/koreader/fan.koplugin/RELEASE_NOTES.md
+release_notes_hash=3a7e8cc9f384e69980fad9e46ba9f52b059617ac665d6fcdacda84ac4792af6b
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"fan.koplugin-0.3.0.zip","url":"https://github.com/fenny013/fan.koplugin/releases/download/v0.3.0/fan.koplugin-0.3.0.zip","size":168357,"digest":"sha256:a373d94bbdff671c550a016d7ebb45aefb1a74ab6e129b73954805483aba647f"},{"name":"fan.koplugin-source-0.3.0.zip","url":"https://github.com/fenny013/fan.koplugin/releases/download/v0.3.0/fan.koplugin-source-0.3.0.zip","size":172028,"digest":"sha256:84bf70d084da2078eadf859afd2b5628d5e86f3490e40064cd11e7e9de2244c6"}],"name":"fan.koplugin v0.3.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=fan.koplugin-0.3.0.zip
+assets.0.url=https://github.com/fenny013/fan.koplugin/releases/download/v0.3.0/fan.koplugin-0.3.0.zip
+assets.0.size=168357
+assets.1.arch=any
+assets.1.asset=fan.koplugin-source-0.3.0.zip
+assets.1.url=https://github.com/fenny013/fan.koplugin/releases/download/v0.3.0/fan.koplugin-source-0.3.0.zip
+assets.1.size=172028

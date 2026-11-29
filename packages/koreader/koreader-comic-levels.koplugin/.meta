@@ -1,0 +1,23 @@
+# Koreader Comic Levels plugin for KOReader
+# https://github.com/Akrota/koreader-comic-levels
+# zenpm:auto-scraped
+id=koreader-comic-levels
+name=Koreader Comic Levels
+version=0.3.0
+description=Levels for KOReader: tone curve for comics with ready-made settings for colour e-ink
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-comic-levels
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-25T07:39:41Z
+readme_url=packages/koreader/koreader-comic-levels.koplugin/README.md
+readme_hash=3df195ab55cc03a90b4d18002b63791262490621
+release_notes_url=packages/koreader/koreader-comic-levels.koplugin/RELEASE_NOTES.md
+release_notes_hash=c7ec7084e49776d3160df83cc04f332f4fd57ea59cfce196e58161540a390f69
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"tonwerte.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-levels/releases/download/v0.3.0/tonwerte.koplugin.zip","size":6369,"digest":"sha256:4019d20a40b768b2084962227176233812099208c488176f62e2088ba5506636"}],"name":"koreader-comic-levels 0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"tonwerte.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-levels/releases/download/v0.2.0/tonwerte.koplugin.zip","size":6070,"digest":"sha256:bc1cf0599f1790b0095d96eeef5a9aa1cd6a96b53d2c374c46ee5213530e0279"}],"name":"koreader-comic-levels 0.2.0"}]
+source_type=release
+source_asset=tonwerte.koplugin.zip
+size=6369

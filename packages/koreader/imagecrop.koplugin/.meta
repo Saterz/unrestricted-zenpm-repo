@@ -1,0 +1,23 @@
+# Imagecrop plugin for KOReader
+# https://github.com/DHaizon/imagecrop.koplugin
+# zenpm:auto-scraped
+id=imagecrop
+name=Imagecrop
+version=2.0
+description=A KOReader plugin that adds interactive crop functionality to the built-in Image Viewer. Select any rectangular region of an image with two taps, fine-tune it with arrow controls, and save the resu...
+author=DHaizon
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/DHaizon/imagecrop.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-02T14:12:55Z
+readme_url=packages/koreader/imagecrop.koplugin/README.md
+readme_hash=d9e6abe97eedb3f8ab0a888c63296b505abcd031
+release_notes_url=packages/koreader/imagecrop.koplugin/RELEASE_NOTES.md
+release_notes_hash=3c2e59ebcb380f0fdc6163327ea49c9fed4a40179ed656680cdbabd40a65bc89
+releases=[{"tag_name":"v2.0","assets":[{"name":"imagecrop.koplugin.zip","url":"https://github.com/DHaizon/imagecrop.koplugin/releases/download/v2.0/imagecrop.koplugin.zip","size":9693,"digest":"sha256:559b1990bcc70f4b2d52106a91b5ee6dc73ee1ee62ac99cae5925d9874183a62"}],"name":"ImageCrop v2.0"}]
+source_type=release
+source_asset=imagecrop.koplugin.zip
+size=9693

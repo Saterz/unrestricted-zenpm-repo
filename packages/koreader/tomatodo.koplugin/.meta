@@ -1,0 +1,27 @@
+# Tomatodo plugin for KOReader
+# https://github.com/Estela-Zelin84/tomatodo.koplugin
+# zenpm:auto-scraped
+id=tomatodo
+name=Tomatodo
+version=1.1.1
+description=专为电子墨水屏阅读器打造的番茄工作法计时器 | 阅读时后台计时·专注休息循环·任务管理·热力图统计
+author=Estela-Zelin84
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Estela-Zelin84/tomatodo.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-14T08:52:32Z
+prerelease_version=1.0
+prerelease_published_at=2026-08-10T03:15:24Z
+readme_url=packages/koreader/tomatodo.koplugin/README.md
+readme_hash=0de0d8349dd612c143882652a25d8bd0fd1cf1aa
+release_notes_url=packages/koreader/tomatodo.koplugin/RELEASE_NOTES.md
+release_notes_hash=12f81309bfcd892c78d0ac2972d7121a08a7d6da71c752cc0aad5d0ce9ae6197
+prerelease_notes_url=packages/koreader/tomatodo.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=38952b653be644af7d7e71a30e9bc19aa7954cab7657f98b64e273d5a5462118
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"tomatodo.koplugin.zip","url":"https://github.com/Estela-Zelin84/tomatodo.koplugin/releases/download/v1.1.1/tomatodo.koplugin.zip","size":24882,"digest":"sha256:fbb62303548870341ce2978aec1656e16bb9937b7e57e72c59d62a1ddc2dc59c"}],"name":"v1.1.1 bug修复"},{"tag_name":"v1.0","assets":[{"name":"tomatodo.koplugin.zip","url":"https://github.com/Estela-Zelin84/tomatodo.koplugin/releases/download/v1.0/tomatodo.koplugin.zip","size":16941,"digest":"sha256:57e0e0b30e731f4b5d555fc55c6ec761c7cdabb901239b1679f70f66ce2bc37f"}],"name":"v1.0 首个正式版","prerelease":true}]
+source_type=release
+source_asset=tomatodo.koplugin.zip
+size=24882

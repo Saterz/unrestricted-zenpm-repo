@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.2.0","assets":[{"name":"comicdisplay.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-display/releases/download/v0.2.0/comicdisplay.koplugin.zip","size":13767,"digest":"sha256:ec295697d445415c7455a0988695ad4d647de2f86551679f91a782e669a7485b"}],"name":"koreader-comic-display 0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"comicdisplay.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-display/releases/download/v0.1.0/comicdisplay.koplugin.zip","size":13662,"digest":"sha256:f0569f78801448dcf314ce92d651f77f40ef17b045583b410c175b4e04f9fa0d"}],"name":"koreader-comic-display 0.1.0"}]
+}

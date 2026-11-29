@@ -1,0 +1,18 @@
+# Readwise Kindle Plugin plugin for KOReader
+# https://github.com/englishcompiler/readwise_kindle_plugin
+# zenpm:auto-scraped
+id=readwise-kindle-plugin
+name=Readwise Kindle Plugin
+version=source
+description=Readwise Reader on a jailbroken Kindle: KOReader plugin with a bookshelf library, offline search, and two-way sync of highlights and progress
+author=englishcompiler
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/englishcompiler/readwise_kindle_plugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/readwise-kindle-plugin.koplugin/README.md
+readme_hash=6cbe134d3cc597008750c1e90dad4a2442335744
+source_type=source
+source_url=https://codeload.github.com/englishcompiler/readwise_kindle_plugin/zip/refs/heads/main

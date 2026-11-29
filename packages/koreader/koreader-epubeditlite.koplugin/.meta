@@ -1,0 +1,23 @@
+# Koreader Epubeditlite plugin for KOReader
+# https://github.com/Wolfazzo/koreader-epubeditlite
+# zenpm:auto-scraped
+id=koreader-epubeditlite
+name=Koreader Epubeditlite
+version=1.1
+description=A lightweight KOReader plugin for editing EPUB text, XHTML tags, and CSS directly while reading.
+author=Wolfazzo
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/koreader-epubeditlite
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-18T14:57:44Z
+readme_url=packages/koreader/koreader-epubeditlite.koplugin/README.md
+readme_hash=92b129a64095cfc1918dbcdf89d62788cee68fd8
+release_notes_url=packages/koreader/koreader-epubeditlite.koplugin/RELEASE_NOTES.md
+release_notes_hash=de2ccab00a945ec2f10b27df05ed08f6b9fda3239974ee5e0fe31bd6172608af
+releases=[{"tag_name":"v1.1","assets":[{"name":"epubeditlite.koplugin.zip","url":"https://github.com/Wolfazzo/koreader-epubeditlite/releases/download/v1.1/epubeditlite.koplugin.zip","size":124629,"digest":"sha256:1db08489b3b846185dad5bcf60378ac540b19336e15185be5626c89d25a22274"}],"name":"epubeditlite"}]
+source_type=release
+source_asset=epubeditlite.koplugin.zip
+size=124629

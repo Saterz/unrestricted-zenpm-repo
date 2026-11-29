@@ -1,0 +1,18 @@
+# Dictionaryconverter plugin for KOReader
+# https://github.com/Etxaniz100/DictionaryConverter
+# zenpm:auto-scraped
+id=dictionaryconverter
+name=Dictionaryconverter
+version=source
+description=A Koreader plugin to create personalized dictionaries using the in-app text editor
+author=Etxaniz100
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/Etxaniz100/DictionaryConverter
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/dictionaryconverter.koplugin/README.md
+readme_hash=517efc2e41723ccdb1ee22ba836e937ce3fa2055
+source_type=source
+source_url=https://codeload.github.com/Etxaniz100/DictionaryConverter/zip/refs/heads/main

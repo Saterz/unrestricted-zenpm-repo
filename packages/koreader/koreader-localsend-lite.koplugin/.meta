@@ -1,0 +1,23 @@
+# Localsend Lite plugin for KOReader
+# https://github.com/bbsteel/localsend-lite.koplugin
+# zenpm:auto-scraped
+id=koreader-localsend-lite
+name=Localsend Lite
+version=0.1.4
+description=Lightweight LocalSend file transfer for KOReader. About 24 KB to download. Uses KOReader's built-in libraries.
+author=bbsteel
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bbsteel/localsend-lite.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-19T16:11:38Z
+readme_url=packages/koreader/koreader-localsend-lite.koplugin/README.md
+readme_hash=bb235a1abef84ba8b132c0b758df03da8d6fe19b
+release_notes_url=packages/koreader/koreader-localsend-lite.koplugin/RELEASE_NOTES.md
+release_notes_hash=a192a87be89c3547deea18234166c8893e67ec22c93c0063428bb25ecd5c456c
+releases=[{"tag_name":"v0.1.4","assets":[{"name":"localsend-lite-v0.1.4.zip","url":"https://github.com/bbsteel/localsend-lite.koplugin/releases/download/v0.1.4/localsend-lite-v0.1.4.zip","size":28384,"digest":"sha256:0c86d7973dda9632e7e295663649cc7c22ede18b69cd8a81da97e6486093a99e"}],"name":"LocalSend Lite v0.1.4"},{"tag_name":"v0.1.3","assets":[{"name":"localsend-lite-v0.1.3.zip","url":"https://github.com/bbsteel/localsend-lite.koplugin/releases/download/v0.1.3/localsend-lite-v0.1.3.zip","size":26356,"digest":"sha256:9a0a5225969408c0c2f0279b91f5db691e12516418b33dd4fdd159989fee5ef3"}],"name":"LocalSend Lite v0.1.3"},{"tag_name":"v0.1.2","assets":[{"name":"localsend-lite-v0.1.2.zip","url":"https://github.com/bbsteel/localsend-lite.koplugin/releases/download/v0.1.2/localsend-lite-v0.1.2.zip","size":29279,"digest":"sha256:db3db336fc1e05bd6aff54e596c6758849adafcbc783c4405fc6ad80c41fde14"}],"name":"LocalSend Lite v0.1.2"},{"tag_name":"v0.1.0","assets":[{"name":"localsend-lite-v0.1.0.zip","url":"https://github.com/bbsteel/localsend-lite.koplugin/releases/download/v0.1.0/localsend-lite-v0.1.0.zip","size":23979,"digest":"sha256:7349551e9a8fd427dd39c917f20b0fff1560fce129ee02c263b79304052a788b"}],"name":"LocalSend Lite v0.1.0"}]
+source_type=release
+source_asset=localsend-lite-v0.1.4.zip
+size=28384

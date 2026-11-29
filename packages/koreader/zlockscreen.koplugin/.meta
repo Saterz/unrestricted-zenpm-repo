@@ -1,0 +1,20 @@
+# Zlockscreen plugin for KOReader
+# https://github.com/duongital/zlockscreen.koplugin
+# zenpm:auto-scraped
+id=zlockscreen
+name=Zlockscreen
+version=0.0.1
+description=
+author=duongital
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/duongital/zlockscreen.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2025-12-28T09:20:26Z
+release_notes_url=packages/koreader/zlockscreen.koplugin/RELEASE_NOTES.md
+release_notes_hash=f95a82d36702915218439777bf858c4301994292fb39125e0d4872071c256ef7
+releases=[{"tag_name":"v0.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/duongital/zlockscreen.koplugin/zipball/v0.0.1"}],"name":"v0.0.1"}]
+source_type=source
+source_url=https://codeload.github.com/duongital/zlockscreen.koplugin/zip/refs/heads/master

@@ -1,0 +1,23 @@
+# Colourtemp plugin for KOReader
+# https://github.com/glaucon1984/colourtemp.koplugin
+# zenpm:auto-scraped
+id=colourtemp
+name=Colourtemp
+version=1.1.0
+description=Software colour temperature (warm tint) for KOReader on Android, as a self-contained plugin: drop the folder into koreader/plugins, no KOReader files modified. Also enables AutoWarmth and warmth ge...
+author=glaucon1984
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/glaucon1984/colourtemp.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-02T20:43:04Z
+readme_url=packages/koreader/colourtemp.koplugin/README.md
+readme_hash=9c8d44107997bb968356fc2528f9d813c8624e63
+release_notes_url=packages/koreader/colourtemp.koplugin/RELEASE_NOTES.md
+release_notes_hash=3544343c591787937f19167dfb3ead034fd71bf1fdc9c11cbcb5cb74b46720c0
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"colourtemp.koplugin.zip","url":"https://github.com/glaucon1984/colourtemp.koplugin/releases/download/v1.1.0/colourtemp.koplugin.zip","size":24838,"digest":"sha256:652ad79fa259e8cb39328da9b84de505f383026d78ebb9189f14d8e07432f043"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=colourtemp.koplugin.zip
+size=24838

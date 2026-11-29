@@ -1,0 +1,18 @@
+# Alreaderbridge plugin for KOReader
+# https://github.com/genrudko/alreaderbridge.koplugin
+# zenpm:auto-scraped
+id=alreaderbridge
+name=Alreaderbridge
+version=source
+description=
+author=genrudko
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/genrudko/alreaderbridge.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/alreaderbridge.koplugin/README.md
+readme_hash=57274a7ecc89f0851909e58acec62dc3903369a5
+source_type=source
+source_url=https://codeload.github.com/genrudko/alreaderbridge.koplugin/zip/refs/heads/main

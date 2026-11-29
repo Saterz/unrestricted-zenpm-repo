@@ -1,0 +1,18 @@
+# Soxplayer plugin for KOReader
+# https://github.com/NightlyDegen/soxplayer.koplugin
+# zenpm:auto-scraped
+id=soxplayer
+name=Soxplayer
+version=source
+description=Plugin
+author=NightlyDegen
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/NightlyDegen/soxplayer.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/soxplayer.koplugin/README.md
+readme_hash=c182ac0043a8f01e2cf57b02acc176b3e486f096
+source_type=source
+source_url=https://codeload.github.com/NightlyDegen/soxplayer.koplugin/zip/refs/heads/main

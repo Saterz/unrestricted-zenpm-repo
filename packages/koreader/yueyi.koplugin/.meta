@@ -1,0 +1,21 @@
+# Yueyi plugin for KOReader
+# https://github.com/Yuki-1panda/yueyi.koplugin
+# zenpm:auto-scraped
+id=yueyi
+name=Yueyi
+version=1.0.0
+description=yueyi 月译 - KOReader 整书/逐章双语翻译插件，支持 EPUB（GPL-3.0）
+author=Yuki-1panda
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Yuki-1panda/yueyi.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-08T07:28:02Z
+release_notes_url=packages/koreader/yueyi.koplugin/RELEASE_NOTES.md
+release_notes_hash=4ba8836ffef48db18a4dbeeb58ccf6c6355029c63f3d2252e13b748b03b89a7a
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"yueyi.koplugin-v1.0.0.zip","url":"https://github.com/Yuki-1panda/yueyi.koplugin/releases/download/v1.0.0/yueyi.koplugin-v1.0.0.zip","size":100530,"digest":"sha256:89c1c887e4d52a059ae2fbe802e36ab5af8d72461229bfe6c28d93de6a952892"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=yueyi.koplugin-v1.0.0.zip
+size=100530

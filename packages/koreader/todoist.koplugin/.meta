@@ -1,0 +1,23 @@
+# Todoist plugin for KOReader
+# https://github.com/anotherroot/todoist.koplugin
+# zenpm:auto-scraped
+id=todoist
+name=Todoist
+version=0.1.0
+description=KOReader plugin: send quotes and ideas from your e-reader to your Todoist Inbox
+author=anotherroot
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/anotherroot/todoist.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-30T20:52:53Z
+readme_url=packages/koreader/todoist.koplugin/README.md
+readme_hash=5e2048a2ebd125ad79d18b5b357e8d3240b3cb3c
+release_notes_url=packages/koreader/todoist.koplugin/RELEASE_NOTES.md
+release_notes_hash=8bdc4ff12061cc09652a447d55f36617f54fd0a492073c4adc709fe10922ba64
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"todoist.koplugin-0.1.0.zip","url":"https://github.com/anotherroot/todoist.koplugin/releases/download/v0.1.0/todoist.koplugin-0.1.0.zip","size":27222,"digest":"sha256:d4ee17f2980273b238b93f383840f4188b8d39fee785bba2bfcc1652e382f431"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=todoist.koplugin-0.1.0.zip
+size=27222

@@ -1,0 +1,23 @@
+# Statsqr Koreader plugin for KOReader
+# https://github.com/rmmr111/statsqr-koreader
+# zenpm:auto-scraped
+id=statsqr-koreader
+name=Statsqr Koreader
+version=0.4.4
+description=KOReader plugin for Kobo and Kindle that shares statistics.sqlite3 to a smartphone via QR code over the local network.
+author=rmmr111
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/rmmr111/statsqr-koreader
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-03-29T10:22:34Z
+readme_url=packages/koreader/statsqr-koreader.koplugin/README.md
+readme_hash=f61be1599aa9599c10f4119a8df61eac364881e5
+release_notes_url=packages/koreader/statsqr-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=dbba1a4e32e3a510ace04bcdade3b4640266da0b1833595b32487ec9b2a0cd8d
+releases=[{"tag_name":"v0.4.4","assets":[{"name":"statsqr.koplugin.v0.4.4.kobo-kindle.zip","url":"https://github.com/rmmr111/statsqr-koreader/releases/download/v0.4.4/statsqr.koplugin.v0.4.4.kobo-kindle.zip","size":11260,"digest":"sha256:4f157b86c623df06658e2b5ea24630383ab35fc23523492c749b18bc646ee304"}],"name":"statsqr-koreader"}]
+source_type=release
+source_asset=statsqr.koplugin.v0.4.4.kobo-kindle.zip
+size=11260

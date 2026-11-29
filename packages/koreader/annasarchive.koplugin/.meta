@@ -1,0 +1,23 @@
+# Annasarchive plugin for KOReader
+# https://github.com/bitesized/annasarchive.koplugin
+# zenpm:auto-scraped
+id=annasarchive
+name=Annasarchive
+version=0.1.4
+description=A KOReader plugin that allows searching and downloading from Anna's Archive via a self-hosted API
+author=bitesized
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/bitesized/annasarchive.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T04:51:51Z
+readme_url=packages/koreader/annasarchive.koplugin/README.md
+readme_hash=e476b4a5784868d647cd3930e83717a6c7bfaa50
+release_notes_url=packages/koreader/annasarchive.koplugin/RELEASE_NOTES.md
+release_notes_hash=756b627757e477139a9b19cb2188763da56153f9e69d241b591e82729afb9deb
+releases=[{"tag_name":"v0.1.4","assets":[{"name":"annasarchive.koplugin-v0.1.4.zip","url":"https://github.com/bitesized/annasarchive.koplugin/releases/download/v0.1.4/annasarchive.koplugin-v0.1.4.zip","size":23848,"digest":"sha256:4840140a1aed9e837638e8140ac621f75eab0418c17978f52b347dbdfc737789"}],"name":"v0.1.4"},{"tag_name":"v0.1.3","assets":[{"name":"annasarchive.koplugin-v0.1.3.zip","url":"https://github.com/bitesized/annasarchive.koplugin/releases/download/v0.1.3/annasarchive.koplugin-v0.1.3.zip","size":13007,"digest":"sha256:2c8b54cd267e65bda232be02830410f55e72a51319f2280fcd95b95eaecf295b"}],"name":"v0.1.3"},{"tag_name":"v0.1.2","assets":[{"name":"annasarchive.koplugin-v0.1.2.zip","url":"https://github.com/bitesized/annasarchive.koplugin/releases/download/v0.1.2/annasarchive.koplugin-v0.1.2.zip","size":12823,"digest":"sha256:6016b24134e55649d34118d4759e033a944389410b9c783c008a7f8380098100"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"annasarchive.koplugin-v0.1.1.zip","url":"https://github.com/bitesized/annasarchive.koplugin/releases/download/v0.1.1/annasarchive.koplugin-v0.1.1.zip","size":12689,"digest":"sha256:0f242f72614d3acaf0ec868eeae6b5a9fd7518aca39788284fcfe8aeb9df2396"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"annasarchive.koplugin-v0.1.0.zip","url":"https://github.com/bitesized/annasarchive.koplugin/releases/download/v0.1.0/annasarchive.koplugin-v0.1.0.zip","size":11385,"digest":"sha256:79e9750f8988683015119d6b06e0c9ce32a9febaa3b9fd2c05f15ec4b0891b71"}],"name":"v0.1.0"},{"tag_name":"v0.0.1","assets":[{"name":"annasarchive.koplugin-v0.0.1.zip","url":"https://github.com/bitesized/annasarchive.koplugin/releases/download/v0.0.1/annasarchive.koplugin-v0.0.1.zip","size":8818,"digest":"sha256:eca46014515191b62a6a2102a697c25ba9cb986f9dbabd7c532c374d6cf44338"}],"name":"v0.0.1"}]
+source_type=release
+source_asset=annasarchive.koplugin-v0.1.4.zip
+size=23848

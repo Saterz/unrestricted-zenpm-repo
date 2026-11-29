@@ -1,0 +1,22 @@
+# Stoicquote plugin for KOReader
+# https://github.com/markleenders/stoicquote.koplugin
+# zenpm:auto-scraped
+id=stoicquote
+name=Stoicquote
+version=1.0
+description=A KOReader plugin to show a random stoic quote after unlock
+author=markleenders
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/markleenders/stoicquote.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-24T14:44:36Z
+readme_url=packages/koreader/stoicquote.koplugin/README.md
+readme_hash=d3eabaad8dbb1aedf1bcc55b91526821533ed69f
+release_notes_url=packages/koreader/stoicquote.koplugin/RELEASE_NOTES.md
+release_notes_hash=0a803766c34794daf1f2dcba323af258795a9a83801fe9f271e3ef6c84f5e6ac
+releases=[{"tag_name":"V1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/markleenders/stoicquote.koplugin/zipball/V1.0"}],"name":"V1.0"}]
+source_type=source
+source_url=https://codeload.github.com/markleenders/stoicquote.koplugin/zip/refs/heads/main

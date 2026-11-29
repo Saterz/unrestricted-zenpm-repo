@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"duo.koplugin-0.1.0.zip","url":"https://github.com/lidal/KoreaderDuo/releases/download/v0.1.0/duo.koplugin-0.1.0.zip","size":229486,"digest":"sha256:c268186570c9fcb83360e179baf5ba7a65581d7c606be27985e251feef1a17b8"}],"name":"Duo 0.1.0","prerelease":true}]
+}

@@ -1,0 +1,22 @@
+# Kocalculator plugin for KOReader
+# https://github.com/right9code/kocalculator.koplugin
+# zenpm:auto-scraped
+id=kocalculator
+name=Kocalculator
+version=1.0.0
+description=KOCalculator v1.0.0 — A calculator plugin for KOReader with standard and scientific modes, history, cursor navigation, and configurable size.
+author=right9code
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/right9code/kocalculator.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-19T05:44:06Z
+readme_url=packages/koreader/kocalculator.koplugin/README.md
+readme_hash=571c6170d47c530fc1c67399e6b3c75adef12e4e
+release_notes_url=packages/koreader/kocalculator.koplugin/RELEASE_NOTES.md
+release_notes_hash=47051e06cd5836050998d707e0359cfa7174b61d92d93c900b3d8547a5a062d6
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/right9code/kocalculator.koplugin/zipball/v1.0.0"}],"name":"KOCalculator v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/right9code/kocalculator.koplugin/zip/refs/heads/master

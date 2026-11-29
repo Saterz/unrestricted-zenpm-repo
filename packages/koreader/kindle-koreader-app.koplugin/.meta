@@ -1,0 +1,18 @@
+# Kindle Koreader App plugin for KOReader
+# https://github.com/weibaohui/kindle-koreader-app
+# zenpm:auto-scraped
+id=kindle-koreader-app
+name=Kindle Koreader App
+version=source
+description=Kindle KOReader 墨水屏精选应用与插件合集：大视野定制俄罗斯方块、智谱 GLM 额度用量看板等
+author=weibaohui
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/weibaohui/kindle-koreader-app
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kindle-koreader-app.koplugin/README.md
+readme_hash=28131a5b9281bfe2a6a9170d1f14c5a36fef4fb0
+source_type=source
+source_url=https://codeload.github.com/weibaohui/kindle-koreader-app/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/fiksr/dualread.koplugin/zipball/v1.0.0"}],"name":"v1.0.0 - Initial Release with Gemini 3.x Support"}]
+}

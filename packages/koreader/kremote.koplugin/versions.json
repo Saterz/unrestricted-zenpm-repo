@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"kremote.koplugin.zip","url":"https://github.com/FightingJoey/kremote.koplugin/releases/download/v1.0.0/kremote.koplugin.zip","size":19115,"digest":"sha256:a9a6886ebf7f30c507ae3ebb996271d8f720b6ec0f91dacbccce0e23b6818154"}],"name":"kremote.koplugin v1.0.0"}]
+}

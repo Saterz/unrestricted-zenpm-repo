@@ -1,0 +1,18 @@
+# Simplewiki plugin for KOReader
+# https://github.com/MJCopper/simplewiki.koplugin
+# zenpm:auto-scraped
+id=simplewiki
+name=Simplewiki
+version=source
+description=KOReader Offline Simple Wiki English
+author=MJCopper
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/MJCopper/simplewiki.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/simplewiki.koplugin/README.md
+readme_hash=ef4a23b02f6fdede8dcf28d70973eccf4936bb65
+source_type=source
+source_url=https://codeload.github.com/MJCopper/simplewiki.koplugin/zip/refs/heads/main

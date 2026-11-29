@@ -1,0 +1,23 @@
+# Dictwarmup plugin for KOReader
+# https://github.com/limploomp/dictwarmup.koplugin
+# zenpm:auto-scraped
+id=dictwarmup
+name=Dictwarmup
+version=1.0.1
+description=Eliminates the freeze on the first StarDict lookup after opening a book. Dictionary Warmup pre-loads sdcv in the background at startup, caches the dictionary list to skip repeated scans, and shows...
+author=limploomp
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/limploomp/dictwarmup.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-25T01:29:10Z
+readme_url=packages/koreader/dictwarmup.koplugin/README.md
+readme_hash=6120348435b158813063c0c10321c30ff5fbec66
+release_notes_url=packages/koreader/dictwarmup.koplugin/RELEASE_NOTES.md
+release_notes_hash=84ad1de28c8678839f80c8ac517b6d86c5fe6d0e611eb48c61cbdba5ed2e98b7
+releases=[{"tag_name":"1.0.1","assets":[{"name":"dictwarmup.koplugin.zip","url":"https://github.com/limploomp/dictwarmup.koplugin/releases/download/1.0.1/dictwarmup.koplugin.zip","size":5364,"digest":"sha256:ac07d953768494fbf0a1774d457428cdbdc512ff57bf68114a031d436382543c"}],"name":"v 1.0.1"},{"tag_name":"1.0.0","assets":[{"name":"dictwarmup.koplugin.zip","url":"https://github.com/limploomp/dictwarmup.koplugin/releases/download/1.0.0/dictwarmup.koplugin.zip","size":4946,"digest":"sha256:d1f29c338cfa11cd0fd780afa63f3ab9cc11b08d6a255ee1db21d0cd6c03eb1d"}],"name":"v 1.0.0"}]
+source_type=release
+source_asset=dictwarmup.koplugin.zip
+size=5364

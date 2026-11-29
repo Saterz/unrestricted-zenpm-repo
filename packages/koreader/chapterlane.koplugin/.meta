@@ -1,0 +1,18 @@
+# Chapterlane plugin for KOReader
+# https://github.com/faulander/chapterlane
+# zenpm:auto-scraped
+id=chapterlane
+name=Chapterlane
+version=source
+description=A social reading tracker and personal library app
+author=faulander
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/faulander/chapterlane
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/chapterlane.koplugin/README.md
+readme_hash=d2e9b3c95505119ab5d3ba85e674163266881cef
+source_type=source
+source_url=https://codeload.github.com/faulander/chapterlane/zip/refs/heads/main

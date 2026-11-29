@@ -1,0 +1,18 @@
+# Tailscale Koplugin plugin for KOReader
+# https://github.com/kon3gor/tailscale-koplugin
+# zenpm:auto-scraped
+id=tailscale-koplugin
+name=Tailscale Koplugin
+version=source
+description=Tailscale plugin for KOreader
+author=kon3gor
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/kon3gor/tailscale-koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tailscale-koplugin.koplugin/README.md
+readme_hash=f8d44c08a2634f6f840fdd1b9f3fab8209004598
+source_type=source
+source_url=https://codeload.github.com/kon3gor/tailscale-koplugin/zip/refs/heads/main

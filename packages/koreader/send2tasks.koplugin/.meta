@@ -1,0 +1,23 @@
+# Send2Tasks plugin for KOReader
+# https://github.com/omer-faruq/send2tasks.koplugin
+# zenpm:auto-scraped
+id=send2tasks
+name=Send2Tasks
+version=1.1.0
+description=Send quick notes and highlights from KOReader to Google Tasks.
+author=omer-faruq
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/omer-faruq/send2tasks.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-04-25T13:26:53Z
+readme_url=packages/koreader/send2tasks.koplugin/README.md
+readme_hash=8f6656600d67000efe29a9533de7bdf0f8e94e2c
+release_notes_url=packages/koreader/send2tasks.koplugin/RELEASE_NOTES.md
+release_notes_hash=48efd02a88528b41f57357f9aa09172a96bd866d96d939e308cf816e06a1c055
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"send2tasks.koplugin.zip","url":"https://github.com/omer-faruq/send2tasks.koplugin/releases/download/v1.1.0/send2tasks.koplugin.zip","size":37990,"digest":"sha256:6881cbf4be3d0326e529a1a5df66834e61be24d8122297af1cb599fc19d35cf5"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"send2tasks.koplugin.zip","url":"https://github.com/omer-faruq/send2tasks.koplugin/releases/download/v1.0.0/send2tasks.koplugin.zip","size":35721,"digest":"sha256:949a24106a6a29a634fb23ee0667295f83f47cc28b8ed3c4ec6a1230d00aeafd"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=send2tasks.koplugin.zip
+size=37990

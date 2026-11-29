@@ -1,0 +1,22 @@
+# Calendar Lockscreen plugin for KOReader
+# https://github.com/Randolph-Huang/calendar_lockscreen.koplugin
+# zenpm:auto-scraped
+id=calendar-lockscreen
+name=Calendar Lockscreen
+version=1.1.0
+description=KOReader Kindle 日历锁屏插件（本地语料库，断网可用）
+author=Randolph-Huang
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Randolph-Huang/calendar_lockscreen.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-18T12:09:30Z
+readme_url=packages/koreader/calendar-lockscreen.koplugin/README.md
+readme_hash=fddea792878d00c2715034396942b5a351bb48f4
+release_notes_url=packages/koreader/calendar-lockscreen.koplugin/RELEASE_NOTES.md
+release_notes_hash=5c30c4b8efedae343a1fad542f34abfc3c50844d73c188209f339fa91dec5f4a
+releases=[{"tag_name":"V1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Randolph-Huang/calendar_lockscreen.koplugin/zipball/V1.1.0"}],"name":"v1.1.0"}]
+source_type=source
+source_url=https://codeload.github.com/Randolph-Huang/calendar_lockscreen.koplugin/zip/refs/heads/main

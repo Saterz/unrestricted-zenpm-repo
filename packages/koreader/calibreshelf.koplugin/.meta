@@ -1,0 +1,23 @@
+# Calibreshelf plugin for KOReader
+# https://github.com/ahmetcanaltun/calibreshelf.koplugin
+# zenpm:auto-scraped
+id=calibreshelf
+name=Calibreshelf
+version=1.0.0
+description=KOReader plugin for browsing and downloading books from a Calibre Content Server, made for e-ink
+author=ahmetcanaltun
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ahmetcanaltun/calibreshelf.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-11T00:18:34Z
+readme_url=packages/koreader/calibreshelf.koplugin/README.md
+readme_hash=c3f011e9f152484098429058d6fc97ea321c71b9
+release_notes_url=packages/koreader/calibreshelf.koplugin/RELEASE_NOTES.md
+release_notes_hash=96081bf4c0063286a95032c422afeb93adf1e11311e5ac92a1ac01b6dc835a13
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"calibreshelf.koplugin.zip","url":"https://github.com/ahmetcanaltun/calibreshelf.koplugin/releases/download/v1.0.0/calibreshelf.koplugin.zip","size":44795,"digest":"sha256:5701f10f71ab2de3c28ed98f365d7e5134b9eff48ffe420229f9262de26d421c"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=calibreshelf.koplugin.zip
+size=44795

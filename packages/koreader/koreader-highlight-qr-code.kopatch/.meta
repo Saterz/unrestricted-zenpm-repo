@@ -1,0 +1,25 @@
+# Koreader Highlight Qr Code patch for KOReader
+# https://github.com/Wolfazzo/koreader-highlight-qr-code
+# zenpm:auto-scraped
+id=koreader-highlight-qr-code
+name=Koreader Highlight Qr Code
+version=koreader-user-patch
+description=“Generate QR Code” has been added to every panel that displays a highlight
+author=Wolfazzo
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/koreader-highlight-qr-code
+stars=1
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-16T13:56:22Z
+readme_url=packages/koreader/koreader-highlight-qr-code.kopatch/README.md
+readme_hash=c42a0a7941f2636daa7b1bfdd0863efe99e8c470
+release_notes_url=packages/koreader/koreader-highlight-qr-code.kopatch/RELEASE_NOTES.md
+release_notes_hash=233e3663fe527f3398f3c682e148069ae26a77fc462183016278ebe4dd0c4066
+releases=[{"tag_name":"koreader-user-patch","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Wolfazzo/koreader-highlight-qr-code/zipball/koreader-user-patch"}],"name":"2-highlight-qr-code"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-highlight-qr-code.lua
+assets.0.url=https://raw.githubusercontent.com/Wolfazzo/koreader-highlight-qr-code/main/2-highlight-qr-code.lua
+assets.0.size=13099

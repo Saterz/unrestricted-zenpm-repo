@@ -1,0 +1,23 @@
+# Swipeunlock plugin for KOReader
+# https://github.com/mazenoss/swipeunlock.koplugin
+# zenpm:auto-scraped
+id=swipeunlock
+name=Swipeunlock
+version=1.0.0
+description=A KOReader plugin that replaces the plain sleep screen with a "swipe to open" slider — the same idea as a phone's lock screen.
+author=mazenoss
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mazenoss/swipeunlock.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-22T16:52:51Z
+readme_url=packages/koreader/swipeunlock.koplugin/README.md
+readme_hash=7441e98911af8939d9b51ac5c96be35da3b89fe8
+release_notes_url=packages/koreader/swipeunlock.koplugin/RELEASE_NOTES.md
+release_notes_hash=e0cd00aae7132c8045cefca1f673cea23e2a9c86bbd79ed40eb56a24d757a264
+releases=[{"tag_name":"1.0.0","assets":[{"name":"swipeunlock.koplugin.zip","url":"https://github.com/mazenoss/swipeunlock.koplugin/releases/download/1.0.0/swipeunlock.koplugin.zip","size":6115,"digest":"sha256:1abf41266ffa940c55fefa7f68c8bc6934837b2df2c3baf5176f6159071032f2"}],"name":"swipeunlock.koplugin"}]
+source_type=release
+source_asset=swipeunlock.koplugin.zip
+size=6115

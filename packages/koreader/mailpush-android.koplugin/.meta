@@ -1,0 +1,18 @@
+# Mailpush Android plugin for KOReader
+# https://github.com/tangshui9527/mailpush-android.koplugin
+# zenpm:auto-scraped
+id=mailpush-android
+name=Mailpush Android
+version=source
+description=KOReader plugin: send ebooks to your e-reader by email (IMAP). Send-to-Device without a Kindle.
+author=tangshui9527
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/tangshui9527/mailpush-android.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/mailpush-android.koplugin/README.md
+readme_hash=e59e14a56cec97126a20d3e98205a5c74687509c
+source_type=source
+source_url=https://codeload.github.com/tangshui9527/mailpush-android.koplugin/zip/refs/heads/main

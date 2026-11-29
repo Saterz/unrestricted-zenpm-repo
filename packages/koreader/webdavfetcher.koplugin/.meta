@@ -1,0 +1,18 @@
+# Webdavfetcher plugin for KOReader
+# https://github.com/karlb/webdavfetcher.koplugin
+# zenpm:auto-scraped
+id=webdavfetcher
+name=Webdavfetcher
+version=source
+description=A KOReader plugin that fetches files from a WebDAV server. Designed for a "drop files in a folder, they appear on your reader" workflow.
+author=karlb
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/karlb/webdavfetcher.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/webdavfetcher.koplugin/README.md
+readme_hash=22cfaf39744ba44c20ada14921d727bd6385d47f
+source_type=source
+source_url=https://codeload.github.com/karlb/webdavfetcher.koplugin/zip/refs/heads/master

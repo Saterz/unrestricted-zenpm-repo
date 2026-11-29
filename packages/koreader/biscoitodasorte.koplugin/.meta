@@ -1,0 +1,23 @@
+# Biscoitodasorte plugin for KOReader
+# https://github.com/hluiz2628-blip/biscoitodasorte.koplugin
+# zenpm:auto-scraped
+id=biscoitodasorte
+name=Biscoitodasorte
+version=1.1.0
+description=(v1.2.0) Biscoito da Sorte: exibe frases inspiradoras no KOReader, online (APIs, apenas em inglês) ou offline (frases locais, apenas em português). | Fortune Cookie plugin: displays inspirational q...
+author=hluiz2628-blip
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/hluiz2628-blip/biscoitodasorte.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-19T02:26:05Z
+readme_url=packages/koreader/biscoitodasorte.koplugin/README.md
+readme_hash=1bae2678321a1e2300aeb7ed6f02f3b91d0a2e65
+release_notes_url=packages/koreader/biscoitodasorte.koplugin/RELEASE_NOTES.md
+release_notes_hash=f0cd37eaaa7a4ba404bb3aa7e3584f2812127f6937ebf60ebb48bf7d47b161d3
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"biscoitodasorte.koplugin.zip","url":"https://github.com/hluiz2628-blip/biscoitodasorte.koplugin/releases/download/v1.1.0/biscoitodasorte.koplugin.zip","size":12167,"digest":"sha256:4798bb231628bf6dac2a7f6e040fcea6d6518e0f1801c1fff72b621381ad882d"}],"name":"v1.1.0 - English Support"}]
+source_type=release
+source_asset=biscoitodasorte.koplugin.zip
+size=12167

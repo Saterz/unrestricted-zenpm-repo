@@ -1,0 +1,23 @@
+# Fineko plugin for KOReader
+# https://github.com/RaelAles/FineKo
+# zenpm:auto-scraped
+id=fineko
+name=Fineko
+version=1.4
+description=Three Lua plugins for KOReader that fetch and merge metadata and covers by ISBN from free sources, show a random quote from your books on startup or resume from suspend, and draw a title and progre...
+author=RaelAles
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/RaelAles/FineKo
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-22T03:32:42Z
+readme_url=packages/koreader/fineko.koplugin/README.md
+readme_hash=2a7ff2b5c79ec738b963d346262d0c0ee4092161
+release_notes_url=packages/koreader/fineko.koplugin/RELEASE_NOTES.md
+release_notes_hash=a585d8c4c34e97372122d7ad32d70790954c24ee94b372d5580afd724da9f150
+releases=[{"tag_name":"v1.4","assets":[{"name":"FineKo-v1.4.zip","url":"https://github.com/RaelAles/FineKo/releases/download/v1.4/FineKo-v1.4.zip","size":548005,"digest":"sha256:1f148eb174dfac31780b0639ff231051c0ff9eaf274c9d5db178a859b9d8009d"}],"name":"v1.4"},{"tag_name":"v1.3","assets":[{"name":"FineKo-v1.3.zip","url":"https://github.com/RaelAles/FineKo/releases/download/v1.3/FineKo-v1.3.zip","size":547936,"digest":"sha256:25f7a7151f8b0f5dce932e3c646292d356b11f96f8104cc1f8d9ebc64a139467"}],"name":"v1.3"},{"tag_name":"v1.2","assets":[{"name":"FineKo-v1.2.zip","url":"https://github.com/RaelAles/FineKo/releases/download/v1.2/FineKo-v1.2.zip","size":410438,"digest":"sha256:048a4c828e674ebcd147275799d5d666dfc184a8b09ba3ca7957a4f945156ead"}],"name":"v1.2"},{"tag_name":"v1.1","assets":[{"name":"FineKo-v1.1.zip","url":"https://github.com/RaelAles/FineKo/releases/download/v1.1/FineKo-v1.1.zip","size":409836,"digest":"sha256:98d0055503cfb79038175977fcbbd348e89bc9be35424e9a7ee95eed4b8854cf"}],"name":"v1.1"},{"tag_name":"v1.0","assets":[{"name":"FineKo-v1.0.zip","url":"https://github.com/RaelAles/FineKo/releases/download/v1.0/FineKo-v1.0.zip","size":45745,"digest":"sha256:ebae0eea8044a40ff90b563cf5f13ec80650dcf46ba4d4aa3891e1c7f5464e72"}],"name":"v1.0"}]
+source_type=release
+source_asset=FineKo-v1.4.zip
+size=548005

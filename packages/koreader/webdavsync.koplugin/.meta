@@ -1,0 +1,18 @@
+# Webdavsync plugin for KOReader
+# https://github.com/NestorEspuch/webdavsync.koplugin
+# zenpm:auto-scraped
+id=webdavsync
+name=Webdavsync
+version=source
+description=KOReader plugin for synchronizing a local Kindle library with a WebDAV server
+author=NestorEspuch
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/NestorEspuch/webdavsync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/webdavsync.koplugin/README.md
+readme_hash=060b15ef5e4fe559aa31801882de0a5453023e72
+source_type=source
+source_url=https://codeload.github.com/NestorEspuch/webdavsync.koplugin/zip/refs/heads/main

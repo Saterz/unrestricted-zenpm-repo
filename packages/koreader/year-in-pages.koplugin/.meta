@@ -1,0 +1,18 @@
+# Year In Pages plugin for KOReader
+# https://github.com/mehmeteminakkaya/year-in-pages
+# zenpm:auto-scraped
+id=year-in-pages
+name=Year In Pages
+version=source
+description=KOReader plugin: a Wrapped-style yearly reading recap built on your e-reader (beta).
+author=mehmeteminakkaya
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/mehmeteminakkaya/year-in-pages
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/year-in-pages.koplugin/README.md
+readme_hash=9105cc7aee99da5ef77c6dd3ac4565f9f7e71fde
+source_type=source
+source_url=https://codeload.github.com/mehmeteminakkaya/year-in-pages/zip/refs/heads/main

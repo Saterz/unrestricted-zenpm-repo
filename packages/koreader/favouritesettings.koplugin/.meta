@@ -1,0 +1,23 @@
+# Favouritesettings plugin for KOReader
+# https://github.com/bitesized/favouritesettings.koplugin
+# zenpm:auto-scraped
+id=favouritesettings
+name=Favouritesettings
+version=1.1.0
+description=KOReader plugin: a star tab in the top menu for the settings you use most
+author=bitesized
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/bitesized/favouritesettings.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-29T04:30:21Z
+readme_url=packages/koreader/favouritesettings.koplugin/README.md
+readme_hash=5f49805f30fe51fbc40247c2dc17312b7fdff260
+release_notes_url=packages/koreader/favouritesettings.koplugin/RELEASE_NOTES.md
+release_notes_hash=16d4d13dd5247824a84704514b7db8e9fb84d2e88199f8ed7683369cfa0cc1ef
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"favouritesettings.koplugin-v1.1.0.zip","url":"https://github.com/bitesized/favouritesettings.koplugin/releases/download/v1.1.0/favouritesettings.koplugin-v1.1.0.zip","size":13154,"digest":"sha256:c0b7634cb7a34d0a7daa564a5d729f362bdb93155afe10aa953bf114224dab26"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=favouritesettings.koplugin-v1.1.0.zip
+size=13154

@@ -1,0 +1,23 @@
+# Lits plugin for KOReader
+# https://github.com/t2ym5u/lits.koplugin
+# zenpm:auto-scraped
+id=lits
+name=Lits
+version=1.1.5
+description=KOReader plugin: lits
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/lits.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:21Z
+readme_url=packages/koreader/lits.koplugin/README.md
+readme_hash=ad8bb306aa88e1879d9ace3aefc110f63f1b0548
+release_notes_url=packages/koreader/lits.koplugin/RELEASE_NOTES.md
+release_notes_hash=fa43b4471843f7d2f1f1670726d60c2aeb81da62c704841861a497d322fd8f3c
+releases=[{"tag_name":"v1.1.5","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.1.5/lits.koplugin.zip","size":147872,"digest":"sha256:cdd8759f1148700f1d27782624879873ca3afd19f786e7e69be43c2f0b38f56d"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.1.4/lits.koplugin.zip","size":142763,"digest":"sha256:1f03ff8dd11ce31ef3cffe7c582aa7f0b8edc070ae3bad1a10cd3921394d4c9a"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.1.3/lits.koplugin.zip","size":140648,"digest":"sha256:8186854ec8c72f38b1d89812d6b94ac34037b36d7e1ba45b3db2cfbffde8cc80"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.1.2/lits.koplugin.zip","size":138190,"digest":"sha256:b5e32dfb822647b5164f640388b6989562162d47019c096d7b9f0ee3efddceea"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.1.1/lits.koplugin.zip","size":136612,"digest":"sha256:59b971b728bba1e78db4cd2363c62926c7aabdfe5cc8ac7ba79243dba9f78752"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.1.0/lits.koplugin.zip","size":126286,"digest":"sha256:49d1e75f48e8dc929b73ca0f80b7aeee4c7d5fe711a27434c20a697eb893944d"}],"name":"v1.1.0"},{"tag_name":"v1.0.5","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.0.5/lits.koplugin.zip","size":124744,"digest":"sha256:3fe1f055bbd61b876dcfaa240a669842e2a1a4e7371d0fe0b7e42cdbfcb0a676"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.0.4/lits.koplugin.zip","size":117397,"digest":"sha256:82e79d9e85fac94d5f32159de6c562e7c385c630d4b66dbf405752cdce99f29d"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.0.3/lits.koplugin.zip","size":113650,"digest":"sha256:95a0cb983d464ae6c995c173f727a93beafb027437903d19e71c5c543ca0c045"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.0.2/lits.koplugin.zip","size":108832,"digest":"sha256:b46cae3bca8e4dac75a5b3e019e7d20801973f882483815ded4722387e51ecdb"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.0.1/lits.koplugin.zip","size":101138,"digest":"sha256:9e425f23a6b4f779ec07ee80d9bf270b07fd22f6ff2e338c3288b0c28a16ce8e"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"lits.koplugin.zip","url":"https://github.com/t2ym5u/lits.koplugin/releases/download/v1.0.0/lits.koplugin.zip","size":92668,"digest":"sha256:280f8c0bc2b25a3fa2c8216142d71ba417141a3d6be615cf33b4ffa40b0a6499"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=lits.koplugin.zip
+size=147872

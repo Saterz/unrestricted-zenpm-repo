@@ -1,0 +1,23 @@
+# Syncery.Koplugin.Sc plugin for KOReader
+# https://github.com/9990ex/syncery.koplugin.sc
+# zenpm:auto-scraped
+id=syncery-koplugin-sc
+name=Syncery.Koplugin.Sc
+version=source
+description=Cross-device reading progress, annotations, metadata and font & style sync for KOReader.
+author=9990ex
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/9990ex/syncery.koplugin.sc
+stars=1
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=1.2.4.1.3
+prerelease_published_at=2026-10-03T17:30:41Z
+readme_url=packages/koreader/syncery-koplugin-sc.koplugin/README.md
+readme_hash=447e032264c387fee51ddbbaed972f97f5dcfa3c
+prerelease_notes_url=packages/koreader/syncery-koplugin-sc.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=1be1d770e45e47056751ad99778e777a2be686f1d325d938263ebdf625321a9a
+releases=[{"tag_name":"v1.2.4.1.3","assets":[{"name":"syncery.koplugin-v1.2.4.1.3-moonplus-precision-preview.zip","url":"https://github.com/9990ex/syncery.koplugin.sc/releases/download/v1.2.4.1.3/syncery.koplugin-v1.2.4.1.3-moonplus-precision-preview.zip","size":717000,"digest":"sha256:391a9bce5b31dd4c8a6426dbe24b736c53e90ea2f232278ad91e1c08bfb21b52"}],"name":"v1.2.4.1.3 - Moon+ EPUB 精确定位预览版","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/9990ex/syncery.koplugin.sc/zip/refs/heads/main

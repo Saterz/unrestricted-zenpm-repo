@@ -1,0 +1,25 @@
+# Koreader.Patches Readestbookprogress patch for KOReader
+# https://github.com/thevanburenboy/KOReader.patches-readestbookprogress
+# zenpm:auto-scraped
+id=koreader-patches-readestbookprogress
+name=Koreader.Patches Readestbookprogress
+version=0.1.0
+description=Patches Koreader to use the same book/page progress calculation as Readest
+author=thevanburenboy
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/thevanburenboy/KOReader.patches-readestbookprogress
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-04T03:23:20Z
+readme_url=packages/koreader/koreader-patches-readestbookprogress.kopatch/README.md
+readme_hash=3e5bc44e63ec884e50e11653e1c306513ff8b87d
+release_notes_url=packages/koreader/koreader-patches-readestbookprogress.kopatch/RELEASE_NOTES.md
+release_notes_hash=e1c0baf598f65fcb3f8b11c3e754c94069f48896a888bda6090aaa599ec759d3
+releases=[{"tag_name":"0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/thevanburenboy/KOReader.patches-readestbookprogress/zipball/0.1.0"}],"name":"0.1.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-readest-progress-koreader-override.lua
+assets.0.url=https://raw.githubusercontent.com/thevanburenboy/KOReader.patches-readestbookprogress/main/2-readest-progress-koreader-override.lua
+assets.0.size=40191

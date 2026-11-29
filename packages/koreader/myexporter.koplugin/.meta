@@ -1,0 +1,18 @@
+# Myexporter plugin for KOReader
+# https://github.com/CherishTaozi/myexporter.koplugin
+# zenpm:auto-scraped
+id=myexporter
+name=Myexporter
+version=source
+description=一个 KOReader 的"导出高亮"插件，基于内置 exporter 插件精简改造，只保留 **My Clippings** 和 **纸间书摘（XMNote）** 两种导出目标，并给 My Clippings 增加了仿 Kindle 的**固定位置编号（#N）**。
+author=CherishTaozi
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/CherishTaozi/myexporter.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/myexporter.koplugin/README.md
+readme_hash=71926877b48f82757b88da8dfdedc41b3509e328
+source_type=source
+source_url=https://codeload.github.com/CherishTaozi/myexporter.koplugin/zip/refs/heads/main

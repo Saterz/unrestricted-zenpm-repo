@@ -1,0 +1,23 @@
+# Stopwatch plugin for KOReader
+# https://github.com/t2ym5u/stopwatch.koplugin
+# zenpm:auto-scraped
+id=stopwatch
+name=Stopwatch
+version=1.0.7
+description=KOReader plugin: stopwatch
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/stopwatch.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:55:57Z
+readme_url=packages/koreader/stopwatch.koplugin/README.md
+readme_hash=689842d18074f722069a6f19d031fdf2bb278c61
+release_notes_url=packages/koreader/stopwatch.koplugin/RELEASE_NOTES.md
+release_notes_hash=203bf1baa749047c29bf1c5d25524a08a387ea1ccf01835edac203d3bebd2aaf
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.7/stopwatch.koplugin.zip","size":168289,"digest":"sha256:da842fb21eeded229531f03bf192db6c2f8e76786e3a53f5da9c003de6c6ffaa"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.6/stopwatch.koplugin.zip","size":163093,"digest":"sha256:7f1613388b78e614398c41da2acf122cfa2ffafc8218a7a1d706fceaaf64eb83"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.5/stopwatch.koplugin.zip","size":160963,"digest":"sha256:211a503882ed2b7247345e968f2897519b9c21a70d92c34ca53b15bfb8c97c77"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.4/stopwatch.koplugin.zip","size":158495,"digest":"sha256:3bdce0ed0ca934ae1571df56b45f0d7e5cc0e322fe1f8bfe15128e82c4c7e99c"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.3/stopwatch.koplugin.zip","size":156904,"digest":"sha256:f1512624f5b66114c0d91b0ff62f2a02095de62c6db503b94be5de47a4f72102"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.2/stopwatch.koplugin.zip","size":146511,"digest":"sha256:2e31dd90a5adc973d372a3fd355dcd43cfa67bd061a7f6f87ab519a90c67db1b"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.1/stopwatch.koplugin.zip","size":139127,"digest":"sha256:0f2b97a5af7d8eeb13b346a8beaff95d61664e9ff81e0e1e0fa55c8aefe67c1a"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"stopwatch.koplugin.zip","url":"https://github.com/t2ym5u/stopwatch.koplugin/releases/download/v1.0.0/stopwatch.koplugin.zip","size":135645,"digest":"sha256:a9d56edf2079e634467c2df8c55c330d1458fc25740b56c808c5e08e5a278c8d"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=stopwatch.koplugin.zip
+size=168289

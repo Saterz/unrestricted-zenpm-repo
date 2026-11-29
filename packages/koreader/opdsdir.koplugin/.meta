@@ -1,0 +1,23 @@
+# Opdsdir plugin for KOReader
+# https://github.com/t2ym5u/opdsdir.koplugin
+# zenpm:auto-scraped
+id=opdsdir
+name=Opdsdir
+version=1.2.4
+description=KOReader plugin: OPDS per-catalog download directory
+author=t2ym5u
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/opdsdir.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-26T10:41:10Z
+readme_url=packages/koreader/opdsdir.koplugin/README.md
+readme_hash=baf3cdd1495ded350feb81d2b6ef8efd3790ff36
+release_notes_url=packages/koreader/opdsdir.koplugin/RELEASE_NOTES.md
+release_notes_hash=73fa0b3c3e2681cc85af4bbeba3977c84494660838967bf6628e7b6d9ede7907
+releases=[{"tag_name":"v1.2.4","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.2.4/opdsdir.koplugin.zip","size":30277,"digest":"sha256:a009bd29784e96bcfc4e442630fbd6316b683cb44d2136359129e4fdd6aec5c9"}],"name":"v1.2.4"},{"tag_name":"v1.2.3","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.2.3/opdsdir.koplugin.zip","size":29998,"digest":"sha256:67f583cc87ba462ba9722355620b8f4016c8e927735c03f1e515fef5b4d3bf07"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.2.2/opdsdir.koplugin.zip","size":29747,"digest":"sha256:9ba8518ee69449c9129773324649208b00cbc37176b7b9483ee74d0d67f026d9"}],"name":"v1.2.2"},{"tag_name":"v1.2.0","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.2.0/opdsdir.koplugin.zip","size":29060,"digest":"sha256:fbff70d003c7d28e1e4548a19e61487faae999aa988d12a620ae4e3154553076"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.1.0/opdsdir.koplugin.zip","size":25984,"digest":"sha256:835a57312b80c33709b077615620ab1a1a20fcc013bba69e2d48afee8341ec95"}],"name":"v1.1.0"},{"tag_name":"v1.0.4","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.0.4/opdsdir.koplugin.zip","size":54852,"digest":"sha256:91102db6a73a87ef332df12fac25c311eff73b928e82351e7324d368a34141d3"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"opdsdir.koplugin.zip","url":"https://github.com/t2ym5u/opdsdir.koplugin/releases/download/v1.0.3/opdsdir.koplugin.zip","size":53452,"digest":"sha256:a05b683b35a152f4c5c362c282a82f95b30daa0a5096ffc8d3f5ec106ff07d76"}],"name":"v1.0.3"}]
+source_type=release
+source_asset=opdsdir.koplugin.zip
+size=30277

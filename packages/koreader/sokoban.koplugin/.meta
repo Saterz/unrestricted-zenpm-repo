@@ -1,23 +1,18 @@
 # Sokoban plugin for KOReader
-# https://github.com/kbarni/sokoban.koplugin
+# https://github.com/bailigebai/sokoban.koplugin
 # zenpm:auto-scraped
 id=sokoban
 name=Sokoban
-version=1.1
-description=Sokoban game for Koreader
-author=kbarni
-category=games
+version=source
+description=墨水推箱子 · 神级推箱子游戏：KOReader 独立插件，附中文功能、使用、解压安装说明和原始安装包。
+author=bailigebai
+category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/kbarni/sokoban.koplugin
-stars=14
-updated_at=2026-11-24T09:01:04Z
-published_at=2026-07-06T13:52:03Z
+source=https://github.com/bailigebai/sokoban.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
 readme_url=packages/koreader/sokoban.koplugin/README.md
-readme_hash=fef046c39e433eb93f700ff7d63e1c3963b7e0ac
-release_notes_url=packages/koreader/sokoban.koplugin/RELEASE_NOTES.md
-release_notes_hash=523c6dc2c23566de2785418763a301ad60b70817041c22daccf62860a3d7aabe
-releases=[{"tag_name":"1.1","assets":[{"name":"sokoban.koplugin.zip","url":"https://github.com/kbarni/sokoban.koplugin/releases/download/1.1/sokoban.koplugin.zip","size":62057,"digest":"sha256:0333e96824f76fdd44ae2b890c502670d8d025ecd07b8a4dc67c865a9b620b63"}],"name":"Sokoban 1.1"},{"tag_name":"1.0","assets":[{"name":"sokoban.koplugin.zip","url":"https://github.com/kbarni/sokoban.koplugin/releases/download/1.0/sokoban.koplugin.zip","size":42311,"digest":"sha256:6c8695415d1b51fe815f73fe20031554f2f6824bd3ac1d91bf3611e6d76ca999"}],"name":"Sokoban plugin"}]
-source_type=release
-source_asset=sokoban.koplugin.zip
-size=62057
+readme_hash=3f3a753c2132a116bb79139e3830a5655275af3d
+source_type=source
+source_url=https://codeload.github.com/bailigebai/sokoban.koplugin/zip/refs/heads/main

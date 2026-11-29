@@ -1,0 +1,18 @@
+# Cool Koreader Plugin plugin for KOReader
+# https://github.com/taheralfayad/cool-koreader-plugin
+# zenpm:auto-scraped
+id=cool-koreader-plugin
+name=Cool Koreader Plugin
+version=source
+description=a koreader plugin to metadata about my library to my personal site
+author=taheralfayad
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/taheralfayad/cool-koreader-plugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/cool-koreader-plugin.koplugin/README.md
+readme_hash=5f8354d74ccb5138b0dbfea82553e4a16daeea13
+source_type=source
+source_url=https://codeload.github.com/taheralfayad/cool-koreader-plugin/zip/refs/heads/main

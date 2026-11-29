@@ -1,0 +1,23 @@
+# Whitakerlib Kindle plugin for KOReader
+# https://github.com/ddd2951/whitakerLib-kindle
+# zenpm:auto-scraped
+id=whitakerlib-kindle
+name=Whitakerlib Kindle
+version=0.1.0
+description=Latin lookups on a Kindle. A KOReader plugin built on whitakerLib, after William Whitaker's WORDS.
+author=ddd2951
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ddd2951/whitakerLib-kindle
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-14T11:24:22Z
+readme_url=packages/koreader/whitakerlib-kindle.koplugin/README.md
+readme_hash=cce58ea3f18a9109e7ade1b8e83ee6269454f229
+release_notes_url=packages/koreader/whitakerlib-kindle.koplugin/RELEASE_NOTES.md
+release_notes_hash=5786b23c100570a1ca22dc079ebdcc4f7031beec6b2e99b0ebfb32a4d0824628
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"whitaker-kindle.zip","url":"https://github.com/ddd2951/whitakerLib-kindle/releases/download/v0.1.0/whitaker-kindle.zip","size":1635934,"digest":"sha256:03cf0fda0dfb30f02ad98d6a2c1259cb63ef0a5210188aa8f48c137d0c427f8c"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=whitaker-kindle.zip
+size=1635934

@@ -4,29 +4,26 @@
 
 > [!IMPORTANT]
 >
-> The original author of the [@hanatsumi](https://github.com/hanatsumi) project no longer uses the e-link reader, so I am authorized to maintain this branch as the official branch.
+> This is a maintained fork of rakuyomi, the continuation of [@hanatsumi](https://github.com/hanatsumi)'s original project that Tachibana Shin took over when she stopped using e-readers. Credit for both belongs to them.
 >
-> Thank [@hanatsumi](https://github.com/hanatsumi) for the great work!!
-> 
-> `rakuyomi` currently supports all [Aidoku](https://github.com/Aidoku) sources including sources written with legacy SDK or next SDK ([Aidoku Community Sources](https://github.com/Aidoku-Community/sources), [Tachibana Shin Sources](https://github.com/tachibana-shin/aidoku-community-sources)...)
+> The upstream repositories were deleted in 2026, so this fork hosts the releases, the update channel and this guide.
 >
-> It also supports extensions from **LNReader**, **Mangayomi** (JavaScript and Dart), and **Tachiyomi/Mihon (Keiyoushi)**.
+> `rakuyomi` currently supports all [Aidoku](https://github.com/Aidoku) sources including sources written with legacy SDK or next SDK ([Aidoku Community Sources](https://github.com/Aidoku-Community/sources)...)
+>
+> It also supports extensions from **LNReader**, **Mangayomi** (JavaScript and Dart), and **Tachiyomi/Mihon (Keiyoushi)**, and plugin image DRM.
 
-## Android Support
+## Supported platforms
 
-rakuyomi runs on Android via the **Rakuyomi Bridge** companion app ([Rakuyomi Bridge](https://github.com/yuuki-kagura/rakuyomi_bridge/)), which loads the Rust server via JNI and runs it as a foreground service.
+Releases are built for Kindle, Kobo, PocketBook, reMarkable, desktop Linux and Apple Silicon macOS.
 
-| Variant | Android Support |
-|---|---|
-| Rakuyomi Bridge (Compose) | Android 5.0+ (API 21+) |
-| Rakuyomi Bridge (Headless) | Android 4.3+ (API 18+) |
+### Android: not supported
 
-Both are available on the [Releases](https://github.com/yuuki-kagura/rakuyomi_bridge/releases) page.
+Android needs the **Rakuyomi Bridge** companion app to load the Rust server through JNI, and that app went with the upstream account: nothing publishes `RakuyomiBridge.apk` anymore. The Android target is gone from CI for the same reason, so no `rakuyomi-android.zip` is released. Only the plugin zip was ever produced there, without the server it needs.
 
 > [!TIP]
 > If you want to run Rakuyomi as soon as you open Koreader, use this plugin: https://github.com/mgrimace/startrakuyomi.koplugin
 
-This fork:
+Features:
 - Added last read time for manga, chapter
 - Improved UI now you can see exactly which source manga belongs to
 - Added cancel download methods to avoid freezing
@@ -64,15 +61,11 @@ This fork:
     <em><small><a href="https://seotch.wordpress.com/ubunchu/">"Ubunchu!"</a> by Hiroshi Seo is licensed under <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a>.</small></em>
 </p>
 
-> [!TIP]
->
-> This fork currently supports my Light Novel sources please check source this [vi.hakovn](https://github.com/tachibana-shin/aidoku-sources-next/tree/main/sources/vi.hakovn)
->
-> Now support plugin image DRM
-
 ## Installation & Usage
 
-For detailed installation and usage instructions, please check out the [Installation](https://yuuki-kagura.github.io/rakuyomi/user-guide/installation/README.html) and [Quickstart](https://yuuki-kagura.github.io/rakuyomi/user-guide/quickstart) sections on our user guide!
+For detailed installation and usage instructions, please check out the [Installation](https://bacondroid.github.io/rakuyomi/user-guide/installation/README.html) and [Quickstart](https://bacondroid.github.io/rakuyomi/user-guide/quickstart) sections on our user guide!
+
+Builds are published on this repository's [releases](https://github.com/BaconDroid/rakuyomi/releases), and the plugin's update check reads them: installing a build from here is what moves an existing install onto this fork.
 
 ## Cookie Sync Bot
 
@@ -94,5 +87,5 @@ See [telegram-cookie-bot/README.md](telegram-cookie-bot/README.md) for deploymen
 
 ## Contributing
 
-For information on how to contribute to rakuyomi, please check out the [Setting up the Environment](https://yuuki-kagura.github.io/rakuyomi/contributing/setting-up-the-environment.html) section on our guide!
+For information on how to contribute to rakuyomi, please check out the [Setting up the Environment](https://bacondroid.github.io/rakuyomi/contributing/setting-up-the-environment.html) section on our guide!
 

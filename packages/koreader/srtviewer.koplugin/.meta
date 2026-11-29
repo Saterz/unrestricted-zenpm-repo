@@ -1,0 +1,18 @@
+# Srtviewer plugin for KOReader
+# https://github.com/esaaksvu/srtviewer.koplugin
+# zenpm:auto-scraped
+id=srtviewer
+name=Srtviewer
+version=source
+description=SRT subtitle viewer plugin for KOReader
+author=esaaksvu
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/esaaksvu/srtviewer.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/srtviewer.koplugin/README.md
+readme_hash=f51ca13bd8ab182db84a341090519b2303b7a92a
+source_type=source
+source_url=https://codeload.github.com/esaaksvu/srtviewer.koplugin/zip/refs/heads/main

@@ -1,150 +1,182 @@
-# KOReader Tailscale Plugin
+# Tailscale for KOReader (Kindle)
 
-A minimalistic Tailscale plugin for KOReader. Install it, paste an auth key, and your
-e-reader joins your tailnet.
+A KOReader plugin that puts a jailbroken Kindle on your
+[Tailscale](https://tailscale.com) network. Control it from **Network →
+Tailscale** in KOReader's menu.
 
-**[⬇ Download the latest release](https://github.com/TimmyKug/koreader-tailscale/releases/latest/download/tailscale.koplugin.zip)**
-· [Project page](https://timothykugler.de/koreader-tailscale/)
-· [Releases](https://github.com/TimmyKug/koreader-tailscale/releases)
+Optional [Tailscale SSH](https://tailscale.com/kb/1193/tailscale-ssh) gives you
+a root shell from any of your devices, with no SSH keys or open ports.
+Tailscale keeps running after you leave KOReader, so the Kindle stays reachable
+while you read in the built-in reader.
 
-<p>
-  <img src="docs/screenshots/network-menu.png" width="49%" alt="KOReader network settings menu with a Tailscale entry">
-  <img src="docs/screenshots/tailscale-menu.png" width="49%" alt="Tailscale menu: Start Service and Connect, Disconnect and Stop Service, Setup, Advanced">
-</p>
+## Requirements
 
-## What it is
+- A jailbroken Kindle with KOReader. Tested on a Kindle Paperwhite Signature
+  Edition with firmware 5.19.4.
+- Wi-Fi, a Tailscale account, and about 200 MB of free internal storage
+  (`/var/local`) while installing. About 70 MB stays in use afterwards.
 
-One KOReader plugin, one menu. It downloads the official Tailscale ARM binaries onto the
-device, stores the auth key, runs `tailscaled` in kernel-TUN mode, and brings the device
-up on your tailnet with `tailscale up --ssh`.
+The plugin is Kindle-only: it relies on Kindle paths such as `/var/local`,
+`/var/run` and the Kindle syslog. On other devices it disables itself.
 
-Everything lives inside the plugin folder — binaries, node state and logs all sit in
-`tailscale.koplugin/bin/`. There is no KUAL extension to install, no userspace proxy
-mode, and nothing scattered across the rest of the device. Deleting the folder removes
-the whole thing.
+## Install
 
-That buys you the usual things a tailnet is good for from an e-reader:
+1. Download this repository and copy the `tailscale.koplugin` folder into
+   `koreader/plugins/` on the Kindle.
+2. Restart KOReader.
+3. Open **Network → Tailscale** and:
+   1. Tap **Install Tailscale**. This downloads the official 32-bit ARM build
+      from pkgs.tailscale.com, about 30 MB.
+   2. Open **Sign in** and choose **Sign in with QR code**. Scan the code with
+      your phone and approve the device. Alternatively, use **Sign in with an
+      auth key…**.
+   3. Make sure **Connected** is ticked.
 
-- SSH into a jailbroken Kindle from anywhere
-- reach a private OPDS catalogue or home library server from KOReader
-- keep the reader on a private network instead of exposing services publicly
+Then disable key expiry for the device in the Tailscale admin console.
 
-The plugin provides the network path only. It does not bundle an OPDS server, Syncthing
-or an SSH server — those live elsewhere on your tailnet.
+### Tailscale SSH
 
-## How to set it up
+Allow SSH in your tailnet policy (login.tailscale.com → Access controls). With
+`"action": "check"` you have to re-approve in a browser periodically; use
+`"accept"` for unattended access:
 
-1. Download [`tailscale.koplugin.zip`](https://github.com/TimmyKug/koreader-tailscale/releases/latest/download/tailscale.koplugin.zip)
-   from the latest release and unzip it into KOReader's `plugins/` directory, so you end
-   up with `plugins/tailscale.koplugin/`. On Kindle that is usually
-   `/mnt/us/koreader/plugins/`. (Cloning the repo and copying the folder works too.)
-2. Restart KOReader so the plugin is picked up.
-3. Generate an auth key at
-   [tailscale.com/admin → Settings → Keys](https://login.tailscale.com/admin/settings/keys).
-4. On the device, open the network menu → **Tailscale → Setup → Install / Update
-   Binaries**. This pulls the current stable release from `pkgs.tailscale.com`, so the
-   device needs Wi-Fi. It can take a few minutes.
-5. **Tailscale → Setup → Set Auth Key** and paste the key.
+```json
+"ssh": [
+  {
+    "action": "accept",
+    "src": ["autogroup:member"],
+    "dst": ["autogroup:self"],
+    "users": ["root"]
+  }
+]
+```
 
-   <img src="docs/screenshots/auth-key-dialog.png" width="400" alt="Set Tailscale Auth Key dialog with the key field and Save button">
+Then run `ssh root@kindle` from any device on your tailnet.
 
-6. **Tailscale → Start Service and Connect**. The device should appear in the Tailscale
-   admin console; from there `ssh root@<tailscale-ip>` works.
-7. Disable key expiry for the device in the admin console. Without it you have to paste a
-   fresh key every time the key expires.
+## Settings
 
-**Disconnect and Stop Service** is the reverse: it runs `tailscale down`, stops the
-daemon and cleans up.
+| Setting | Default | Notes |
+|---|---|---|
+| Start Tailscale with KOReader | off | |
+| Stop Tailscale when KOReader exits | off | Off keeps the Kindle reachable from the built-in reader. Turn on to save battery. |
+| Allow Tailscale SSH | on | Subject to the SSH rules in your tailnet policy. |
+| Use tailnet DNS (MagicDNS) | off | Off leaves the Kindle's DNS alone. |
+| Device name | `kindle` | |
+| Network mode | automatic | Kernel TUN if available, otherwise userspace networking. |
+| Forget the auth key after sign-in | on | |
+| Send logs to Tailscale | off | Saves battery and data. Tailscale support needs these logs. |
 
-### The menu
+There are also dispatcher actions, for gestures and hotkeys: toggle, connect
+and disconnect.
 
-| Item | Does |
-|---|---|
-| Start Service and Connect | starts `tailscaled` if needed, then `tailscale up --ssh` |
-| Disconnect and Stop Service | `tailscale down`, stop the daemon, clean up |
-| Setup → Set Auth Key | saves the key used for first registration |
-| Setup → Install / Update Binaries | fetches or updates the bundled binaries |
-| Advanced → Start / Stop Service | daemon only |
-| Advanced → Connect / Disconnect | client only |
-| Advanced → Connection Status | shows `tailscale status` |
+## How it works
 
-<p>
-  <img src="docs/screenshots/setup-menu.png" width="49%" alt="Setup submenu: Set Auth Key, Install / Update Binaries">
-  <img src="docs/screenshots/advanced-menu.png" width="49%" alt="Advanced submenu: Start Service, Stop Service, Connect to Tailnet, Disconnect from Tailnet, Connection Status">
-</p>
+The plugin has two parts:
 
-**Install / Update Binaries** checks the latest stable ARM package, skips the work if the
-installed version is already current, and backs up existing binaries as `*.bak` before
-replacing them.
+- **`tailscale.koplugin/tsctl.sh`** does all privileged work: install, start,
+  stop, sign in. It validates every argument it receives.
+- **`tailscale.koplugin/main.lua`** is the KOReader menu. It runs `tsctl.sh` as
+  a background job with shell-quoted arguments and reads its `key=value`
+  output.
 
-## Compatibility
+Design decisions:
 
-Two hard requirements:
+- **KOReader never blocks.** Every operation runs in the background, including
+  downloads, sign-in and updates, so you can keep reading.
+- **Secrets stay off the USB-visible storage.** Binaries, Tailscale's state
+  (the device's private keys) and the auth key live in
+  `/var/local/tailscale-koreader`. That is internal ext4, root-only (0700) and
+  not exported over USB/MTP. The plugin refuses to use its directories if they
+  are symlinks or not owned by root.
+- **The auth key never appears on a command line or in a log.** The dialog
+  passes it to `tsctl.sh` on stdin. `tailscale up` reads it from a file
+  (`--auth-key=file:…`), and the file is deleted after a successful sign-in.
+- **Downloads are checked.** The version comes from Tailscale's package index
+  and is validated. The tarball is fetched over HTTPS only, redirects included,
+  and must match Tailscale's published SHA-256. Both binaries must run on the
+  device and report the expected version before they replace the old ones.
+- **Updates are atomic and roll back.** An interrupted update is repaired on
+  the next start. If the new version won't start, the previous one is restored.
+- **Careful process handling.**
+  - The daemon runs in its own session at normal priority, without file
+    descriptors inherited from KOReader.
+  - It is identified by its private socket, not by name, and stray copies are
+    removed.
+  - Stopping escalates from SIGTERM to SIGKILL. A force-killed kernel-mode
+    daemon's interface, routes and firewall rules are cleaned up.
+  - A lock serialises operations.
+  - A tailscaled started by something else, such as a KUAL extension, is
+    reported rather than clobbered.
+- **Bounded logs.** Daemon output goes to syslog, which the Kindle rotates.
+  **View log** shows the current file and the two most recent archives.
+- **Low battery use.** Nothing polls in the background; status is only checked
+  while the menu or a sign-in screen is open. Uploading logs to Tailscale is
+  off by default.
 
-- the device kernel needs a working TUN device at `/dev/net/tun` — there is no
-  userspace-networking fallback
-- the plugin installs the 32-bit `arm` build, which is what KOReader on Kindle runs on; a
-  device with a 64-bit-only userland is not handled
+### Known limitations
 
-One SSH command answers the question for any device: `ls -l /dev/net/tun`. If it is
-there, the plugin should work.
+- The SHA-256 is fetched from the same server as the tarball. It proves the
+  download is intact, but authenticity rests on HTTPS. The plugin does not
+  verify Tailscale's package signatures.
+- `/var/local` is world-writable on the Kindle. Another local process could
+  rename the plugin's directory and stop it from working; it cannot take it
+  over.
+- Quitting KOReader with **Stop Tailscale when KOReader exits** on normally
+  takes a second or two. If the daemon has to be force-stopped, it can take up
+  to about 30 seconds.
 
-| Device | Status |
-|---|---|
-| Kindle Paperwhite 5 (11th gen, `armv7l`) | **Tested** — this is the device it was built and used on |
-| Kindle Paperwhite 4 (10th gen), Oasis 2 & 3, Kindle 10th/11th gen, Scribe | Expected to work — same jailbreak era and kernel generation, but untested |
-| Kindle Paperwhite 6, Colorsoft, Kindle 2024 (12th gen), Scribe 2024 | Likely to work, but untested — and only if its firmware can be jailbroken |
-| Older Kindles (Paperwhite 1–3, Voyage, Touch) | Unverified — TUN support is not a given on these kernels, so check first |
-| Kobo and other KOReader devices | May work with kernel TUN and a 32-bit userland, but not a target here |
+## Development
 
-The Kindle must be jailbroken with KOReader installed.
+```sh
+tests/run_on_device.sh kindle-lan   # an ssh host for the Kindle's LAN address
+```
 
-**Tried it on anything other than a Paperwhite 5?** Please
-[report your device](https://github.com/TimmyKug/koreader-tailscale/issues/new?title=Device%20report%3A%20&body=%2A%2ADevice%3A%2A%2A%20%28e.g.%20Kindle%20Paperwhite%2012th%20gen%29%0A%2A%2AFirmware%20version%3A%2A%2A%0A%2A%2AKOReader%20version%3A%2A%2A%0A%2A%2APlugin%20version%3A%2A%2A%0A%2A%2AOutput%20of%20%60uname%20-m%60%3A%2A%2A%0A%2A%2AOutput%20of%20%60ls%20-l%20/dev/net/tun%60%3A%2A%2A%0A%0A%2A%2ADoes%20it%20work%3F%2A%2A%20yes%20/%20no%20%E2%80%94%20and%20if%20not%2C%20what%20happened%3A%0A) — whether it works or not. Each report turns an "expected"
-row in this table into a tested one.
+This runs both test suites on the Kindle itself:
 
-## Switching accounts
+- **`tsctl.sh` tests** (`tests/run_tests.sh`) run under the real BusyBox, with
+  fake `tailscale`, `tailscaled` and `curl` in `tests/stubs/`.
+- **`main.lua` tests** (`tests/test_main.lua`) run under KOReader's LuaJIT, with
+  its real JSON module and an anonymised status fixture captured from a real
+  tailscaled.
 
-Tailscale stores the device's tailnet identity in `tailscale.koplugin/bin/tailscaled.state`.
-Restarting KOReader or the device does **not** clear it, so connecting to a different
-account needs a reset:
+If the plugin's own tailscaled is running, it is paused for the run, so connect
+over the LAN rather than over Tailscale.
 
-1. **Disconnect and Stop Service**.
-2. Rename `tailscaled.state` to `tailscaled.state.old` in `bin/`. Renaming keeps the reset
-   reversible.
-3. **Set Auth Key** with a fresh key from the account you want to join.
-4. **Start Service and Connect**.
-5. Once that works, remove the old device entry from the previous admin console.
+Lint with:
 
-## Troubleshooting
-
-- Logs are written to `tailscale.koplugin/bin/`. `tailscale_start.log` has the connection
-  errors, `tailscaled_tun.log` the daemon ones.
-- Keep the screen awake while testing — Kindle drops Wi-Fi when it sleeps.
-- SSH tends not to work while the device is plugged in over USB.
-- If the download fails, check Wi-Fi and retry from KOReader.
-- "This device has no /dev/net/tun" means the kernel lacks TUN support. The plugin checks
-  (and tries `modprobe tun`) before installing or starting, since it cannot work without it.
-- The connect commands have bounded timeouts, so a dead network, stale identity or
-  rejected key returns an error instead of leaving KOReader stuck on "connecting".
-
-## Releases
-
-Releases are built by GitHub Actions (`.github/workflows/release.yml`). To cut one, push a
-tag such as `v1.0.0`, or run the **Release** workflow from the Actions tab and enter a
-version. The workflow stamps the version into `_meta.lua`, zips `tailscale.koplugin/`
-and attaches it to the release.
-
-## Support
-
-The plugin is free and always will be. If it saved you an afternoon, you can
-[buy me a coffee](https://buymeacoffee.com/timmykug).
+```sh
+shellcheck -s sh tailscale.koplugin/tsctl.sh tests/*.sh tests/stubs/*
+luacheck tailscale.koplugin
+```
 
 ## Credits
 
-Based on [mitanshu7's Tailscale KUAL extension](https://github.com/mitanshu7/tailscale_kual),
-reworked into a self-contained KOReader plugin.
+These projects came first. This plugin was written from scratch with their
+lessons in mind, and no code was copied from them:
+
+- [mitanshu7/tailscale_kual](https://github.com/mitanshu7/tailscale_kual) (MIT):
+  the original KUAL extension running Tailscale on a Kindle, including the
+  userspace, proxy and kernel TUN modes.
+- [victoria-riley-barnett/koreader-tailscale](https://github.com/victoria-riley-barnett/koreader-tailscale)
+  (MIT): the KOReader plugin approach, QR-code sign-in, and keeping the on/off
+  state.
+- [TimmyKug/koreader-tailscale](https://github.com/TimmyKug/koreader-tailscale)
+  (MIT): a minimal kernel-TUN plugin with Tailscale SSH.
+- [KOReader](https://github.com/koreader/koreader) (AGPL-3.0): the plugin uses
+  KOReader's plugin API. Its SSH plugin was the model for the menu layout and
+  dispatcher actions.
+- [KindleModding](https://kindlemodding.org) and the
+  [MobileRead](https://www.mobileread.com/forums/forumdisplay.php?f=150)
+  community: jailbreaks and tooling.
+
+### Third-party software
+
+The plugin downloads Tailscale's official binaries at install time. They are
+not included in this repository. Tailscale is © Tailscale Inc. and contributors,
+under the [BSD 3-Clause license](https://github.com/tailscale/tailscale/blob/main/LICENSE).
+Tailscale is a trademark of Tailscale Inc.; this project is not affiliated with
+or endorsed by Tailscale.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The original KUAL extension is also MIT.
+[MIT](LICENSE)

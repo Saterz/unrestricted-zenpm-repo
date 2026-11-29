@@ -1,0 +1,18 @@
+# Sumpuzzle plugin for KOReader
+# https://github.com/TomasDiLeo/sumpuzzle.koplugin
+# zenpm:auto-scraped
+id=sumpuzzle
+name=Sumpuzzle
+version=source
+description=A basic Sum Number grid puzzle for Kindle.
+author=TomasDiLeo
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/TomasDiLeo/sumpuzzle.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/sumpuzzle.koplugin/README.md
+readme_hash=9a0d2db43a43f1bc8c7fd4126910dd2c8a8648d7
+source_type=source
+source_url=https://codeload.github.com/TomasDiLeo/sumpuzzle.koplugin/zip/refs/heads/main

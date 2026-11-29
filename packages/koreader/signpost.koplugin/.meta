@@ -1,0 +1,23 @@
+# Signpost plugin for KOReader
+# https://github.com/t2ym5u/signpost.koplugin
+# zenpm:auto-scraped
+id=signpost
+name=Signpost
+version=1.3.5
+description=KOReader plugin: signpost
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/signpost.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:16:59Z
+readme_url=packages/koreader/signpost.koplugin/README.md
+readme_hash=c3860e985856607b6cc99f27b0b6d60183491b9f
+release_notes_url=packages/koreader/signpost.koplugin/RELEASE_NOTES.md
+release_notes_hash=f86ae0b7a260c0d1bb963cf9c78ac5d6bdecdc9d69cdc45dd52f6e3fead11e4f
+releases=[{"tag_name":"v1.3.5","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.3.5/signpost.koplugin.zip","size":162299,"digest":"sha256:8a7bddce3a7c6a0aadd927bdad75a5a62488eed48cb9f06f3d40c6b632eae0fe"}],"name":"v1.3.5"},{"tag_name":"v1.3.4","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.3.4/signpost.koplugin.zip","size":157176,"digest":"sha256:cc16130c5808829433273189d34c53abb4305c92341f9a0d0a09580a18d79846"}],"name":"v1.3.4"},{"tag_name":"v1.3.3","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.3.3/signpost.koplugin.zip","size":155050,"digest":"sha256:a9f30a4d6c7122241b5af0f1a3827267e175618b820a4a143233ce4d988ea615"}],"name":"v1.3.3"},{"tag_name":"v1.3.2","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.3.2/signpost.koplugin.zip","size":152594,"digest":"sha256:6dcb8d970aba013c7bc2c9fffaac8a21741de093432747b7bac136c735cbbead"}],"name":"v1.3.2"},{"tag_name":"v1.3.1","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.3.1/signpost.koplugin.zip","size":151011,"digest":"sha256:d28d015ee39ece8596075e64e81c6cf5b5ef8633ffaadad365ac955dc212fa2f"}],"name":"v1.3.1"},{"tag_name":"v1.3.0","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.3.0/signpost.koplugin.zip","size":140650,"digest":"sha256:bdfb4e8caedc1305b416b4c014c8f31dfe3735bac194681b90c350be610dd1a2"}],"name":"v1.3.0"},{"tag_name":"v1.2.1","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.2.1/signpost.koplugin.zip","size":139706,"digest":"sha256:d54da3aa32d2cf84faf5f1f7357d0c9aaf4128524996af4709db14ce43f19794"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.2.0/signpost.koplugin.zip","size":132331,"digest":"sha256:5a0bc7237c61709eb0858c97e2c54246fdab3eeeb04986ad199c92f3a1ba7d48"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.1.0/signpost.koplugin.zip","size":129885,"digest":"sha256:08a4f58e5a193857321a32157545f02513d875ebacee0aefaa583991d0bb2650"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.0.3/signpost.koplugin.zip","size":126544,"digest":"sha256:c4094195ed764954f7f6ea39f33948c1b255a526b95d5bd8c78d3d6175dd2ff0"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.0.2/signpost.koplugin.zip","size":121713,"digest":"sha256:95971fd61ddc67268f7a767f25ecaa61148cb07f593a78d0c5171369a4bd017b"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.0.1/signpost.koplugin.zip","size":114005,"digest":"sha256:d81ac5e1161189d7bf9d041382956cff998a4426f5363b27a3ee59b8126c5177"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"signpost.koplugin.zip","url":"https://github.com/t2ym5u/signpost.koplugin/releases/download/v1.0.0/signpost.koplugin.zip","size":105484,"digest":"sha256:0492a28c2019884e0e2e2da95f219a2cb13a12870fc7890a2c10c0e7584f1eff"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=signpost.koplugin.zip
+size=162299

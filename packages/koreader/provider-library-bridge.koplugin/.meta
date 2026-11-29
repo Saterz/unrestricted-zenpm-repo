@@ -1,0 +1,18 @@
+# Provider Library Bridge plugin for KOReader
+# https://github.com/zjsycwmrbig/provider-library-bridge.koplugin
+# zenpm:auto-scraped
+id=provider-library-bridge
+name=Provider Library Bridge
+version=source
+description=Bridge cached books from online reading plugins into KOReader’s local library.
+author=zjsycwmrbig
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/zjsycwmrbig/provider-library-bridge.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/provider-library-bridge.koplugin/README.md
+readme_hash=368f73f2adc42c3647ec5ffdfe88c17434d2905e
+source_type=source
+source_url=https://codeload.github.com/zjsycwmrbig/provider-library-bridge.koplugin/zip/refs/heads/main

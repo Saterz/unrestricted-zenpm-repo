@@ -1,0 +1,23 @@
+# Chartingsleepscreen Koplugin plugin for KOReader
+# https://github.com/tadeasf/chartingsleepscreen_koplugin
+# zenpm:auto-scraped
+id=chartingsleepscreen-koplugin
+name=Chartingsleepscreen Koplugin
+version=1.0.0
+description=KOReader plugin for PocketBook: renders your reading stats (signature, now-reading, recent books, streaks) onto the sleep/lock screen as an on-device grayscale image.
+author=tadeasf
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/tadeasf/chartingsleepscreen_koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-08T18:18:23Z
+readme_url=packages/koreader/chartingsleepscreen-koplugin.koplugin/README.md
+readme_hash=2607c99146040ad7c91151dd84e74cd6e5b8a596
+release_notes_url=packages/koreader/chartingsleepscreen-koplugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=d8360d85161cd4aa0b425da9bf22989a53d6105761c44a7f5c47e2f50c8885ed
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"chartingsleepscreen.koplugin.zip","url":"https://github.com/tadeasf/chartingsleepscreen_koplugin/releases/download/v1.0.0/chartingsleepscreen.koplugin.zip","size":15689,"digest":"sha256:daa3784393d8073de9ef1d8641e922df1b69672c0b76d6de88748860dad371c3"}],"name":"v1.0.0 — first release"}]
+source_type=release
+source_asset=chartingsleepscreen.koplugin.zip
+size=15689

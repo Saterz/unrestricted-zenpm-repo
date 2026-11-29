@@ -2,6 +2,8 @@
 
 A KOReader plugin that implements a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server, enabling AI assistants to interact with your e-books in real-time.
 
+**[Website and guides](https://laughedelic.github.io/mcp.koplugin/)**: a short demo, setup with pictures, and what you can ask.
+
 <details><summary>What is MCP?</summary>
 
 The Model Context Protocol (MCP) is an open standard that enables AI assistants to securely connect to external data sources and tools. This plugin implements an MCP server that exposes your KOReader book content and functionality to compatible AI assistants.
@@ -13,12 +15,9 @@ The Model Context Protocol (MCP) is an open standard that enables AI assistants 
 - **Book Content Access**: AI assistants can read your current book's content at different scopes (current page, chapter, specific page ranges)
 - **Metadata Retrieval**: Access book metadata including title, author, reading progress, and statistics
 - **Interactive Tools**: Search within books, navigate to pages, get table of contents, add highlights and notes
-- **Resource Subscriptions**: Subscribe to resources and receive automatic notifications when they change (page turns, book changes)
-- **Client Features** (MCP 2025-03-26): 
-  - **Sampling**: Server can request LLM completions from the client
-  - **Elicitation**: Server can request user input (confirmations, text input, choices)
-  - **Logging**: Server can send log messages to the client
-- **Secure Local Network**: Server binds to your local network only
+- **Any modern MCP client**: Speaks both stateless MCP (2026-07-28) and the earlier handshake-based versions (2025-03-26 to 2025-11-25) on the same endpoint
+- **Asks you when it matters**: With clients that support elicitation (e.g. Claude), the server asks you before overwriting a note you already wrote
+- **Local Network Protection**: Requests from web pages on other sites are rejected (Origin validation against DNS rebinding)
 - **Cloud Relay**: Access your e-reader from anywhere via a cloud relay
 
 ### Why not just use the [KOAssistant plugin](https://github.com/zeeyado/koassistant.koplugin)?
@@ -55,6 +54,16 @@ Use the [App Store plugin](https://github.com/omer-faruq/appstore.koplugin) (or 
 
 To update, repeat the steps above with the latest version.
 
+### Over Wi-Fi (for testing a branch)
+
+Turn on KOReader's SSH server (**⚙️ Settings → Network → SSH server**, port 2222) and add your public key to `koreader/settings/SSH/authorized_keys`. Then, from a checkout of the branch you want:
+
+```sh
+scripts/push-to-device.sh <reader-ip>
+```
+
+It finds KOReader's folder on Kobo, Kindle, Android and PocketBook, or takes the folder as a second argument. Restart KOReader afterwards (**Menu → Exit → Restart KOReader**).
+
 ## Usage
 
 ### Starting the Server
@@ -72,7 +81,6 @@ To update, repeat the steps above with the latest version.
    - **Idle timeout**: Set inactivity period before auto-stopping the server.  
       <sub>When the idle timeout is enabled, you'll see a warning notification 5 seconds before the server stops. Tap the notification to reset the idle timer and keep the server alive.</sub>
 
-   - **Turn off WiFi on idle timeout**: Save battery by disabling WiFi when server stops due to idle timeout
 3. Switch between local and cloud relay modes:
     - **Local mode**: Server listens on local network only
     - **Cloud relay**: Enable to use the cloud relay for remote access
@@ -83,13 +91,23 @@ To update, repeat the steps above with the latest version.
 
 ### Connecting an AI Assistant
 
-Check the **MCP server status** in the Tools menu for the MCP server address. Use this address to configure your AI assistant or MCP client (e.g., Claude Desktop, Claude Mobile).
+Check the **MCP server status** in the Tools menu for the MCP server address. Use this address to configure your AI assistant or MCP client (e.g., Claude or Gemini).
 
 #### Claude
 
 1. Go to **Settings → Connectors → Add custom connector**, or just us this link: https://claude.ai/settings/connectors?modal=add-custom-connector.
 2. Enter the name (e.g., "KOReader") and the MCP server URL.
-3. Open a new chat and in the ➕ menu you should see the new connector available. You can either add resources to the context, or ask it to use tools to fetch data from your book.
+3. When Claude opens the relay's sign-in page, open **MCP server → Connect an AI app** on the reader and enter the 6-digit code it shows.
+4. Open a new chat and in the ➕ menu you should see the new connector available. You can either add resources to the context, or ask it to use tools to fetch data from your book.
+
+#### Gemini
+
+1. Go to **Settings → Developer mode → Create new** (app).
+2. Paste the MCP server URL (with the cloud relay, it is `https://mcp-relay.laughedelic.workers.dev/mcp`) and follow the pairing step: open **MCP server → Connect an AI app** on the reader and enter the 6-digit code on the relay's sign-in page.
+3. Start a chat and ask about the book you're reading.
+
+> [!NOTE]
+> KOReader has to be running with a book open and the MCP server on while you chat.
 
 ### Chatting About Your Book
 
@@ -129,7 +147,7 @@ The plugin exposes these resources:
 #### Library Resources
 | Resource URI             | Description                          |
 | ------------------------ | ------------------------------------ |
-| `library://books`        | List of all books in the library     |
+| `library://books`        | Books you have opened, with progress |
 | `library://collections`  | Book collections/shelves             |
 | `library://history`      | Reading history                      |
 | `library://books/{path}` | Metadata for a specific book by path |
@@ -145,14 +163,14 @@ The plugin provides these callable tools:
 | `read_pages`          | Read text from specific pages or chapters                                    | `pages` (e.g., "5" or "10-15"), `chapter` (index)                          |
 | `search_book`         | Search for text in the book                                                  | `query`, `case_sensitive` (optional)                                       |
 | `goto_page`           | Navigate to a specific page                                                  | `page`                                                                     |
-| `annotate`            | Add highlight or note to text                                                | `note` (optional), `text` (optional), `start` (optional), `end` (optional) |
+| `annotate`            | Add highlight or note to text (EPUB, FB2, PDF, DjVu...)                      | `note`, `note_format`, `text`, `start`, `end`, `if_note_exists` (all optional) |
 
 #### Tool Annotations
 
 All tools include [MCP annotations](https://modelcontextprotocol.io/docs/concepts/tools#tool-annotations) to help AI assistants understand their behavior:
 
 - `readOnlyHint`: Tools like `get_reading_context`, `get_book_metadata`, `read_pages`, `search_book` are read-only
-- `destructiveHint`: The `annotate` tool modifies the document (false for destructive, but still modifying)
+- `destructiveHint`: The `annotate` tool is marked destructive, because with `if_note_exists = "replace"` it can overwrite an existing note
 - `idempotentHint`: Multiple calls with the same parameters produce the same result
 - `openWorldHint`: Whether the tool interacts with external entities
 
@@ -171,33 +189,23 @@ Prompts are pre-defined conversation starters for common reading companion inter
 | `translate` | Translate       | Translate text to another language                            |
 | `recommend` | Recommend Books | Get personalized book recommendations                         |
 
-### Server-Initiated Features (MCP 2025-03-26)
+### Protocol Versions
 
-The plugin supports advanced MCP features that enable the server to communicate back to the client:
+| Client speaks            | How it connects                                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------------------------------ |
+| 2026-07-28 (stateless)   | Every request carries its version and capabilities in `_meta`; `server/discover` describes the server |
+| 2025-03-26 to 2025-11-25 | `initialize` handshake; the server answers with the client's version                                    |
 
-#### Resource Notifications
+Clients that speak both try 2026-07-28 first and fall back automatically.
 
-When clients subscribe to resources (e.g., `book://current/page`), the server automatically sends notifications when:
-- The current page changes
-- The book changes (open/close)
-- Selected text changes
+### Elicitation
 
-This enables real-time awareness of what the user is reading.
+On 2026-07-28 clients that declare form elicitation, `annotate` asks the user before changing a note that already exists (replace it, add below it, or keep it). The question travels inside the tool result (an `input_required` result, the protocol's multi round-trip request pattern) and the client retries the call with the answer, so it works through the cloud relay without any extra channel. With other clients, the tool doesn't touch the note and asks the AI to check with you and call again with `if_note_exists`.
 
-#### Logging
+### Not Supported
 
-The server can send log messages to the client at various levels:
-`debug`, `info`, `notice`, `warning`, `error`, `critical`, `alert`, `emergency`
-
-Clients can set the minimum log level via `logging/setLevel`.
-
-#### Sampling & Elicitation (Prepared for Future Use)
-
-The infrastructure is in place for server-initiated requests:
-- **Sampling**: Request LLM completions from the client
-- **Elicitation**: Request user confirmations, text input, or choices from forms
-
-These features require client support and are ready for when MCP clients implement them.
+- **Sampling and server logging**: deprecated in MCP 2026-07-28 and not implemented.
+- **Live change notifications** (page turns, book changes): planned through the 2026-07-28 `subscriptions/listen` stream. Until then the server doesn't advertise resource subscriptions, so clients don't wait for updates that never arrive.
 
 
 ## Local & Remote Modes
@@ -206,7 +214,7 @@ These features require client support and are ready for when MCP clients impleme
 
 In local mode, the MCP server runs on your e-reader and listens for connections on your local network (WiFi). This would be the default mode, but unfortunately some AI clients (most notably Claude Mobile) cannot connect to local network addresses and require a fully remote-accessible server.
 
-**Current limitations**: Server-initiated features (resource notifications, logging) are not yet available in local mode because HTTP is request/response only. These features work fully in remote mode via the cloud relay. See [PR #8](https://github.com/laughedelic/mcp.koplugin/pull/8) for work-in-progress on adding bidirectional communication via long-polling.
+The server accepts requests on `/` and `/mcp`. Requests carrying an `Origin` header are accepted only from `localhost` or the e-reader's own address, so a web page you open can't reach your library through your browser. Local mode has no authentication, so use it only on networks you trust.
 
 So for now this mode is kept for testing and limited use with compatible clients. I've tested it with GitHub Copilot with this configuration (replace `LOCAL_IP`):
 
@@ -232,43 +240,42 @@ graph LR
   B --> A
 ```
 
-1. **On first connection**, your e-reader generates a device ID (based on your device type) and a random 6-digit passcode
-2. The passcode is hashed (SHA-256) and sent to the relay — the plaintext passcode never leaves your device
-3. The relay assigns a unique URL for your device
-4. Your e-reader displays the passcode to you (save it!)
-5. You configure your AI assistant with the URL and authenticate via the OAuth login screen using the passcode
-6. AI clients exchange the authorization code for a short-lived access token
+1. **On first connection**, your e-reader generates a device ID (based on your device type) and a random device secret, and registers with the relay
+2. Your e-reader shows the relay URL and a one-time 6-digit **pairing code**
+3. You add the URL as a connector in your AI app and enter the code on the relay's sign-in page
+4. The AI app exchanges the authorization for a short-lived access token; the code is used up
 
 #### Authentication Flow
 
-When you first start the MCP server in remote mode, you'll see:
-- The **relay URL**
-- Your **device ID**
-- Your unique **6-digit passcode**
-- Instructions for connecting your AI assistant
+When you first start the MCP server in remote mode, you'll see the **relay URL** and a **pairing code**. To connect another app later, use **Connect an AI app** in the MCP settings menu (**Settings → Network → MCP server**). Each code works once, for 10 minutes. Once an app signs in, the reader closes the code and tells you which app connected.
+
+**Connected apps** in the same menu lists the AI apps that can reach your reader. Tap one to disconnect it.
 
 The relay uses OAuth 2.1 Authorization Code flow with PKCE, so MCP clients that support OAuth will handle authentication automatically.
 
-> [!TIP]
-> You can view your credentials in the MCP settings menu (**Settings → Network → MCP server**)
+> [!NOTE]
+> With an older or self-hosted relay that doesn't support pairing codes, the plugin shows a device ID and a permanent 6-digit passcode instead, which you enter on the sign-in page.
 
 > [!IMPORTANT]
-> The relay is just a bridge forwarding requests between your e-reader and AI clients. It does not store any book content or personal data. The relay never receives your actual passcode — only its hash.
+> The relay is just a bridge forwarding requests between your e-reader and AI clients. It does not store book content, highlights or notes; it keeps only what it needs to route and authorize requests (see the [privacy policy](PRIVACY.md)).
 
-The relay implementation is open source: [mcp-relay-cloudflare](https://github.com/laughedelic/mcp-relay-cloudflare). You can deploy your own instance for full control. By default, plugin uses the relay I deployed for myself. I'll be sharing it as long as it's within the free tier limits.
+The relay implementation is open source: [koreader-mcp-cloud-relay](https://github.com/laughedelic/koreader-mcp-cloud-relay). You can deploy your own instance for full control. By default, plugin uses the relay I deployed for myself. I'll be sharing it as long as it's within the free tier limits.
 
 #### Security
 
-- **Zero-knowledge passcode**: Passcode is generated locally and only the SHA-256 hash is sent to the relay
-- **OAuth 2.1 Authorization Code + PKCE**: MCP clients authenticate via the /authorize login screen using your device ID + passcode, then exchange a code for a token
+- **One-time pairing codes**: A code works once and expires after 10 minutes; only your e-reader can request one (with its device secret), and the relay limits wrong guesses. Once the reader requests its first pairing code, the old permanent passcode stops working for new sign-ins
+- **OAuth 2.1 Authorization Code + PKCE**: MCP clients authenticate via the /authorize sign-in page, then exchange a code for a token
+- **Revocable**: Disconnect any AI app from **Connected apps** on the reader
 - **Short-lived tokens**: Access tokens expire in 1 hour
 - **Audience validation**: Tokens are bound to your specific device
-- All traffic is encrypted (HTTPS)
+- All traffic is encrypted (HTTPS), and the plugin verifies the relay's certificate and host name before sending its credentials. If your e-reader's clock is far off, the check fails; fix the date and time. For a development relay with a self-signed certificate, set `mcp_relay_tls_verify = false` in KOReader's `settings.reader.lua`
 - The relay doesn't store any book content, only forwards authenticated requests
-- You can reset your device ID and passcode anytime from the settings menu
+- **Device secret** (needs an up-to-date relay): Your e-reader also generates a random secret that authenticates its connection to the relay, so knowing your device ID is not enough to receive your requests. The relay never forwards your AI client's access token to the e-reader. An older self-hosted relay ignores the secret, lets anyone who knows the device ID poll, and forwards the client's `Authorization` header, so the plugin shows a warning when the relay doesn't confirm the secret
+- You can reset your device ID anytime from the settings menu
 
-> [!WARNING]
-> Current implementation does not implement SSL certificate verification for the relay server 
+#### Privacy
+
+See [PRIVACY.md](PRIVACY.md) for what the public relay stores and how to delete it.
 
 ## References
 

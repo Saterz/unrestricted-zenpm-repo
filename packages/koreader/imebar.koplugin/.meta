@@ -1,0 +1,23 @@
+# Imebar plugin for KOReader
+# https://github.com/eznas/imebar.koplugin
+# zenpm:auto-scraped
+id=imebar
+name=Imebar
+version=0.6.12
+description=
+author=eznas
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/eznas/imebar.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-29T04:58:58Z
+readme_url=packages/koreader/imebar.koplugin/README.md
+readme_hash=d03d5a6dfe8030478e1f9dbb9cbcebb3d1320203
+release_notes_url=packages/koreader/imebar.koplugin/RELEASE_NOTES.md
+release_notes_hash=9094bb868e24b82389e081f2f09a70e6f220c2b94307fbeec4cedf53a8fce107
+releases=[{"tag_name":"v0.6.12","assets":[{"name":"imebar.koplugin-v0.6.12.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.12/imebar.koplugin-v0.6.12.zip","size":46210,"digest":"sha256:d8e7fff39d4437acc54c32df1aabc0fbbb80361f72adc83bb5b974750fa03a62"}],"name":"v0.6.12"},{"tag_name":"v0.6.11","assets":[{"name":"imebar.koplugin-v0.6.11.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.11/imebar.koplugin-v0.6.11.zip","size":45338,"digest":"sha256:084aa6cc021c2d6ed40808ef39b386e79e96e05589a96243f644ee2cffde1ba8"}],"name":"v0.6.11"},{"tag_name":"v0.6.10","assets":[{"name":"imebar.koplugin-v0.6.10.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.10/imebar.koplugin-v0.6.10.zip","size":46008,"digest":"sha256:80487f2d52cdcd0b6e33a9e95b7d3e86aa9aa8e2318667893ce6eee98f4d8510"}],"name":"v0.6.10"},{"tag_name":"v0.6.9","assets":[{"name":"imebar.koplugin-v0.6.9.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.9/imebar.koplugin-v0.6.9.zip","size":45679,"digest":"sha256:cb9840ba9625ce3acf5df154f4591ba0c3d360795ba68a9de3322093a022519c"}],"name":"v0.6.9"},{"tag_name":"v0.6.8","assets":[{"name":"imebar.koplugin-v0.6.8.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.8/imebar.koplugin-v0.6.8.zip","size":45333,"digest":"sha256:531d2794099edfafa24e800ec86f8b052d65e14eed2de1e3a4abb2af0a23be1b"}],"name":"v0.6.8"},{"tag_name":"v0.6.7","assets":[{"name":"imebar.koplugin-v0.6.7.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.7/imebar.koplugin-v0.6.7.zip","size":45242,"digest":"sha256:9f5017222b5aebccfa6ddce259919a8980f1553b3eb664851eab96a8dd7c3a43"}],"name":"v0.6.7"},{"tag_name":"v0.6.6","assets":[{"name":"imebar.koplugin-v0.6.6.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.6/imebar.koplugin-v0.6.6.zip","size":45144,"digest":"sha256:324b680a5d921b64572426f08306608a07d73cbcf629af676b589966ed00ba4f"}],"name":"v0.6.6"},{"tag_name":"v0.6.5","assets":[{"name":"imebar.koplugin-v0.6.5.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.5/imebar.koplugin-v0.6.5.zip","size":45055,"digest":"sha256:31527751f68b4cba1140496d7f0a224d776fb81ac5f155dc3e3b380c4de8f47d"}],"name":"v0.6.5"},{"tag_name":"v0.6.4","assets":[{"name":"imebar.koplugin-v0.6.4.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.4/imebar.koplugin-v0.6.4.zip","size":42718,"digest":"sha256:c60691efddddf8a6c50fa2edfd615dc11138c28f8e89a86f17dbeb5aa959d27c"}],"name":"v0.6.4"},{"tag_name":"v0.6.3","assets":[{"name":"imebar.koplugin-v0.6.3.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.3/imebar.koplugin-v0.6.3.zip","size":42455,"digest":"sha256:0560f130642f319ee25984ddd27256da6a9d6458d8058725263a5b8821ce3871"}],"name":"v0.6.3"},{"tag_name":"v0.6.2","assets":[{"name":"imebar.koplugin-v0.6.2.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.2/imebar.koplugin-v0.6.2.zip","size":41322,"digest":"sha256:31b25ffba2dac2af86c0f9a3ec861c788df22d36df786e94cf4373c38d90b9ce"}],"name":"v0.6.2"},{"tag_name":"v0.6.1","assets":[{"name":"imebar.koplugin-v0.6.1.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.1/imebar.koplugin-v0.6.1.zip","size":41257,"digest":"sha256:20ec5d51531f1b7b3f7d661a2f1f0755e943785cfcc06905d0efa61ce73da3fc"}],"name":"v0.6.1"},{"tag_name":"v0.6.0","assets":[{"name":"imebar.koplugin-v0.6.0.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.6.0/imebar.koplugin-v0.6.0.zip","size":36652,"digest":"sha256:10f3a390a426c912bc875f3ed3d785d9fa94e191a110cd4190e3da17dead9331"}],"name":"v0.6.0"},{"tag_name":"v0.5.3","assets":[{"name":"imebar.koplugin-v0.5.3.zip","url":"https://github.com/eznas/imebar.koplugin/releases/download/v0.5.3/imebar.koplugin-v0.5.3.zip","size":32837,"digest":"sha256:8c45f6dcc9f1a1ea5383a35cb187af44d16f9a07d3510d352058b8dc415a12a3"}],"name":"v0.5.3"}]
+source_type=release
+source_asset=imebar.koplugin-v0.6.12.zip
+size=46210

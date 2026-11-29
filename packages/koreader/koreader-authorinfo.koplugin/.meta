@@ -1,0 +1,23 @@
+# Koreader Authorinfo plugin for KOReader
+# https://github.com/SandaruLJ/koreader-authorinfo
+# zenpm:auto-scraped
+id=koreader-authorinfo
+name=Koreader Authorinfo
+version=1.1.0
+description=KOReader plugin for browsing the library by authors, with support for looking up and displaying author images and bios.
+author=SandaruLJ
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/SandaruLJ/koreader-authorinfo
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-31T09:23:23Z
+readme_url=packages/koreader/koreader-authorinfo.koplugin/README.md
+readme_hash=b6fa1d63132ffb4182b1c3ea8ac2a40974a915da
+release_notes_url=packages/koreader/koreader-authorinfo.koplugin/RELEASE_NOTES.md
+release_notes_hash=731425549e1897b412766b97ce83494d05679267d5372798a25c5527dc16a6a6
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"authorinfo.koplugin.zip","url":"https://github.com/SandaruLJ/koreader-authorinfo/releases/download/v1.1.0/authorinfo.koplugin.zip","size":62466,"digest":"sha256:bc293399a2226f6ca115d3a03c7c76f71283927115ac3d909870815ffa81c8be"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"authorinfo.koplugin.zip","url":"https://github.com/SandaruLJ/koreader-authorinfo/releases/download/v1.0.0/authorinfo.koplugin.zip","size":61018,"digest":"sha256:e998d6fb018b2eedf3b7503c22db95061c8cd509cbfd7b711fca66665cb4d42b"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=authorinfo.koplugin.zip
+size=62466

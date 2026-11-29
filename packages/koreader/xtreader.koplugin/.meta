@@ -1,0 +1,18 @@
+# Xtreader plugin for KOReader
+# https://github.com/hhoangg/xtreader.koplugin
+# zenpm:auto-scraped
+id=xtreader
+name=Xtreader
+version=source
+description=KOReader client for xtreader: syncs books, reading position, reading statistics and sleep-screen wallpapers across every reader on one account. Pairs by QR with no password typed into the device.
+author=hhoangg
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/hhoangg/xtreader.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/xtreader.koplugin/README.md
+readme_hash=4223487cc9e891a6e1107b28b05a2de6c75a6cb0
+source_type=source
+source_url=https://codeload.github.com/hhoangg/xtreader.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Lazierlibrarian plugin for KOReader
+# https://github.com/Inku0/lazierlibrarian.koplugin
+# zenpm:auto-scraped
+id=lazierlibrarian
+name=Lazierlibrarian
+version=source
+description=KOReader plugin for adding books to LazyLibrarian and downloading them
+author=Inku0
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Inku0/lazierlibrarian.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/lazierlibrarian.koplugin/README.md
+readme_hash=c1e4e0c61104852c891f1c71875f7b143628cc8c
+source_type=source
+source_url=https://codeload.github.com/Inku0/lazierlibrarian.koplugin/zip/refs/heads/main

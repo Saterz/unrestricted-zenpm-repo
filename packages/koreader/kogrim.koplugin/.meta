@@ -1,0 +1,23 @@
+# Kogrim plugin for KOReader
+# https://github.com/sam-don/kogrim.koplugin
+# zenpm:auto-scraped
+id=kogrim
+name=Kogrim
+version=0.2.0
+description=
+author=sam-don
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/sam-don/kogrim.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-11T11:21:22Z
+readme_url=packages/koreader/kogrim.koplugin/README.md
+readme_hash=039480327c87deb43d19c98c7e42ae845747633d
+release_notes_url=packages/koreader/kogrim.koplugin/RELEASE_NOTES.md
+release_notes_hash=27c1d089554491f976eb5f77d36864d654593df468ccaa88f2d0676f0e8f4b86
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"kogrim.koplugin-v0.2.0.zip","url":"https://github.com/sam-don/kogrim.koplugin/releases/download/v0.2.0/kogrim.koplugin-v0.2.0.zip","size":96633,"digest":"sha256:1a4f46aab237f6f6e5acf09b65a813429a513e4a0fa395109895571c0de960a5"}],"name":"v0.2.0"}]
+source_type=release
+source_asset=kogrim.koplugin-v0.2.0.zip
+size=96633

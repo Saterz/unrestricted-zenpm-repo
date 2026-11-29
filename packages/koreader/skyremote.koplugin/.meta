@@ -1,0 +1,18 @@
+# Skyremote plugin for KOReader
+# https://github.com/mangowini/skyremote.koplugin
+# zenpm:auto-scraped
+id=skyremote
+name=Skyremote
+version=source
+description=a sky remote for koreader. UNDER DEVELOPMENT who knows if this will work
+author=mangowini
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mangowini/skyremote.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/skyremote.koplugin/README.md
+readme_hash=02ead70c3262b7308ace1864235c4624846be1b9
+source_type=source
+source_url=https://codeload.github.com/mangowini/skyremote.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Personalinfo plugin for KOReader
+# https://github.com/brneor/personalinfo.koplugin
+# zenpm:auto-scraped
+id=personalinfo
+name=Personalinfo
+version=1.2.0
+description=Make your e-reader identifiable. Add your name, contact details, and a custom recovery message to your ZenOS Home screen in KOReader.
+author=brneor
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/brneor/personalinfo.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-12T16:43:10Z
+readme_url=packages/koreader/personalinfo.koplugin/README.md
+readme_hash=303a25755014f69895179a05e833172faff53c1d
+release_notes_url=packages/koreader/personalinfo.koplugin/RELEASE_NOTES.md
+release_notes_hash=336a229b9faf02a3e779cb5cb8778a35bf88c66f7d86f141a3dbacc71f2d8c83
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"personalinfo.koplugin-v1.2.0.zip","url":"https://github.com/brneor/personalinfo.koplugin/releases/download/v1.2.0/personalinfo.koplugin-v1.2.0.zip","size":4785,"digest":"sha256:498578b5152b6d00b77ef7ad8f0b9ad04da011643b814a395c5172e1759e908f"}],"name":"v1.2.0"}]
+source_type=release
+source_asset=personalinfo.koplugin-v1.2.0.zip
+size=4785

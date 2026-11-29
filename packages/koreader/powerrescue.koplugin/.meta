@@ -1,0 +1,18 @@
+# Powerrescue plugin for KOReader
+# https://github.com/medio4/powerRescue.koplugin
+# zenpm:auto-scraped
+id=powerrescue
+name=Powerrescue
+version=source
+description=KOReader plugin for Kobo: hold power 3 s to stop stuck tasks and return to the library
+author=medio4
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/medio4/powerRescue.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/powerrescue.koplugin/README.md
+readme_hash=3ca221d9a83513b71ac74c22a6d41b8fb4e7f174
+source_type=source
+source_url=https://codeload.github.com/medio4/powerRescue.koplugin/zip/refs/heads/main

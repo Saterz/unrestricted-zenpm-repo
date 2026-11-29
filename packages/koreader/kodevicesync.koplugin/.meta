@@ -1,0 +1,23 @@
+# Kodevicesync plugin for KOReader
+# https://github.com/theryanmc/kodevicesync.koplugin
+# zenpm:auto-scraped
+id=kodevicesync
+name=Kodevicesync
+version=1.0.0
+description=KOReader plugin: sync your plugins, patches, fonts and style tweaks across devices via a self-hosted KODeviceSync server
+author=theryanmc
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/theryanmc/kodevicesync.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-05T17:07:29Z
+readme_url=packages/koreader/kodevicesync.koplugin/README.md
+readme_hash=193143815ed4e849ee9ccaa14ffbb17e46e88940
+release_notes_url=packages/koreader/kodevicesync.koplugin/RELEASE_NOTES.md
+release_notes_hash=8959bd5b5979a9e0a760e625867dd55a2dc00222702a60a823cacd48902950e7
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"kodevicesync.koplugin.zip","url":"https://github.com/theryanmc/kodevicesync.koplugin/releases/download/v1.0.0/kodevicesync.koplugin.zip","size":8932,"digest":"sha256:4f563e351cd927504847f47f5491e4ca4b5ea2af5e0408c09bdfa4bea99284ac"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=kodevicesync.koplugin.zip
+size=8932

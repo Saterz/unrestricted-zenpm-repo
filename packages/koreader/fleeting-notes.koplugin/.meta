@@ -1,0 +1,18 @@
+# Fleeting Notes plugin for KOReader
+# https://github.com/monch1962/fleeting-notes.koplugin
+# zenpm:auto-scraped
+id=fleeting-notes
+name=Fleeting Notes
+version=source
+description=Plugin for KOreader to allow it to be used to capture 'fleeting notes', then sync them to something like Obsidian later
+author=monch1962
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/monch1962/fleeting-notes.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/fleeting-notes.koplugin/README.md
+readme_hash=bd23f4d30a4863502faa82e78fd0c45446ad1240
+source_type=source
+source_url=https://codeload.github.com/monch1962/fleeting-notes.koplugin/zip/refs/heads/main

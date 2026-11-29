@@ -1,0 +1,16 @@
+# Zlibrary To Kindle plugin for KOReader
+# https://github.com/Michael231234/zlibrary-to-kindle
+# zenpm:auto-scraped
+id=zlibrary-to-kindle
+name=Zlibrary To Kindle
+version=source
+description=Send Z-Library books to Kindle with one command using Claude Code and Z-Library eAPI
+author=Michael231234
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Michael231234/zlibrary-to-kindle
+stars=1
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/Michael231234/zlibrary-to-kindle/zip/refs/heads/master

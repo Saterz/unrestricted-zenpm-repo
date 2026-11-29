@@ -1,0 +1,23 @@
+# Lardo plugin for KOReader
+# https://github.com/ArturZurawski/lardo.koplugin
+# zenpm:auto-scraped
+id=lardo
+name=Lardo
+version=1.1.2
+description=Lardo is a KOReader plugin that downloads recipes from a Mealie server and shows them on the e-reader.
+author=ArturZurawski
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/ArturZurawski/lardo.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-25T21:18:40Z
+readme_url=packages/koreader/lardo.koplugin/README.md
+readme_hash=0c58f7a9b9a62d4a59a4881a0e7396cd76fdc30d
+release_notes_url=packages/koreader/lardo.koplugin/RELEASE_NOTES.md
+release_notes_hash=e4eb66b6629293514dac7d9973236429d2543ad16ac9ba099fb01323c5307342
+releases=[{"tag_name":"v1.1.2","assets":[{"name":"lardo.koplugin.zip","url":"https://github.com/ArturZurawski/lardo.koplugin/releases/download/v1.1.2/lardo.koplugin.zip","size":66579,"digest":"sha256:54eec987b902658bd07f7e79d2c276ddb9acf5070d5e1ac1cc8d3054d6cb3b01"}],"name":"Lardo v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"lardo.koplugin.zip","url":"https://github.com/ArturZurawski/lardo.koplugin/releases/download/v1.1.1/lardo.koplugin.zip","size":69078,"digest":"sha256:59887ce77ea98fa08d6d4e99c866d5554e20b200580279cbf55a890ece694b13"}],"name":"Lardo v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"lardo.koplugin.zip","url":"https://github.com/ArturZurawski/lardo.koplugin/releases/download/v1.1.0/lardo.koplugin.zip","size":69075,"digest":"sha256:4143f7c73b6ec7084ff84870c8f695c14d76d39884d8a6cd5b28ecac5ca1c45e"}],"name":"Lardo v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"lardo.koplugin.zip","url":"https://github.com/ArturZurawski/lardo.koplugin/releases/download/v1.0.0/lardo.koplugin.zip","size":47068,"digest":"sha256:f19d63b5ac526e4d24b889c4c21a7b2c43419f75b8013ee41d1661d79dc499a7"}],"name":"Lardo v1.0.0"}]
+source_type=release
+source_asset=lardo.koplugin.zip
+size=66579

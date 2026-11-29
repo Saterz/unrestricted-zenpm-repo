@@ -1,0 +1,18 @@
+# Lightsout plugin for KOReader
+# https://github.com/TomasDiLeo/lightsout.koplugin
+# zenpm:auto-scraped
+id=lightsout
+name=Lightsout
+version=source
+description=Basic Lights Out game for KoReader.
+author=TomasDiLeo
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/TomasDiLeo/lightsout.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/lightsout.koplugin/README.md
+readme_hash=9d38b0c44d7778f27ee0f652282802aec2750b6f
+source_type=source
+source_url=https://codeload.github.com/TomasDiLeo/lightsout.koplugin/zip/refs/heads/main

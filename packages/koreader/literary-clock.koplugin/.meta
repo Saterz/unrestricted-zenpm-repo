@@ -1,0 +1,23 @@
+# Literary Clock plugin for KOReader
+# https://github.com/readinpixels/literary-clock
+# zenpm:auto-scraped
+id=literary-clock
+name=Literary Clock
+version=source
+description=Literary clock widget for Koreader
+author=readinpixels
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/readinpixels/literary-clock
+stars=3
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.1.1
+prerelease_published_at=2026-11-14T20:54:38Z
+readme_url=packages/koreader/literary-clock.koplugin/README.md
+readme_hash=99c0d2dc994ebea017afe319798433df0d70f521
+prerelease_notes_url=packages/koreader/literary-clock.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=8e0a99f5a382c81b16a6fbdb37454123592d7a941da36d0457758697c6abc98f
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"literaryclock.koplugin-v0.1.1.zip","url":"https://github.com/readinpixels/literary-clock/releases/download/v0.1.1/literaryclock.koplugin-v0.1.1.zip","size":454183,"digest":"sha256:725b22fd6ed038c5b313a121db1ae820243dc0d6fdce13bc172c6323b4cfed21"}],"name":"v0.1.1","prerelease":true},{"tag_name":"v0.1.0","assets":[{"name":"literaryclock.koplugin-v0.1.0.zip","url":"https://github.com/readinpixels/literary-clock/releases/download/v0.1.0/literaryclock.koplugin-v0.1.0.zip","size":444523,"digest":"sha256:ab3aecd586190389646405234d2bdd2f396b36bb69d8df07884c478d09e26396"}],"name":"v0.1.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/readinpixels/literary-clock/zip/refs/heads/main

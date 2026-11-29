@@ -1,0 +1,18 @@
+# Kobrowser plugin for KOReader
+# https://github.com/Saterz/kobrowser.koplugin
+# zenpm:auto-scraped
+id=kobrowser
+name=Kobrowser
+version=source
+description=A fast, private and accessible web browser for KOReader.
+author=Saterz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Saterz/kobrowser.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kobrowser.koplugin/README.md
+readme_hash=f52913ee4e3538c69c4dafababe5ecf6cb8c3e05
+source_type=source
+source_url=https://codeload.github.com/Saterz/kobrowser.koplugin/zip/refs/heads/main

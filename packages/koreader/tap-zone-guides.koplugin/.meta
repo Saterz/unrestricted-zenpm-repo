@@ -1,0 +1,18 @@
+# Tap Zone Guides plugin for KOReader
+# https://github.com/Khady/tap_zone_guides.koplugin
+# zenpm:auto-scraped
+id=tap-zone-guides
+name=Tap Zone Guides
+version=source
+description=Shows margin guides for common tap zones and a diagnostic map of every touch zone registered in KOReader.
+author=Khady
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Khady/tap_zone_guides.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tap-zone-guides.koplugin/README.md
+readme_hash=e6365b08cc1e75c1e81cf6eb9097e51084ca602d
+source_type=source
+source_url=https://codeload.github.com/Khady/tap_zone_guides.koplugin/zip/refs/heads/main

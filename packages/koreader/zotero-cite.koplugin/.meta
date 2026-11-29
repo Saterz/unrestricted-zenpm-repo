@@ -1,0 +1,23 @@
+# Zotero Cite plugin for KOReader
+# https://github.com/jaeusamio/zotero-cite.koplugin
+# zenpm:auto-scraped
+id=zotero-cite
+name=Zotero Cite
+version=0.1.0
+description=KOReader plugin to add references from DOI links or highlighted citations to your Zotero library
+author=jaeusamio
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/jaeusamio/zotero-cite.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-19T19:39:54Z
+readme_url=packages/koreader/zotero-cite.koplugin/README.md
+readme_hash=23a1d895f00797d273af38e875e0e0f81fa6d7f5
+release_notes_url=packages/koreader/zotero-cite.koplugin/RELEASE_NOTES.md
+release_notes_hash=63bee46573db9734454e0d42064724f881e0ee24ca95300495964f1f175cfe40
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"zotero-cite.koplugin-v0.1.0.zip","url":"https://github.com/jaeusamio/zotero-cite.koplugin/releases/download/v0.1.0/zotero-cite.koplugin-v0.1.0.zip","size":10089,"digest":"sha256:5994c3a67db167346f857c5b8ad14b4838732dd97a23f7b45dd3294104fe8fca"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=zotero-cite.koplugin-v0.1.0.zip
+size=10089

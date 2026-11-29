@@ -1,0 +1,23 @@
+# Signal plugin for KOReader
+# https://github.com/rcdri/signal.koplugin
+# zenpm:auto-scraped
+id=signal
+name=Signal
+version=0.1
+description=have you ever been grounded and needed to talk with your friends, use signal on your kindle right now!!! made with 100% claudium
+author=rcdri
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/rcdri/signal.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-23T14:30:27Z
+readme_url=packages/koreader/signal.koplugin/README.md
+readme_hash=1d54719a00c036e9a3ec8cec1f5a74658d09f86d
+release_notes_url=packages/koreader/signal.koplugin/RELEASE_NOTES.md
+release_notes_hash=a57e9a676ed4ea064f988d2525bdbf7bcbe88e6c33a4dfc6238d9e4ba95ff6c3
+releases=[{"tag_name":"v0.1","assets":[{"name":"signal.koplugin-v0.1.zip","url":"https://github.com/rcdri/signal.koplugin/releases/download/v0.1/signal.koplugin-v0.1.zip","size":18432211,"digest":"sha256:c8dfd4500056d5263a37eadd899e5d701e3b4a9ed67cfded1fb6eca517ea7166"}],"name":"Signal for KOReader v0.1"}]
+source_type=release
+source_asset=signal.koplugin-v0.1.zip
+size=18432211

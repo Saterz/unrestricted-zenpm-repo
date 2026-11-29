@@ -1,0 +1,22 @@
+# 20 20 20 plugin for KOReader
+# https://github.com/ajay9634/20-20-20.koplugin
+# zenpm:auto-scraped
+id=20-20-20
+name=20 20 20
+version=0.1.2
+description=A KOReader plugin that helps follow the 20-20-20 eye-rest rule. It runs a background timer while you read, and after the configured interval it shows a fullscreen black rest screen with a countdown...
+author=ajay9634
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/ajay9634/20-20-20.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-04T03:18:40Z
+readme_url=packages/koreader/20-20-20.koplugin/README.md
+readme_hash=5a3305d7761783a73020cc9121ebc3ccf6c59615
+release_notes_url=packages/koreader/20-20-20.koplugin/RELEASE_NOTES.md
+release_notes_hash=8d01ea2812798c8409a7b78a8e5d8800630d1ab1351c3def75dc2d814621ba3d
+releases=[{"tag_name":"0.1.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ajay9634/20-20-20.koplugin/zipball/0.1.2"}],"name":"20-20-20 Timer - Fork (0.1.2)"},{"tag_name":"0.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ajay9634/20-20-20.koplugin/zipball/0.1.1"}],"name":"20-20-20 Timer - Fork"}]
+source_type=source
+source_url=https://codeload.github.com/ajay9634/20-20-20.koplugin/zip/refs/heads/main

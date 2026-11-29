@@ -1,112 +1,45 @@
-# sokoban.koplugin
+# 墨水推箱子 · 神级推箱子游戏
 
-A port of the Sokoban puzzle game (from 1981) for [KOReader](https://github.com/koreader/koreader). 
+适用于 KOReader 的独立插件。当前安装包版本：**0.9.8**。
 
-Comes with the following level sets:
+## 下载
 
-- **Original+Extra levels** (97 levels) by Thinking Rabbit: the level set from the original Sokoban game ([link](http://Sokoban-jd.blogspot.dk/2014/05/the-original-collection.html))
-- **Microban** (155 levels) by David W. Skinner: a beginner-friendly level set ([link](http://www.sneezingtiger.com/sokoban/levelpics/microbanImages.html))
-- **Sasquatch** (50 levels) by David W. Skinner ([link](http://www.sneezingtiger.com/sokoban/levelpics/sasquatchImages.html)).
-- **Microcosmos** (36 levels) by Aymeric du Peloux ([link](http://www.sneezingtiger.com/sokoban/levelpics/microcosmosImages.html))
-- **Minicosmos** (40 levels) by Aymeric du Peloux ([link](http://www.sneezingtiger.com/sokoban/levels/microcosmosText.html))
+[下载 sokoban.koplugin-v0.9.8.zip](downloads/sokoban.koplugin-v0.9.8.zip?raw=true)
 
-**WARNING!** Extremely addictive!
+打开下载页面后，若浏览器没有直接下载，请点击 GitHub 文件页的 **Download raw file**。推荐下载此安装包。GitHub 的 **Code → Download ZIP** 下载的是整个仓库，解压后还需找到其中的 **sokoban.koplugin** 文件夹。
 
-![Screenshot](sokoban_screenshot.png)
+## 功能
 
-## Installation
+- 20 种正式玩法，包括经典推箱、冰面、递归空间、卡牌果岭、管道归流、蛇形回廊、跳子独留与纹样汇流。
+- 包内说明记录正式目录 1204 关、211 章；历史兼容目录另计，不混入正式关数。
+- 关卡说明、撤销、保存进度、积分演示与双路线成长伙伴。
+- 经典推箱、冰面滑箱免费；其他玩法先开放首个可见章节，后续章节需本插件密钥激活。
 
-1. Copy the `sokoban.koplugin` directory into your device's KOReader plugins folder (typically `koreader/plugins`)
+## 解压安装
 
-2. Restart KOReader or reload plugins from the settings menu.
+1. 先确认设备已经安装 KOReader，且能够正常启动。
+2. 完全退出 KOReader。升级前，将旧插件和个人设置、存档备份到电脑。
+3. 在电脑解压 **sokoban.koplugin-v0.9.8.zip**，找到完整的 **sokoban.koplugin** 文件夹。
+4. 用数据线连接设备，把该文件夹复制到 **koreader/plugins/**。升级时替换对应的插件文件夹，保留设置和存档。
+5. 确认最终路径为 **koreader/plugins/sokoban.koplugin/main.lua**；同一层应该还有 **_meta.lua**。不要把 ZIP 直接放进去，也不要多套一层文件夹。
+6. 安全断开设备，重新启动 KOReader，在工具菜单打开 **墨水推箱子 v0.9.8**。
 
-3. Open the **Tools** menu → **Sokoban**.
+本仓库不包含 Kindle 越狱或 KOReader 安装程序。若入口未出现，先核对文件层级、重启，再检查插件管理中是否启用；仍失败时保留 koreader/crash.log 排查。
 
-## Playing
+## 使用方法
 
-| Action | Gesture |
-|--------|---------|
-| Move player | Swipe in any direction or direction keys (keyboard) |
-| Fast move | Tap an empty square |
-| Fast push | Tap a crate, then an empty square |
-| Undo last move | Tap the < button in the toolbar or Ctrl-Z |
-| Restart level  | Tap the *Refresh* button or Ctrl-R |
-| Open level select | Tap the ⚙ button in the title bar or Ctrl-O |
-| Quit | Tap the ✕ in the title bar |
+从“类型 → 章节 → 关卡”选择题目，阅读首次弹出的规则后开始。用方向按钮或滑动操作，具体机关按关卡说明使用。问号免费重看规则，撤销回退一步；演示消耗积分前会显示确认。
 
-Push all boxes onto the target squares to solve the level. Boxes can only be pushed, never pulled, and only one box can be pushed at a time. 
+## 注意事项
 
-The main challenge is planning moves correctly to avoid causing a deadlock, a situation where a box or the player becomes permanently trapped, making the puzzle unsolvable.
+第一次激活需要联网，之后可以离线游玩已授权内容。一个密钥绑定一台设备；网页试玩会占用独立设备授权。升级请保留 KOReader 设置目录中的 sokoban.lua。关卡可解验证不等同于真人难度和平衡性验收。
 
-*Fast move* and *fast push* will speed up playing on touch screens especially on touchscreens. They work only if the move is possible without pushing other boxes.
+## 文件与版本说明
 
-The move and push counts are shown in the toolbar. After solving, you can proceed to the next level or return to the menu.
+- [sokoban.koplugin/](sokoban.koplugin/)：从本次安装包解压得到的插件文件。
+- [完整使用说明](sokoban.koplugin/README.md)：随安装包提供的详细规则、功能和操作说明。
+- [downloads/](downloads/)：原始安装 ZIP 和 SHA-256 校验文件。
 
-## Level select
+本次整理依据安装包内容，并核对已有开发对话；未把对话中的未交付设想当作已实现功能。未修改插件运行代码。包内文档中的历史测试记录属于此前开发记录，本次仅检查文件完整性、安装结构与发布材料，不代表重新完成 Kindle 真机测试。
 
-The level select dialog lets you:
-
-- Choose a **level set** — tap its name to switch (resets to level 1 of that set)
-- Navigate levels with the **◀ / ▶** buttons
-- Tap **Play** to start
-
-If you are stuck on the last level, you can skip it and come back later.
-
-Best scores (moves and pushes) are saved per level and persist across sessions.
-
-## Adding level sets
-
-Level sets are plain Lua files in the `levels/` directory. Each file returns a table:
-
-```lua
-local M = {}
-M.name   = "My Levels"
-M.author = "Author Name"
-M.levels = {
-    [1] = [[
-####
-#@$.#
-####]],
-    -- ...
-}
-return M
-```
-
-Levels use the standard [XSB format](http://www.sokobano.de/wiki/index.php?title=Level_format):
-
-| Character | Meaning |
-|-----------|---------|
-| `#` | Wall |
-| ` ` | Floor |
-| `.` | Target |
-| `@` | Player |
-| `+` | Player on target |
-| `$` | Box |
-| `*` | Box on target |
-
-After creating the file, register it in `main.lua`:
-
-```lua
-local LEVEL_SETS = {
-    require("levels/microban"),
-    require("levels/sasquatch"),
-    require("levels/mylevels"),  -- add this line
-}
-```
-
-### Converting from .txt files
-
-Level sets distributed as text files (one level per "; N" block) can be converted with the included script:
-
-```sh
-python3 levels/convert.py levels/MySet.txt --author "Author Name"
-# writes levels/myset.lua
-```
-
-## Credits
-
-- Original game by **Hiroyuki Imabayashi** (Thinking Rabbit)
-- **Microban** and **Sasquatch** level sets by David W. Skinner - public domain
-- **Microcosm** and **Minicosm** level sets by Aymeric du Peloux
-- **Original level set** by Thinking Rabbit
-- Tile graphics by [Kenney](https://kenney.nl) - Public domain - CCO license
+保留包内原有 LICENSE、NOTICE 和第三方说明（如有）。本次整理不新增或变更许可证；未明示许可的部分不因上传 GitHub 自动获得新的授权。

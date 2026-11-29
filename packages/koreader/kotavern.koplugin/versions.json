@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1","assets":[{"name":"kotavern.koplugin-0.1.1.zip","url":"https://github.com/akachiina/kotavern.koplugin/releases/download/v0.1.1/kotavern.koplugin-0.1.1.zip","size":1680011,"digest":"sha256:ec9370a13248620bc3fa61f14dcc2cbe26e61b4497463b90e5cfa0a2526d4523"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"kotavern.koplugin-0.1.0.zip","url":"https://github.com/akachiina/kotavern.koplugin/releases/download/v0.1.0/kotavern.koplugin-0.1.0.zip","size":291076,"digest":"sha256:1439612da97ffbfa23a572f2b889b6ef7b6668cb1495118913871c40d6a4ced0"}],"name":"v0.1.0"}]
+}

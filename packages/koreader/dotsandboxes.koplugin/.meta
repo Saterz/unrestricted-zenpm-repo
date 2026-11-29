@@ -1,0 +1,23 @@
+# Dotsandboxes plugin for KOReader
+# https://github.com/t2ym5u/dotsandboxes.koplugin
+# zenpm:auto-scraped
+id=dotsandboxes
+name=Dotsandboxes
+version=1.1.7
+description=KOReader plugin: dotsandboxes
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/dotsandboxes.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:54:29Z
+readme_url=packages/koreader/dotsandboxes.koplugin/README.md
+readme_hash=4e84421ddcc3924f35ac57855bf4b662f60e8e2f
+release_notes_url=packages/koreader/dotsandboxes.koplugin/RELEASE_NOTES.md
+release_notes_hash=c5114f3914b628de00b72bb880084647d7d98749a88fc237894c1645b4f11aff
+releases=[{"tag_name":"v1.1.7","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.7/dotsandboxes.koplugin.zip","size":142736,"digest":"sha256:504c19f38637a4b24546f8c03366429f48c2a5fc7845d11ecc584aca1c17767c"}],"name":"v1.1.7"},{"tag_name":"v1.1.6","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.6/dotsandboxes.koplugin.zip","size":137534,"digest":"sha256:1ab9c030e4d5fd0ea895c6c468a8940dc45d7facaae25aa3e330734c346dad4a"}],"name":"v1.1.6"},{"tag_name":"v1.1.5","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.5/dotsandboxes.koplugin.zip","size":135399,"digest":"sha256:e3e3a40afbf35101f0d545f4923e09c4678399bb0d7063449444f79a17edb296"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.4/dotsandboxes.koplugin.zip","size":132926,"digest":"sha256:4ce66d9a92b57fdcadac961e55a0ce7908cf90820aa02171273e253a6a478b99"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.3/dotsandboxes.koplugin.zip","size":131332,"digest":"sha256:a10fee8cb5d52742e86b723f487c7b180f40921c55fec69f44ba51b38cbc027c"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.2/dotsandboxes.koplugin.zip","size":120939,"digest":"sha256:aac223c6913e3fa18008e3854de0cd7b3384afdc41ebc76560222e49afea7043"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.1/dotsandboxes.koplugin.zip","size":113545,"digest":"sha256:47a3ceeeb66d8255bee9f8e139ca88b3282c815d2b508362e4f551ebdc56e05a"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.1.0/dotsandboxes.koplugin.zip","size":112789,"digest":"sha256:e744c5f58dc07dd95e1f1b7d0a563c571dbc3395da14329d86c1c6836a70b93f"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.0.3/dotsandboxes.koplugin.zip","size":109382,"digest":"sha256:1cabdc5347eef258f8825245096683a0db1dc725cfc8d36990c931717b62892b"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.0.2/dotsandboxes.koplugin.zip","size":104535,"digest":"sha256:d9149579821752e34842d916317556237bdbb8eb047270299bad07d915502ec8"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.0.1/dotsandboxes.koplugin.zip","size":96811,"digest":"sha256:185aa505a94602ed20b15fc095f3d8467a7120597ea9996507b9ee0d1bf5ee09"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"dotsandboxes.koplugin.zip","url":"https://github.com/t2ym5u/dotsandboxes.koplugin/releases/download/v1.0.0/dotsandboxes.koplugin.zip","size":88252,"digest":"sha256:def66751dcf57d6c2fe00171f488d41096a7d20d3ff0ded87855bd9af0352458"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=dotsandboxes.koplugin.zip
+size=142736

@@ -1,0 +1,23 @@
+# Toc Extractor plugin for KOReader
+# https://github.com/michael-galaxy/toc_extractor.koplugin
+# zenpm:auto-scraped
+id=toc-extractor
+name=Toc Extractor
+version=1.1.0
+description=A KOReader Plugin. Extract the table of contents from a TXT document. https://github.com/koreader/koreader
+author=michael-galaxy
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/michael-galaxy/toc_extractor.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-03T08:00:29Z
+readme_url=packages/koreader/toc-extractor.koplugin/README.md
+readme_hash=e16757cac1bb6b7f071a3c8df8267d3884d3a46f
+release_notes_url=packages/koreader/toc-extractor.koplugin/RELEASE_NOTES.md
+release_notes_hash=9e31e90128f006754a3f68f028595513a69bbb778138fff9ac7e2289dba4033a
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"toc_extractor-koplugin-v1.1.0.zip","url":"https://github.com/michael-galaxy/toc_extractor.koplugin/releases/download/v1.1.0/toc_extractor-koplugin-v1.1.0.zip","size":84431,"digest":"sha256:4177c571da2d9094243f9f07e6a43f682d1a066705518861536d8b4c12f09d82"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=toc_extractor-koplugin-v1.1.0.zip
+size=84431

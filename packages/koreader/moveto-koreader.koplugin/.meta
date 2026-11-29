@@ -1,0 +1,18 @@
+# Moveto Koreader plugin for KOReader
+# https://github.com/Atelier-Recherche/MoveTo-Koreader
+# zenpm:auto-scraped
+id=moveto-koreader
+name=Moveto Koreader
+version=source
+description=
+author=Atelier-Recherche
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Atelier-Recherche/MoveTo-Koreader
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/moveto-koreader.koplugin/README.md
+readme_hash=c09379a1af61367f484759c8abbaa8e19f7f0949
+source_type=source
+source_url=https://codeload.github.com/Atelier-Recherche/MoveTo-Koreader/zip/refs/heads/main

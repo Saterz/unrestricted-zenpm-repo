@@ -1,0 +1,18 @@
+# Webdav Viewer plugin for KOReader
+# https://github.com/TomoeMami/webdav-viewer.koplugin
+# zenpm:auto-scraped
+id=webdav-viewer
+name=Webdav Viewer
+version=source
+description=View webdav files in KOREADER without manually download it
+author=TomoeMami
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/TomoeMami/webdav-viewer.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/webdav-viewer.koplugin/README.md
+readme_hash=ecb3aa23ece8c3d23f7748e6d90ef05c4f254836
+source_type=source
+source_url=https://codeload.github.com/TomoeMami/webdav-viewer.koplugin/zip/refs/heads/main

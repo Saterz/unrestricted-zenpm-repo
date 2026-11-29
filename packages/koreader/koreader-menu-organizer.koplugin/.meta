@@ -1,0 +1,18 @@
+# Koreader Menu Organizer plugin for KOReader
+# https://github.com/rubyxs/koreader-menu-organizer.koplugin
+# zenpm:auto-scraped
+id=koreader-menu-organizer
+name=Koreader Menu Organizer
+version=source
+description=Move and hide stable KOReader menu entries without editing their plugins or patches.
+author=rubyxs
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/rubyxs/koreader-menu-organizer.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-menu-organizer.koplugin/README.md
+readme_hash=7f97c3e8d8df450ea25a9eb8e8b46749620344cc
+source_type=source
+source_url=https://codeload.github.com/rubyxs/koreader-menu-organizer.koplugin/zip/refs/heads/main

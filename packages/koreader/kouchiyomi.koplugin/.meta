@@ -1,0 +1,18 @@
+# Kouchiyomi plugin for KOReader
+# https://github.com/Squeaks72/kouchiyomi.koplugin
+# zenpm:auto-scraped
+id=kouchiyomi
+name=Kouchiyomi
+version=source
+description=KOReader client for Uchiyomi: browse, download/stream, two-way progress and bookmark sync (fork of kokomga)
+author=Squeaks72
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Squeaks72/kouchiyomi.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kouchiyomi.koplugin/README.md
+readme_hash=a98f4c3ae4d97cc37afd59d877bf9d755b293877
+source_type=source
+source_url=https://codeload.github.com/Squeaks72/kouchiyomi.koplugin/zip/refs/heads/main

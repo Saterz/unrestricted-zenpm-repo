@@ -1,0 +1,18 @@
+# Zeit plugin for KOReader
+# https://github.com/mariusgassen/zeit.koplugin
+# zenpm:auto-scraped
+id=zeit
+name=Zeit
+version=source
+description=Zeit Plugin für KOReader
+author=mariusgassen
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/mariusgassen/zeit.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/zeit.koplugin/README.md
+readme_hash=20a128f753ae40367c1175e48782549fa31e8809
+source_type=source
+source_url=https://codeload.github.com/mariusgassen/zeit.koplugin/zip/refs/heads/main

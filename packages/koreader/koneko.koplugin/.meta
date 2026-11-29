@@ -1,0 +1,18 @@
+# Koneko plugin for KOReader
+# https://github.com/swagtoy/koneko.koplugin
+# zenpm:auto-scraped
+id=koneko
+name=Koneko
+version=source
+description=(WIP) Comic/manga/manhua reading app for KOReader
+author=swagtoy
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/swagtoy/koneko.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koneko.koplugin/README.md
+readme_hash=dc5adb70df7be0c214faabc85d30f4c57d747921
+source_type=source
+source_url=https://codeload.github.com/swagtoy/koneko.koplugin/zip/refs/heads/master

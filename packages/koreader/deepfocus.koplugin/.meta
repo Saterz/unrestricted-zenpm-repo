@@ -1,0 +1,23 @@
+# Deepfocus plugin for KOReader
+# https://github.com/fiksr/deepfocus.koplugin
+# zenpm:auto-scraped
+id=deepfocus
+name=Deepfocus
+version=1.0.0
+description=Reading Pomodoro focus sprints with mindful 20-20-20 e-ink eye reset cards for KOReader
+author=fiksr
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/deepfocus.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-12T15:06:25Z
+readme_url=packages/koreader/deepfocus.koplugin/README.md
+readme_hash=648c677655e006613c11d9101a928c7d710a0900
+release_notes_url=packages/koreader/deepfocus.koplugin/RELEASE_NOTES.md
+release_notes_hash=54a6948ea44ca4d6e9abd62368cb1063852d7c973d50c7c2dac33c1d55c8016a
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"deepfocus.koplugin.zip","url":"https://github.com/fiksr/deepfocus.koplugin/releases/download/v1.0.0/deepfocus.koplugin.zip","size":7243,"digest":"sha256:d37bd07fe1830df124cf252e1ff04c22d779816cc7eef3a06613766372ba29af"}],"name":"v1.0.0 - Initial Community Release"}]
+source_type=release
+source_asset=deepfocus.koplugin.zip
+size=7243

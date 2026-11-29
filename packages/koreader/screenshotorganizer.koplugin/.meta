@@ -1,0 +1,18 @@
+# Screenshotorganizer plugin for KOReader
+# https://github.com/mm-malkani/screenshotorganizer.koplugin
+# zenpm:auto-scraped
+id=screenshotorganizer
+name=Screenshotorganizer
+version=source
+description=Automatically organizes KOReader screenshots into neat, book-titled folders. Features "Pretty Name" scraping to strip underscores and metadata, background automation, and multi-path support for Kin...
+author=mm-malkani
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/mm-malkani/screenshotorganizer.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/screenshotorganizer.koplugin/README.md
+readme_hash=e01e51436235e7c8a9f8d160fac259befb0453e3
+source_type=source
+source_url=https://codeload.github.com/mm-malkani/screenshotorganizer.koplugin/zip/refs/heads/main

@@ -1,81 +1,29 @@
-# v1.7.1 · 2026-11-18
+# v1.6.1 · 2026-09-30
 
 ## 新功能与改进
 
-- 一点稳定性优化
+- 修复部分书籍获取划线和想法时，服务端返回异常数据会让整本同步卡住不动、反复重试也过不去的问题。
+- 修复扫码登录遇到网络波动时的处理：以前手机刚确认就报错、且提示晦涩，现在会自动重试并给出明确说明。
+- 修复长时间使用或反复开关书籍后，部分设置与登录状态被旧会话覆盖回滚的问题（表现为开关莫名复位、书架索引或进度回退）。
+- 提升在线更新安全性：安装包与它的校验值必须来自不同来源，避免单个镜像同时替换两者（镜像加速照常可用）。
+- 日志不再记录登录凭据（skey、accessToken/refreshToken、API Key），分享日志排查问题更安全。
 
-# v1.7.0 · 2026-11-03
 
-## 新功能与改进
+**Full Changelog**: https://github.com/IswordSun/weread.koplugin/compare/v1.6.0...v1.6.1
 
-- 新增阅读时长上报间隔设置，可选择 30 秒或 60 秒。
-- 新增“继续匹配划线和想法”手势操作。
-- 优化章节状态显示，区分待获取、待匹配和已匹配。
-- 修复下一章预下载打断划线和想法获取的问题。
-- 修复部分扫码登录中断、登录二维码显示不完整的问题。
-
-## What's Changed
-* feat: add continue-matching gesture by @deanbear in https://github.com/finlater/weread.koplugin/pull/196
-* fix: keep annotation prefetch alive during chapter prefetch by @deanbear in https://github.com/finlater/weread.koplugin/pull/195
-* fix: retry QR login when getLoginInfo connection closes by @arislee1979-afk in https://github.com/finlater/weread.koplugin/pull/181
-* fix: delay QR login dialog display to prevent clipping on Kindle by @zhufangu in https://github.com/finlater/weread.koplugin/pull/201
-* feat(read_report): expose reporting interval presets in the menu by @yang11235 in https://github.com/finlater/weread.koplugin/pull/210
-
-## New Contributors
-* @deanbear made their first contribution in https://github.com/finlater/weread.koplugin/pull/196
-* @arislee1979-afk made their first contribution in https://github.com/finlater/weread.koplugin/pull/181
-* @zhufangu made their first contribution in https://github.com/finlater/weread.koplugin/pull/201
-* @yang11235 made their first contribution in https://github.com/finlater/weread.koplugin/pull/210
-
-**Full Changelog**: https://github.com/finlater/weread.koplugin/compare/v1.6.0...v1.7.0
-
-# v1.6.0 · 2026-10-05
+# v1.6.0 · 2026-09-30
 
 ## 新功能与改进
 
-- 支持多设备登录。
-- 新增版本更新弹窗，支持立即更新、稍后提醒和跳过版本。
-- 新增手势操作：立即同步阅读进度、查看阅读时长上报状态。
-- 优化想法弹窗排版，修复翻页留白和文字重复问题。
-- 脚注显示交由 KOReader 原生设置控制，移除“隐藏脚注文本”选项；已有书籍需重新下载以应用调整。
-- 微信读书入口默认前移至工具菜单首位。
-- 修复插件语言跟随和封面清晰度问题。
+- 新增多设备同时登录：每台设备保留各自的登录会话，两台设备可以同时在线阅读、同步进度，不再互相挤下线。
+- 划线和想法支持大章节分批下载与断点续传：高密度划线的书也能完整落盘，中途中断后可以接着来，不必从头重下。
+- 修复整本同步长时间没有响应的问题：匹配过程持续更新进度并主动让出，单章匹配超时会自动跳过，下载卡住会超时重试而不是一直等。
+- 长时间阅读更稳定：登录会话自动保活并按需续期，减少读到一半被要求重新登录。
+- 显示划线和想法时翻页更流畅，覆盖层刷新不再重复触发。
+- 书架封面网格与公众号文章封面显示更完整，封面较多时滚动更顺畅。
+- 更新检查改为本仓库发布页，装了这个版本以后可以直接在线升级。
 
-## What's Changed
-* 修复 s_ 类型封面未升级为高清封面的问题 by @finlater in https://github.com/finlater/weread.koplugin/pull/186
-* fix: 跟随 KOReader 自动识别的界面语言 by @finlater in https://github.com/finlater/weread.koplugin/pull/187
-* fix: let readers control book footnotes by @finlater in https://github.com/finlater/weread.koplugin/pull/188
-* feat: place WeRead first in the tools menu by @finlater in https://github.com/finlater/weread.koplugin/pull/189
-* docs: remove added footnote explanation by @finlater in https://github.com/finlater/weread.koplugin/pull/190
-* refactor: remove footnote hiding option by @finlater in https://github.com/finlater/weread.koplugin/pull/191
-* feat: prompt users when plugin updates are available by @finlater in https://github.com/finlater/weread.koplugin/pull/192
-* fix: refine thought popup layout by @finlater in https://github.com/finlater/weread.koplugin/pull/193
-* feat: add progress sync and report status gestures by @finlater in https://github.com/finlater/weread.koplugin/pull/194
+感谢 @finlater 与上游贡献者。
 
 
-**Full Changelog**: https://github.com/finlater/weread.koplugin/compare/v1.5.3...v1.6.0
-
-# v1.5.3 · 2026-10-01
-
-## 新功能与改进
-
-- 优化封面书架布局与阅读状态标记，公众号支持封面模式。
-- 优化章节对应界面，清晰区分已获取、待获取和未对应状态。
-- 修复关闭书架后封面资源未释放的问题。
-
-感谢 @IswordSun 的贡献。
-
-## What's Changed
-* feat: 美化书架封面网格并支持公众号封面模式 by @IswordSun in https://github.com/finlater/weread.koplugin/pull/176
-
-
-**Full Changelog**: https://github.com/finlater/weread.koplugin/compare/v1.5.2...v1.5.3
-
-# v1.5.2 · 2026-09-19
-
-## 新功能与改进
-
-- 修复部分书籍获取划线和想法时中途报错的问题。
-- 修复获取中断后，已完成章节的划线未及时显示的问题。
-
-**Full Changelog**: https://github.com/finlater/weread.koplugin/compare/v1.5.1...v1.5.2
+**Full Changelog**: https://github.com/IswordSun/weread.koplugin/compare/v1.5.2...v1.6.0

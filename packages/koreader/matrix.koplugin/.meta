@@ -1,0 +1,18 @@
+# Matrix plugin for KOReader
+# https://github.com/FDSFDS123/matrix.koplugin
+# zenpm:auto-scraped
+id=matrix
+name=Matrix
+version=source
+description=a tiny plugin for matrix communition written by all AI. UNDER DEVELOPMENT
+author=FDSFDS123
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/FDSFDS123/matrix.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/matrix.koplugin/README.md
+readme_hash=0facc2d1320e85225c4cefa77974e286fd691107
+source_type=source
+source_url=https://codeload.github.com/FDSFDS123/matrix.koplugin/zip/refs/heads/main

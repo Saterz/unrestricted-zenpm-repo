@@ -1,0 +1,18 @@
+# Gazette plugin for KOReader
+# https://github.com/roygbyte/gazette.koplugin
+# zenpm:auto-scraped
+id=gazette
+name=Gazette
+version=source
+description=RSS/Atom feed reader for KOReader
+author=roygbyte
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/roygbyte/gazette.koplugin
+stars=10
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/gazette.koplugin/README.md
+readme_hash=c78ded9dd3a76d97a99b5ea7582d0feeb07202c7
+source_type=source
+source_url=https://codeload.github.com/roygbyte/gazette.koplugin/zip/refs/heads/main

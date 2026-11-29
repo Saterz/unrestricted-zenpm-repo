@@ -1,0 +1,23 @@
+# Vocabgrid plugin for KOReader
+# https://github.com/unitreign/vocabgrid.koplugin
+# zenpm:auto-scraped
+id=vocabgrid
+name=Vocabgrid
+version=1.0.0
+description=Displays Vocabulary Builder words in a configurable grid view, with tap-to-lookup and quick word removal.
+author=unitreign
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/unitreign/vocabgrid.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-19T17:52:55Z
+readme_url=packages/koreader/vocabgrid.koplugin/README.md
+readme_hash=e3dc965ebb0be955a723d7d0135e7df2fd44f769
+release_notes_url=packages/koreader/vocabgrid.koplugin/RELEASE_NOTES.md
+release_notes_hash=8d721643da26b2476b7fec581f01b7802ab6590a2826f68f7b18598c08ee647d
+releases=[{"tag_name":"1.0.0","assets":[{"name":"vocabgrid.koplugin.zip","url":"https://github.com/unitreign/vocabgrid.koplugin/releases/download/1.0.0/vocabgrid.koplugin.zip","size":6116,"digest":"sha256:3c5882c3b8cf2e3ae3a32b16abe8532e44708618a41744dff94a32c493c0b762"}],"name":"1.0.0"}]
+source_type=release
+source_asset=vocabgrid.koplugin.zip
+size=6116

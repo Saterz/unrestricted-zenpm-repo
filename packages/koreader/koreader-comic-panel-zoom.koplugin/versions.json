@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.11.1-cpz","assets":[{"name":"comicpanelzoom.koplugin.zip","url":"https://github.com/Akrota/koreader-comic-panel-zoom/releases/download/v1.11.1-cpz/comicpanelzoom.koplugin.zip","size":35308,"digest":"sha256:fd590728b87f250287f1981f504c0dcf05691cf29f063e10487c7629d18c36a7"}],"name":"koreader-comic-panel-zoom 1.11.1-cpz"}]
+}

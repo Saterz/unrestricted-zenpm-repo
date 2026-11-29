@@ -1,0 +1,18 @@
+# Taskscheduler plugin for KOReader
+# https://github.com/iav/taskscheduler.koplugin
+# zenpm:auto-scraped
+id=taskscheduler
+name=Taskscheduler
+version=source
+description=Generic KOReader scheduler: run any bindable action on a timer or device events (sleep, Wi-Fi connect). Automates manual-only plugins. Distributed via the App Store.
+author=iav
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/iav/taskscheduler.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/taskscheduler.koplugin/README.md
+readme_hash=d533119275e4f4414b956ccdc9dcd81834f661ab
+source_type=source
+source_url=https://codeload.github.com/iav/taskscheduler.koplugin/zip/refs/heads/main

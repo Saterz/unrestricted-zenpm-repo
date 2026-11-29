@@ -1,0 +1,19 @@
+# Dailypages plugin for KOReader
+# https://github.com/nirajkamal/dailypages.koplugin
+# zenpm:auto-scraped
+id=dailypages
+name=Dailypages
+version=source
+description=Daily Pages for KOReader. For books read one entry at a time (The Daily Stoic, The Pivot Year) -- set a pace, track what's due, with calendar, history and sleep-screen support. Experimental alpha.
+author=nirajkamal
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/nirajkamal/dailypages.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/dailypages.koplugin/README.md
+readme_hash=c5ca000a79c25df1f20afa16182542c323fa1fbf
+releases=[{"tag_name":"v0.3.2-alpha","assets":[{"name":"dailypages.koplugin-v0.3.2-alpha.zip","url":"https://github.com/nirajkamal/dailypages.koplugin/releases/download/v0.3.2-alpha/dailypages.koplugin-v0.3.2-alpha.zip","size":78507,"digest":"sha256:71a1e92cbdbda26899c26b294e5feb12ccc33f07eab0743f61589947df83fb67"}],"name":"v0.3.2-alpha — self-updater","prerelease":true},{"tag_name":"v0.3.1-alpha","assets":[{"name":"dailypages.koplugin-v0.3.1-alpha.zip","url":"https://github.com/nirajkamal/dailypages.koplugin/releases/download/v0.3.1-alpha/dailypages.koplugin-v0.3.1-alpha.zip","size":74200,"digest":"sha256:3dfe5ae3fdf07ada47c8f6066608d0a54c9b0494f47560a0f9108aae899e5354"}],"name":"v0.3.1-alpha — setup save flow fix","prerelease":true},{"tag_name":"v0.3.0-alpha","assets":[{"name":"dailypages.koplugin-v0.3.0-alpha.zip","url":"https://github.com/nirajkamal/dailypages.koplugin/releases/download/v0.3.0-alpha/dailypages.koplugin-v0.3.0-alpha.zip","size":73984,"digest":"sha256:e5e9e00f9b6a7e099acd7c22b4a462a482843ee49762038ddcc2c11381455dde"}],"name":"v0.3.0-alpha — first public release","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/nirajkamal/dailypages.koplugin/zip/refs/heads/main

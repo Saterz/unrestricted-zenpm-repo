@@ -1,0 +1,23 @@
+# Voicecompanion plugin for KOReader
+# https://github.com/imanedr/voicecompanion.koplugin
+# zenpm:auto-scraped
+id=voicecompanion
+name=Voicecompanion
+version=0.1.0
+description=KOReader plugin: hear words, pronunciation coaching, voice explanations and read-aloud with AI (OpenAI-compatible) or device voices
+author=imanedr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/imanedr/voicecompanion.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-03T17:43:35Z
+readme_url=packages/koreader/voicecompanion.koplugin/README.md
+readme_hash=e43c1e024061ec9730055f4c7f7e280a508fae21
+release_notes_url=packages/koreader/voicecompanion.koplugin/RELEASE_NOTES.md
+release_notes_hash=dac3334a9a0d22f1bc6406d25956708902b2ca93762e7f9c77ced28cf3492e47
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"voicecompanion.koplugin.zip","url":"https://github.com/imanedr/voicecompanion.koplugin/releases/download/v0.1.0/voicecompanion.koplugin.zip","size":66998,"digest":"sha256:e78743f51c48b7e56c9cc8ec485f3d571035e8b82a0ec615c1845c16f52c87ca"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=voicecompanion.koplugin.zip
+size=66998

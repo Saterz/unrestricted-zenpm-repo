@@ -1,0 +1,23 @@
+# Glossator plugin for KOReader
+# https://github.com/NavidArd/glossator
+# zenpm:auto-scraped
+id=glossator
+name=Glossator
+version=1.0.0
+description=A better AI-powered reader for Kindle.
+author=NavidArd
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/NavidArd/glossator
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-04T16:36:20Z
+readme_url=packages/koreader/glossator.koplugin/README.md
+readme_hash=3b68fbef64f43457b8f9bfe263f1308556a67854
+release_notes_url=packages/koreader/glossator.koplugin/RELEASE_NOTES.md
+release_notes_hash=8f70c2a33b87f78d42c97b8aad62a14037057d6db17aaa33ece94f583ca6b7b0
+releases=[{"tag_name":"V1.0.0","assets":[{"name":"glossator.koplugin.zip","url":"https://github.com/NavidArd/glossator/releases/download/V1.0.0/glossator.koplugin.zip","size":420037,"digest":"sha256:5743a47156833b09b354bbfe6745cf014091c4ba215ccae8d25ede861b212773"}],"name":"V1.0.0 Release"}]
+source_type=release
+source_asset=glossator.koplugin.zip
+size=420037

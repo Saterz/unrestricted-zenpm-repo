@@ -1,0 +1,23 @@
+# Timesyncplus plugin for KOReader
+# https://github.com/yupmoon/timesyncplus.koplugin
+# zenpm:auto-scraped
+id=timesyncplus
+name=Timesyncplus
+version=1.0.0
+description=A KOReader plugin that keeps the Kindle clock aligned to a selected timezone.
+author=yupmoon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/yupmoon/timesyncplus.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-05-16T15:52:22Z
+readme_url=packages/koreader/timesyncplus.koplugin/README.md
+readme_hash=2583717f322b9c9b839f29dfe11b0ce183411240
+release_notes_url=packages/koreader/timesyncplus.koplugin/RELEASE_NOTES.md
+release_notes_hash=00e85518a2b132141372a9b260ba21bc113a57164c366afafe6b9073505c3eb6
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"timesyncplus.koplugin.zip","url":"https://github.com/yupmoon/timesyncplus.koplugin/releases/download/v1.0.0/timesyncplus.koplugin.zip","size":9898,"digest":"sha256:c3f13a9a4a56998acea2c15fc35564198e95c3db15963dabd90a7a93b3fa085d"}]}]
+source_type=release
+source_asset=timesyncplus.koplugin.zip
+size=9898

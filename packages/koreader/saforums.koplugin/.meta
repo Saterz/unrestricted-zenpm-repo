@@ -1,0 +1,23 @@
+# Saforums plugin for KOReader
+# https://github.com/VirInvictus/saforums.koplugin
+# zenpm:auto-scraped
+id=saforums
+name=Saforums
+version=0.5.4
+description=KOReader plugin for the Something Awful Forums: browse forums and bookmarks with unread counts, continue threads at the first unread post, and read posts as clean e-ink cards. Read-only lurker client.
+author=VirInvictus
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/VirInvictus/saforums.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-24T22:28:05Z
+readme_url=packages/koreader/saforums.koplugin/README.md
+readme_hash=aae19cafdcfba407c1cfe9746c79a8c0cf44dc48
+release_notes_url=packages/koreader/saforums.koplugin/RELEASE_NOTES.md
+release_notes_hash=b6258d26c6932ca7ada94e43d09c566738beddaee090504b8e8f929119321995
+releases=[{"tag_name":"v0.5.4","assets":[{"name":"saforums.koplugin-v0.5.4.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.5.4/saforums.koplugin-v0.5.4.zip","size":160734,"digest":"sha256:bf96341d5819c02a030733709ba34495deb761d2eaaf561fe4745474e6f11eee"}]},{"tag_name":"v0.5.3","assets":[{"name":"saforums.koplugin-v0.5.3.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.5.3/saforums.koplugin-v0.5.3.zip","size":160115,"digest":"sha256:f94c521c6b68a012f9b692861a6cbf3e5fc58f61f2cd20a4d966be60d2af8253"}]},{"tag_name":"v0.5.2","assets":[{"name":"saforums.koplugin-v0.5.2.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.5.2/saforums.koplugin-v0.5.2.zip","size":149636,"digest":"sha256:43ee4daf5ea36df58c955d84d91c33840447da1f0746d853640306a3fbf77a2d"}]},{"tag_name":"v0.5.1","assets":[{"name":"saforums.koplugin-v0.5.1.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.5.1/saforums.koplugin-v0.5.1.zip","size":147182,"digest":"sha256:da9100fd0c8d46a8aa3bbaacc922d33fa5744de1135cfa45265e0d00c29b894a"}]},{"tag_name":"v0.5.0","assets":[{"name":"saforums.koplugin-v0.5.0.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.5.0/saforums.koplugin-v0.5.0.zip","size":139834,"digest":"sha256:f23539bdfe52392c7291a8c7ebcd1d5594cf75b7653120b13b940a0ae6d151b6"}]},{"tag_name":"v0.4.0","assets":[{"name":"saforums.koplugin-v0.4.0.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.4.0/saforums.koplugin-v0.4.0.zip","size":129281,"digest":"sha256:e21034dbce97ffb857ab8073d7e41bd6683a515e07bbf7c9ecc27a6e8852f6e9"}]},{"tag_name":"v0.3.0","assets":[{"name":"saforums.koplugin-v0.3.0.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.3.0/saforums.koplugin-v0.3.0.zip","size":109940,"digest":"sha256:9af20775bff726bbdf38a3c19ac1d2dbb8f3f2dae56cecc3e9c40deb9f1e91b0"}]},{"tag_name":"v0.2.0","assets":[{"name":"saforums.koplugin-v0.2.0.zip","url":"https://github.com/VirInvictus/saforums.koplugin/releases/download/v0.2.0/saforums.koplugin-v0.2.0.zip","size":103546,"digest":"sha256:549846f10d3f4f485ae3d9e0287aa34039697ced01540ddb039193e315f94549"}],"name":"v0.2.0"}]
+source_type=release
+source_asset=saforums.koplugin-v0.5.4.zip
+size=160734

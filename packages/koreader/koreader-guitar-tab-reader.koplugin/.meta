@@ -1,0 +1,23 @@
+# Koreader Guitar Tab Reader plugin for KOReader
+# https://github.com/Akrota/koreader-guitar-tab-reader
+# zenpm:auto-scraped
+id=koreader-guitar-tab-reader
+name=Koreader Guitar Tab Reader
+version=0.7.0
+description=Guitar Tab Reader: guitar tabs and chords for e-ink in KOReader
+author=Akrota
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-guitar-tab-reader
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:19:49Z
+readme_url=packages/koreader/koreader-guitar-tab-reader.koplugin/README.md
+readme_hash=9c7bba57d4952ae24cee670f13c27df3a2a98cb0
+release_notes_url=packages/koreader/koreader-guitar-tab-reader.koplugin/RELEASE_NOTES.md
+release_notes_hash=ea62e040ae4058ed2296b8e85562bff064acb2a221c18245d7953528454d195b
+releases=[{"tag_name":"v0.7.0","assets":[{"name":"guitartabreader.koplugin.zip","url":"https://github.com/Akrota/koreader-guitar-tab-reader/releases/download/v0.7.0/guitartabreader.koplugin.zip","size":55960,"digest":"sha256:60366b9352c74ae83edd3d5d00241833e842c22f5949251409355ac67879c52a"}],"name":"koreader-guitar-tab-reader 0.7.0"}]
+source_type=release
+source_asset=guitartabreader.koplugin.zip
+size=55960

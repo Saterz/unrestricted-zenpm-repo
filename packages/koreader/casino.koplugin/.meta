@@ -1,0 +1,18 @@
+# Casino plugin for KOReader
+# https://github.com/DevilInTheCode/casino.koplugin
+# zenpm:auto-scraped
+id=casino
+name=Casino
+version=source
+description=Текстовое казино для KOReader в стиле Windows 98. Игры: кости, блэкджек, видео-покер и покер против ИИ. Баланс сохраняется, интерфейс — меню «Пуск», панель задач, часы.
+author=DevilInTheCode
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/DevilInTheCode/casino.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/casino.koplugin/README.md
+readme_hash=8a68ef08cce6aec146e2c7892bff0e2d673e85bd
+source_type=source
+source_url=https://codeload.github.com/DevilInTheCode/casino.koplugin/zip/refs/heads/main

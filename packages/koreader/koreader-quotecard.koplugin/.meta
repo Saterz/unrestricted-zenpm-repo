@@ -1,0 +1,23 @@
+# Koreader Quotecard plugin for KOReader
+# https://github.com/Stream-L/koreader-quotecard
+# zenpm:auto-scraped
+id=koreader-quotecard
+name=Koreader Quotecard
+version=0.1.0
+description=KOReader plugin: turn a highlight into a nicely typeset quote card image
+author=Stream-L
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Stream-L/koreader-quotecard
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-28T16:05:28Z
+readme_url=packages/koreader/koreader-quotecard.koplugin/README.md
+readme_hash=9f86be19786dbeeb298a4206fa6006599f45ede3
+release_notes_url=packages/koreader/koreader-quotecard.koplugin/RELEASE_NOTES.md
+release_notes_hash=b83a5b5384eb4403bbcde73eb6d5d590c2a6fcb5c002181c310520946f8087d3
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"quotecard.koplugin.zip","url":"https://github.com/Stream-L/koreader-quotecard/releases/download/v0.1.0/quotecard.koplugin.zip","size":16836,"digest":"sha256:f2fd9e57b12b6a9ed442ccc28ef59e3cc824644c58c0eb9e8366fb436bb91a83"}],"name":"v0.1.0 · 书摘卡"}]
+source_type=release
+source_asset=quotecard.koplugin.zip
+size=16836

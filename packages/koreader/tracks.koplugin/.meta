@@ -1,0 +1,23 @@
+# Tracks plugin for KOReader
+# https://github.com/t2ym5u/tracks.koplugin
+# zenpm:auto-scraped
+id=tracks
+name=Tracks
+version=1.1.5
+description=KOReader plugin: tracks
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/tracks.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:17:37Z
+readme_url=packages/koreader/tracks.koplugin/README.md
+readme_hash=b39637fba20fb19906a20959a6d8eedf639621a3
+release_notes_url=packages/koreader/tracks.koplugin/RELEASE_NOTES.md
+release_notes_hash=1017c6eddfb88d49fa6ca425163f93a14e297f2178c22d87347c75f010a8c880
+releases=[{"tag_name":"v1.1.5","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.1.5/tracks.koplugin.zip","size":157490,"digest":"sha256:fcb686c15ee4a847b0f7b71edfb11f0eb467f60f91c6630f31fbb5f3a8821e3a"}],"name":"v1.1.5"},{"tag_name":"v1.1.4","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.1.4/tracks.koplugin.zip","size":152368,"digest":"sha256:f5cf1081f48d2f4dddafd302c0a06d138e6ace0aa2e5c3fa974fc17726d08c31"}],"name":"v1.1.4"},{"tag_name":"v1.1.3","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.1.3/tracks.koplugin.zip","size":150245,"digest":"sha256:98f7db4b22d0bfdc0ee6cad3bbb0879d78e1ec0ef2026ff86a32f92a90f8ea09"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.1.2/tracks.koplugin.zip","size":147786,"digest":"sha256:6a47ab463bf0fc759ba2e32330c6b2dda7ff496286427104d0c6612890dbf442"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.1.1/tracks.koplugin.zip","size":146203,"digest":"sha256:0eb67558e48ad70d5063e20e93c4821b319befa168c78c1ceafe7e660debaca9"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.1.0/tracks.koplugin.zip","size":135864,"digest":"sha256:559dd1c5209892a75d713af89539f9a1aae4bc4248c713e0ca240fb2012bc8d7"}],"name":"v1.1.0"},{"tag_name":"v1.0.5","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.0.5/tracks.koplugin.zip","size":135286,"digest":"sha256:94c4c784cb706a6b02459dee569954e5dfde5a3376492d577c8aa6dd1f575c8f"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.0.4/tracks.koplugin.zip","size":127927,"digest":"sha256:5fb9e5b8671766cc823e2f3789acbea430330a6955e08774fde66db48038dd73"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.0.3/tracks.koplugin.zip","size":124451,"digest":"sha256:37d339dc716ac0158be0228d12c093db71595aacf5ef2eb2a2f83bf4940c0862"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.0.2/tracks.koplugin.zip","size":119632,"digest":"sha256:adb5cf5cb447e7e9d66d8194211e17a3a1fd6f882143a52afdd84f8d0ec80227"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.0.1/tracks.koplugin.zip","size":111929,"digest":"sha256:9bad9ee6d3c15a7e965a3e5a509891fb85bc3ee7198e0a8b9933b594819e6d92"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"tracks.koplugin.zip","url":"https://github.com/t2ym5u/tracks.koplugin/releases/download/v1.0.0/tracks.koplugin.zip","size":103432,"digest":"sha256:6e4bf71cd9390d72359a03c8c69fb753c0e210a1654d1e8a75ba17dbef92ec37"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=tracks.koplugin.zip
+size=157490

@@ -1,0 +1,18 @@
+# Kobo Glohd plugin for KOReader
+# https://github.com/AngelSalinasT/kobo-glohd
+# zenpm:auto-scraped
+id=kobo-glohd
+name=Kobo Glohd
+version=source
+description=Interfaz simple para la Kobo Glo HD encima de KOReader: Biblioteca tipo Kindle, Atajos tipo iOS, botón de encendido arreglado, batería segura y SSH por USB
+author=AngelSalinasT
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AngelSalinasT/kobo-glohd
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kobo-glohd.koplugin/README.md
+readme_hash=a6983475209c4be8a2758242e64eee0544b5767f
+source_type=source
+source_url=https://codeload.github.com/AngelSalinasT/kobo-glohd/zip/refs/heads/main

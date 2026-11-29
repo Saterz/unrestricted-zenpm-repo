@@ -1,0 +1,16 @@
+# Usbssh plugin for KOReader
+# https://github.com/majjam/USBSSH.koplugin
+# zenpm:auto-scraped
+id=usbssh
+name=Usbssh
+version=source
+description=SSH Plugin as USB Network Gadget for Tolino Shine 5
+author=majjam
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/majjam/USBSSH.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/majjam/USBSSH.koplugin/zip/refs/heads/main

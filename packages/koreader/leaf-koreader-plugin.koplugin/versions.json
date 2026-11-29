@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"leaf.koplugin.zip","url":"https://github.com/color-hub/leaf.koreader-plugin/releases/download/v1.0.0/leaf.koplugin.zip","size":11614,"digest":"sha256:906fd21e7dfb1270451445558f4758e0917fbe55e7e48899f9e87c56c4fcd699"}],"name":"Leaf v1.0.0"}]
+}

@@ -1,0 +1,23 @@
+# Schultetable plugin for KOReader
+# https://github.com/icecomfort/schultetable.koplugin
+# zenpm:auto-scraped
+id=schultetable
+name=Schultetable
+version=1.0.1
+description=A Schulte Table and visual search exercise plugin for KOReader, with multiple modes, configurable difficulty, and per-game statistics.
+author=icecomfort
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/icecomfort/schultetable.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-06T01:21:32Z
+readme_url=packages/koreader/schultetable.koplugin/README.md
+readme_hash=885b2e3fbd23bf023c51931e964f5b53dfcd2aea
+release_notes_url=packages/koreader/schultetable.koplugin/RELEASE_NOTES.md
+release_notes_hash=b790254004ef2e60d1b23761bfe4570ea1d5e1a374553a8f537c5e1f4efa826a
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"schultetable.koplugin-v1.0.1.zip","url":"https://github.com/icecomfort/schultetable.koplugin/releases/download/v1.0.1/schultetable.koplugin-v1.0.1.zip","size":25016,"digest":"sha256:cd2f9793e57d378c894d6e41c1ec22343b92878057ad5e959c881269c5161ff5"}],"name":"Schulte Table v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"schultetable.koplugin.zip","url":"https://github.com/icecomfort/schultetable.koplugin/releases/download/v1.0.0/schultetable.koplugin.zip","size":24815,"digest":"sha256:7a2b2ece81debb5a6c94fd124fed01a3fa269abfffd038eed17a8efd77c81e3b"}],"name":"Schulte Table v1.0.0"}]
+source_type=release
+source_asset=schultetable.koplugin-v1.0.1.zip
+size=25016

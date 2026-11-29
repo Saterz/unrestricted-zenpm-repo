@@ -1,0 +1,23 @@
+# Simplezoom plugin for KOReader
+# https://github.com/jopidovba-a11y/simplezoom.koplugin
+# zenpm:auto-scraped
+id=simplezoom
+name=Simplezoom
+version=1.0
+description=manga zoom
+author=jopidovba-a11y
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/simplezoom.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T19:41:08Z
+readme_url=packages/koreader/simplezoom.koplugin/README.md
+readme_hash=168e940ede6f4bcc6c9bc55d75fca3e0e45debc5
+release_notes_url=packages/koreader/simplezoom.koplugin/RELEASE_NOTES.md
+release_notes_hash=c47a3e0c32b26d745ac24042fcffdcea5fe81607ffa83958e08361319e25fc7a
+releases=[{"tag_name":"v1.0","assets":[{"name":"simplezoom.zip","url":"https://github.com/jopidovba-a11y/simplezoom.koplugin/releases/download/v1.0/simplezoom.zip","size":3454,"digest":"sha256:69bf6dccac5399a54ccf5437b94fadb93ccef7c789dc0e8ed2343a4453624f30"}],"name":"v1.0"}]
+source_type=release
+source_asset=simplezoom.zip
+size=3454

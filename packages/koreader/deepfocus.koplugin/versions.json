@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"deepfocus.koplugin.zip","url":"https://github.com/fiksr/deepfocus.koplugin/releases/download/v1.0.0/deepfocus.koplugin.zip","size":7243,"digest":"sha256:d37bd07fe1830df124cf252e1ff04c22d779816cc7eef3a06613766372ba29af"}],"name":"v1.0.0 - Initial Community Release"}]
+}

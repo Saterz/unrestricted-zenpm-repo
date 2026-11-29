@@ -1,0 +1,25 @@
+# Dictionary Follow Inflection patch for KOReader
+# https://github.com/Wolfazzo/dictionary-follow-inflection
+# zenpm:auto-scraped
+id=dictionary-follow-inflection
+name=Dictionary Follow Inflection
+version=koreader
+description=Bypasses a KOReader dictionary (bug?) on Kindle by automatically following inflected word redirects (such as verbs), eliminating the need to tap a second time on the base form.
+author=Wolfazzo
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/dictionary-follow-inflection
+stars=0
+updated_at=2026-11-29T11:56:44Z
+published_at=2026-11-16T14:09:53Z
+readme_url=packages/koreader/dictionary-follow-inflection.kopatch/README.md
+readme_hash=9db59afa6cc8a9613c4c581de05a63d04a2e7c40
+release_notes_url=packages/koreader/dictionary-follow-inflection.kopatch/RELEASE_NOTES.md
+release_notes_hash=9c57b4652c17d582b4d725f95b573d2f42656adfd19e1965f1519779920a47d5
+releases=[{"tag_name":"koreader","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Wolfazzo/dictionary-follow-inflection/zipball/koreader"}],"name":"2-dictionary-follow-inflection"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-dictionary-follow-inflections.lua
+assets.0.url=https://raw.githubusercontent.com/Wolfazzo/dictionary-follow-inflection/main/2-dictionary-follow-inflections.lua
+assets.0.size=7024

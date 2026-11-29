@@ -1,0 +1,23 @@
+# Ko Android Keyboard plugin for KOReader
+# https://github.com/bomberstudios/ko-android-keyboard
+# zenpm:auto-scraped
+id=ko-android-keyboard
+name=Ko Android Keyboard
+version=0.1.2
+description=KOReader plugin that uses Android's native keyboard (predictions, swipe, stylus IMEs)
+author=bomberstudios
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bomberstudios/ko-android-keyboard
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-23T12:38:51Z
+readme_url=packages/koreader/ko-android-keyboard.koplugin/README.md
+readme_hash=f8754cf80fbba17a0d48eed7a4eef4b7cc09dac5
+release_notes_url=packages/koreader/ko-android-keyboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=19a8b51f3229f934dff1b9d533576d170490283f0108eaee525dbadc2c04dd99
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"androidkeyboard.koplugin.zip","url":"https://github.com/bomberstudios/ko-android-keyboard/releases/download/v0.1.2/androidkeyboard.koplugin.zip","size":10511,"digest":"sha256:b3a36766e4be8240698acc8c01552d2b28868ae619153de4e4e755c085ce7d64"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"androidkeyboard.koplugin.zip","url":"https://github.com/bomberstudios/ko-android-keyboard/releases/download/v0.1.1/androidkeyboard.koplugin.zip","size":10344,"digest":"sha256:3f1e4e07accb9211ae36033f3853a43c4e43221ead14c866622feb9d2bb86001"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"androidkeyboard.koplugin.zip","url":"https://github.com/bomberstudios/ko-android-keyboard/releases/download/v0.1.0/androidkeyboard.koplugin.zip","size":10309,"digest":"sha256:654b97f4af94b98040b31d4501a6922933215c9249950940feaabaa013301805"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=androidkeyboard.koplugin.zip
+size=10511

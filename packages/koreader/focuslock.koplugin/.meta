@@ -1,0 +1,18 @@
+# Focuslock plugin for KOReader
+# https://github.com/maxmordon113/Focuslock.koplugin
+# zenpm:auto-scraped
+id=focuslock
+name=Focuslock
+version=source
+description=This is a plug-in created for KOReader for absolute focus reading, useful for those who find themselves constantly tinkering with KOReader instead of reading books.
+author=maxmordon113
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/maxmordon113/Focuslock.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/focuslock.koplugin/README.md
+readme_hash=e6247dc6bd99ad141480acf065c534202bfaf41a
+source_type=source
+source_url=https://codeload.github.com/maxmordon113/Focuslock.koplugin/zip/refs/heads/main

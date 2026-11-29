@@ -1,0 +1,22 @@
+# Digital Illustrator plugin for KOReader
+# https://github.com/fiksr/digital_illustrator.koplugin
+# zenpm:auto-scraped
+id=digital-illustrator
+name=Digital Illustrator
+version=1.1.1
+description=Intelligent, genre-aware scene visualization and chapter art generator powered by Google Gemini for KOReader. koreader-plugin
+author=fiksr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/digital_illustrator.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-07T17:12:07Z
+readme_url=packages/koreader/digital-illustrator.koplugin/README.md
+readme_hash=231acdf10c43624f984f435df5373335cda88c68
+release_notes_url=packages/koreader/digital-illustrator.koplugin/RELEASE_NOTES.md
+release_notes_hash=8bcca822e9dbd99e19125492f7ba91c2950b2939419ef82b7a57af744d041152
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/fiksr/digital_illustrator.koplugin/zipball/v1.1.1"}],"name":"v1.1.1 - Fix Dismiss & Action Popup Closing"},{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/fiksr/digital_illustrator.koplugin/zipball/v1.1.0"}],"name":"v1.1.0 - Gemini 3.8 & 3.5 Support"},{"tag_name":"1.0","assets":[{"name":"digital_illustrator.koplugin-1.0.zip","url":"https://github.com/fiksr/digital_illustrator.koplugin/releases/download/1.0/digital_illustrator.koplugin-1.0.zip","size":5387501,"digest":"sha256:7f28b349cbe009ad3ffe3a443aa4349fcc787f60dfb81672aaaeb04bfe368dab"}],"name":"V1.0"}]
+source_type=source
+source_url=https://codeload.github.com/fiksr/digital_illustrator.koplugin/zip/refs/heads/main

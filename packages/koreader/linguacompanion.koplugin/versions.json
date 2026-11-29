@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.2.0","assets":[{"name":"linguacompanion-0.2.0.zip","url":"https://github.com/HarrySuen626/linguacompanion.koplugin/releases/download/v0.2.0/linguacompanion-0.2.0.zip","size":45535,"digest":"sha256:0037b628aec2247dc6d2f7ab96a1218935d40ca9311ba72f87a4e9b6311e2d9e"}],"name":"原文伴读 v0.2.0"}]
+}

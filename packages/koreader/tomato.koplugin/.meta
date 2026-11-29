@@ -1,0 +1,19 @@
+# Tomato plugin for KOReader
+# https://github.com/finlater/tomato.koplugin
+# zenpm:auto-scraped
+id=tomato
+name=Tomato
+version=source
+description=番茄小说 KOReader 插件，支持在 Kindle、Kobo 等墨水屏设备上看番茄小说！
+author=finlater
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/finlater/tomato.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tomato.koplugin/README.md
+readme_hash=a00fc7a493d6f872a093ff0a56a2afffb06f7b0a
+releases=[{"tag_name":"v0.1.0-alpha.2","assets":[{"name":"tomato.koplugin-v0.1.0-alpha.2.zip","url":"https://github.com/finlater/tomato.koplugin/releases/download/v0.1.0-alpha.2/tomato.koplugin-v0.1.0-alpha.2.zip","size":78569,"digest":"sha256:d0db44fe3ee214bc049835d55e8ce1107dc2e4b4481f35c12fd011fd2b341552"}],"name":"番茄小说 v0.1.0-alpha.2","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/finlater/tomato.koplugin/zip/refs/heads/main

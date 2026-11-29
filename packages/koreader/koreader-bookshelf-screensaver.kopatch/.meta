@@ -1,0 +1,21 @@
+# Koreader Bookshelf Screensaver patch for KOReader
+# https://github.com/ameyrk99/koreader-bookshelf-screensaver
+# zenpm:auto-scraped
+id=koreader-bookshelf-screensaver
+name=Koreader Bookshelf Screensaver
+version=source
+description=KOReader Bookshelf Screensaver
+author=ameyrk99
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/ameyrk99/koreader-bookshelf-screensaver
+stars=42
+updated_at=2026-11-29T11:56:44Z
+readme_url=packages/koreader/koreader-bookshelf-screensaver.kopatch/README.md
+readme_hash=cf1e520bbfeeaac08cc5f747c5e656312d104dd1
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-bookshelf-screensaver.lua
+assets.0.url=https://raw.githubusercontent.com/ameyrk99/koreader-bookshelf-screensaver/mainline/patches/2-bookshelf-screensaver.lua
+assets.0.size=50616

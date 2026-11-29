@@ -1,0 +1,23 @@
+# Bookcup plugin for KOReader
+# https://github.com/advokatb/bookcup.koplugin
+# zenpm:auto-scraped
+id=bookcup
+name=Bookcup
+version=1.2.1
+description=A tournament bracket for books you have finished in KOReader. Pick a monthly, quarterly, or yearly winner by tapping matches.
+author=advokatb
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/advokatb/bookcup.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-30T16:11:34Z
+readme_url=packages/koreader/bookcup.koplugin/README.md
+readme_hash=fdac10b6d3a1b6971b624070ff982e389bfce028
+release_notes_url=packages/koreader/bookcup.koplugin/RELEASE_NOTES.md
+release_notes_hash=e740280f9305038b79ce694505e0e5bb8eb9278b604a0b900cebe81fc4ff0395
+releases=[{"tag_name":"v1.2.1","assets":[{"name":"bookcup.koplugin-v1.2.1.zip","url":"https://github.com/advokatb/bookcup.koplugin/releases/download/v1.2.1/bookcup.koplugin-v1.2.1.zip","size":19782,"digest":"sha256:6bd9c8b02cac031a6a86aaacbb07abde0bcc348ae341ef7a890112b1069637fe"}],"name":"v1.2.1"}]
+source_type=release
+source_asset=bookcup.koplugin-v1.2.1.zip
+size=19782

@@ -1,0 +1,18 @@
+# Estante plugin for KOReader
+# https://github.com/franud/estante.koplugin
+# zenpm:auto-scraped
+id=estante
+name=Estante
+version=source
+description=Reading-desk home screen for KOReader (Kobo e-ink)
+author=franud
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/franud/estante.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/estante.koplugin/README.md
+readme_hash=770bf306b50cd97c6a118416809962d77908729a
+source_type=source
+source_url=https://codeload.github.com/franud/estante.koplugin/zip/refs/heads/main

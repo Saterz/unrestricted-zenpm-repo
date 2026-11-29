@@ -1,0 +1,18 @@
+# Inkrpg plugin for KOReader
+# https://github.com/codedamage/inkRPG
+# zenpm:auto-scraped
+id=inkrpg
+name=Inkrpg
+version=source
+description=AI dungeon master for e-readers: a single-player tabletop RPG plugin for KOReader
+author=codedamage
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/codedamage/inkRPG
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/inkrpg.koplugin/README.md
+readme_hash=0d87e5b6d95be25b3a2d87a8ba53a8d5e449cb64
+source_type=source
+source_url=https://codeload.github.com/codedamage/inkRPG/zip/refs/heads/master

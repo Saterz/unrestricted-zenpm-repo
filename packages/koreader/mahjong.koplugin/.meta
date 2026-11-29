@@ -1,0 +1,23 @@
+# Mahjong plugin for KOReader
+# https://github.com/t2ym5u/mahjong.koplugin
+# zenpm:auto-scraped
+id=mahjong
+name=Mahjong
+version=1.0.10
+description=KOReader plugin: mahjong
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/mahjong.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:25Z
+readme_url=packages/koreader/mahjong.koplugin/README.md
+readme_hash=84f2169b389ad21f98452449d270d5bea4215170
+release_notes_url=packages/koreader/mahjong.koplugin/RELEASE_NOTES.md
+release_notes_hash=154c3e0122884356043fc5d2a7f024a2e948762402de4b861028c1b85069a2ce
+releases=[{"tag_name":"v1.0.10","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.10/mahjong.koplugin.zip","size":201033,"digest":"sha256:16fd6dee02146808e3f9afa2dc4abcaafec108313be577f5120c9429904da32b"}],"name":"v1.0.10"},{"tag_name":"v1.0.9","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.9/mahjong.koplugin.zip","size":195909,"digest":"sha256:bb7ba45f3080368d350c15edca9932152320cc79c1989d33338190f82da89a54"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.8/mahjong.koplugin.zip","size":193784,"digest":"sha256:2bbe717b583e8ac6b4932180d4fb07e4819a56d2a8e488a0f0c5f7035f6f8c03"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.7/mahjong.koplugin.zip","size":191327,"digest":"sha256:4bf190c50e146314265183dcb8b4ba05f0773e30d0ab2c8a31ccf8b018c69cd1"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.6/mahjong.koplugin.zip","size":189747,"digest":"sha256:3b36f2cd0da2c8ce9cd19615f832fb4b78b1a584ae3a53f4bc3fe9f27121f8c3"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.5/mahjong.koplugin.zip","size":179395,"digest":"sha256:fe3285cd253ee307b4805cb70c5fc6ff116f9645898e25e2c1f2cf6ad77e4234"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.4/mahjong.koplugin.zip","size":172026,"digest":"sha256:ed31581527c3cedc0e96be2321fc029368cd70d60cc5ff9fe38a078381bf354c"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.3/mahjong.koplugin.zip","size":168539,"digest":"sha256:e81e01a55e209820a258a05922cb6333dc943faf1c45d9ab6eadd6cf31ffe619"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.2/mahjong.koplugin.zip","size":163711,"digest":"sha256:90f26492be1a02aae01c1a3d9d209a3dea383631d3bc6e59e8a622abe4b0251e"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.1/mahjong.koplugin.zip","size":156005,"digest":"sha256:04c4d0e3bd84f1300dece4601df693e2a6f86f76ebeed15085a17fe3ad7cc715"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"mahjong.koplugin.zip","url":"https://github.com/t2ym5u/mahjong.koplugin/releases/download/v1.0.0/mahjong.koplugin.zip","size":147664,"digest":"sha256:9b69408466d26a7df40a78ea446a00ce4ef6bd98f4ce596e730eade216d7ce7b"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=mahjong.koplugin.zip
+size=201033

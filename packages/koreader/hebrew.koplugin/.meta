@@ -1,0 +1,18 @@
+# Hebrew plugin for KOReader
+# https://github.com/adapik/hebrew.koplugin
+# zenpm:auto-scraped
+id=hebrew
+name=Hebrew
+version=source
+description=Plugin for KoReader to interpret Hebrew language
+author=adapik
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/adapik/hebrew.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/hebrew.koplugin/README.md
+readme_hash=5b7c3d20de86fde0b23223fa38de4d99f70a1c13
+source_type=source
+source_url=https://codeload.github.com/adapik/hebrew.koplugin/zip/refs/heads/main

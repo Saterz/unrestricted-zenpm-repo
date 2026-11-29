@@ -1,0 +1,18 @@
+# Quicklight plugin for KOReader
+# https://github.com/medio4/quicklight.koplugin
+# zenpm:auto-scraped
+id=quicklight
+name=Quicklight
+version=source
+description=KOReader plugin: lag-free edge-swipe brightness and warmth for Kobo (LiveLight's fast mode)
+author=medio4
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/medio4/quicklight.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/quicklight.koplugin/README.md
+readme_hash=8e304975ca2ebe336e311b7f69272b2aa5ae2c96
+source_type=source
+source_url=https://codeload.github.com/medio4/quicklight.koplugin/zip/refs/heads/main

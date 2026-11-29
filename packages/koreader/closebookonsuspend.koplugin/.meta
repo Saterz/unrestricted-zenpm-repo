@@ -1,0 +1,18 @@
+# Closebookonsuspend plugin for KOReader
+# https://github.com/oraliahdz/closebookonsuspend.koplugin
+# zenpm:auto-scraped
+id=closebookonsuspend
+name=Closebookonsuspend
+version=source
+description=Koreader plugin that closes your current book on Suspend
+author=oraliahdz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/oraliahdz/closebookonsuspend.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/closebookonsuspend.koplugin/README.md
+readme_hash=8988484c015f0057566e2f74e17a9e2a617d6e64
+source_type=source
+source_url=https://codeload.github.com/oraliahdz/closebookonsuspend.koplugin/zip/refs/heads/main

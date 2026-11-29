@@ -1,0 +1,23 @@
+# Koreader Kindle Toolkit plugin for KOReader
+# https://github.com/jeffreychuuu/koreader-kindle-toolkit
+# zenpm:auto-scraped
+id=koreader-kindle-toolkit
+name=Koreader Kindle Toolkit
+version=0.2.6
+description=Kindle KFX/AZW3 → EPUB toolkit + on-device KOReader 簡繁轉換 plugin (chapter sources & local EPUB)
+author=jeffreychuuu
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jeffreychuuu/koreader-kindle-toolkit
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-28T20:24:52Z
+readme_url=packages/koreader/koreader-kindle-toolkit.koplugin/README.md
+readme_hash=13cfcc6e58e0312dd920f69742bacca780d3a922
+release_notes_url=packages/koreader/koreader-kindle-toolkit.koplugin/RELEASE_NOTES.md
+release_notes_hash=3f191e777e67c33825f027de4e9beca20ddb92bde05d11443e9eeca1835df8a7
+releases=[{"tag_name":"v0.2.6","assets":[{"name":"translate.koplugin-v0.2.6.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.6/translate.koplugin-v0.2.6.zip","size":44212,"digest":"sha256:971bbd6a5cae227dda1083ad4da1ce11748453298a3de409e9433e2ae5400cf9"}],"name":"v0.2.6 — 章節書逐章判斷、靜默轉換"},{"tag_name":"v0.2.5","assets":[{"name":"translate.koplugin-v0.2.5.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.5/translate.koplugin-v0.2.5.zip","size":42603,"digest":"sha256:4eb8fc4598f263cb1cbba10087a8f00cecc0bd0690c6eac027b27d401fdc12ed"}],"name":"v0.2.5 — s2t 前綴改名 translate"},{"tag_name":"v0.2.4","assets":[{"name":"translate.koplugin-v0.2.4.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.4/translate.koplugin-v0.2.4.zip","size":42338,"digest":"sha256:cd2b0772d8958f175022ce031ae50f8f4e9c582fa3155f5396f02fd8e354ae26"}],"name":"v0.2.4 — 模組化重構與穩定性修正"},{"tag_name":"v0.2.3","assets":[{"name":"translate.koplugin-v0.2.3.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.3/translate.koplugin-v0.2.3.zip","size":28932,"digest":"sha256:dab9e31dc24b57ebec8181732b3f1326c90dcd5baaebeb3e5f850138451af9d3"}],"name":"v0.2.3 — 修正殘留的「已在翻譯中」"},{"tag_name":"v0.2.2","assets":[{"name":"translate.koplugin-v0.2.2.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.2/translate.koplugin-v0.2.2.zip","size":28661,"digest":"sha256:1f18258c59f1e844ce5fc0a4dba69e40e57847755c1a7db365b0a5b8d99e82c5"}],"name":"v0.2.2 — 翻譯可靠性修正"},{"tag_name":"v0.2.1","assets":[{"name":"translate.koplugin-v0.2.1.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.1/translate.koplugin-v0.2.1.zip","size":25954,"digest":"sha256:570c9375190120e3aa772c6b207bb743a5ad0e5004aecf5b606f1208cb604ad5"}],"name":"v0.2.1 — 進度條與對話框修正"},{"tag_name":"v0.2.0","assets":[{"name":"translate.koplugin-v0.2.0.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.2.0/translate.koplugin-v0.2.0.zip","size":25737,"digest":"sha256:82afb2d062151e3a95a1dd760624b3ca00b17e1e82a7f0d00a629a1bf0eef7ec"}],"name":"v0.2.0 — 翻譯插件：加入 Edge 線上翻譯"},{"tag_name":"v0.1.1","assets":[{"name":"s2t.koplugin.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.1.1/s2t.koplugin.zip","size":14298,"digest":"sha256:363bfbb954a6ee6342423ffb64f837c4a718f0798664f847b55a39c081440462"}],"name":"v0.1.1 — 簡繁轉換 plugin"},{"tag_name":"v0.1.0","assets":[{"name":"s2t.koplugin.zip","url":"https://github.com/jeffreychuuu/koreader-kindle-toolkit/releases/download/v0.1.0/s2t.koplugin.zip","size":14298,"digest":"sha256:95165db848dc9f93abc86d4f5535361e77cb695d9ceffe984e81703e0d0b9f29"}],"name":"v0.1.0 — 簡繁轉換 plugin for KOReader"}]
+source_type=release
+source_asset=translate.koplugin-v0.2.6.zip
+size=44212

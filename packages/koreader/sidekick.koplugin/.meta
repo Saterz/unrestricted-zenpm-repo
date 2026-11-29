@@ -1,0 +1,23 @@
+# Sidekick plugin for KOReader
+# https://github.com/gustjose/sidekick.koplugin
+# zenpm:auto-scraped
+id=sidekick
+name=Sidekick
+version=0.4.0
+description=Offline-first reading progress sync for KOReader using local sidecar files and Syncthing/Nextcloud.
+author=gustjose
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/gustjose/sidekick.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-06-08T23:22:12Z
+readme_url=packages/koreader/sidekick.koplugin/README.md
+readme_hash=7a6e8577a12e4b350a758893f406e25c75a5f4fe
+release_notes_url=packages/koreader/sidekick.koplugin/RELEASE_NOTES.md
+release_notes_hash=467c7e196e08d34bb549af6cbfd585b7e048fb359eac0b2982185a248ab8fd93
+releases=[{"tag_name":"0.4.0","assets":[{"name":"sidekick.koplugin.zip","url":"https://github.com/gustjose/sidekick.koplugin/releases/download/0.4.0/sidekick.koplugin.zip","size":14547,"digest":"sha256:4a0e1d8653d87fd64b55ef6417f12f29fea3b1e98523571d00ae421628900e7c"}],"name":"0.4.0"},{"tag_name":"0.3.0","assets":[{"name":"sidekick.koplugin.zip","url":"https://github.com/gustjose/sidekick.koplugin/releases/download/0.3.0/sidekick.koplugin.zip","size":7138,"digest":"sha256:d195d2ed87cac3a13ede5b90c553bce2d6d9347ecb760fe175cfeda4c2d064ea"}],"name":"0.3.0"},{"tag_name":"0.2.2","assets":[{"name":"sidekick.koplugin.zip","url":"https://github.com/gustjose/sidekick.koplugin/releases/download/0.2.2/sidekick.koplugin.zip","size":6800,"digest":"sha256:4e561a3a771ae0411392c41fefc0d4c53bf89922964666e80cf0cf4f92658d42"}],"name":"0.2.2"},{"tag_name":"0.2.1","assets":[{"name":"sidekick.koplugin.zip","url":"https://github.com/gustjose/sidekick.koplugin/releases/download/0.2.1/sidekick.koplugin.zip","size":7198,"digest":"sha256:f36aaf497b5a83d3d907cf91314a4e5253f6953b6235b0cc4bd88a623a82e7c3"}],"name":"0.2.1"}]
+source_type=release
+source_asset=sidekick.koplugin.zip
+size=14547

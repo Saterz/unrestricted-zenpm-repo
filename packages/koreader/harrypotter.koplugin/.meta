@@ -1,0 +1,18 @@
+# Harrypotter plugin for KOReader
+# https://github.com/SMUsamaShah/harrypotter.koplugin
+# zenpm:auto-scraped
+id=harrypotter
+name=Harrypotter
+version=source
+description=
+author=SMUsamaShah
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SMUsamaShah/harrypotter.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/harrypotter.koplugin/README.md
+readme_hash=d30784e0df5295aad89271753f211bc9077f4da5
+source_type=source
+source_url=https://codeload.github.com/SMUsamaShah/harrypotter.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Dndsheet plugin for KOReader
+# https://github.com/CapoElMate/dndsheet.koplugin
+# zenpm:auto-scraped
+id=dndsheet
+name=Dndsheet
+version=source
+description=Character sheet for KOReader, compatible with 5e (SRD 5.2.1). Opens .dnd files as a 7-page e-ink sheet.
+author=CapoElMate
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/CapoElMate/dndsheet.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.9.0-rc1
+prerelease_published_at=2026-11-10T18:34:00Z
+readme_url=packages/koreader/dndsheet.koplugin/README.md
+readme_hash=9c4d171469a0fd2efba7e9dee737a991d3518b70
+prerelease_notes_url=packages/koreader/dndsheet.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=57aceb78fa5f12e4ae36f80712565517eb59ee2a2d742ba43ac8723067e6e7ba
+releases=[{"tag_name":"v0.9.0-rc1","assets":[{"name":"dndsheet-0.9.0.zip","url":"https://github.com/CapoElMate/dndsheet.koplugin/releases/download/v0.9.0-rc1/dndsheet-0.9.0.zip","size":228430,"digest":"sha256:dcf707cc2c46190779e1d54f5bcad40964c477be2bbfb29ee8119aa418b5d8c7"}],"name":"v0.9.0-rc1","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/CapoElMate/dndsheet.koplugin/zip/refs/heads/main

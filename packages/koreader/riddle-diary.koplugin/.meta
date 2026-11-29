@@ -1,0 +1,18 @@
+# Riddle Diary plugin for KOReader
+# https://github.com/breakneck-git/riddle-diary
+# zenpm:auto-scraped
+id=riddle-diary
+name=Riddle Diary
+version=source
+description=KOReader plugin that turns a jailbroken Kindle into Tom Riddle's diary: write by hand, an LLM answers in handwriting
+author=breakneck-git
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/breakneck-git/riddle-diary
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/riddle-diary.koplugin/README.md
+readme_hash=5eea73f2d97b017504d8fb43a6f611a7779a538e
+source_type=source
+source_url=https://codeload.github.com/breakneck-git/riddle-diary/zip/refs/heads/main

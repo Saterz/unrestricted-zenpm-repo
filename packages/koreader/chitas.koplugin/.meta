@@ -1,0 +1,16 @@
+# Chitas plugin for KOReader
+# https://github.com/yparitcher/chitas.koplugin
+# zenpm:auto-scraped
+id=chitas
+name=Chitas
+version=source
+description=Chitas plugin for koreader using libzmanim
+author=yparitcher
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/yparitcher/chitas.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/yparitcher/chitas.koplugin/zip/refs/heads/master

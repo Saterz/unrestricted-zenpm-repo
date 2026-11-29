@@ -1,0 +1,18 @@
+# Capture plugin for KOReader
+# https://github.com/omer-biz/capture.koplugin
+# zenpm:auto-scraped
+id=capture
+name=Capture
+version=source
+description=Bringing Org Capture to KOReader
+author=omer-biz
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/omer-biz/capture.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/capture.koplugin/README.md
+readme_hash=ad2aaea68d4a303f127b3ef475c17f9f58dcafe4
+source_type=source
+source_url=https://codeload.github.com/omer-biz/capture.koplugin/zip/refs/heads/main

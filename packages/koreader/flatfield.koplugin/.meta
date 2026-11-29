@@ -1,0 +1,23 @@
+# Flatfield plugin for KOReader
+# https://github.com/PawgTank/flatfield.koplugin
+# zenpm:auto-scraped
+id=flatfield
+name=Flatfield
+version=0.1.1
+description=A KOReader plugin to use your e-ink screen as a white flat-field panel with a minimal brightness control.
+author=PawgTank
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/PawgTank/flatfield.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-21T15:45:46Z
+readme_url=packages/koreader/flatfield.koplugin/README.md
+readme_hash=63cc788af4f2339434fa3b35f632b03e993f5e26
+release_notes_url=packages/koreader/flatfield.koplugin/RELEASE_NOTES.md
+release_notes_hash=9e76dad0622139f2ef1befc21ee29854d1da01b7b1e465d8cbfa3744910337b1
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"flatfield.koplugin.zip","url":"https://github.com/PawgTank/flatfield.koplugin/releases/download/v0.1.1/flatfield.koplugin.zip","size":69329,"digest":"sha256:0b96c58b69a3af3beef722e266554db98f9203d18395212fbd8e94b17ec20afe"}],"name":"Flat Field v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"flatfield.koplugin.zip","url":"https://github.com/PawgTank/flatfield.koplugin/releases/download/v0.1.0/flatfield.koplugin.zip","size":30146,"digest":"sha256:4186e46c5f357e63ca7fd6a97a8024b078088de7b0c6ebed51f70f92aef34dac"}],"name":"Flat Field v0.1.0"}]
+source_type=release
+source_asset=flatfield.koplugin.zip
+size=69329

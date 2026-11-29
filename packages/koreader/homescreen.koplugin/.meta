@@ -1,0 +1,22 @@
+# Homescreen plugin for KOReader
+# https://github.com/glmbv-tech/homescreen.koplugin
+# zenpm:auto-scraped
+id=homescreen
+name=Homescreen
+version=1.1.0
+description=PocketBook-style home screen for KOReader: covers of your 9 most recent books and quick buttons for Library, History, Collections, Statistics and Settings. English, Russian and Ukrainian UI.
+author=glmbv-tech
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/glmbv-tech/homescreen.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T17:50:04Z
+readme_url=packages/koreader/homescreen.koplugin/README.md
+readme_hash=91ac9102014a5577fe497c0fb157c4bb8f136fdb
+release_notes_url=packages/koreader/homescreen.koplugin/RELEASE_NOTES.md
+release_notes_hash=4f1efb0c6817edaff6b0971defbdd8b6309a99b499df3d9dae55d2cffd6c4885
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/glmbv-tech/homescreen.koplugin/zipball/v1.1.0"}],"name":"Menu swipe"}]
+source_type=source
+source_url=https://codeload.github.com/glmbv-tech/homescreen.koplugin/zip/refs/heads/main

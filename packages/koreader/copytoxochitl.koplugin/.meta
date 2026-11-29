@@ -1,0 +1,18 @@
+# Copytoxochitl plugin for KOReader
+# https://github.com/cyanjnpr/copytoxochitl.koplugin
+# zenpm:auto-scraped
+id=copytoxochitl
+name=Copytoxochitl
+version=source
+description=Copy highlighted text into reMarkable notebooks
+author=cyanjnpr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/cyanjnpr/copytoxochitl.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/copytoxochitl.koplugin/README.md
+readme_hash=0e37773d44a8f9fc8aa9a1988e3266f043551fde
+source_type=source
+source_url=https://codeload.github.com/cyanjnpr/copytoxochitl.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Rotator plugin for KOReader
+# https://github.com/titandrive/rotator.koplugin
+# zenpm:auto-scraped
+id=rotator
+name=Rotator
+version=0.1.1
+description=
+author=titandrive
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/titandrive/rotator.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-07-31T15:48:31Z
+readme_url=packages/koreader/rotator.koplugin/README.md
+readme_hash=1cc89659804f986ebf897260568a27be0336a976
+release_notes_url=packages/koreader/rotator.koplugin/RELEASE_NOTES.md
+release_notes_hash=556e6422ce21ecbff337402cd9a512569b0a020c4d433bcc8c9867dfc7ea94c2
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"rotator.koplugin-v0.1.1.zip","url":"https://github.com/titandrive/rotator.koplugin/releases/download/v0.1.1/rotator.koplugin-v0.1.1.zip","size":4199,"digest":"sha256:a31749dfa6a7543d447e40aac077d7bad0bfdccab5ce06e57c18e1ac0042b495"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"rotator.koplugin-v0.1.0.zip","url":"https://github.com/titandrive/rotator.koplugin/releases/download/v0.1.0/rotator.koplugin-v0.1.0.zip","size":4458,"digest":"sha256:0116f6d4c6e3b7c8d6321b00b85208b612e3d36279c955e23bf499c6c21c7082"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=rotator.koplugin-v0.1.1.zip
+size=4199

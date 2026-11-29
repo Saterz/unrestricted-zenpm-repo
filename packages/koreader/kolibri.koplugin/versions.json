@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"Kolibri.koplugin-v1.0.0.zip","url":"https://github.com/yumanuralfath/kolibri.koplugin/releases/download/v1.0.0/Kolibri.koplugin-v1.0.0.zip","size":17456,"digest":"sha256:3974061a41d6ec769fb2e8e32d2fce733524229e46574ba030e5f62a8452dd8f"},{"name":"Kolibri.koplugin.zip","url":"https://github.com/yumanuralfath/kolibri.koplugin/releases/download/v1.0.0/Kolibri.koplugin.zip","size":17456,"digest":"sha256:3974061a41d6ec769fb2e8e32d2fce733524229e46574ba030e5f62a8452dd8f"}],"name":"Kolibri v1.0.0"}]
+}

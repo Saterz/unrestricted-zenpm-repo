@@ -1,22 +1,18 @@
 # Bluetooth plugin for KOReader
-# https://github.com/onatbas/bluetooth.koplugin
+# https://github.com/CarloDePieri/bluetooth.koplugin
 # zenpm:auto-scraped
 id=bluetooth
 name=Bluetooth
-version=1.0.2
-description=A plugin to easily turn bluetooth on and off in KOReader for Kobo Devices.
-author=onatbas
+version=source
+description=A plugin to easily turn bluetooth on and off in KOReader for Kobo Devices. Basic console skills required.
+author=CarloDePieri
 category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/onatbas/bluetooth.koplugin
-stars=92
-updated_at=2026-11-24T09:01:04Z
-published_at=2026-01-03T16:17:06Z
+source=https://github.com/CarloDePieri/bluetooth.koplugin
+stars=4
+updated_at=2026-11-29T10:54:23Z
 readme_url=packages/koreader/bluetooth.koplugin/README.md
-readme_hash=d40f541f2a29ad477eb7c0867f44c216f46e3f53
-release_notes_url=packages/koreader/bluetooth.koplugin/RELEASE_NOTES.md
-release_notes_hash=6f259f81c4ce1a50d55eeb81bfaea35b155cf91a26a0977ea1a8acb59dfbc116
-releases=[{"tag_name":"1.0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/onatbas/bluetooth.koplugin/zipball/1.0.2"}],"name":"1.0.2"},{"tag_name":"1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/onatbas/bluetooth.koplugin/zipball/1.0.1"}]},{"tag_name":"1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/onatbas/bluetooth.koplugin/zipball/1.0.0"}],"name":"1.0.0"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/onatbas/bluetooth.koplugin/zipball/v0.2.0"}],"name":"v0.2.0"}]
+readme_hash=07a0bbdfdf9a3898be0ac1d985e66716bbfa7164
 source_type=source
-source_url=https://codeload.github.com/onatbas/bluetooth.koplugin/zip/refs/heads/main
+source_url=https://codeload.github.com/CarloDePieri/bluetooth.koplugin/zip/refs/heads/main

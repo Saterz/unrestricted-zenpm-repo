@@ -1,0 +1,18 @@
+# Ankiplus plugin for KOReader
+# https://github.com/stiandel/ankiplus.koplugin
+# zenpm:auto-scraped
+id=ankiplus
+name=Ankiplus
+version=source
+description=
+author=stiandel
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/stiandel/ankiplus.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/ankiplus.koplugin/README.md
+readme_hash=bb114943e8ebd37a9ad11b2af512c13c26ac8dd7
+source_type=source
+source_url=https://codeload.github.com/stiandel/ankiplus.koplugin/zip/refs/heads/main

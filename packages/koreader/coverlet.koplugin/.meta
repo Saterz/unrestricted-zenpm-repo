@@ -1,0 +1,18 @@
+# Coverlet plugin for KOReader
+# https://github.com/gouthamganesan/coverlet.koplugin
+# zenpm:auto-scraped
+id=coverlet
+name=Coverlet
+version=source
+description=A KOReader sleep screen that nudges you back to your book: chapter progress, daily goal, streak and a three-month reading calendar.
+author=gouthamganesan
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/gouthamganesan/coverlet.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/coverlet.koplugin/README.md
+readme_hash=6106175671323641ca40c56b3dfed5131e9aec23
+source_type=source
+source_url=https://codeload.github.com/gouthamganesan/coverlet.koplugin/zip/refs/heads/main

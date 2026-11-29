@@ -1,0 +1,23 @@
+# Vocabulo Game plugin for KOReader
+# https://github.com/beater-studios/vocabulo_game.koplugin
+# zenpm:auto-scraped
+id=vocabulo-game
+name=Vocabulo Game
+version=1.3.0
+description=A new word every day, or as many as you like. A word game for KOReader in Portuguese, English and Spanish.
+author=beater-studios
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/beater-studios/vocabulo_game.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-14T14:47:50Z
+readme_url=packages/koreader/vocabulo-game.koplugin/README.md
+readme_hash=541b237700f292cfbb3c16ba3598d418095204e7
+release_notes_url=packages/koreader/vocabulo-game.koplugin/RELEASE_NOTES.md
+release_notes_hash=235da65eab17db506cae9e7466d08caf2c019e12f84bcee5a25a8939b4bb355a
+releases=[{"tag_name":"v1.3.0","assets":[{"name":"vocabulo_game.koplugin.zip","url":"https://github.com/beater-studios/vocabulo_game.koplugin/releases/download/v1.3.0/vocabulo_game.koplugin.zip","size":710872,"digest":"sha256:b7bdd47e20f272ab5f3133fc9a75fbdd2296d2a3229b080367fcf5e8fbb35138"}],"name":"v1.3.0"},{"tag_name":"v1.2.2","assets":[{"name":"vocabulo_game.koplugin.zip","url":"https://github.com/beater-studios/vocabulo_game.koplugin/releases/download/v1.2.2/vocabulo_game.koplugin.zip","size":687254,"digest":"sha256:818e8ea1284d4a7451d5c71f8c27d97e4e67efb88b7b8fd300e7ee842d12e91c"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"vocabulo_game.koplugin.zip","url":"https://github.com/beater-studios/vocabulo_game.koplugin/releases/download/v1.2.1/vocabulo_game.koplugin.zip","size":676402,"digest":"sha256:c8c8ddffb5f2fcd0085265429aaa7daeda35030a5e2b1876ed7542828c57c875"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"vocabulo_game.koplugin.zip","url":"https://github.com/beater-studios/vocabulo_game.koplugin/releases/download/v1.2.0/vocabulo_game.koplugin.zip","size":659645,"digest":"sha256:ea15c905dc839ca6680e18593ac81d591cb5d28661a2f25ac56d1bc84440af84"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"vocabulo_game.koplugin.zip","url":"https://github.com/beater-studios/vocabulo_game.koplugin/releases/download/v1.1.0/vocabulo_game.koplugin.zip","size":651527,"digest":"sha256:2ecc785a8671a879a66ec8d2a4d3e50b99da15addc14df5ad0b1e9edef026114"}]},{"tag_name":"v1.0.0","assets":[{"name":"vocabulo_game.koplugin.zip","url":"https://github.com/beater-studios/vocabulo_game.koplugin/releases/download/v1.0.0/vocabulo_game.koplugin.zip","size":650374,"digest":"sha256:510f08a303bc7ca8cd069f3caceaeba1470a4fe33c22cb0c6ede8985c51da873"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=vocabulo_game.koplugin.zip
+size=710872

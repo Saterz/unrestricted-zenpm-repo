@@ -1,0 +1,18 @@
+# Tana plugin for KOReader
+# https://github.com/SirProdigle/tana.koplugin
+# zenpm:auto-scraped
+id=tana
+name=Tana
+version=source
+description=KOReader home-screen plugin: fork of AndyHazz/bookshelf.koplugin tailored for the maki + bussybox book-sync setup. AGPL-3.0.
+author=SirProdigle
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/SirProdigle/tana.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/tana.koplugin/README.md
+readme_hash=cc85722480e6f10e86798f14a0d00c088628b29a
+source_type=source
+source_url=https://codeload.github.com/SirProdigle/tana.koplugin/zip/refs/heads/main

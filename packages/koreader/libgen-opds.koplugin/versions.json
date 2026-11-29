@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"main_2024-08-18-master_2024-07-29","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/b-/libgen-opds.koplugin/zipball/main_2024-08-18-master_2024-07-29"}],"name":"main_2024-08-18-master_2024-07-29"},{"tag_name":"main_2024-08-06-master_2024-07-29","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/b-/libgen-opds.koplugin/zipball/main_2024-08-06-master_2024-07-29"}],"name":"main_2024-08-06-master_2024-07-29"},{"tag_name":"main_2024-07-29-master_2024-07-29","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/b-/libgen-opds.koplugin/zipball/main_2024-07-29-master_2024-07-29"}],"name":"main_2024-07-29-master_2024-07-29"}]
+}

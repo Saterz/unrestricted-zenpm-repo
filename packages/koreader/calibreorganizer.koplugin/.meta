@@ -1,0 +1,18 @@
+# Calibreorganizer plugin for KOReader
+# https://github.com/Auri3l/calibreorganizer.koplugin
+# zenpm:auto-scraped
+id=calibreorganizer
+name=Calibreorganizer
+version=source
+description=KOReader plugin: sort Calibre-sent books into folders using your Calibre save template, keeping notes and reading progress.
+author=Auri3l
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Auri3l/calibreorganizer.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/calibreorganizer.koplugin/README.md
+readme_hash=15c34c8ef0267ff26e30cb5f21ab4c7fb70700a4
+source_type=source
+source_url=https://codeload.github.com/Auri3l/calibreorganizer.koplugin/zip/refs/heads/main

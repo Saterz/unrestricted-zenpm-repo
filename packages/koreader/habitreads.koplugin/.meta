@@ -1,0 +1,23 @@
+# Habitreads plugin for KOReader
+# https://github.com/fiksr/habitreads.koplugin
+# zenpm:auto-scraped
+id=habitreads
+name=Habitreads
+version=1.0.0
+description=GitHub-style 365-day contribution heatmap, streaks, and milestone badges for KOReader
+author=fiksr
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/habitreads.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-12T15:06:33Z
+readme_url=packages/koreader/habitreads.koplugin/README.md
+readme_hash=58b6b222b326ab32d921cfbc146ff525dacfacaf
+release_notes_url=packages/koreader/habitreads.koplugin/RELEASE_NOTES.md
+release_notes_hash=b96dd891ce107d98ddc713201e5fc64eb8c2d224c4bd16c46701586a499db856
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"habitreads.koplugin.zip","url":"https://github.com/fiksr/habitreads.koplugin/releases/download/v1.0.0/habitreads.koplugin.zip","size":8370,"digest":"sha256:35faac02e513d97ab714df3f76d339d2e5506b4f44b2e2ddb2f4df433ac15a16"}],"name":"v1.0.0 - Initial Community Release"}]
+source_type=release
+source_asset=habitreads.koplugin.zip
+size=8370

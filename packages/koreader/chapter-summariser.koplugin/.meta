@@ -1,0 +1,23 @@
+# Chapter Summariser plugin for KOReader
+# https://github.com/kar1walsh/chapter_summariser.koplugin
+# zenpm:auto-scraped
+id=chapter-summariser
+name=Chapter Summariser
+version=2.0.0
+description=A KOReader plugin for AI-powered chapter summaries and spoiler-safe book memory.
+author=kar1walsh
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/kar1walsh/chapter_summariser.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-04T17:35:06Z
+readme_url=packages/koreader/chapter-summariser.koplugin/README.md
+readme_hash=a18dae7db0f50fe97b14b3e6f55680b582fb5083
+release_notes_url=packages/koreader/chapter-summariser.koplugin/RELEASE_NOTES.md
+release_notes_hash=af1dad9af091e280fa21a255ecb1f5ce26bee826dfd6eb3e9fabe0840f18cd8a
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"Chapter_Summariser_v2.0.0_Manual_Install.zip","url":"https://github.com/kar1walsh/chapter_summariser.koplugin/releases/download/v2.0.0/Chapter_Summariser_v2.0.0_Manual_Install.zip","size":54614,"digest":"sha256:d4124f451a6e62fe7837da8a8c753613dbf2ab879168e463a46a9155907eb448"}],"name":"Chapter Summariser v2.0.0"},{"tag_name":"v1.1.5","assets":[{"name":"manual_install_v1.1.5.zip","url":"https://github.com/kar1walsh/chapter_summariser.koplugin/releases/download/v1.1.5/manual_install_v1.1.5.zip","size":46979,"digest":"sha256:961b739faa0ac7aef686312d3644ef2dd3b65191fad25ebf9a0b85f78070afc0"}],"name":"Chapter Summariser v1.1.5"}]
+source_type=release
+source_asset=Chapter_Summariser_v2.0.0_Manual_Install.zip
+size=54614

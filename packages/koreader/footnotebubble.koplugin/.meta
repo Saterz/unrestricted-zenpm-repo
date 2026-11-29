@@ -1,0 +1,23 @@
+# Footnotebubble plugin for KOReader
+# https://github.com/mazenoss/footnotebubble.koplugin
+# zenpm:auto-scraped
+id=footnotebubble
+name=Footnotebubble
+version=1.0.0
+description=A KOReader plugin that shows a footnote popup for internal links that KOReader's own footnote detection misses — so tapping them shows the note content instead of jumping you to another page in the...
+author=mazenoss
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/mazenoss/footnotebubble.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-01T23:10:04Z
+readme_url=packages/koreader/footnotebubble.koplugin/README.md
+readme_hash=77e89950b09a1bc5a34650e9cd7b004a159d99d8
+release_notes_url=packages/koreader/footnotebubble.koplugin/RELEASE_NOTES.md
+release_notes_hash=af5dfe14ba72e7059de203433a0ebd2ae1c5ac1ad96d7fd8e75afd44324ccf4d
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"footnotebubble.koplugin.zip","url":"https://github.com/mazenoss/footnotebubble.koplugin/releases/download/v1.0.0/footnotebubble.koplugin.zip","size":20834,"digest":"sha256:531247d450b75aa4a059e81cad0622843bb18dd5bb1fb43cb528a1cced613aba"}],"name":"footnotebubble"}]
+source_type=release
+source_asset=footnotebubble.koplugin.zip
+size=20834

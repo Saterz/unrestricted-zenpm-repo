@@ -1,0 +1,23 @@
+# Quotecraft plugin for KOReader
+# https://github.com/fiksr/quotecraft.koplugin
+# zenpm:auto-scraped
+id=quotecraft
+name=Quotecraft
+version=1.0.0
+description=Turn book highlights into gorgeous typographic quote cards and 1-tap lockscreen wallpaper on KOReader
+author=fiksr
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/fiksr/quotecraft.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-12T15:04:15Z
+readme_url=packages/koreader/quotecraft.koplugin/README.md
+readme_hash=48528b4e3c14603a683879c09c944715e3823f88
+release_notes_url=packages/koreader/quotecraft.koplugin/RELEASE_NOTES.md
+release_notes_hash=42da11ed9e91c7453ea63c9f2021f475fd91183cd28a3657ad9a9b9462827637
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"quotecraft.koplugin.zip","url":"https://github.com/fiksr/quotecraft.koplugin/releases/download/v1.0.0/quotecraft.koplugin.zip","size":10292,"digest":"sha256:1cdcac9fec21b1906bdd84fdbf961ba7c80c28d9ba7f4bed5300767912d91269"}],"name":"v1.0.0 - Initial Community Release"}]
+source_type=release
+source_asset=quotecraft.koplugin.zip
+size=10292

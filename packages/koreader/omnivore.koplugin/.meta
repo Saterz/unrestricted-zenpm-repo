@@ -1,0 +1,18 @@
+# Omnivore plugin for KOReader
+# https://github.com/YANYImf/omnivore.koplugin
+# zenpm:auto-scraped
+id=omnivore
+name=Omnivore
+version=source
+description=A simple plugin for KOReader to download articles from Omnivore as html files
+author=YANYImf
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/YANYImf/omnivore.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/omnivore.koplugin/README.md
+readme_hash=9e7da6af19803a312fcad7874ddceb3c5c9aba9c
+source_type=source
+source_url=https://codeload.github.com/YANYImf/omnivore.koplugin/zip/refs/heads/drafts

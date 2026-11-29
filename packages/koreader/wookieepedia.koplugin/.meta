@@ -1,0 +1,23 @@
+# Wookieepedia plugin for KOReader
+# https://github.com/lskupincardosa/wookieepedia.koplugin
+# zenpm:auto-scraped
+id=wookieepedia
+name=Wookieepedia
+version=0.2.0
+description=KOReader plugin: look up Star Wars characters, planets and terms on Wookieepedia while reading
+author=lskupincardosa
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/lskupincardosa/wookieepedia.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-29T22:08:18Z
+readme_url=packages/koreader/wookieepedia.koplugin/README.md
+readme_hash=360576c9be3c812cda64538ff8aae9fe378f9b15
+release_notes_url=packages/koreader/wookieepedia.koplugin/RELEASE_NOTES.md
+release_notes_hash=83eda0fbd86fb3864fc917e1442db98133fd69d2f3eb87db28b580d0837f1e8f
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"wookieepedia.koplugin-0.2.0.zip","url":"https://github.com/lskupincardosa/wookieepedia.koplugin/releases/download/v0.2.0/wookieepedia.koplugin-0.2.0.zip","size":56626,"digest":"sha256:fa842af5cf06c3043a466e7de9e7ef56fd1dfbf0cd2062493ba50fdcda702efe"}],"name":"Wookieepedia 0.2.0"}]
+source_type=release
+source_asset=wookieepedia.koplugin-0.2.0.zip
+size=56626

@@ -1,0 +1,23 @@
+# Weread2 plugin for KOReader
+# https://github.com/pengcw/weread2.koplugin
+# zenpm:auto-scraped
+id=weread2
+name=Weread2
+version=1.0.0
+description=微信读书 koreader 插件，在 koreader 里阅读微信读书里的书籍、公众号文章，并做到进度、阅读时长同步，阅读时间上报。
+author=pengcw
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/pengcw/weread2.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-03T15:32:07Z
+readme_url=packages/koreader/weread2.koplugin/README.md
+readme_hash=93ee8bf90c2ea2a7006f5c9aa4ddb8d3ec53438f
+release_notes_url=packages/koreader/weread2.koplugin/RELEASE_NOTES.md
+release_notes_hash=e04064c43348f4dd95cf7db8e2d2623ab958e512761916d0a5a2e229a8d3343a
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"weread.koplugin-v1.0.0.zip","url":"https://github.com/pengcw/weread2.koplugin/releases/download/v1.0.0/weread.koplugin-v1.0.0.zip","size":785185,"digest":"sha256:3a5ca8afa86ada2932cbd597ee03921106e55bd9754ca6fa3fd963633e69a803"}],"name":"Version 1.0.0"}]
+source_type=release
+source_asset=weread.koplugin-v1.0.0.zip
+size=785185

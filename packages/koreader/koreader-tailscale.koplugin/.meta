@@ -1,23 +1,18 @@
 # Koreader Tailscale plugin for KOReader
-# https://github.com/TimmyKug/koreader-tailscale
+# https://github.com/Qrtn/koreader-tailscale
 # zenpm:auto-scraped
 id=koreader-tailscale
 name=Koreader Tailscale
-version=1.1.0
-description=KOReader plugin that puts your Kindle on your Tailscale tailnet: install, paste an auth key, connect.
-author=TimmyKug
-category=media
+version=source
+description=Tailscale for KOReader on jailbroken Kindles: QR sign-in, Tailscale SSH, verified installs, nothing blocks the UI
+author=Qrtn
+category=theme
 platforms=koreader
 dependencies=
-source=https://github.com/TimmyKug/koreader-tailscale
-stars=10
-updated_at=2026-11-24T09:01:04Z
-published_at=2026-10-06T20:17:50Z
+source=https://github.com/Qrtn/koreader-tailscale
+stars=0
+updated_at=2026-11-29T10:54:23Z
 readme_url=packages/koreader/koreader-tailscale.koplugin/README.md
-readme_hash=90f26f2a792085e3660cdd55f0ecd0dfb43d9127
-release_notes_url=packages/koreader/koreader-tailscale.koplugin/RELEASE_NOTES.md
-release_notes_hash=c315a1b43ade1d24e3a5b85ba0d7b1f044a369654a1d13cabcf0c74c701e6d1a
-releases=[{"tag_name":"v1.1.0","assets":[{"name":"tailscale.koplugin.zip","url":"https://github.com/TimmyKug/koreader-tailscale/releases/download/v1.1.0/tailscale.koplugin.zip","size":6443,"digest":"sha256:646ed9adc3a1d4a8c2778b36e9e2ac98c30645032c5bc27767ef37d51963ede2"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"tailscale.koplugin.zip","url":"https://github.com/TimmyKug/koreader-tailscale/releases/download/v1.0.0/tailscale.koplugin.zip","size":6181,"digest":"sha256:aed27d4114d18215940108b4f4085f7af1535588ab7abdbe42d7bed707a70062"}],"name":"v1.0.0"}]
-source_type=release
-source_asset=tailscale.koplugin.zip
-size=6443
+readme_hash=9ef748adee6c1c16a92ebfa44f5d503cd02b75e7
+source_type=source
+source_url=https://codeload.github.com/Qrtn/koreader-tailscale/zip/refs/heads/main

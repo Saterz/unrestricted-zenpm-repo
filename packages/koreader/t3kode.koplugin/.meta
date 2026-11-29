@@ -1,0 +1,23 @@
+# T3Kode plugin for KOReader
+# https://github.com/raywalz/t3kode
+# zenpm:auto-scraped
+id=t3kode
+name=T3Kode
+version=0.1.5
+description=T3 Code for e-readers: a KOReader plugin and a small bridge for reading and replying to T3 Code threads
+author=raywalz
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/raywalz/t3kode
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-28T10:25:06Z
+readme_url=packages/koreader/t3kode.koplugin/README.md
+readme_hash=2a8580ed1c03e660850ac81183521e67c758adb2
+release_notes_url=packages/koreader/t3kode.koplugin/RELEASE_NOTES.md
+release_notes_hash=8c13e6f9292b603e64e9e94227738767b9913621bf1fdfec60e41e6e4be8b5e6
+releases=[{"tag_name":"v0.1.5","assets":[{"name":"t3.koplugin.zip","url":"https://github.com/raywalz/t3kode/releases/download/v0.1.5/t3.koplugin.zip","size":155543,"digest":"sha256:e972d40301e1bcd383706d338307d4594e12dcd8002e069a1293d92222135b20"}],"name":"T3 KOde 0.1.5"},{"tag_name":"v0.1.4","assets":[{"name":"t3.koplugin.zip","url":"https://github.com/raywalz/t3kode/releases/download/v0.1.4/t3.koplugin.zip","size":150920,"digest":"sha256:9172780fa2120a6abf21b2fe8586c35c7f9fcf622e9315d47a78f95ded449e4d"}],"name":"T3 KOde 0.1.4"},{"tag_name":"v0.1.3","assets":[{"name":"t3.koplugin.zip","url":"https://github.com/raywalz/t3kode/releases/download/v0.1.3/t3.koplugin.zip","size":150879,"digest":"sha256:e1d9ee8e3a096bf37ad9c069879b1f3ca153db28966cde6dc13312948488acf0"}],"name":"T3 KOde 0.1.3"},{"tag_name":"v0.1.2","assets":[{"name":"t3.koplugin.zip","url":"https://github.com/raywalz/t3kode/releases/download/v0.1.2/t3.koplugin.zip","size":146222,"digest":"sha256:6c50c566ce8050be2067730fe5e3a26ad3eb1a4e2fc0409ea968a1c3b1ef3b54"}],"name":"T3 KOde 0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"t3.koplugin.zip","url":"https://github.com/raywalz/t3kode/releases/download/v0.1.1/t3.koplugin.zip","size":145916,"digest":"sha256:3756b7e8bd87866eb7c0d5d9b74c48c56a986fcc8e64d21967536c1deeb9ec76"}],"name":"T3 KOde 0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"t3.koplugin.zip","url":"https://github.com/raywalz/t3kode/releases/download/v0.1.0/t3.koplugin.zip","size":144103,"digest":"sha256:99526912535eaa22cc5188d9d6e854fa9a2e9666b9efba667bfa46ee1649aa45"}],"name":"T3 KOde 0.1.0"}]
+source_type=release
+source_asset=t3.koplugin.zip
+size=155543

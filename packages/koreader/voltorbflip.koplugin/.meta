@@ -1,0 +1,18 @@
+# Voltorbflip plugin for KOReader
+# https://github.com/lnbentes/voltorbflip.koplugin
+# zenpm:auto-scraped
+id=voltorbflip
+name=Voltorbflip
+version=source
+description=
+author=lnbentes
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lnbentes/voltorbflip.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/voltorbflip.koplugin/README.md
+readme_hash=6c239b0a58e9e1ae969fe44557370126e0a436ac
+source_type=source
+source_url=https://codeload.github.com/lnbentes/voltorbflip.koplugin/zip/refs/heads/main

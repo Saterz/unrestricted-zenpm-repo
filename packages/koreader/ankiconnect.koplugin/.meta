@@ -1,0 +1,16 @@
+# Ankiconnect plugin for KOReader
+# https://github.com/tphLatte/ankiconnect.koplugin
+# zenpm:auto-scraped
+id=ankiconnect
+name=Ankiconnect
+version=source
+description=Allows you to do anki reviews from koreader
+author=tphLatte
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/tphLatte/ankiconnect.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/tphLatte/ankiconnect.koplugin/zip/refs/heads/main

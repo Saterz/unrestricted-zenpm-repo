@@ -1,0 +1,23 @@
+# Pagescribe plugin for KOReader
+# https://github.com/seshakiran/pagescribe.koplugin
+# zenpm:auto-scraped
+id=pagescribe
+name=Pagescribe
+version=0.12.2
+description=Standalone KOReader handwriting: native pen ink, finger text selection, draggable inline tools, colors and notebook export.
+author=seshakiran
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/seshakiran/pagescribe.koplugin
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T00:12:00Z
+readme_url=packages/koreader/pagescribe.koplugin/README.md
+readme_hash=24d0afb666870dc7ffa2312a3242489bc80d1b1e
+release_notes_url=packages/koreader/pagescribe.koplugin/RELEASE_NOTES.md
+release_notes_hash=23f6c0ec497abc60cfe8e3d2b5c2190edc6f3b120e7bf6a4c5517915c1ba7e9e
+releases=[{"tag_name":"v0.12.2","assets":[{"name":"pagescribe.koplugin.zip","url":"https://github.com/seshakiran/pagescribe.koplugin/releases/download/v0.12.2/pagescribe.koplugin.zip","size":42865,"digest":"sha256:8ecdb53e0373aeec2e07d26ca6ed80ef94ccb0490c1f9d51c28e9a7a4413a6c8"}],"name":"PageScribe 0.12.2"},{"tag_name":"v0.12.1","assets":[{"name":"pagescribe.koplugin.zip","url":"https://github.com/seshakiran/pagescribe.koplugin/releases/download/v0.12.1/pagescribe.koplugin.zip","size":30930,"digest":"sha256:5ea975bba53fa4c18c15d6ee84c804daf2591ba787cc9389673deeece183788c"}],"name":"PageScribe 0.12.1"},{"tag_name":"v0.12.0","assets":[{"name":"pagescribe.koplugin.zip","url":"https://github.com/seshakiran/pagescribe.koplugin/releases/download/v0.12.0/pagescribe.koplugin.zip","size":30697,"digest":"sha256:07e7f505ebdc2cb33a2080d0b2d854ae6883aaab47320386ad38b7a6f8e6d0ef"}],"name":"PageScribe 0.12.0"}]
+source_type=release
+source_asset=pagescribe.koplugin.zip
+size=42865

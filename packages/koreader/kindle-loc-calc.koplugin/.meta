@@ -1,0 +1,18 @@
+# Kindle Loc Calc plugin for KOReader
+# https://github.com/montalvito02/kindle-loc-calc.koplugin
+# zenpm:auto-scraped
+id=kindle-loc-calc
+name=Kindle Loc Calc
+version=source
+description=Kindle Locations Calculator for KOReader
+author=montalvito02
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/montalvito02/kindle-loc-calc.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kindle-loc-calc.koplugin/README.md
+readme_hash=b2b67ae8749ebd3d95f460c462d3c699136ee436
+source_type=source
+source_url=https://codeload.github.com/montalvito02/kindle-loc-calc.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Highlightcompose plugin for KOReader
+# https://github.com/danhenrydev/highlightcompose.koplugin
+# zenpm:auto-scraped
+id=highlightcompose
+name=Highlightcompose
+version=source
+description=
+author=danhenrydev
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/danhenrydev/highlightcompose.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/highlightcompose.koplugin/README.md
+readme_hash=8f577bbf10978f0bc5e7f44cb8e1ef4afde60908
+source_type=source
+source_url=https://codeload.github.com/danhenrydev/highlightcompose.koplugin/zip/refs/heads/main

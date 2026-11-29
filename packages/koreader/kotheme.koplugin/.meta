@@ -1,0 +1,18 @@
+# Kotheme plugin for KOReader
+# https://github.com/sypianski/kotheme.koplugin
+# zenpm:auto-scraped
+id=kotheme
+name=Kotheme
+version=source
+description=KOReader plugin: rounded corners + smoother borders on notifications, popups, buttons, and highlight rectangles
+author=sypianski
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/sypianski/kotheme.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kotheme.koplugin/README.md
+readme_hash=d9d387006b7c4114f8eeef5fbac63dc72c5c5ae4
+source_type=source
+source_url=https://codeload.github.com/sypianski/kotheme.koplugin/zip/refs/heads/main

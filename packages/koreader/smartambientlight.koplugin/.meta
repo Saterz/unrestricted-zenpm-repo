@@ -1,0 +1,18 @@
+# Smartambientlight plugin for KOReader
+# https://github.com/bailigebai/smartambientlight.koplugin
+# zenpm:auto-scraped
+id=smartambientlight
+name=Smartambientlight
+version=source
+description=智能环境光：KOReader 独立插件，附中文功能、使用、解压安装说明和原始安装包。
+author=bailigebai
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bailigebai/smartambientlight.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/smartambientlight.koplugin/README.md
+readme_hash=a3b93871a1794622f54a06697507b5f7ed8d178d
+source_type=source
+source_url=https://codeload.github.com/bailigebai/smartambientlight.koplugin/zip/refs/heads/main

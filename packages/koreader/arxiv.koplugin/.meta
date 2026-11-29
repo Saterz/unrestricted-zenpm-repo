@@ -1,0 +1,23 @@
+# Arxiv plugin for KOReader
+# https://github.com/pirafrank/arxiv.koplugin
+# zenpm:auto-scraped
+id=arxiv
+name=Arxiv
+version=2026.11.1
+description=Download arXiv PDFs by identifier or URL from KOReader. Install via Storefront.
+author=pirafrank
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/pirafrank/arxiv.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-09T21:04:42Z
+readme_url=packages/koreader/arxiv.koplugin/README.md
+readme_hash=0f9445e0c0bf3d443e2b9c74751487c3675c03b5
+release_notes_url=packages/koreader/arxiv.koplugin/RELEASE_NOTES.md
+release_notes_hash=eba835112535ac77a85c3b86e744a32dd5da4dbb7ffa7a48b061e1e3f8230062
+releases=[{"tag_name":"v2026.11.1","assets":[{"name":"arxiv.koplugin-v2026.11.1.zip","url":"https://github.com/pirafrank/arxiv.koplugin/releases/download/v2026.11.1/arxiv.koplugin-v2026.11.1.zip","size":12857,"digest":"sha256:d08b58cce96defb19afc1dac7ae229c87941347a4d554786aa36f140376a7098"}],"name":"arxiv.koplugin v2026.11.1"}]
+source_type=release
+source_asset=arxiv.koplugin-v2026.11.1.zip
+size=12857

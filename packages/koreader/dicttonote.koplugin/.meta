@@ -1,0 +1,23 @@
+# Dicttonote plugin for KOReader
+# https://github.com/lukas1/dicttonote.koplugin
+# zenpm:auto-scraped
+id=dicttonote
+name=Dicttonote
+version=2025.11.25
+description=KOReader plugin: adds a 'Save + Note' button to the dictionary popup, saving the current dictionary entry as a note on the highlighted word
+author=lukas1
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/lukas1/dicttonote.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-25T19:39:45Z
+readme_url=packages/koreader/dicttonote.koplugin/README.md
+readme_hash=538e091fa50cc172445e3fffbf59e136fa15fe4b
+release_notes_url=packages/koreader/dicttonote.koplugin/RELEASE_NOTES.md
+release_notes_hash=c15f07ca4454dda184a830da2fb20f49963bacacefefdec28c6b89016eb05e20
+releases=[{"tag_name":"v2025.11.25","assets":[{"name":"dicttonote.koplugin-2025.11.25.zip","url":"https://github.com/lukas1/dicttonote.koplugin/releases/download/v2025.11.25/dicttonote.koplugin-2025.11.25.zip","size":1871,"digest":"sha256:9207d82683a06d55dfb8b35ff7f1562e4ba0c6086e2141ab3d9462a55aad237d"}],"name":"2025.11.25"}]
+source_type=release
+source_asset=dicttonote.koplugin-2025.11.25.zip
+size=1871

@@ -1,0 +1,23 @@
+# Koreader Multibook plugin for KOReader
+# https://github.com/Atelier-Recherche/KOReader-Multibook
+# zenpm:auto-scraped
+id=koreader-multibook
+name=Koreader Multibook
+version=0.1.1
+description=Plugin KOReader — onglets de lecture, plusieurs livres
+author=Atelier-Recherche
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Atelier-Recherche/KOReader-Multibook
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T14:18:16Z
+readme_url=packages/koreader/koreader-multibook.koplugin/README.md
+readme_hash=b2459badc987860818ef4964171009b6c75b7024
+release_notes_url=packages/koreader/koreader-multibook.koplugin/RELEASE_NOTES.md
+release_notes_hash=1ee29a6d5cc4e20356ad5fe9d180dca664873ec579f42b339863fc8bd340d7c3
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"ATmultibook.koplugin-0.1.1.zip","url":"https://github.com/Atelier-Recherche/KOReader-Multibook/releases/download/v0.1.1/ATmultibook.koplugin-0.1.1.zip","size":10285,"digest":"sha256:ff16aab9ba01aaf997c0fe5e2ca1ce541150cbcf79f82b78754cf8ebcba42a08"}],"name":"v0.1.1"}]
+source_type=release
+source_asset=ATmultibook.koplugin-0.1.1.zip
+size=10285

@@ -1,0 +1,23 @@
+# Fetchanna plugin for KOReader
+# https://github.com/dd-personal/FetchAnna
+# zenpm:auto-scraped
+id=fetchanna
+name=Fetchanna
+version=0.2
+description=KOReader plugin that searches Anna's Archive and downloads with your membership key
+author=dd-personal
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/dd-personal/FetchAnna
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-27T16:00:16Z
+readme_url=packages/koreader/fetchanna.koplugin/README.md
+readme_hash=7ff1adc07a15c4da0d03c5fbf3ac380c0e3bb3fa
+release_notes_url=packages/koreader/fetchanna.koplugin/RELEASE_NOTES.md
+release_notes_hash=9a7137c3e63a54c91b4c278bb61d4623bc4e58eb6576f348fdce78ed7816d017
+releases=[{"tag_name":"v0.2","assets":[{"name":"fetchanna.koplugin.zip","url":"https://github.com/dd-personal/FetchAnna/releases/download/v0.2/fetchanna.koplugin.zip","size":152465,"digest":"sha256:d0dcb97ae4f6b54880a6490425a737cf1df81207c7875f750de594d15c13949c"}],"name":"v0.2"},{"tag_name":"v0.1","assets":[{"name":"fetchanna.koplugin.zip","url":"https://github.com/dd-personal/FetchAnna/releases/download/v0.1/fetchanna.koplugin.zip","size":152245,"digest":"sha256:be24043fd63e8b2f1613a449d25bb5ae989634ba49e555d26b81bec52546d181"}],"name":"v0.1"}]
+source_type=release
+source_asset=fetchanna.koplugin.zip
+size=152465

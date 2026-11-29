@@ -1,0 +1,23 @@
+# Localtranslator plugin for KOReader
+# https://github.com/michael-galaxy/localtranslator.koplugin
+# zenpm:auto-scraped
+id=localtranslator
+name=Localtranslator
+version=1.1.1
+description=A KOReader Plugin. Translate selected text by sending it to another Android app.
+author=michael-galaxy
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/michael-galaxy/localtranslator.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-04T04:06:31Z
+readme_url=packages/koreader/localtranslator.koplugin/README.md
+readme_hash=c87a96bc005724e145fcc4beecfb169f3c469762
+release_notes_url=packages/koreader/localtranslator.koplugin/RELEASE_NOTES.md
+release_notes_hash=24ca3a750e89a53279bcada8e6efafba9cbe4d40b90c5388f2c4611db3eecc18
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"localtranslator-koplugin-v1.1.1.zip","url":"https://github.com/michael-galaxy/localtranslator.koplugin/releases/download/v1.1.1/localtranslator-koplugin-v1.1.1.zip","size":18837,"digest":"sha256:c5430c75174d3d071ae7cd7c4ad7c815fa0909e5b90e0f458df7a49027028e2d"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"localtranslator-koplugin-v1.1.0.zip","url":"https://github.com/michael-galaxy/localtranslator.koplugin/releases/download/v1.1.0/localtranslator-koplugin-v1.1.0.zip","size":18775,"digest":"sha256:1fc111b9a3f63dcaa2c151f9d18cd3c57122d7f203a4cbcd6205c020aa5697c1"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=localtranslator-koplugin-v1.1.1.zip
+size=18837

@@ -1,0 +1,18 @@
+# Bibliogram plugin for KOReader
+# https://github.com/rayanestefani8-collab/bibliogram.koplugin
+# zenpm:auto-scraped
+id=bibliogram
+name=Bibliogram
+version=source
+description=KOReader plugin that manages a private OPDS server powered by a Telegram channel.
+author=rayanestefani8-collab
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/rayanestefani8-collab/bibliogram.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bibliogram.koplugin/README.md
+readme_hash=24ef7b23ebf6fb9e81656081337dbd81ebd1b53b
+source_type=source
+source_url=https://codeload.github.com/rayanestefani8-collab/bibliogram.koplugin/zip/refs/heads/main

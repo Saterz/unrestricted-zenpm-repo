@@ -1,0 +1,22 @@
+# Videoplayer plugin for KOReader
+# https://github.com/arduinodude456/videoplayer.koplugin
+# zenpm:auto-scraped
+id=videoplayer
+name=Videoplayer
+version=2
+description=YAYY! A KOReader Plugin to watch Videos (with sound). Fast on EInk Devices. Plss read the README
+author=arduinodude456
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/arduinodude456/videoplayer.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-31T05:33:05Z
+readme_url=packages/koreader/videoplayer.koplugin/README.md
+readme_hash=78e3aeab7041586ca22b4580f61aeb82023263cd
+release_notes_url=packages/koreader/videoplayer.koplugin/RELEASE_NOTES.md
+release_notes_hash=1481c35eb714bb03f978733fad9aa857206d4f2030e00943e355b9f56c5477d9
+releases=[{"tag_name":"v2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/videoplayer.koplugin/zipball/v2"}],"name":"Videoplayer 2.0 \"Capybara\""},{"tag_name":"koplugin0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/videoplayer.koplugin/zipball/koplugin0.2"}]},{"tag_name":"koplugin0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/videoplayer.koplugin/zipball/koplugin0.1"}]},{"tag_name":"koplugin2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/videoplayer.koplugin/zipball/koplugin2"}],"name":"videoplayer v0.8 \"snake\""},{"tag_name":"koplugin","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/arduinodude456/videoplayer.koplugin/zipball/koplugin"}],"name":"Videoplayer v0.7 \"cinnamon\""}]
+source_type=source
+source_url=https://codeload.github.com/arduinodude456/videoplayer.koplugin/zip/refs/heads/main

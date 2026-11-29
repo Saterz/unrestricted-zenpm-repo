@@ -1,0 +1,23 @@
+# Zoteroatelier plugin for KOReader
+# https://github.com/Atelier-Recherche/zoteroatelier.koplugin
+# zenpm:auto-scraped
+id=zoteroatelier
+name=Zoteroatelier
+version=0.0.4
+description=Zotero Atelier — plugin KOReader pour bibliothèque Zotero (annotations PDF/EPUB, fichiers locaux)
+author=Atelier-Recherche
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Atelier-Recherche/zoteroatelier.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-22T14:57:14Z
+readme_url=packages/koreader/zoteroatelier.koplugin/README.md
+readme_hash=6eb79d6ff6bb5f9785e43cf53cbdb22bd5c804d2
+release_notes_url=packages/koreader/zoteroatelier.koplugin/RELEASE_NOTES.md
+release_notes_hash=d67144fc6f2ccabc4611a99b6d0814d76f15c6c0d4f694fa7de4c380c959356e
+releases=[{"tag_name":"v0.0.4","assets":[{"name":"zoteroatelier.koplugin-0.0.4.zip","url":"https://github.com/Atelier-Recherche/zoteroatelier.koplugin/releases/download/v0.0.4/zoteroatelier.koplugin-0.0.4.zip","size":151932,"digest":"sha256:9663f41d4cfe5db8598560711688201f3f741303635335275852aa28f89491b1"}],"name":"0.0.4"},{"tag_name":"v0.0.3","assets":[{"name":"zoteroatelier.koplugin-0.0.3.zip","url":"https://github.com/Atelier-Recherche/zoteroatelier.koplugin/releases/download/v0.0.3/zoteroatelier.koplugin-0.0.3.zip","size":151713,"digest":"sha256:5576203d58ee1889e09a3964134e2a28933fb4a01d7a9ff0442d241b38666e81"}],"name":"0.0.3"},{"tag_name":"v0.0.2","assets":[{"name":"zoteroatelier.koplugin-0.0.2.zip","url":"https://github.com/Atelier-Recherche/zoteroatelier.koplugin/releases/download/v0.0.2/zoteroatelier.koplugin-0.0.2.zip","size":151713,"digest":"sha256:0a0ed053b34a0986310e09dce5bebe2454c1b6f6a8161cd7aa69ca323b819679"}],"name":"0.0.2"}]
+source_type=release
+source_asset=zoteroatelier.koplugin-0.0.4.zip
+size=151932

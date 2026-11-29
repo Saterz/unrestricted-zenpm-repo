@@ -1,0 +1,22 @@
+# Readit plugin for KOReader
+# https://github.com/AgustinGalante19/readit.koplugin
+# zenpm:auto-scraped
+id=readit
+name=Readit
+version=0.0.2
+description=
+author=AgustinGalante19
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AgustinGalante19/readit.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-01-12T14:20:56Z
+readme_url=packages/koreader/readit.koplugin/README.md
+readme_hash=0db4d9a01d3802408d8bc780e7b5b7ade85700a7
+release_notes_url=packages/koreader/readit.koplugin/RELEASE_NOTES.md
+release_notes_hash=39793024d283d4e2b5818019654c1637c158e85b23cf82ed38d434ce80daa697
+releases=[{"tag_name":"0.0.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/AgustinGalante19/readit.koplugin/zipball/0.0.2"}],"name":"Read-It.koplugin v.0.0.2"},{"tag_name":"v.0.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/AgustinGalante19/readit.koplugin/zipball/v.0.0.1"}],"name":"Read-It.koplugin v.0.0.1"}]
+source_type=source
+source_url=https://codeload.github.com/AgustinGalante19/readit.koplugin/zip/refs/heads/master

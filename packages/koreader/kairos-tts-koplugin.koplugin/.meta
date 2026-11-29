@@ -1,0 +1,18 @@
+# Kairos Tts Koplugin plugin for KOReader
+# https://github.com/groove-dharma/kairos-tts-koplugin
+# zenpm:auto-scraped
+id=kairos-tts-koplugin
+name=Kairos Tts Koplugin
+version=source
+description=Read-aloud "karaoke" plugin for Koreader. Part of Kairós' cognitive exo-prosthesis ecosystem.
+author=groove-dharma
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/groove-dharma/kairos-tts-koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/kairos-tts-koplugin.koplugin/README.md
+readme_hash=2198e3d43918cbb8035621c163a5034efe391384
+source_type=source
+source_url=https://codeload.github.com/groove-dharma/kairos-tts-koplugin/zip/refs/heads/main

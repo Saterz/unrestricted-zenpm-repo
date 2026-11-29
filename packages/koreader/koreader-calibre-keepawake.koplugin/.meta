@@ -1,0 +1,18 @@
+# Koreader Calibre Keepawake plugin for KOReader
+# https://github.com/Anamolia/koreader-calibre-keepawake
+# zenpm:auto-scraped
+id=koreader-calibre-keepawake
+name=Koreader Calibre Keepawake
+version=source
+description=KOReader plugin: keeps the device awake only while connected to calibre wireless. Tested on Kindle Colorsoft, Samsung Galaxy Tab S10 FE and Bigme B6.
+author=Anamolia
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Anamolia/koreader-calibre-keepawake
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/koreader-calibre-keepawake.koplugin/README.md
+readme_hash=fc5442bfa99576074d5507b28142ec0ac30c94c6
+source_type=source
+source_url=https://codeload.github.com/Anamolia/koreader-calibre-keepawake/zip/refs/heads/main

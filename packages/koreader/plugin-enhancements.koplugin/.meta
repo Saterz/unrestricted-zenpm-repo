@@ -1,0 +1,23 @@
+# Plugin Enhancements plugin for KOReader
+# https://github.com/HelioSYep/Plugin_enhancements.koplugin
+# zenpm:auto-scraped
+id=plugin-enhancements
+name=Plugin Enhancements
+version=1.1.4
+description=
+author=HelioSYep
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/HelioSYep/Plugin_enhancements.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-30T04:56:18Z
+readme_url=packages/koreader/plugin-enhancements.koplugin/README.md
+readme_hash=4724d016be0b44c76de26ff945ea6396cf0892b3
+release_notes_url=packages/koreader/plugin-enhancements.koplugin/RELEASE_NOTES.md
+release_notes_hash=9dbf2557c812425a6b89e9f1235e2654a65a6eaa00f920b2ba090eaea00ef046
+releases=[{"tag_name":"v1.1.4","assets":[{"name":"Plugin_enhancements-v1.1.4.zip","url":"https://github.com/HelioSYep/Plugin_enhancements.koplugin/releases/download/v1.1.4/Plugin_enhancements-v1.1.4.zip","size":178162,"digest":"sha256:8e2ffcd6b4aff9da5e4b55a4dde6dd0e3ce15c2a61e40182efc74b43579954f4"}],"name":"v1.1.4"},{"tag_name":"v1.0.2","assets":[{"name":"Plugin_enhancements-v1.0.2.zip","url":"https://github.com/HelioSYep/Plugin_enhancements.koplugin/releases/download/v1.0.2/Plugin_enhancements-v1.0.2.zip","size":174622,"digest":"sha256:017adaf8336fa31fbcf57de673e63173b7ba2b681dcc478e341e6575ede7bb8f"}],"name":"v1.0.2"},{"tag_name":"v1.0.0","assets":[{"name":"Plugin_enhancements-v1.0.0.zip","url":"https://github.com/HelioSYep/Plugin_enhancements.koplugin/releases/download/v1.0.0/Plugin_enhancements-v1.0.0.zip","size":172794,"digest":"sha256:99ad392986e0ae7c9ca8d47a6d8da3f4b05d5ce428133875a4c338a97f2d3228"}],"name":"v1.0.0"},{"tag_name":"v0.8.0","assets":[{"name":"Plugin_enhancements-v0.8.0.zip","url":"https://github.com/HelioSYep/Plugin_enhancements.koplugin/releases/download/v0.8.0/Plugin_enhancements-v0.8.0.zip","size":172169,"digest":"sha256:30367f359153b5e103967ab577b18159efe4ca8e63fe84248de7d0a4387554c7"}],"name":"v0.8.0"},{"tag_name":"v0.7.0","assets":[{"name":"Plugin_enhancements.koplugin.zip","url":"https://github.com/HelioSYep/Plugin_enhancements.koplugin/releases/download/v0.7.0/Plugin_enhancements.koplugin.zip","size":165680,"digest":"sha256:e267ef87da70b093340faac9b8c2065b83a722e7d51f9f93834dd4fb64c28ed1"}],"name":"v0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"Plugin_enhancements.koplugin.zip","url":"https://github.com/HelioSYep/Plugin_enhancements.koplugin/releases/download/v0.6.0/Plugin_enhancements.koplugin.zip","size":35259,"digest":"sha256:8c8315d5f6fe90c31561199c8af756616edd9fba537a80656af7a32eb2a7ea9a"}],"name":"v0.6.0"}]
+source_type=release
+source_asset=Plugin_enhancements-v1.1.4.zip
+size=178162

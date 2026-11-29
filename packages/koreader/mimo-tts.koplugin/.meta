@@ -1,0 +1,23 @@
+# Mimo Tts plugin for KOReader
+# https://github.com/joey5403/mimo-tts.koplugin
+# zenpm:auto-scraped
+id=mimo-tts
+name=Mimo Tts
+version=1.0.7
+description=Turn KOReader into an audiobook player with Xiaomi MiMo TTS: read-aloud with preset voices, voice design/cloning, streaming synthesis, sentence-level caching and gapless playback
+author=joey5403
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/joey5403/mimo-tts.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-05T12:38:57Z
+readme_url=packages/koreader/mimo-tts.koplugin/README.md
+readme_hash=64d44a23a45ee129dd27b86e8a9465b2de4c43a6
+release_notes_url=packages/koreader/mimo-tts.koplugin/RELEASE_NOTES.md
+release_notes_hash=ecdef198c4318e237240e7f1c2120088f0367880eccda7347de36fa46c3c12c5
+releases=[{"tag_name":"v1.0.7","assets":[{"name":"mimo-tts.koplugin-v1.0.7.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.7/mimo-tts.koplugin-v1.0.7.zip","size":841128,"digest":"sha256:700b173326f1f0c263a2702490ae1a0394aaee841e246b116791f9c7e2916c17"}],"name":"MiMo TTS Read-aloud v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"mimo-tts.koplugin-v1.0.6.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.6/mimo-tts.koplugin-v1.0.6.zip","size":59400,"digest":"sha256:5f2e93ba921b690c4fc75ee67a98e9ef83e200cdff67a57892049d0a3cef9e8e"}],"name":"MiMo TTS Read-aloud v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"mimo-tts.koplugin-v1.0.5.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.5/mimo-tts.koplugin-v1.0.5.zip","size":56522,"digest":"sha256:0c1a104666aad0772f26b44a5f64ab4cd1943b0633a647087825972808da4c4e"}],"name":"MiMo TTS Read-aloud v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"mimo-tts.koplugin-v1.0.4.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.4/mimo-tts.koplugin-v1.0.4.zip","size":55856,"digest":"sha256:a6e8ca216d0c8a87b5efbc417d4bdb8ee121d09dfb68035ce1492628ef58034b"}],"name":"MiMo TTS Read-aloud v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"mimo-tts.koplugin-v1.0.3.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.3/mimo-tts.koplugin-v1.0.3.zip","size":55543,"digest":"sha256:d0384fbf2582998166c5bf3d5cb5da50d12a99eb9e1edc4870db59b20ca80980"}],"name":"MiMo TTS Read-aloud v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"mimo-tts.koplugin-v1.0.2.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.2/mimo-tts.koplugin-v1.0.2.zip","size":55651,"digest":"sha256:43d812926265c22ed5fefdcdcbdf2d7a2fca0f6b2a77814664b9904a2fdad778"}],"name":"MiMo TTS Read-aloud v1.0.2"},{"tag_name":"v1.0.0","assets":[{"name":"mimo-tts.koplugin-v1.0.0.zip","url":"https://github.com/joey5403/mimo-tts.koplugin/releases/download/v1.0.0/mimo-tts.koplugin-v1.0.0.zip","size":54282,"digest":"sha256:a5c690ff9e591d4366715bfe934e6c3cb21b07ed1688d778037c4fcc0c0670e9"}],"name":"MiMo TTS Read-aloud v1.0.0"}]
+source_type=release
+source_asset=mimo-tts.koplugin-v1.0.7.zip
+size=841128

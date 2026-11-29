@@ -1,0 +1,18 @@
+# Bookbuddy plugin for KOReader
+# https://github.com/markus1189/bookbuddy.koplugin
+# zenpm:auto-scraped
+id=bookbuddy
+name=Bookbuddy
+version=source
+description=Chat with Claude about whatever you're reading — a KOReader plugin.
+author=markus1189
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/markus1189/bookbuddy.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bookbuddy.koplugin/README.md
+readme_hash=95dce4db70ebd16b1f832e226a21588ef62f88b4
+source_type=source
+source_url=https://codeload.github.com/markus1189/bookbuddy.koplugin/zip/refs/heads/main

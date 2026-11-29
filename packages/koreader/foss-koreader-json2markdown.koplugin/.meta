@@ -1,0 +1,18 @@
+# Foss Koreader Json2Markdown plugin for KOReader
+# https://github.com/dimon40001/foss-koreader-json2markdown
+# zenpm:auto-scraped
+id=foss-koreader-json2markdown
+name=Foss Koreader Json2Markdown
+version=source
+description=Python script to convert KOReader hightlights from JSON to Markdown
+author=dimon40001
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dimon40001/foss-koreader-json2markdown
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/foss-koreader-json2markdown.koplugin/README.md
+readme_hash=5b404f9850db95cb12ddff5eaf99442057c738a9
+source_type=source
+source_url=https://codeload.github.com/dimon40001/foss-koreader-json2markdown/zip/refs/heads/master

@@ -1,0 +1,16 @@
+# Bookshelf.Koplugins plugin for KOReader
+# https://github.com/siyam256/bookshelf.koplugins
+# zenpm:auto-scraped
+id=bookshelf-koplugins
+name=Bookshelf.Koplugins
+version=source
+description=
+author=siyam256
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/siyam256/bookshelf.koplugins
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/siyam256/bookshelf.koplugins/zip/refs/heads/main

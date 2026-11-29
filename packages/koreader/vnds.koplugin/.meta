@@ -1,0 +1,18 @@
+# Vnds plugin for KOReader
+# https://github.com/heredos/vnds.koplugin
+# zenpm:auto-scraped
+id=vnds
+name=Vnds
+version=source
+description=a koreader plugin that lets you play vnds games
+author=heredos
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/heredos/vnds.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/vnds.koplugin/README.md
+readme_hash=e7052aaada3cdcbd475b6aaeda9b9eeff016ed27
+source_type=source
+source_url=https://codeload.github.com/heredos/vnds.koplugin/zip/refs/heads/main

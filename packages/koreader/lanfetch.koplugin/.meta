@@ -1,0 +1,23 @@
+# Lanfetch plugin for KOReader
+# https://github.com/tzhvh/lanfetch.koplugin
+# zenpm:auto-scraped
+id=lanfetch
+name=Lanfetch
+version=1.3
+description=File download plugin for koreader (100% machine generated)
+author=tzhvh
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tzhvh/lanfetch.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-18T22:19:49Z
+readme_url=packages/koreader/lanfetch.koplugin/README.md
+readme_hash=eed26f631cfe9876cbc33613cff7005cea2d0f88
+release_notes_url=packages/koreader/lanfetch.koplugin/RELEASE_NOTES.md
+release_notes_hash=7775a08b178cd92fe55fd281505051b8bf559bdfebf23ea3dfc2ebc28123fd6b
+releases=[{"tag_name":"v1.3","assets":[{"name":"lanfetch.koplugin-v1.3.0.zip","url":"https://github.com/tzhvh/lanfetch.koplugin/releases/download/v1.3/lanfetch.koplugin-v1.3.0.zip","size":32572,"digest":"sha256:7799e4e64be3a2870ab0d2b161520d1f00cfa4d3cebe4b75d2550dc54224241c"}],"name":"v1.3"},{"tag_name":"v1.0.0","assets":[{"name":"lanfetch-v1.0.0.koplugin.zip","url":"https://github.com/tzhvh/lanfetch.koplugin/releases/download/v1.0.0/lanfetch-v1.0.0.koplugin.zip","size":31504,"digest":"sha256:b4299a4ab60d6e631f1461945d584baf1d15e443357cf5c026d69d39217f0066"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=lanfetch.koplugin-v1.3.0.zip
+size=32572

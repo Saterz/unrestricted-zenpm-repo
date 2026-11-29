@@ -1,0 +1,18 @@
+# Inkfire plugin for KOReader
+# https://github.com/EthicalHacker92/inkfire
+# zenpm:auto-scraped
+id=inkfire
+name=Inkfire
+version=source
+description=KOReader plugin suite + web dashboard for Kobo e-readers. WiFi transfer, manga mode, series library, reading stats.
+author=EthicalHacker92
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/EthicalHacker92/inkfire
+stars=3
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/inkfire.koplugin/README.md
+readme_hash=fcd122d49f446a9540c5479ff6341edf528f07a5
+source_type=source
+source_url=https://codeload.github.com/EthicalHacker92/inkfire/zip/refs/heads/main

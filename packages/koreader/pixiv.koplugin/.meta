@@ -1,0 +1,18 @@
+# Pixiv plugin for KOReader
+# https://github.com/MoreVista/pixiv.koplugin
+# zenpm:auto-scraped
+id=pixiv
+name=Pixiv
+version=source
+description=pixiv viewer for KOreader
+author=MoreVista
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/MoreVista/pixiv.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pixiv.koplugin/README.md
+readme_hash=5626b623096733bde01746cd9de470ab26140a35
+source_type=source
+source_url=https://codeload.github.com/MoreVista/pixiv.koplugin/zip/refs/heads/main

@@ -1,0 +1,18 @@
+# Dashwallpaper plugin for KOReader
+# https://github.com/RC-APC/DashWallpaper.koplugin
+# zenpm:auto-scraped
+id=dashwallpaper
+name=Dashwallpaper
+version=source
+description=kindle 壁纸生成插件，可以通过添加数据源生成壁纸
+author=RC-APC
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/RC-APC/DashWallpaper.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/dashwallpaper.koplugin/README.md
+readme_hash=84c4d0d4346ff59448fb4407a8fc39c9adaf4add
+source_type=source
+source_url=https://codeload.github.com/RC-APC/DashWallpaper.koplugin/zip/refs/heads/main

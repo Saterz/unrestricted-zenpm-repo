@@ -1,0 +1,18 @@
+# Bookorbit Koplugin plugin for KOReader
+# https://github.com/chaulagainrupak/bookorbit-koplugin
+# zenpm:auto-scraped
+id=bookorbit-koplugin
+name=Bookorbit Koplugin
+version=source
+description=KOReader plugin for integration with BookOrbit
+author=chaulagainrupak
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/chaulagainrupak/bookorbit-koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/bookorbit-koplugin.koplugin/README.md
+readme_hash=476915bb9d50df946335f3325b889ba26dcda397
+source_type=source
+source_url=https://codeload.github.com/chaulagainrupak/bookorbit-koplugin/zip/refs/heads/main

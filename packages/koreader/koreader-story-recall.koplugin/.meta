@@ -1,0 +1,23 @@
+# Koreader Story Recall plugin for KOReader
+# https://github.com/Akrota/koreader-story-recall
+# zenpm:auto-scraped
+id=koreader-story-recall
+name=Koreader Story Recall
+version=0.9.9
+description=Story Recall: spoiler-free AI recap for KOReader (beta)
+author=Akrota
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Akrota/koreader-story-recall
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T20:19:44Z
+readme_url=packages/koreader/koreader-story-recall.koplugin/README.md
+readme_hash=f3ca462d1ab9bc2d48089dc858cfd405ba1ff717
+release_notes_url=packages/koreader/koreader-story-recall.koplugin/RELEASE_NOTES.md
+release_notes_hash=8ea991e110fdf4ce1210f912b5f886cf9bbeef536bf422231957216b0beb29f2
+releases=[{"tag_name":"v0.9.9","assets":[{"name":"storyrecall.koplugin.zip","url":"https://github.com/Akrota/koreader-story-recall/releases/download/v0.9.9/storyrecall.koplugin.zip","size":115325,"digest":"sha256:3566c285e27b33c179c1b949a763867ae9e8657bd5445af0d4d29915254df3c6"}],"name":"koreader-story-recall 0.9.9"}]
+source_type=release
+source_asset=storyrecall.koplugin.zip
+size=115325

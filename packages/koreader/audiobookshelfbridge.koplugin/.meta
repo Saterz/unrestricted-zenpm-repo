@@ -1,0 +1,23 @@
+# Audiobookshelfbridge plugin for KOReader
+# https://github.com/theryanmc/audiobookshelfbridge
+# zenpm:auto-scraped
+id=audiobookshelfbridge
+name=Audiobookshelfbridge
+version=0.5.0
+description=Browse an Audiobookshelf server and download ebooks to KOReader
+author=theryanmc
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/theryanmc/audiobookshelfbridge
+stars=3
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-28T18:27:03Z
+readme_url=packages/koreader/audiobookshelfbridge.koplugin/README.md
+readme_hash=2183b63a383be483b0bb5f49998fd3b183945dd8
+release_notes_url=packages/koreader/audiobookshelfbridge.koplugin/RELEASE_NOTES.md
+release_notes_hash=b9ef936eaa7ce7b171b56e39c79920e45cb23f1b21cf91ea59faaaa55f9b551d
+releases=[{"tag_name":"v0.5.0","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.5.0/audiobookshelfbridge.koplugin.zip","size":72163,"digest":"sha256:0312710b0210c54f12b8c3983ed921665d8fb47f68fa2fdedcca94062e731743"}],"name":"Release v0.5.0"},{"tag_name":"v0.4.0","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.4.0/audiobookshelfbridge.koplugin.zip","size":57353,"digest":"sha256:eac0cd644877f50a72d72f28504af5d9f20bf7be703ef2bf72aeb744480bea3c"}],"name":"Release v0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.3.0/audiobookshelfbridge.koplugin.zip","size":55242,"digest":"sha256:3e67660f612a163287d619c90e6e1920e12afd2ca3fcf57c523f888bdd245fff"}],"name":"Release v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.2.0/audiobookshelfbridge.koplugin.zip","size":52239,"digest":"sha256:eeffe821166554ff1f3b928efb4e2f924db9edde99f238208f5281e0d4e07cb8"}],"name":"Release v0.2.0"},{"tag_name":"v0.1.6","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.6/audiobookshelfbridge.koplugin.zip","size":53971,"digest":"sha256:f1899120ae44d2bb478b8cc3e5585a67c6590cc88e16ee80c515ad21e72a7f9a"}],"name":"Release v0.1.6"},{"tag_name":"v0.1.5","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.5/audiobookshelfbridge.koplugin.zip","size":53884,"digest":"sha256:03ab22203d7592a14c3d277c162f9e69f61f6f6209b9bd23db87a40c3fce676f"}],"name":"Release v0.1.5"},{"tag_name":"v0.1.4","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.4/audiobookshelfbridge.koplugin.zip","size":52786,"digest":"sha256:e966faaaa56fb334c54dae05b7225d33cf72372308c7f4de6cebbb0223783d38"}],"name":"Release v0.1.4"},{"tag_name":"v0.1.3","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.3/audiobookshelfbridge.koplugin.zip","size":52386,"digest":"sha256:1346fd0fdfe4e6d702011d4e70b20140090a7ffe4bd7e26283e4d5c0a1692ac5"}],"name":"Release v0.1.3"},{"tag_name":"v0.1.2","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.2/audiobookshelfbridge.koplugin.zip","size":49129,"digest":"sha256:ff6d0f98983b130330b55d00235b1a9be563f6dc6e54fe7e87f334543b3b3a82"}],"name":"Release v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.1/audiobookshelfbridge.koplugin.zip","size":48682,"digest":"sha256:0455231d7909590426ecd554e12325c157ffb8e3042f99ea410f1c8a2082b317"}],"name":"Release v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.1.0/audiobookshelfbridge.koplugin.zip","size":46753,"digest":"sha256:b0f5e583e4881bda9cdf4c2a4172fa98c38150fc760b597aed880da8a8827ad0"}],"name":"Release v0.1.0"},{"tag_name":"v0.0.1","assets":[{"name":"audiobookshelfbridge.koplugin.zip","url":"https://github.com/theryanmc/audiobookshelfbridge/releases/download/v0.0.1/audiobookshelfbridge.koplugin.zip","size":37110,"digest":"sha256:79782d14cd7d3ea5a6d58d10d38e70e38eb766fc1acdb700a8a897908139b7cc"}],"name":"Release v0.0.1"}]
+source_type=release
+source_asset=audiobookshelfbridge.koplugin.zip
+size=72163

@@ -1,0 +1,23 @@
+# Koreader Coversearch plugin for KOReader
+# https://github.com/extricator/koreader-coversearch
+# zenpm:auto-scraped
+id=koreader-coversearch
+name=Koreader Coversearch
+version=0.1.20
+description=Search book covers in KOReader, compare image resolutions, and choose a reversible cover override.
+author=extricator
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/extricator/koreader-coversearch
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-09T21:30:01Z
+readme_url=packages/koreader/koreader-coversearch.koplugin/README.md
+readme_hash=3d19d5ab011ca681c233ae923235d5434e892a90
+release_notes_url=packages/koreader/koreader-coversearch.koplugin/RELEASE_NOTES.md
+release_notes_hash=48e0a2ae3ecde1d97dcd32054376d9cb3aef9426e760e9f1b4934e68a2cb84d9
+releases=[{"tag_name":"v0.1.20","assets":[{"name":"koreader-coversearch-v0.1.20.zip","url":"https://github.com/extricator/koreader-coversearch/releases/download/v0.1.20/koreader-coversearch-v0.1.20.zip","size":36600,"digest":"sha256:1b480de4edf33fb3e553218262f498c5a1515b0460304d77ef7872c9a9701d6b"}],"name":"v0.1.20"},{"tag_name":"v0.1.18","assets":[{"name":"koreader-coversearch-v0.1.18.zip","url":"https://github.com/extricator/koreader-coversearch/releases/download/v0.1.18/koreader-coversearch-v0.1.18.zip","size":36595,"digest":"sha256:8a9a7afa5f4e504d594ac5e1e593c6b4b90446c8cf7bd595876ec63acd0ea34d"}],"name":"v0.1.18"},{"tag_name":"v0.1.17","assets":[{"name":"koreader-coversearch-v0.1.17.zip","url":"https://github.com/extricator/koreader-coversearch/releases/download/v0.1.17/koreader-coversearch-v0.1.17.zip","size":35379,"digest":"sha256:e7f645f43ec08d5d3704c7dcd7f3435387e32d7a6f9671592bdfcf42d13334bb"}],"name":"v0.1.17"},{"tag_name":"v0.1.16","assets":[{"name":"koreader-coversearch-v0.1.16.zip","url":"https://github.com/extricator/koreader-coversearch/releases/download/v0.1.16/koreader-coversearch-v0.1.16.zip","size":35379,"digest":"sha256:842e4a378eee592b3c9ed3e8e41ea31f630d7e940e76819f910add2a69883c67"}],"name":"Cover Search v0.1.16"}]
+source_type=release
+source_asset=koreader-coversearch-v0.1.20.zip
+size=36600

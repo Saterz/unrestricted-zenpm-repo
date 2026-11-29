@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/adnaanbheda/autosyncthing.koplugin/zipball/v0.1"}],"name":"v0.1","prerelease":true}]
+}

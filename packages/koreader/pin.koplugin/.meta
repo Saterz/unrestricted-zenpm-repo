@@ -1,0 +1,18 @@
+# Pin plugin for KOReader
+# https://github.com/san53sm/pin.koplugin
+# zenpm:auto-scraped
+id=pin
+name=Pin
+version=source
+description=
+author=san53sm
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/san53sm/pin.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/pin.koplugin/README.md
+readme_hash=c924456270986efd70d1e30d86afa6693ef04e1a
+source_type=source
+source_url=https://codeload.github.com/san53sm/pin.koplugin/zip/refs/heads/main

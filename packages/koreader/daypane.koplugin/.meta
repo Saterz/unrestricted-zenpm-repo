@@ -1,0 +1,23 @@
+# Daypane plugin for KOReader
+# https://github.com/shenliucn-prog/daypane
+# zenpm:auto-scraped
+id=daypane
+name=Daypane
+version=source
+description=DayPane — Repurpose a jailbroken Amazon Kindle as an e-ink dashboard with KOReader. Weather, world clocks, markets and daily info. Kindle 改造 / 墨水屏看板.
+author=shenliucn-prog
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/shenliucn-prog/daypane
+stars=0
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.3.4
+prerelease_published_at=2026-11-14T15:49:07Z
+readme_url=packages/koreader/daypane.koplugin/README.md
+readme_hash=5071414b1c47d2b3804e8b0c3347ee20e51ef2c3
+prerelease_notes_url=packages/koreader/daypane.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=1149fbe66a42701f906d0c2644d0998db1ec179b5da0ef3075fc80f48b83f425
+releases=[{"tag_name":"v0.3.4","assets":[{"name":"ShawnKanban-0.3.4.zip","url":"https://github.com/shenliucn-prog/daypane/releases/download/v0.3.4/ShawnKanban-0.3.4.zip","size":41202,"digest":"sha256:c0f28cbd6eef7abaa145a8c8702e8828c19bb5942575d0188eaffd59596d47fc"}],"name":"DayPane v0.3.4","prerelease":true},{"tag_name":"v0.3.3","assets":[{"name":"ShawnKanban-0.3.3.zip","url":"https://github.com/shenliucn-prog/daypane/releases/download/v0.3.3/ShawnKanban-0.3.3.zip","size":33892,"digest":"sha256:d78d2f8086259aec6d7d7539a12d7413f620cfbe831f6d65039dfbea76e72ab6"}],"name":"Shawn Kanban v0.3.3","prerelease":true},{"tag_name":"v0.2.0","assets":[{"name":"ShawnKanban-0.2.0.zip","url":"https://github.com/shenliucn-prog/daypane/releases/download/v0.2.0/ShawnKanban-0.2.0.zip","size":29689,"digest":"sha256:31e8605f00fac2b48211c28bb045d194c5f5ec3c80fbde947e9152dcae0fca9c"}],"name":"Shawn Kanban v0.2.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/shenliucn-prog/daypane/zip/refs/heads/main

@@ -1,0 +1,16 @@
+# Newsreader Koplugin plugin for KOReader
+# https://github.com/pad-mac/Newsreader-koplugin
+# zenpm:auto-scraped
+id=newsreader-koplugin
+name=Newsreader Koplugin
+version=source
+description=
+author=pad-mac
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/pad-mac/Newsreader-koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+source_type=source
+source_url=https://codeload.github.com/pad-mac/Newsreader-koplugin/zip/refs/heads/main

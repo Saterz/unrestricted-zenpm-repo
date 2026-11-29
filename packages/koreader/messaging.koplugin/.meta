@@ -1,0 +1,23 @@
+# Messaging plugin for KOReader
+# https://github.com/neurolizer/messaging.koplugin
+# zenpm:auto-scraped
+id=messaging
+name=Messaging
+version=source
+description=Bidirectional messaging with Telegram bot within simple chat window in KOReader.
+author=neurolizer
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/neurolizer/messaging.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+prerelease_version=0.0.1-beta
+prerelease_published_at=2026-11-15T04:21:02Z
+readme_url=packages/koreader/messaging.koplugin/README.md
+readme_hash=33e94a8a4c7c044cedcd0e47613d4803de1c09f6
+prerelease_notes_url=packages/koreader/messaging.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=fd43153ef1b8f5487678c511740a49f42a0e409c84779c442651290c09e3f18f
+releases=[{"tag_name":"v0.0.1-beta","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/neurolizer/messaging.koplugin/zipball/v0.0.1-beta"}],"name":"v0.0.1-beta","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/neurolizer/messaging.koplugin/zip/refs/heads/main

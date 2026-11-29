@@ -1,0 +1,23 @@
+# Mysteryface plugin for KOReader
+# https://github.com/t2ym5u/mysteryface.koplugin
+# zenpm:auto-scraped
+id=mysteryface
+name=Mysteryface
+version=1.0.4
+description=KOReader plugin: mysteryface
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/mysteryface.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:44Z
+readme_url=packages/koreader/mysteryface.koplugin/README.md
+readme_hash=79ba3504ece88a7d8489c7573c8cf2024535e24d
+release_notes_url=packages/koreader/mysteryface.koplugin/RELEASE_NOTES.md
+release_notes_hash=08840c3ef78ab2de7ffd1ce13ca61ddb3c15a590474a70e826d09add69796e9e
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"mysteryface.koplugin.zip","url":"https://github.com/t2ym5u/mysteryface.koplugin/releases/download/v1.0.4/mysteryface.koplugin.zip","size":179877,"digest":"sha256:96237ce449145518d7ee3bb6cf696c94abbaa980305733a4a8469d5700a696be"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"mysteryface.koplugin.zip","url":"https://github.com/t2ym5u/mysteryface.koplugin/releases/download/v1.0.3/mysteryface.koplugin.zip","size":174733,"digest":"sha256:0c452e47fc2579935e0b946963ca69d5ab279999c4bab74b2a463622753c1790"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"mysteryface.koplugin.zip","url":"https://github.com/t2ym5u/mysteryface.koplugin/releases/download/v1.0.2/mysteryface.koplugin.zip","size":172599,"digest":"sha256:ce17fa8068b688486128edfd2da9d7bcdf7b11e5b094214303f69bcdfb0a340c"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"mysteryface.koplugin.zip","url":"https://github.com/t2ym5u/mysteryface.koplugin/releases/download/v1.0.1/mysteryface.koplugin.zip","size":170120,"digest":"sha256:663ae6855deafffc0f901595960fa8780ca10048e52aea11449e1fc8bb376e83"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"mysteryface.koplugin.zip","url":"https://github.com/t2ym5u/mysteryface.koplugin/releases/download/v1.0.0/mysteryface.koplugin.zip","size":168507,"digest":"sha256:96cc4d2736a2ead455e69cd1e50864a2b2e8699a58d55c946afd67f1282231af"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=mysteryface.koplugin.zip
+size=179877

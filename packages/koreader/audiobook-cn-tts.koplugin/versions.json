@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.2.8-cn-tts","assets":[{"name":"audiobook-good-voice.zip","url":"https://github.com/RC-APC/audiobook-cn-tts.koplugin/releases/download/v0.2.8-cn-tts/audiobook-good-voice.zip","size":245342218,"digest":"sha256:3512fdcdd19e7f683e85a1ea75664b291ce502d799ab585ff7bcb1476f3d3af3"}],"name":"0.2.8-cn-tts"}]
+}

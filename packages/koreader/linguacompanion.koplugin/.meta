@@ -1,0 +1,23 @@
+# Linguacompanion plugin for KOReader
+# https://github.com/HarrySuen626/linguacompanion.koplugin
+# zenpm:auto-scraped
+id=linguacompanion
+name=Linguacompanion
+version=0.2.0
+description=KOReader multilingual reading and language learning companion with Android TTS, automatic language detection and review cards.
+author=HarrySuen626
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/HarrySuen626/linguacompanion.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-07T06:29:11Z
+readme_url=packages/koreader/linguacompanion.koplugin/README.md
+readme_hash=b34e27439c3fa46b66c79320013e01d7473a0eeb
+release_notes_url=packages/koreader/linguacompanion.koplugin/RELEASE_NOTES.md
+release_notes_hash=21a76f83f3cc9d392aff92c126297fa42d51712b64510ff255df18cec7a6dcf8
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"linguacompanion-0.2.0.zip","url":"https://github.com/HarrySuen626/linguacompanion.koplugin/releases/download/v0.2.0/linguacompanion-0.2.0.zip","size":45535,"digest":"sha256:0037b628aec2247dc6d2f7ab96a1218935d40ca9311ba72f87a4e9b6311e2d9e"}],"name":"原文伴读 v0.2.0"}]
+source_type=release
+source_asset=linguacompanion-0.2.0.zip
+size=45535

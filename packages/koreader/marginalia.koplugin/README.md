@@ -1,117 +1,160 @@
-# Marginalia for KOReader
+# Rami
 
-**Decorative borders, corners, dividers, strips, and figures for your reading pages.**
+A mobile-friendly EPUB reader that lets you highlight a passage and start an AI conversation about it, seeded with the book's metadata, your chapter and position, and the surrounding text. Conversations persist per book, and a rolling per-book memory makes new chats aware of what you've already discussed.
 
-Marginalia is a KOReader plugin for adding decorative artwork to ebooks without modifying the original book files. Combine ornaments, adjust their placement and size, and save the result as a reusable composition profile. It is designed for E Ink readers, including monochrome and color devices.
+Built as a PWA: installable on Android, works offline, stores everything locally in IndexedDB.
 
-## Screenshots
+Chat works for every visitor with no signup and no API key: by default, requests go through a Cloudflare Worker that holds an OpenRouter key server-side. On a desktop browser, a reader can instead pair their own Claude Code or Codex through a local bridge ([docs/agent-bridge.md](docs/agent-bridge.md)). Three public-domain books seed the default library (Melville's Moby Dick, Nietzsche's The Genealogy of Morals and the King James Bible), so a first-time visitor has something to read immediately.
 
-### Black & White
-![Marginalia 1](https://raw.githubusercontent.com/rmmr111/Marginalia.Koplugin/main/Screenshots/Marginalia1.png)
+## Status
 
+Milestones M1 to M5 of the original plan are implemented and verified end to end against Project Gutenberg's Moby Dick. Goals, constraints and design decisions are in [`docs/architecture.md`](docs/architecture.md).
 
-### Color E-Ink
-![Marginalia Color - Gallery](https://raw.githubusercontent.com/rmmr111/Marginalia.Koplugin/main/Screenshots/marginalia%20color1.png)
+| Milestone     | What works                                                                                                                                                                                                                                                           |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| M1 Library    | EPUB import, OPF metadata + cover extraction, library grid, delete with cascade                                                                                                                                                                                      |
+| M2 Reader     | Paginated epub.js rendition, position persistence, TOC, themes, font size                                                                                                                                                                                            |
+| M3 Highlights | Selection action bar, one highlight color set in Settings, painted annotations, tap a highlight to reopen its chat, per-book list, share a passage or thread with its book and a link back, share a Gutenberg book at a link that adds it to the recipient's library |
+| M4 Chat       | Hosted relay, context assembly, streaming replies, persisted conversations                                                                                                                                                                                           |
+| M5 Memory     | Rolling per-book digest injected into every new conversation, readable and editable under the reader's Memory tab                                                                                                                                                    |
 
-## Features
+Not yet done (M6): PWA share-target import, re-anchoring highlights by text when a CFI breaks, JSON import to match the existing export.
 
-- **Ornament gallery:** browse borders, half-page borders, corners, strips, dividers, and decorative figures.
-- **Book-specific layouts:** add multiple elements to a book, show or hide them, and adjust their size and placement.
-- **Composition profiles:** save, rename, update, delete, and reuse your preferred combinations of ornaments and margins.
-- **Direct profile selection:** tapping a profile applies it to the current book and returns to the main panel, without an extra editor or confirmation step.
-- **Figures in front:** figures are painted above frames and other structural ornaments, regardless of the order in which you added them.
-- **Personal libraries:** browse ornament collections stored outside the plugin so they can survive reinstallations and upgrades.
-- **SVG colors:** recolor supported SVG decorations on compatible color E Ink screens; PNG and JPG files are not recolored.
-- **Language support:** English and European Portuguese.
+## Running it
 
-## Downloads
-
-Two versions of the **same complete plugin** are available in the GitHub release:
-
-| File | Includes | Recommended for |
-| --- | --- | --- |
-| `Marginalia_v1.0.zip` | Full plugin and **249 bundled ornaments** | New installations |
-| `Marginalia_v1.0_No_Images.zip` | Full plugin code, **no bundled ornaments** | Users with their own ornament libraries |
-
-The *No Images* version is **not** a patch or a changes-only package. Both versions have the same code and features.
-
-## Installation
-
-1. Close KOReader.
-2. Extract the chosen ZIP into your KOReader `plugins` directory.
-3. Check that the resulting folder is `plugins/marginalia.koplugin/` (not a nested or renamed folder).
-4. Restart KOReader and open **Marginalia** from the KOReader menus.
-
-On Kobo, the usual location is `.adds/koreader/plugins/marginalia.koplugin/`. Other devices use their own KOReader installation directory.
-
-**Updating an existing installation:** back up your files first. When replacing a bundled library, replace the plugin's `images/` directory rather than merging files, so older assets are not left behind.
-
-Never delete your separate personal library under `koreader/marginalia/` when replacing the plugin. If using the *No Images* version, keep your existing personal ornament collections; the ZIP does not supply any new ornament image files.
-
-## Getting started
-
-1. Open a book and launch Marginalia.
-2. Select **Gallery**, browse a collection and category, then add an ornament to the book.
-3. Return to **This book** to resize, reposition, hide, remove, or save changes to individual elements.
-4. Use **Advanced margins** if you need to adapt the page layout around your decorations.
-5. Save the composition as a **profile** to reuse it with other books.
-6. To use an existing composition, choose a profile. It is applied immediately to the current book.
-
-When figures and frames overlap, figures always appear in the foreground. This changes only the visual drawing order; saved coordinates and other profile settings are preserved.
-
-## Add your own ornament collections
-
-The safest place for custom images is **outside** the installed plugin, under `koreader/marginalia/`. For example:
-
-```text
-koreader/
-├── plugins/
-│   └── marginalia.koplugin/
-│       └── images/                # Bundled library (if installed)
-└── marginalia/                    # Personal data and collections
-    ├── custom/
-    │   └── Figures/
-    │       └── my-figure.svg
-    └── My Collection/
-        ├── Frames/
-        │   └── my-border.svg
-        ├── Corners/
-        │   └── my-corner.png
-        └── Separators/
-            └── my-divider.svg
+```bash
+npm run setup
+npm run dev
 ```
 
-The gallery reads ornament images from the bundled `images/` folder, `koreader/marginalia/custom/`, and named collections directly beneath `koreader/marginalia/`.
+For chat to work locally, put an OpenRouter key in `.env.local` (gitignored):
 
-- Use recognized category names such as **Frames**, **Half Frames**, **Corners**, **Stripes**, **Separators**, and **Figures**.
-- Extra category folders, such as `Stripes/Horizontal/`, are supported.
-- Supported ornament image formats are **SVG, PNG, and JPG**.
-- Close and reopen the Marginalia panel after copying files to refresh the gallery.
-- A collection without a recognized ornament category may not appear in the gallery.
+```
+OPENROUTER_API_KEY=<a key from openrouter.ai/keys>
+```
 
-Your personal collections and saved profiles are stored separately from the installed plugin. They should remain available after plugin updates, provided you do not delete `koreader/marginalia/` itself.
+A Vite plugin serves `/api/chat` in dev using the same handler the deployed edge function runs, so `npm run dev` exercises the real relay — no Wrangler needed.
 
-## Troubleshooting
+To use the deployed relay and its key instead, set `CHAT_RELAY_URL=https://rami.agenticpossible.com` in `.env.local`. Dev chat is then billed to the production key.
 
-**My custom collection does not appear.** Check its location, category folder name, and file extension, then close and reopen the Marginalia panel. Make sure you are running the current version of the plugin.
+### Chat through Claude Code or Codex
 
-**I installed the No Images ZIP and the bundled gallery is empty.** This package does not include the 249-image library. Add your own collection or install the full package.
+The dev server can answer chat with a local agent CLI instead, using your own subscription and the MCP servers you allow ([decision 0009](docs/decisions/0009-local-agent-chat.md)). Install and sign in to the CLI, then set in `.env.local`:
 
-**A figure overlaps a border.** Figures are deliberately drawn in front of borders so that their artwork remains visible. Adjust the figure's position or size if you want less overlap.
+```
+CHAT_AGENT=claude          # or codex
+CHAT_AGENT_MCP=tavily      # names from `claude mcp list` / `codex mcp list`, or *
+```
 
-## Image sources, licenses, and acknowledgements
+To use your agent from the hosted app instead, run the bridge and pair it in Settings: see [docs/agent-bridge.md](docs/agent-bridge.md). Add `--save-dir <folder>` and the bridge also keeps a Markdown copy of every thread there.
 
-The public image bundle contains **249 ornaments**. Not all images are dedicated to the public domain: some are shared with permission, and others carry attribution and share-alike requirements. The images and the plugin's code do **not** automatically have the same license.
+Each reply runs the CLI once in an empty temporary directory with its built-in tools off (no shell, file or web access), so the agent can use only the MCP servers you list. A highlighted passage is untrusted text that the agent reads alongside those tools, so allow only servers you would let any book use: search and documentation, not mail or file access. Requests are accepted only from this machine. With Claude, your own hooks still run on each request. Replies start after a few seconds of CLI and MCP startup, and Codex sends each message whole rather than streaming it. Readers who have not paired a bridge, and the KOReader plugin, keep using OpenRouter.
 
-The principal sources are [Rapier](https://rapier.website/gallery#borders), [Hellmouth](https://hell-mouth.neocities.org/marginalia), [Rawpixel's public-domain collection](https://www.rawpixel.com/public-domain), and individual works from Wikimedia Commons and Openclipart. Thanks to the creators and archivists who made these resources accessible.
+```bash
+npm run build     # production build + service worker
+npm run lint      # oxlint
+npm run typecheck # PWA, relay, and test-harness type checks
+npm run test:list # collect Vitest tests without running them
+npm run check     # lint + typecheck + PWA/KOReader unit and integration tests
+```
 
-- [`IMAGE_SOURCES.md`](IMAGE_SOURCES.md) — source summaries, licensing notes and required attribution.
-- [`IMAGE_MANIFEST.csv`](IMAGE_MANIFEST.csv) — image-by-image source URLs, rights notes and SHA-256 values.
+See [AGENTS.md](AGENTS.md) for application boundaries, conventions, focused tests,
+and interactive QA. CI runs the documented checks and production build.
 
-Credits and license details are provided to help users understand the terms of each artwork source. If you redistribute or modify an ornament, check its individual license and attribution requirements first.
+For a containerized environment, follow the
+[devcontainer setup and smoke check](.devcontainer/README.md). A dedicated CI job
+builds it, runs post-create setup, and exercises the reader inside the container.
 
-## Project notes
+`npm run quality` and `npm run test:qa` add formatter, dead/duplicate code, and
+desktop/mobile browser gates. Setup installs a pre-commit hook. See
+[architecture](docs/architecture.md), [API contracts](docs/api.openapi.yml), and
+[operations/privacy](docs/operations.md).
 
-- Marginalia runs inside KOReader; it does not alter the EPUB or other source ebook file.
-- Rendering and visual behavior can vary by device, E Ink screen, and KOReader version.
-- Please report issues with your reader model, KOReader version, steps to reproduce, and relevant logs or screenshots.
+## Inference
+
+Unless the reader has paired a local agent bridge (below and [docs/agent-bridge.md](docs/agent-bridge.md)), the browser POSTs to `/api/chat`, a Cloudflare Worker route that adds the OpenRouter key and forwards to OpenRouter. Visitors need no account, and the key never reaches the client.
+
+| Model                       | Provider routing                                                   |
+| --------------------------- | ------------------------------------------------------------------ |
+| `google/gemma-4-26b-a4b-it` | Cloudflare first (fastest endpoint for this model), others allowed |
+
+One route, so every request through the relay is billed; a paired reader's chats go to their own agent instead. A free-tier route (`:free`, served by Google AI Studio) used to run ahead of it, but it drew on a shared upstream pool that was regularly exhausted: most requests paid a refused round-trip before falling through to the paid model anyway, and the ones the free tier did answer came from the slower endpoint. Dropping it cut a wasted round-trip off the common path and made the faster provider the default for every answer, at the cost of a free-tier buffer that was mostly not there. **Watch the credit limit on the OpenRouter key** — it is now the only thing between the site and its own bill.
+
+### Deploying
+
+The app deploys to Cloudflare Workers at `rami.agenticpossible.com`. The old
+`marginalia.adjacentpossible.dev` route stays as an alias: KOReader plugins
+installed before the rename still send chat there.
+The root `wrangler.jsonc` serves the Vite output as Worker static assets, routes
+`/api/chat` through `workers/app/src/index.ts`, and applies the security
+headers. Keep the OpenRouter key as a Worker secret rather than a Wrangler
+variable:
+
+```bash
+npm run cloudflare:types
+npx wrangler secret put OPENROUTER_API_KEY
+npm run deploy:cloudflare
+```
+
+Cloudflare Workers Builds watches `main`, runs `npm run build:cloudflare`, and
+deploys with `npx wrangler deploy`. The Worker name in Cloudflare must remain
+`marginalia` so it matches the checked-in Wrangler configuration.
+
+Because the relay is open to anyone who loads the site, `shared/relay.ts` pins the model and provider server-side and caps message count, payload size and output tokens. It also rejects cross-origin requests and throttles per IP, but both are best-effort — an Origin header can be forged, and edge isolates don't share the throttle state. **Set a credit limit on the OpenRouter key**; that is the only hard ceiling on spend.
+
+### Untrusted book content
+
+Book content is treated as untrusted. EPUB scripts are not allowed to run. The book frame is `sandbox="allow-same-origin allow-scripts"`, because WebKit (every iPad and iPhone browser) delivers no events from a frame without `allow-scripts`, so taps and selection would go dead. That pair voids the sandbox, so every section passes through `src/lib/bookScripts.ts` before it renders: a `script-src 'none'` policy goes first in its head, scripts are disarmed, and event-handler attributes and refreshes are stripped. Scripted or interactive EPUBs lose their interactivity; the text still renders. Text drawn from a book is also fenced with a per-request delimiter before it reaches the model, so a passage cannot pose as an instruction. A CSP set in `workers/app/src/index.ts` is the second layer: `connect-src` allows only this origin, which covers `/api/chat` since the relay is same-origin.
+
+## How it works
+
+```
+Library ──> Reader (epub.js) ──> Selection bar ──> Chat sheet
+   │            │                                      │
+   └──────── IndexedDB (Dexie) ───────────────────────┘
+     books · highlights · conversations · messages
+     bookMemory · settings
+                                                  │ fetch
+                                                  ▼
+                                   /api/chat (Cloudflare Worker)
+                                                  │
+                                                  ▼
+                                       OpenRouter ──> Gemma 4 26B
+```
+
+Each conversation's system prompt carries the book metadata, the current chapter and percentage, the highlighted passage, roughly 2,400 characters of surrounding prose, the book's memory digest, and an optional spoiler guard.
+
+After every few messages, a cheap background call folds the exchange into that book's digest (capped around 250 words), which is then injected into every future conversation for the book. Failures there are swallowed so the summarizer can never break the chat.
+
+The digest is the only thing carried between conversations, so it is also the only thing a reader cannot reconstruct from the transcripts. The Memory tab on a book's chats screen shows it verbatim, lets the reader rewrite or clear it, and renders the whole system message it ends up inside. Later automatic updates merge into whatever is stored, so an edit carries forward rather than being summarized away.
+
+## Notes on the tricky parts
+
+These all came out of bugs found by driving the real UI, and they share one root
+cause: epub.js lays a spine section out as a single strip far wider than the screen,
+so anything measured against the viewport needs the scroll offset applied first.
+
+**Tap coordinates.** epub.js re-emits iframe clicks with a `clientX` measured from the
+start of that strip, not the visible page. Comparing it against the viewport width made
+every tap past the first page read as "right edge", so the reader turned forward on
+every tap and both tap-back and tap-to-toggle-chrome were unreachable. The click handler
+in `src/lib/useReader.ts` subtracts `.epub-container`'s `scrollLeft` before deciding.
+Two related rules live there too: a click that finishes a drag-selection is not a page
+turn, and a tap on a highlight is claimed by the annotation callback, which needs the
+turn deferred by a task because marks-pane hand-proxies the same DOM event and the
+handler order is not guaranteed.
+
+**Single-file books.** Project Gutenberg puts an entire book in one XHTML file and splits chapters with `#anchor` fragments. Matching the table of contents on document href alone marks _every_ chapter as current at once, so chapter detection resolves each anchor to a CFI and compares it against the reading position (`src/lib/chapters.ts`). Anchors are memoised per document — a 135-chapter book would otherwise re-measure the DOM on every page turn.
+
+**Layout drift.** epub.js paginates such a file into a single strip tens of thousands of pixels wide. Images that finish loading after a jump reflow that strip and drag the target anchor several chapters off-screen, so navigation displays the target, waits for images and one animation frame, then displays it again (`goToSettled` in `src/lib/useReader.ts`).
+
+Chapter titles are matched against the page's **end** CFI, not its start: when a chapter heading appears partway down a page, the reader can see the new chapter even though the page still opens with the tail of the previous one.
+
+`useReader` takes a book _id_ rather than a book record, because `useLiveQuery` returns a fresh object after every write and the hook writes the reading position on every relocate — depending on the record rebuilt the rendition in a loop.
+
+## Limitations
+
+- DRM-protected EPUBs (Adobe, Kindle formats) are rejected on import. DRM-free only.
+- Highlights are anchored by CFI. The passage text is stored alongside for future re-anchoring, but the text-search fallback is not implemented yet.
+- Export produces a JSON backup of highlights and conversations; book files are not included, and there is no import yet.
+- iOS Safari caps IndexedDB more aggressively than Android. This is Android-first.

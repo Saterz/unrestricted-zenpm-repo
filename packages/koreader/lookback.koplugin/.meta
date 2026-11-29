@@ -1,0 +1,23 @@
+# Lookback plugin for KOReader
+# https://github.com/ampresent/lookback.koplugin
+# zenpm:auto-scraped
+id=lookback
+name=Lookback
+version=1.1.1
+description=KOReader plugin: look back at the last lines of the previous page in a top overlay that pauses focus-aware plugins
+author=ampresent
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/ampresent/lookback.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-09-27T19:28:35Z
+readme_url=packages/koreader/lookback.koplugin/README.md
+readme_hash=2f3d6c2d63870a0d2d1e1caa1927dd6917681198
+release_notes_url=packages/koreader/lookback.koplugin/RELEASE_NOTES.md
+release_notes_hash=3bd46a38e14877d2be80a95ff0d9e42ce8607bf43960c7603ee53eddfbfcd4a8
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"lookback.koplugin.zip","url":"https://github.com/ampresent/lookback.koplugin/releases/download/v1.1.1/lookback.koplugin.zip","size":8576,"digest":"sha256:245382f890523a8760b3fe6b3235972ce06400cd558b25661d903b7649761375"}],"name":"v1.1.1 — fix snapshot creation"},{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ampresent/lookback.koplugin/zipball/v1.1.0"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ampresent/lookback.koplugin/zipball/v1.0.1"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/ampresent/lookback.koplugin/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=lookback.koplugin.zip
+size=8576

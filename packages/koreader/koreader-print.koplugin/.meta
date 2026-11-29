@@ -1,0 +1,23 @@
+# Koreader Print plugin for KOReader
+# https://github.com/myviscariaalc-droid/koreader-print
+# zenpm:auto-scraped
+id=koreader-print
+name=Koreader Print
+version=.1.9.3_bundle
+description=A KOReader plugin for printing documents directly from your e-reader, either through a compatible network printer or via a Raspberry Pi print server/converter.
+author=myviscariaalc-droid
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/myviscariaalc-droid/koreader-print
+stars=4
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-10-05T19:09:30Z
+readme_url=packages/koreader/koreader-print.koplugin/README.md
+readme_hash=9ba8b11ddba6d26b66161f8178d73021f8ef2d1f
+release_notes_url=packages/koreader/koreader-print.koplugin/RELEASE_NOTES.md
+release_notes_hash=11ac8cdda116af038a00191fec08a06982b143b6038cd9177fe959141e3b58c3
+releases=[{"tag_name":"v.1.9.3_bundle","assets":[{"name":"koreader-print-bundle-2.zip","url":"https://github.com/myviscariaalc-droid/koreader-print/releases/download/v.1.9.3_bundle/koreader-print-bundle-2.zip","size":41962,"digest":"sha256:2a080eb4ffe77bdc5321c503fe9055794a61e5f6fb092e610431dae27f755048"}],"name":"v1.9.3"},{"tag_name":"v1.9.2_koreader_plugin","assets":[{"name":"koreader-print.koplugin.zip","url":"https://github.com/myviscariaalc-droid/koreader-print/releases/download/v1.9.2_koreader_plugin/koreader-print.koplugin.zip","size":23265,"digest":"sha256:1d94bea995723850c34da3ec0f18172a97dd411c854ff6c90b0285f339dcc1de"}],"name":"KOReader Print Plugin — Print Directly from Your E-Reader (Separate Plugin)"}]
+source_type=release
+source_asset=koreader-print-bundle-2.zip
+size=41962

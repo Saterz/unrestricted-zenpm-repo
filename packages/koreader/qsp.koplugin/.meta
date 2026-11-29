@@ -1,0 +1,18 @@
+# Qsp plugin for KOReader
+# https://github.com/DevilInTheCode/qsp.koplugin
+# zenpm:auto-scraped
+id=qsp
+name=Qsp
+version=source
+description=Run qsp games on Kindle Koreader
+author=DevilInTheCode
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/DevilInTheCode/qsp.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/qsp.koplugin/README.md
+readme_hash=b74973c9613648335c1f542dad4a7cd990572f95
+source_type=source
+source_url=https://codeload.github.com/DevilInTheCode/qsp.koplugin/zip/refs/heads/main

@@ -1,0 +1,23 @@
+# Picturepin plugin for KOReader
+# https://github.com/rspilk/picturepin.koplugin
+# zenpm:auto-scraped
+id=picturepin
+name=Picturepin
+version=latest
+description=Pin an image — like a fantasy map — to a movable, zoomable, resizable panel you can reopen anytime, without losing your page.
+author=rspilk
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/rspilk/picturepin.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-08-19T17:52:17Z
+readme_url=packages/koreader/picturepin.koplugin/README.md
+readme_hash=1ecfcf254015a9eeafe745e1043daf4078a8db7f
+release_notes_url=packages/koreader/picturepin.koplugin/RELEASE_NOTES.md
+release_notes_hash=2827d1b1a090300fb130e907b10958491fb467ec906c9bb2b3258a91e2eb1243
+releases=[{"tag_name":"latest","assets":[{"name":"picturepin.koplugin.zip","url":"https://github.com/rspilk/picturepin.koplugin/releases/download/latest/picturepin.koplugin.zip","size":17765,"digest":"sha256:d4df95bf594b32fffb4888be4de17f8f461ef1b3cf7e682f3cd40b6ea6237858"}],"name":"Latest build (v0.8.0)"}]
+source_type=release
+source_asset=picturepin.koplugin.zip
+size=17765

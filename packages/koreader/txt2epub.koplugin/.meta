@@ -1,0 +1,23 @@
+# Txt2Epub plugin for KOReader
+# https://github.com/Gh9518/txt2epub
+# zenpm:auto-scraped
+id=txt2epub
+name=Txt2Epub
+version=2.1.0
+description=KOReader plugin: one-tap TXT to EPUB with multi-level TOC and typography presets. KOReader 插件：一键把 TXT 转成带多级目录与排版精修的 EPUB。
+author=Gh9518
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Gh9518/txt2epub
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-15T06:10:49Z
+readme_url=packages/koreader/txt2epub.koplugin/README.md
+readme_hash=dd6f03cd387fa8c74d5b4502915221acd4ddce6e
+release_notes_url=packages/koreader/txt2epub.koplugin/RELEASE_NOTES.md
+release_notes_hash=d6b83732f1fde92f7c6f38d65611be9d36c7f43415374bc8aa11dc426d9982f5
+releases=[{"tag_name":"v2.1.0","assets":[{"name":"txt2epub.koplugin.zip","url":"https://github.com/Gh9518/txt2epub/releases/download/v2.1.0/txt2epub.koplugin.zip","size":79169,"digest":"sha256:ca6d39a07d3ab5524eaf48464becda93980c278fbfe8086a6842029554675812"}],"name":"v2.1.0 — 修复 .doc 无目录 / .docx 崩溃 + Markdown/HTML 支持"},{"tag_name":"v2.0.1","assets":[{"name":"txt2epub.koplugin.zip","url":"https://github.com/Gh9518/txt2epub/releases/download/v2.0.1/txt2epub.koplugin.zip","size":68574,"digest":"sha256:c64dbd5de80903d3dcf88d9b1c32e2c8031df7ebf1c307d6f0d87afd2ef8a1e7"}],"name":"v2.0.1 — 修复 .doc 无目录"},{"tag_name":"v2.0.0","assets":[{"name":"txt2epub.koplugin.zip","url":"https://github.com/Gh9518/txt2epub/releases/download/v2.0.0/txt2epub.koplugin.zip","size":64543,"digest":"sha256:b3d83fb41ee5c31d64b2c8b042ba3600dca37d0870638ddafe7686cc33f4f9ee"}],"name":"v2.0.0 — 统一转换入口 / 真机加固"},{"tag_name":"v1.0.0","assets":[{"name":"txt2epub.koplugin.zip","url":"https://github.com/Gh9518/txt2epub/releases/download/v1.0.0/txt2epub.koplugin.zip","size":46021,"digest":"sha256:5b55c6834293b562288042c00621311ea9db37c44eddb859346a1231f571963b"}],"name":"v1.0.0 - TXT to EPUB for KOReader"}]
+source_type=release
+source_asset=txt2epub.koplugin.zip
+size=79169

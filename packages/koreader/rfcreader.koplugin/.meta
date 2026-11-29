@@ -1,0 +1,18 @@
+# Rfcreader plugin for KOReader
+# https://github.com/h-sigma/rfcreader.koplugin
+# zenpm:auto-scraped
+id=rfcreader
+name=Rfcreader
+version=source
+description=
+author=h-sigma
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/h-sigma/rfcreader.koplugin
+stars=2
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/rfcreader.koplugin/README.md
+readme_hash=39ba56ef0682f2ef0a5b27cf19c2cd41ac31094b
+source_type=source
+source_url=https://codeload.github.com/h-sigma/rfcreader.koplugin/zip/refs/heads/master

@@ -1,0 +1,23 @@
+# Klotski plugin for KOReader
+# https://github.com/t2ym5u/klotski.koplugin
+# zenpm:auto-scraped
+id=klotski
+name=Klotski
+version=1.3.6
+description=KOReader plugin: klotski
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/klotski.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T16:15:03Z
+readme_url=packages/koreader/klotski.koplugin/README.md
+readme_hash=0fb9d2e72eab6b32d7ddfd1d5f0cd653c7f2919d
+release_notes_url=packages/koreader/klotski.koplugin/RELEASE_NOTES.md
+release_notes_hash=7009d3de89752ed87eb16bd9baa4e0f71be2ca6ed254b61ca0b9572447a1fd70
+releases=[{"tag_name":"v1.3.6","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.6/klotski.koplugin.zip","size":184981,"digest":"sha256:31d6ff5bb3985afb249a866b9e30c1458f0a04dd3619a915b94cf8a1db7595b4"}],"name":"v1.3.6"},{"tag_name":"v1.3.5","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.5/klotski.koplugin.zip","size":179865,"digest":"sha256:e7f19fcfbcf7879d1a1d3a4995e6cd16e8e3fb754317aa3c36d909c7d7b5f7f0"}],"name":"v1.3.5"},{"tag_name":"v1.3.4","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.4/klotski.koplugin.zip","size":177747,"digest":"sha256:bf60544c137804da70189ba50cdfd507332c485784a768f65bab6baffa295fb5"}],"name":"v1.3.4"},{"tag_name":"v1.3.3","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.3/klotski.koplugin.zip","size":175289,"digest":"sha256:72cb755b9af76116820375fc703c0ec3b187feb8c20c3e5ca3b5c5bf79038275"}],"name":"v1.3.3"},{"tag_name":"v1.3.2","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.2/klotski.koplugin.zip","size":173709,"digest":"sha256:4d71282580a60d968043e0709380e7b0dab63be3a16e185033be0ab6fded5efe"}],"name":"v1.3.2"},{"tag_name":"v1.3.1","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.1/klotski.koplugin.zip","size":173578,"digest":"sha256:7de74f6520b7ad3ea1e60bcee492b870afc97c10e6b14dd7c4934fbbba7effb2"}],"name":"v1.3.1"},{"tag_name":"v1.3.0","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.3.0/klotski.koplugin.zip","size":163218,"digest":"sha256:2d8ea7c6ff04ed2a28019046c7e0cba5d9492faef3d46cf2d18e85d1bf4950a5"}],"name":"v1.3.0"},{"tag_name":"v1.2.1","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.2.1/klotski.koplugin.zip","size":161219,"digest":"sha256:f0524a1830036b5d7181c5a22ce57e1718b8b6eea99137b9e6ecf156d9d0cb3f"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.2.0/klotski.koplugin.zip","size":153855,"digest":"sha256:d676d65f8bc5559a054e76e2ebe65c5b23318945a2cb5e3d5f565e44d71e4012"}],"name":"v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.1.0/klotski.koplugin.zip","size":137600,"digest":"sha256:7aaa56dc94e1402c33ed9c005f509213c080aa581f4abf9e73d0c6e911e14727"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.0.3/klotski.koplugin.zip","size":133331,"digest":"sha256:7b70255da312199a246ceaf076487fef5eb40c45e70e6d100d36ec263cf36da3"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.0.2/klotski.koplugin.zip","size":128506,"digest":"sha256:c89326b527303fc98e671204b3db247ffc983f15521fc58797d6871f91dca420"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.0.1/klotski.koplugin.zip","size":120805,"digest":"sha256:15cfb6e03af0dcfd0e250062e3760c0ead3edf4eca24db27a0edfc6116406c4c"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"klotski.koplugin.zip","url":"https://github.com/t2ym5u/klotski.koplugin/releases/download/v1.0.0/klotski.koplugin.zip","size":112475,"digest":"sha256:96d058475165e1b5402ead38ef249cb450faf09ce4c0805ff582768a4591dd71"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=klotski.koplugin.zip
+size=184981

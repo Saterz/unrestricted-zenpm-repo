@@ -1,0 +1,18 @@
+# Mathpuzzle plugin for KOReader
+# https://github.com/ajay9634/mathpuzzle.koplugin
+# zenpm:auto-scraped
+id=mathpuzzle
+name=Mathpuzzle
+version=source
+description=​An interactive math practice plugin for KOReader on e-ink devices. Solve equations across addition, subtraction, multiplication, and clean division with custom digit levels (1–5 digits) and operat...
+author=ajay9634
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/ajay9634/mathpuzzle.koplugin
+stars=1
+updated_at=2026-11-29T10:54:23Z
+readme_url=packages/koreader/mathpuzzle.koplugin/README.md
+readme_hash=c9756edd12f978981de9fd32b6ce267374480d56
+source_type=source
+source_url=https://codeload.github.com/ajay9634/mathpuzzle.koplugin/zip/refs/heads/main

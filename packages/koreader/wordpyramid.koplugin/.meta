@@ -1,0 +1,23 @@
+# Wordpyramid plugin for KOReader
+# https://github.com/t2ym5u/wordpyramid.koplugin
+# zenpm:auto-scraped
+id=wordpyramid
+name=Wordpyramid
+version=1.2.5
+description=KOReader plugin: wordpyramid
+author=t2ym5u
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/t2ym5u/wordpyramid.koplugin
+stars=0
+updated_at=2026-11-29T10:54:23Z
+published_at=2026-11-24T15:56:49Z
+readme_url=packages/koreader/wordpyramid.koplugin/README.md
+readme_hash=534258bd4de630a7b51c43d38e2fa1fb313902b9
+release_notes_url=packages/koreader/wordpyramid.koplugin/RELEASE_NOTES.md
+release_notes_hash=879128f49338fcc384720799acfe6ec9af13b7c72f7875ca4174cb47a589b7d0
+releases=[{"tag_name":"v1.2.5","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.2.5/wordpyramid.koplugin.zip","size":302361,"digest":"sha256:d564dec4e7c38e93bbf2647ba38996ce34ad3f04a5ae296ca98bb4a542c81593"}],"name":"v1.2.5"},{"tag_name":"v1.2.4","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.2.4/wordpyramid.koplugin.zip","size":300940,"digest":"sha256:243c3771f8c05cd35b6d03c729c2e679450300f2bfb5725449909f2bf4ad2754"}],"name":"v1.2.4"},{"tag_name":"v1.2.3","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.2.3/wordpyramid.koplugin.zip","size":298809,"digest":"sha256:bbd2ae8abbcc54a62d7769d6268d9c9aa27856c7c533defe6685b0b8e74303d5"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.2.2/wordpyramid.koplugin.zip","size":296341,"digest":"sha256:36c75fd9e8740179277f4f4b09322948a9bca9a25ce5500ba29f2ce1042429b1"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.2.1/wordpyramid.koplugin.zip","size":294745,"digest":"sha256:df497f7924afa7d7659f8d77ce2f2f089be6de4f69df7014a74ac4cc4a32f933"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.2.0/wordpyramid.koplugin.zip","size":286561,"digest":"sha256:88131317b818ef6fc8a123ccf823feebb760b2996070244cea5f3afe075c7cbe"}],"name":"v1.2.0"},{"tag_name":"v1.1.3","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.1.3/wordpyramid.koplugin.zip","size":255612,"digest":"sha256:8dbd5f91b3c6fc8251b4520407194c61f68e34b6316f25703bb12c062e76518e"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.1.2/wordpyramid.koplugin.zip","size":253348,"digest":"sha256:469568162f9fd4093d4b067b7d6794bdfbc05d7c1803abd2964f71cfd3f81ccf"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.1.1/wordpyramid.koplugin.zip","size":245958,"digest":"sha256:3ee7b7ce9d7a1c77e16ec68902ac5b5c650b846a9479b7eced9674fef27964b8"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.1.0/wordpyramid.koplugin.zip","size":242452,"digest":"sha256:78c09bbac8f439d6633c615caa276e5b24e76d5357b0275e6d27f4f0830bc72f"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.0.2/wordpyramid.koplugin.zip","size":237016,"digest":"sha256:ab018fcffbcbd991b88c5baf6498d34e53ffe5bfe607c08c268d643d90ed757c"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.0.1/wordpyramid.koplugin.zip","size":229275,"digest":"sha256:68b3c8678d92ba9f4d71c54ea0692df4c2e6edcdb35c3d02deac16ceca802f01"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"wordpyramid.koplugin.zip","url":"https://github.com/t2ym5u/wordpyramid.koplugin/releases/download/v1.0.0/wordpyramid.koplugin.zip","size":220892,"digest":"sha256:7b69962731dd46aff9ba1e91e9c1503123ab8e190fb483b0209ba2478cc668d4"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=wordpyramid.koplugin.zip
+size=302361
