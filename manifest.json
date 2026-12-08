@@ -3,8 +3,8 @@
   "repo": {
     "id": "ZenLabs",
     "name": "Unrestricted ZenPM Repo",
-    "url": "https://repo.zen-labs.org/",
-    "icon_url": "https://repo.zen-labs.org/favicon.svg"
+    "url": "https://unrestricted-zenpm-repo.saterz.dev/",
+    "icon_url": "https://unrestricted-zenpm-repo.saterz.dev/favicon.svg"
   },
   "packages": [
     {

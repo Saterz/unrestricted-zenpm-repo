@@ -43,8 +43,8 @@ json_escape() {
     printf '  "repo": {\n'
     printf '    "id": "ZenLabs",\n'
     printf '    "name": "Unrestricted ZenPM Repo",\n'
-    printf '    "url": "https://repo.zen-labs.org/",\n'
-    printf '    "icon_url": "https://repo.zen-labs.org/favicon.svg"\n'
+    printf '    "url": "https://unrestricted-zenpm-repo.saterz.dev/",\n'
+    printf '    "icon_url": "https://unrestricted-zenpm-repo.saterz.dev/favicon.svg"\n'
     printf '  },\n'
     printf '  "packages": [\n'
 } > "$OUTPUT"
