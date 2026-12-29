@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "repo": {
-    "id": "ZenLabs",
+    "id": "unrestricted-zenpm-repo",
     "name": "Unrestricted ZenPM Repo",
     "url": "https://unrestricted-zenpm-repo.saterz.dev/",
     "icon_url": "https://unrestricted-zenpm-repo.saterz.dev/favicon.svg"
