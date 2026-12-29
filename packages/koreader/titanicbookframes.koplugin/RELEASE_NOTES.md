@@ -1,3 +1,34 @@
+# v2.5 · 2026-12-29
+
+If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated! 
+
+**Changelog:**
+
+##New:
+
+• Keep frame still on page turns: only the page area refreshes, not the frame itself. It's on by default, under Frame Customization > Frame Refresh, with a Refresh frames for PDFs option.
+• ▦ Browse Frames button in the frame dialog. Cancel still returns you to where you started.
+• Fast Browse toggle: previewing changes only the frame, and the text is laid out on Apply.
+• Left and right together option when adjusting status bar margins.
+• ‹ Back button inside frame folders.
+
+##Changed:
+
+• Favorites moved from the main menu into the Choose frame list.
+• "Choose a frame" is now Choose frame.
+• The status bar now stays between the frame's side strips, unless you set margins that reach over them.
+• Space for the status bar stays reserved while it's hidden, so showing or hiding it doesn't move the page.
+
+##Removed:
+
+• The Overlap status bar option, along with the plugin turning that setting on by itself.
+
+##Fixed:
+
+• The thumbnail grid's Back button now returns to the folder list it came from.
+• The favorite star in the preview dialog updates when you star a frame from Browse Frames.
+• Rotating frames now update status bar placement even with clearance turned off.
+
 # v2.4.1 · 2026-12-29
 
 ## Titanic Book Frames v2.4.1
@@ -35,29 +66,3 @@ A similar crash when long-pressing a folder with only sub-folders is fixed too.
 # v2.2 · 2026-12-28
 
 Bug fixes
-
-# v2.1 · 2026-12-28
-
-# Titanic Book Frames v2.1
-
-Chapter art arrives, plus 22 new frames, for 100 in total.
-
-## New: Chapter art (Ornaments)
-Decorate your chapters in EPUB, FB2 and other reflowable books. Find it under **Titanic Book Frames > Chapter art**.
-
-- 16 designs in four folders:
-  Christian, Classic, Egyptian and Greek
-- Separate settings for chapter start and chapter end
-- Place start art above or under the chapter title
-- Adjust width and gap, and align left, center or right
-- Color options for color e-ink: presets, RGB fine-tuning or a hex code, separate from the frame color
-- Add your own transparent PNGs in `chapterart/<folder>/` (use indexed/palette PNGs if you want to recolor them)
-
-## New frames
-- **Christian (10):** Byzantine, Chalice, Church, Coptic, Cross Jerusalem, Cross Lattice, Crown of Thorns, Dove Olive, Gothic, Vine
-- **Islamic (10):** Allah, Arabesque, Braid, Khatam, Mashrabiya, Mihrab, Quran Illuminated, Quran Mushaf, Quran Unwan, Shurafat
-- **Kids (2):** Sea, Space
-
-## Improvements
-- Frame thumbnails now release memory when you change pages or close the grid
-- **Frame night mode** has moved to **Frame Customization**

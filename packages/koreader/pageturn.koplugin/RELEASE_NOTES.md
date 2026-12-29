@@ -1,3 +1,17 @@
+# v0.2.6 · 2026-12-29
+
+**Kindle Paperwhite (1st gen): a little less grey after a turn.** The plugin's clean-up there left the white parts of the page alone. Each paper turn now ends with a full refresh, so the screen blinks once after a drag or swipe. The same goes for other devices that refresh this way, such as the Kindle Touch. Taps are unchanged.
+
+**Some traces remain on the Paperwhite 1,** mostly a faint upright line where the page first lifts. For the cleanest page there, set **Full refresh rate** to **Every page** in KOReader.
+
+If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**. More grey stays then.
+
+On other devices nothing changes, so there is no need to hurry with this update.
+
+Thanks to redwilier on Reddit for the report, and for trying this version on a Paperwhite 1.
+
+**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
+
 # v0.2.5 · 2026-12-29
 
 **Pages now turn like paper right after you change the font, margins or status bar.** Before, turns stayed plain until KOReader had loaded the book again, which takes a few seconds without a touch.
@@ -38,13 +52,5 @@ Thanks to the maker of [Titanic Book Frames](https://github.com/Titaniiiic/Titan
 - **Not yet tried on a real Kobo.** If you have one, please [say how it looks](https://github.com/athrvk/pageturn.koplugin/issues).
 
 Thanks to the reader on Reddit who tried it on a Kobo Aura Edition 2.
-
-**Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.
-
-# v0.2.1 · 2026-12-29
-
-**The switch has moved to a better place:** Taps and gestures, Page turns, **Page turn like paper**. It's now right below KOReader's own **Page turn animations**, which is the one for taps.
-
-Nothing else changed. New here? See [what the plugin does](https://github.com/athrvk/pageturn.koplugin#readme).
 
 **Install or update:** in Storefront or the App Store plugin, search for "pageturn". Or download `pageturn.koplugin.zip`, unzip it, and replace the folder `pageturn.koplugin` in `koreader/plugins/`. Then restart KOReader.

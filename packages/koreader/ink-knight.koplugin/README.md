@@ -10,7 +10,7 @@
   <a href="https://github.com/beater-studios/ink_knight.koplugin/releases/latest"><img src="https://img.shields.io/github/v/release/beater-studios/ink_knight.koplugin?style=flat-square&color=111111&label=release" alt="Latest release"></a>
   <a href="https://github.com/beater-studios/ink_knight.koplugin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/beater-studios/ink_knight.koplugin/ci.yml?branch=main&style=flat-square&label=tests" alt="Tests"></a>
   <a href="https://koreader.rocks"><img src="https://img.shields.io/badge/KOReader-2026.07-111111?style=flat-square" alt="Built for KOReader 2026.07"></a>
-  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20PT%20%C2%B7%20ES-111111?style=flat-square" alt="English, Portuguese and Spanish">
+  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20PT%20%C2%B7%20ES%20%C2%B7%20ZH-111111?style=flat-square" alt="English, Portuguese, Spanish and Chinese">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-111111?style=flat-square" alt="License: GPL-3.0"></a>
 </p>
 
@@ -53,7 +53,7 @@
 - **Studies:** your studies and anyone's, a search and the popular ones, kept on the device to read without internet, with the comments and arrows of each chapter, and interactive chapters played move by move.
 - **Players:** search by name, see who you follow is online, profiles with the recent activity, your private notes, the FIDE rating and the Puzzle Storm records, a rating chart with statistics, your record against someone, and the top 10 of each rating.
 - **Without internet:** play Stockfish, which comes with the plugin and runs on the e-reader without freezing the screen, at 8 levels from beginner to full strength, in standard chess or Chess960, with your choice of color, undo and hints, and continue the game later. Or play against someone else on the same device, with a clock if you like, or solve the 5000 puzzles that come with the plugin, no account needed, at the difficulty you choose. After a game, Stockfish, which comes with the plugin and runs on the e-reader, judges every move as Lichess does, with a summary of accuracy, inaccuracies, mistakes and blunders. It can also analyze your Lichess games the site did not analyze, and says it is the plugin's analysis. Set up any position in the editor and play from it. For beginners, Learn chess has the 18 stages of the Lichess app, from how each piece moves to checkmate, with stars to collect, and Practice has the practice lessons of Lichess: checkmates, tactics and endgames played against the engine, or guided move by move. There is also coordinate training: find the square named, or name the square marked, against the clock. And a chess clock for a game on a real board, with the device lying between the players. Your correspondence games stay on the device too: you can look at them and make your move with the Wi-Fi off, and it goes to Lichess the next time you play online, if the game is still where you left it.
-- **Your board:** five board styles, including the hatched squares of printed diagrams, and three in color for color e-ink screens, seven piece sets and coordinates on the edges.
+- **Your board:** five board styles, including the hatched squares of printed diagrams, and three in color for color e-ink screens, seven piece sets, coordinates on the edges and, if you want them, the last move marked during games and a zen mode, with only the board and the clocks and the rest a tap outside the board away.
 - **Sleep screen:** if the device sleeps with Ink Knight open, it shows the game on the screen, or the one waiting for your move, instead of the book cover, and the Ink Knight cover when there is none. This applies when the KOReader sleep screen is set to show the book cover.
 
 ## Installation
@@ -64,7 +64,7 @@
 
 The release has two more packages with the same plugin and more puzzles to solve offline: `ink_knight-20000-puzzles.koplugin.zip` (about 1.2 MB) and `ink_knight-50000-puzzles.koplugin.zip` (about 2.5 MB), against 5000 puzzles in the usual one. To change, extract another over the installed folder; your progress is kept.
 
-The language follows KOReader's: English, Portuguese or Spanish. In any other language, it uses English.
+The language follows KOReader's: English, Portuguese, Spanish or Chinese (traditional characters, as in Taiwan, for any Chinese setting). In any other language, it uses English. The practice lessons are in English in Chinese.
 
 Your options, the games without internet and the saved puzzles are in `koreader/settings/ink_knight.lua`, and the token in `koreader/settings/ink_knight_token` or, on a Kindle, in `/var/local/ink_knight`. To uninstall, remove the plugin folder and these files, and revoke the token on Lichess.
 
@@ -116,7 +116,7 @@ The full list is in [docs/design.md](docs/design.md).
 
 ## Development
 
-With [LuaJIT](https://luajit.org) and `zip` installed, from the repository root, this runs the tests, checks the texts of the three languages and builds the package:
+With [LuaJIT](https://luajit.org) and `zip` installed, from the repository root, this runs the tests, checks the texts of the four languages and builds the package:
 
 ```sh
 sh tools/check.sh

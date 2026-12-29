@@ -7,24 +7,24 @@ BookBasket is a native KOReader plugin with a standalone Go backend. Search IRC 
 
 No phone, SSH, Termux, compiler or separate server is required for everyday use.
 
-## Public beta — v0.7.0-beta.4
+## Public beta — v0.7.0-beta.5
 
-**Target:** Linux ARMv7 Kindle and experimental ARMv7 Kobo. Beta.4 was tested on a Kindle Paperwhite 10th generation running KOReader 2026.07.1 with ZenOS 4.4.2. Beta.3 also received a successful community Kobo report; beta.4 on Kobo remains unverified. Other architectures and devices are not supported by this package.
+**Target:** Linux ARMv7 Kindle and experimental ARMv7 Kobo. Beta.5 was tested by the maintainer on a Kindle Paperwhite 10th generation running KOReader with ZenOS; the basket changes were reported working. Beta.3 received a successful community Kobo report; beta.5 physical Kobo and stock KOReader testing remain pending. Other architectures are not supported by this package.
 
 The plugin is independent of the original terminal BookBasket application. Original project: [BookBasket](https://github.com/ericthebanana0612/bookbasket).
 
 ## Installation
 
-Download the [compiled beta.4 release](https://github.com/ericthebanana0612/bookbasket-koreader/releases/tag/v0.7.0-beta.4). Use the attached `bookbasket.koplugin.zip`, not GitHub's source archives.
+Download the [compiled beta.5 release](https://github.com/ericthebanana0612/bookbasket-koreader/releases/tag/v0.7.0-beta.5). Use the attached `bookbasket.koplugin.zip`, not GitHub's source archives.
 
 ### Storefront
 
-1. Back up the existing plugin and settings.
+1. Back up your existing plugin, settings and reading data.
 2. Search for BookBasket in Storefront; verify the owner is `ericthebanana0612`.
-3. Open Versions, enable **Allow pre-release updates**, and choose `v0.7.0-beta.4`. Do not install from a branch.
-4. Restart KOReader and check that About shows UI and backend `0.7.0-beta.4`.
+3. Open Versions, enable **Allow pre-release updates**, and choose `v0.7.0-beta.5`. Do not install from a branch.
+4. Restart KOReader and check that About shows UI and backend `0.7.0-beta.5`.
 
-Beta.3 installation through Storefront was verified on Kindle. Beta.4's Storefront upgrade is still to be tested. If the version does not appear yet, allow the catalogue to refresh or use manual installation.
+Beta.5 Storefront upgrade is still to be tested. If the version does not appear yet, allow the catalogue to refresh or use manual installation.
 
 ### Manual installation
 
@@ -33,7 +33,7 @@ Beta.3 installation through Storefront was verified on Kindle. Beta.4's Storefro
 3. Restart KOReader. Enable BookBasket in Plugin management if necessary and restart again.
 4. Open BookBasket from Tools and check the version.
 
-The final path must end in `koreader/plugins/bookbasket.koplugin/main.lua`. The bundled executable is Linux ARMv7. Kobo is experimental; do not attempt to use the archive on other architectures.
+The final path must end in `koreader/plugins/bookbasket.koplugin/main.lua`. The bundled executable is Linux ARMv7. Kobo is experimental; do not install this archive on other architectures.
 
 ### First connection
 
@@ -49,6 +49,7 @@ Use Search books for catalogue discovery only after connection succeeds. BookBas
 
 ### Manage books
 
+- My basket → Multi-select: select individual entries, select a page, select all pages, clear the selection, or remove selected entries. Removal asks for confirmation and does not delete downloaded files or reading history. The download-batch limit remains 30 EPUBs.
 - Add a selection of results to My basket; EPUB transfers can be processed sequentially.
 - In Downloaded books, open, rename, move or permanently delete a book with explicit confirmation.
 - Clean filenames previews `Title - Author.epub` names, using BookBasket history or embedded EPUB metadata. Unknown names are not blindly reversed.

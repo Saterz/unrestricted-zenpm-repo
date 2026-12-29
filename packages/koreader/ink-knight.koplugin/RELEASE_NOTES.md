@@ -1,3 +1,18 @@
+# v0.10.0 · 2026-12-29
+
+
+- Zen mode in games, a new option of the board, off by default: only the board, with the last move marked, and the clocks. A tap outside the board shows the rest, and another one, or your next move, hides it, without redrawing the board. A draw or a takeback offered, a move to confirm, a lost connection and check still show, and the end of the game brings everything back. In games on Lichess, correspondence and offline games. Asked for by @dejalavidavolar in #1.
+- In a live game with a clock, the plates keep the last move, whose turn it is and a draw or takeback offered. They were lost at each update of the clock, up to 10 seconds after they showed.
+- Mark the last move in games, a new option of the board, off by default: the square the piece left gets its corners and the one it reached a frame, as in the review, in games on Lichess, correspondence and offline games. Asked for by @laurolima in #5.
+- The frame of the last move goes under the piece. With the piece sets as large as the square, such as Cburnett and Merida, it cut the edges of the larger pieces, in the review, commented chapters and broadcasts. Also from @laurolima in #5.
+
+# v0.9.0 · 2026-12-29
+
+
+- Chinese, in traditional characters as used in Taiwan, for every text of the plugin, Learn chess and the names of the practice lessons, by Masaki (@masaki12214) in #7. Any Chinese setting of KOReader uses it. The texts of the practice chapters stay in English.
+- A game against Stockfish, continued later, comes back against Stockfish at its level. Before, it came back against the small engine, at level 1 from level 5 up. Found by Lauro de Lima (@laurolima) in #6.
+- On a Kindle, a live game or a running clock left without a touch for longer than KOReader's auto suspend time (15 minutes unless changed) no longer makes its auto suspend spin in a loop that could freeze the e-reader when it went to sleep. The loop is a bug in KOReader, already fixed for its next version.
+
 # v0.8.0 · 2026-11-25
 
 
@@ -16,42 +31,3 @@
 
 
 - Position analysis: when Lichess has no evaluation of the position, a button analyzes it with the plugin's Stockfish for a few seconds, and shows the evaluation and the best line marked as the plugin's engine. In the offline part, the editor has the analysis too, with only the plugin's engine, where it runs.
-
-# v0.7.0 · 2026-11-17
-
-
-- New look for every screen: black bands for the titles, white cards on a light gray ground, buttons in pills, Yes/No switches, a piece in a circle on the rows, and icons on the buttons of the board. The settings show the board style and the piece set chosen.
-- The board sits in a black frame with the coordinates, always shown in the review, practice, studies and the editor. The players are plates with the side's piece, their clock in a pill and what is going on: the opponent's last move, a draw offered, the opponent gone, reconnecting, check, a hint. The line of text under the board is gone, so the board is larger.
-- While playing, only the piece picked is marked, with the same dot on every square it can go to; the last move is marked only where a game is read (the review, commented chapters, broadcasts), with corners where it came from and a frame where it went. Arrows and circles have a white edge.
-- Questions are cards over the screen, the choice of the promotion rises from the foot, and short notices are a black pill. A question of the game, such as confirming a move or a draw offered, takes the bar as two pills.
-- The bar of a game on Lichess stays the same while you play: Back, Draw (Abort before the second move), Resign and More.
-- The review shows the players and the result in a band, a bar of the evaluation beside the board, and a card for each move: which move it is and who analyzed it, the move with its judgment, the better move and the evaluation. In a broadcast the card has the clocks.
-- Cards over the board when a game ends (with the king of the winner and, in a rated game, how much the rating moved), when a puzzle is solved (with the puzzles solved at the first try in a row) and when a chapter is solved.
-- The texts of practice and studies have a heading with the study and the chapter, and a tap reads them whole, in place of the Read button. Commented games have Previous, Next, Comment and Chapter.
-- The profile opens under a band with the player, the ratings in cards with their recent progress, Challenge and Follow side by side. The rating chart has periods: 1 month, 3 months, 1 year and all.
-- The chess clock is two cards, black for the side to move, with pill buttons. The editor has its palette of pieces under the board.
-- Studies has Search studies, with the keyboard of KOReader, and Popular studies: each lists studies with their author and likes, More studies brings the next ones, and any of them opens and can be kept like the others. Names lose the emoji the e-reader cannot draw.
-- While the plugin is open, the sleep screen shows the game on the screen, or the one waiting for your turn, under a band that says the e-reader is resting.
-- A game on Lichess no longer stops getting the opponent's moves when the connection dies without a word, as when the Wi-Fi of the e-reader dozes: Lichess keeps a game alive with an empty line every 7 seconds, and after 20 seconds of nothing the plugin connects again, showing Reconnecting. Before, the moves only came back after leaving the game and opening it again. The list of games and challenges does the same.
-- After a full refresh, the next update waits for it to end, so a tap right after a flash no longer leaves part of the screen white on a Kindle.
-- The chess clock marks the time control used last with "Last used" instead of a check mark.
-- The offline menu opens at once the first time: the check that Stockfish runs on the device starts in the background when the plugin opens.
-- In an offline game the bar of buttons stays the same while you play, so a move does not redraw it; a hint while the computer thinks, or undo with nothing to take back, does nothing.
-- The offline opponent is Stockfish, with 8 levels like the computer of Lichess, from a beginner to the full engine. Where it does not run, the small engine plays with its 4 levels as before, and if Stockfish stops in the middle of a game the small engine goes on at the closest level, saying so. A game in progress keeps the engine it started with.
-- Hints come from Stockfish too, in the offline game and in practice, much stronger than the small engine's.
-- Practice has its last 8 chapters, long endgames of rook or queen to hold the draw or equalize for 7 to 30 moves, judged move by move by Stockfish on the device as the Lichess app judges them. They show only where Stockfish runs.
-
-# v0.6.0 · 2026-11-14
-
-
-- The plugin checks once, the first time it needs Stockfish, that it runs on the device (about half a second on a Kindle), and keeps the small engine where it does not, as on e-readers where the binary cannot run. An engine that stops in the middle of an analysis is noticed at once.
-- Review at the end of a Lichess game: a game that ends with its board open shows a card with the result and Review the game first, and the bar of a finished game has Review. A game the site analyzed opens on its summary; one it did not offers the plugin's engine, with how long it takes, and an option to always analyze at the end of the game, which goes off again from More of the review. The analysis shows its progress as a bar, and every move it judged carries the tag "plugin's engine".
-- The review tells about each move in a panel under the board: the move with the sign of Lichess (??, ?, ?!) and its judgment, the better move with an arrow on the board, and the evaluation in words ("white mates in 2", "black +1.5"). Games analyzed by Lichess get the arrow too.
-- Moves are written with the pieces as symbols, the same in every language: in the review, the list of moves, the most played moves and under every board.
-- The board of a review always shows the coordinates, since its moves and the better ones name squares.
-- After the analysis of an offline game by Stockfish, its summary opens first, as at the end of a Lichess game, with your side marked.
-- A change of the whole board (a game arriving right after its board opened, the card at the end, the board turned) now refreshes with a flash. Without it, on the Kindle the bar of buttons could stay blank until the next flash.
-- The summary of an analysis has a chart of the evaluation, a tap away from each move, says whose analysis it is, marks your side, and has My first mistake, which goes to your first mistake or blunder. The accuracy of each phase moved to the rows of the phases.
-- Stockfish on the device: the plugin carries Stockfish 11 built for the Kindle, at the lowest priority so the screen keeps answering. The analysis of a game played without internet uses it, judging every move as Lichess does (inaccuracies, mistakes and blunders, average loss and accuracy, in a summary under More); and a Lichess game the site did not analyze can be analyzed by it from More, the review saying it is the plugin's analysis, not Lichess's.
-- The summary of an offline game analyzed by the small engine no longer offers a summary page it did not have, which closed the review with an error.
-- Studies, in the online part: your studies (private ones too with the optional permission `study:read`, which the link for creating a token now marks, since it only reads), another player's, also from their profile, or one by its address or code. A study is kept on the device, downloaded in the background, to read without internet: a chapter as a commented game, with its comments and arrows, and an interactive chapter as a guided one, with the author's comments on wrong moves. Navigating the variations comes later.

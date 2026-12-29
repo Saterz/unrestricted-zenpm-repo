@@ -1,22 +1,22 @@
 <div align="Left">
 
-# 🚢 Titanic Book Frames V2.4 📚
+# Titanic Book Frames V2.5 📚🛳️ 
 
 ### First-class frames for every page. All aboard, KOReader readers!
 
 
 <p align="center">
-<img src="Preview/TT1-v2.png" width="100%">
+<img src="Preview/TBF-1v2.5.png" width="100%">
 </p>
 
 
 <p align="center">
-<img src="Preview/TT2-v2.png" width="100%">
+<img src="Preview/TBF-3v2.5.png" width="100%">
 </p>
 
 
 <p align="center">
-<img src="Preview/TT3-v2.png" width="100%">
+<img src="Preview/TBF-2v2.5.png" width="100%">
 </p>
 
 <div style="page-break-before: always;"></div>

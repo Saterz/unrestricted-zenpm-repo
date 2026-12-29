@@ -23,6 +23,7 @@ Light, night mode and Wi-Fi are switches that show how things are right now. Bri
 - Tap a switch and the menu stays open, so you can do several things in a row.
 - With a Bluetooth or read-along add-on installed, the menu gets keys for them. Without one, they are not there.
 - Any page behind the menu can have a gesture of its own.
+- A corner you hold does the same thing everywhere, also over an open menu, whichever way you hold the reader.
 
 ### The same look in the rest of KOReader
 
@@ -70,6 +71,9 @@ What Papermug adds is a page that asks who is reading, eight pictures to choose 
 - **Time left** counts pages left of the story, not notes and index, at the pace of your last pages.
 - **Light sliders on the screen edges:** slide slowly or quickly, and the light follows until you lift your finger.
 - **Light that saves battery:** it dims and later goes out when nobody is reading. The first touch brings it back.
+- **Books from a catalogue arrive in the background.** *Download* in KOReader's own OPDS catalogue puts a book in line, and you can go on reading. A download that was cut off starts again by itself, and a half book never reaches the shelf.
+- **Hide a book from your shelf.** Hold it in Bookshelf, then **Edit → Hide from my shelf**. The file is untouched, and with MultiUser the other readers still see it.
+- **The plain list of files** gets the same keys, and a way back to the shelf.
 - **English and Norwegian** for the words this project adds, following KOReader's language. Other languages get those words in English.
 
 ## Install
@@ -89,7 +93,7 @@ The guide gives the corner you choose to the quick menu, both in books and in th
 
 **Letters (recommended):** the look is drawn for [Literata](https://fonts.google.com/specimen/Literata). Put `Literata-Regular.ttf`, `Literata-Bold.ttf` and `Literata-Italic.ttf` in `koreader/fonts/`. Without them Noto Serif is used.
 
-**Yours:** name, birthdays, cup and choices are kept in KOReader's own settings on your device. Nothing here goes online or sends anything. Birthdays of others can be added under **Papermug** too. With MultiUser, every reader is asked and has their own.
+**Yours:** name, birthdays, cup and choices are kept in KOReader's own settings on your device. Papermug sends nothing about you anywhere. The only thing it fetches is a book you have asked for, from your own catalogue. Birthdays of others can be added under **Papermug** too. With MultiUser, every reader is asked and has their own.
 
 ## Add-ons it works with, and who made them
 
@@ -97,15 +101,15 @@ None are needed, and **none are included**: get them from their makers, at the l
 
 | Add-on | Made by | What Papermug does with it |
 | --- | --- | --- |
-| [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) | AndyHazz | The whole home screen is Bookshelf. Papermug draws its books, board and top card differently, and puts the seasons on it |
+| [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) | AndyHazz | The whole home screen is Bookshelf. Papermug draws its books, board and top card differently, and puts the seasons on it. Books can be hidden from it |
 | [MultiUser](https://github.com/artemartemenko/KOReader_MultiUser.koplugin) | artemartemenko | the profiles are MultiUser's. Papermug draws another page for its question, with pictures |
-| [Audiobook](https://github.com/stradichenko/audiobook.koplugin) | stradichenko | all sound and read-along is Audiobook's. Papermug draws its player, and adds a key in the quick menu |
+| [Audiobook](https://github.com/stradichenko/audiobook.koplugin) | stradichenko | all sound and read-along is Audiobook's. Papermug draws its player, adds a key in the quick menu, and puts what you use most first in its menu; the rest is under More |
 | [Kobo](https://github.com/OGKevin/kobo.koplugin) | OGKevin | a switch for its Bluetooth |
-| [Reading Ruler](https://github.com/Syakhisk/readingruler.koplugin) | Syakhisk | a switch in the quick menu |
-| [KOAssistant](https://github.com/zeeyado/koassistant.koplugin) | zeeyado | the switches in its quick panel are drawn like the others |
+| [Reading Ruler](https://github.com/Syakhisk/readingruler.koplugin) | Syakhisk | a switch in the quick menu, and a small mend for a page without text |
+| [KOAssistant](https://github.com/zeeyado/koassistant.koplugin) | zeeyado | its windows, choices and switches are drawn like the others |
 | [Page Scrubber](https://github.com/lautaroelkin/page_scrubber.koplugin) | lautaroelkin | a line in the quick menu |
 | [Reading Insights](https://github.com/peterboda236/readinginsights.koplugin) | peterboda236 | a line in the quick menu |
-| [Word Wise](https://github.com/asxelot/wordwise.koplugin) | asxelot | a line in the quick menu |
+| [Word Wise](https://github.com/asxelot/wordwise.koplugin) | asxelot | a line in the quick menu. If you like, a word you have just met is not explained again for some pages |
 | [Book Rewind](https://github.com/davydmaker/book_rewind.koplugin) | davydmaker | a line in the quick menu |
 | [Glimpse](https://github.com/Fank1/glimpse) | Fank1 | a line in the quick menu |
 
@@ -128,6 +132,12 @@ The files themselves can be removed too. They lie in `papermug.koplugin/patches/
 | `2-paper-8-player.lua` | the audiobook player |
 | `2-paper-9-season.lua`, `2-paper-9-glow.lua` | the seasons, and the sliders that follow them |
 | `2-paper-9-stay.lua`, `2-paper-9-switches.lua`, `2-paper-9-every.lua` | menus that stay open, switches everywhere, one kind of button |
+| `2-paper-9-corners.lua`, `2-paper-9-turn.lua` | held corners that work everywhere, and a page drawn right after the screen is turned |
+| `2-paper-9-hidden.lua` | hiding a book from your own shelf |
+| `2-paper-9-tidy.lua`, `2-paper-9-wordwise.lua` | the audiobook menu with the everyday lines first, and Word Wise that rests a word |
+| `2-paper-9-files.lua` | the plain list of files |
+| `2-paper-9-fetch.lua` | books from the catalogue in the background |
+| `2-paper-9-small.lua` | small mends for two add-ons |
 | `2-paper-9-dimmer.lua` | the light that dims by itself |
 | `2-paper-9-readers.lua` | the "Who's reading?" page and the pictures, for MultiUser |
 | `2-paper-9-welcome.lua` | the welcome guide, and the page with your choices |

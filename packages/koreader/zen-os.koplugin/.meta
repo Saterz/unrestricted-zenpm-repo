@@ -1,4 +1,4 @@
-# Zen Os plugin for KOReader
+# ZenOS plugin for KOReader
 # https://github.com/xZenLabs/zen-os
 # zenpm:auto-scraped
 id=zen-ui
@@ -10,11 +10,13 @@ category=theme
 platforms=koreader
 dependencies=
 source=https://github.com/xZenLabs/zen-os
-stars=1122
-updated_at=2026-12-29T14:50:41Z
+stars=1124
+updated_at=2026-12-29T16:50:04Z
 published_at=2026-12-13T21:04:52Z
 prerelease_version=4.5.0-beta1
 prerelease_published_at=2026-12-18T06:25:35Z
+alpha_version=4.5.0-alpha12
+alpha_published_at=2026-12-29T10:34:07Z
 readme_url=packages/koreader/zen-os.koplugin/README.md
 readme_hash=c76faa5fcb3c17e72aeb7150c68d4a17ecaec614
 release_notes_url=packages/koreader/zen-os.koplugin/RELEASE_NOTES.md

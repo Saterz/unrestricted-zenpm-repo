@@ -44,7 +44,8 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
 ## Good to know
 
 - **After a long, slow drag the screen blinks once.** That wipes away the faint traces the moving page leaves. Quick swipes don't need it. If you set KOReader to never do a full refresh, it doesn't blink.
-- **On many Kobos and some other devices the screen may blink after every turn.** Their normal refresh redraws only what changed, and the page would stay pale. If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**.
+- **On many Kobos, the Kindle Paperwhite (1st gen) and some other devices the screen may blink after every turn.** Their normal refresh skips parts of the page, which would stay pale or grey. If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**.
+- **On the Kindle Paperwhite (1st gen) faint traces can stay after a turn,** mostly an upright line where the page first lifts. Setting **Full refresh rate** to **Every page** in KOReader gives the cleanest page.
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. The switch only shows while a book is open.
 
