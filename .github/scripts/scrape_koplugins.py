@@ -222,6 +222,11 @@ def main():
         if record["category"] == "patches" and not looks_like_zen_icon_pack_repo(repo):
             continue
         repo_norm = normalize_repo_ref(repo.get("full_name", record["ref"]))
+        if repo_norm:
+            known_refs.add(repo_norm)
+        repo_identity = repository_identity(repo_norm)
+        if repo_identity:
+            known_repository_identities.add(repo_identity)
         category = (
             category_cache.get(record["ref"])
             or category_cache.get(repo_norm)
