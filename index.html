@@ -1,167 +1,282 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Unrestricted ZenPM Repo — Unofficial</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-    background: #fff;
-    color: #1f2328;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .card {
-    background: #fff;
-    border: 1px solid #d0d7de;
-    border-radius: 12px;
-    padding: 48px 40px;
-    max-width: 420px;
-    width: 90%;
-    text-align: center;
-    box-shadow: 0 1px 3px rgba(31,35,40,0.08);
-  }
-  .logo {
-    width: 72px;
-    height: 72px;
-    margin: 0 auto 24px;
-    display: block;
-  }
-  h1 {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: #1f2328;
-    margin-bottom: 8px;
-  }
-  .subtitle {
-    font-size: 0.875rem;
-    color: #656d76;
-    margin-bottom: 24px;
-    line-height: 1.5;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: #1f883d;
-    color: #fff;
-    border: 1px solid #1a7a35;
-    border-radius: 6px;
-    padding: 10px 24px;
-    font-size: 0.9375rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: background 0.15s;
-  }
-  .btn:hover { background: #1a7a35; }
-  .btn:disabled { opacity: 0.6; cursor: not-allowed; }
-  .btn.error { background: #cf222e; border-color: #a40e26; }
-  .btn.success { background: #1f883d; border-color: #1a7a35; }
-  .status {
-    margin-top: 16px;
-    font-size: 0.8125rem;
-    min-height: 20px;
-  }
-  .status.error { color: #cf222e; }
-  .status.success { color: #1a7a35; }
-  .status.info { color: #656d76; }
-  .footer {
-    margin-top: 32px;
-    font-size: 0.75rem;
-    color: #8b949e;
-  }
-  .footer a { color: #656d76; text-decoration: none; }
-  .footer a:hover { text-decoration: underline; }
-</style>
-</head>
-<body>
-<div class="card">
-  <img src="favicon.svg" class="logo" alt="">
-  <h1>Unrestricted ZenPM Repo</h1>
-  <p class="subtitle">
-    An unofficial package repository for Zen Package Manager on jailbroken Kindle and Kobo devices.
-    It discovers KOReader plugins and user patches without a minimum star count or recent-activity requirement.
-    Other eligibility rules still apply.
-  </p>
-  <button class="btn" id="addBtn" onclick="addToZenPM()">
-    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-      <path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-    </svg>
-    Add to ZenPM
-  </button>
-  <div class="status" id="status"></div>
-  <div class="footer">
-    <a href="https://github.com/xZenLabs/zen-pm" target="_blank">Zen Package Manager</a>
-    &nbsp;·&nbsp;
-    <a href="manifest.json">manifest.json</a>
-  </div>
-</div>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Unrestricted ZenPM Repo - Unofficial</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+        <style>
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                font-family:
+                    -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
+                    sans-serif;
+                background-color: #000;
+                background-image:
+                    radial-gradient(
+                        ellipse 90% 55% at 50% -10%,
+                        rgba(61, 255, 139, 0.12),
+                        transparent 70%
+                    ),
+                    radial-gradient(
+                        ellipse 60% 40% at 50% 110%,
+                        rgba(61, 255, 139, 0.05),
+                        transparent 70%
+                    ),
+                    linear-gradient(
+                        rgba(255, 255, 255, 0.025) 1px,
+                        transparent 1px
+                    ),
+                    linear-gradient(
+                        90deg,
+                        rgba(255, 255, 255, 0.025) 1px,
+                        transparent 1px
+                    );
+                background-size:
+                    auto,
+                    auto,
+                    40px 40px,
+                    40px 40px;
+                color: #e6e6e6;
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 24px 0;
+            }
+            .card {
+                position: relative;
+                background: rgba(10, 10, 10, 0.88);
+                border: 1px solid #1f1f1f;
+                border-radius: 16px;
+                padding: 44px 40px 36px;
+                max-width: 440px;
+                width: 90%;
+                text-align: center;
+                box-shadow:
+                    0 0 0 1px rgba(61, 255, 139, 0.04),
+                    0 24px 60px rgba(0, 0, 0, 0.8),
+                    0 0 80px rgba(61, 255, 139, 0.06);
+                overflow: hidden;
+            }
+            .logo {
+                width: 72px;
+                height: 72px;
+                margin: 0 auto 20px;
+                display: block;
+                filter: invert(1) drop-shadow(0 0 18px rgba(61, 255, 139, 0.35));
+            }
+            h1 {
+                font-size: 1.5rem;
+                font-weight: 700;
+                letter-spacing: -0.02em;
+                color: #fff;
+                margin-bottom: 10px;
+            }
+            .subtitle {
+                font-size: 0.875rem;
+                color: #9a9a9a;
+                margin-bottom: 28px;
+                line-height: 1.6;
+            }
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                background: #3dff8b;
+                color: #000;
+                border: 1px solid #3dff8b;
+                border-radius: 8px;
+                padding: 11px 26px;
+                font-size: 0.9375rem;
+                font-weight: 700;
+                letter-spacing: 0.01em;
+                cursor: pointer;
+                transition:
+                    background 0.15s,
+                    box-shadow 0.15s,
+                    transform 0.1s;
+                box-shadow: 0 0 24px rgba(61, 255, 139, 0.28);
+            }
+            .btn:hover {
+                background: #6bffa6;
+                box-shadow: 0 0 34px rgba(61, 255, 139, 0.45);
+            }
+            .btn:active {
+                transform: translateY(1px);
+            }
+            .btn:disabled {
+                opacity: 0.55;
+                cursor: not-allowed;
+                box-shadow: none;
+            }
+            .btn.error {
+                background: #ff4d5e;
+                border-color: #ff4d5e;
+                color: #000;
+                box-shadow: 0 0 24px rgba(255, 77, 94, 0.3);
+            }
+            .btn.success {
+                background: #3dff8b;
+                border-color: #3dff8b;
+                color: #000;
+            }
+            .status {
+                margin-top: 16px;
+                font-size: 0.8125rem;
+                min-height: 20px;
+            }
+            .status.error {
+                color: #ff5c6c;
+            }
+            .status.success {
+                color: #3dff8b;
+            }
+            .status.info {
+                color: #8a8a8a;
+            }
+            .footer {
+                display: flex;
+                flex-direction: column;
+                margin-top: 32px;
+                padding-top: 18px;
+                gap: 0.25rem;
+                border-top: 1px solid #1a1a1a;
+                font-size: 0.75rem;
+                color: #6a6a6a;
+                line-height: 1.8;
+            }
+            .footer a {
+                color: #9a9a9a;
+                text-decoration: none;
+            }
+            .footer a:hover {
+                color: #3dff8b;
+                text-decoration: underline;
+            }
+            .credit {
+                color: #9a9a9a;
+            }
+            .credit a {
+                color: #3dff8b;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <img src="favicon.svg" class="logo" alt="" />
+            <h1>Unrestricted ZenPM Repo</h1>
+            <p class="subtitle">
+                An unofficial package repository for Zen Package Manager on
+                jailbroken Kindle and Kobo devices. Unlike the official repo, it
+                discovers every eligible KOReader plugin and user patch.
+            </p>
+            <button class="btn" id="addBtn" onclick="addToZenPM()">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path
+                        d="M9 3v12M3 9h12"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                    />
+                </svg>
+                Add to ZenPM
+            </button>
+            <div class="status" id="status"></div>
+            <div class="footer">
+                <span>
+                    <a
+                        href="https://github.com/xZenLabs/zen-pm"
+                        target="_blank"
+                    >
+                        Zen Package Manager
+                    </a>
+                    &nbsp;·&nbsp;
+                    <a href="manifest.json">manifest.json</a></span
+                >
+                <span class="credit">
+                    Maintained by
+                    <a href="https://saterz.dev" target="_blank" rel="noopener">
+                        Saterz
+                    </a>
+                </span>
+            </div>
+        </div>
 
-<script>
-async function addToZenPM() {
-  const btn = document.getElementById('addBtn');
-  const status = document.getElementById('status');
-  const ZENPM = 'http://127.0.0.1:8080';
+        <script>
+            async function addToZenPM() {
+                const btn = document.getElementById("addBtn");
+                const status = document.getElementById("status");
+                const ZENPM = "http://127.0.0.1:8080";
 
-  btn.disabled = true;
-  btn.classList.remove('error', 'success');
-  status.className = 'status info';
-  status.textContent = 'Connecting to ZenPM daemon\u2026';
+                btn.disabled = true;
+                btn.classList.remove("error", "success");
+                status.className = "status info";
+                status.textContent = "Connecting to ZenPM daemon\u2026";
 
-  try {
-    let res = await fetch(ZENPM + '/repos', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        name: 'Unrestricted ZenPM Repo',
-        url: 'https://unrestricted-zenpm-repo.saterz.dev/'
-      })
-    });
+                try {
+                    let res = await fetch(ZENPM + "/repos", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                            name: "Unrestricted ZenPM Repo",
+                            url: "https://unrestricted-zenpm-repo.saterz.dev/",
+                        }),
+                    });
 
-    let data = await res.json();
+                    let data = await res.json();
 
-    if (!data.ok) {
-      if (res.status === 409) {
-        status.textContent = 'Repo already registered. Refreshing\u2026';
-      } else {
-        throw new Error(data.error || 'Failed to add repo');
-      }
-    }
+                    if (!data.ok) {
+                        if (res.status === 409) {
+                            status.textContent =
+                                "Repo already registered. Refreshing\u2026";
+                        } else {
+                            throw new Error(data.error || "Failed to add repo");
+                        }
+                    }
 
-    res = await fetch(ZENPM + '/repo/refresh', { method: 'POST' });
-    data = await res.json();
+                    res = await fetch(ZENPM + "/repo/refresh", {
+                        method: "POST",
+                    });
+                    data = await res.json();
 
-    if (data.ok) {
-      status.className = 'status success';
-      status.textContent = 'Repo added and catalog refreshed.';
-      btn.classList.add('success');
-    } else {
-      throw new Error(data.error || 'Refresh failed');
-    }
-  } catch (err) {
-    status.className = 'status error';
-    btn.classList.add('error');
-    if (err.message.includes('Failed to fetch') || err.message.includes('NetworkError')) {
-      status.textContent = 'ZenPM daemon not reachable. Is it running on this device?';
-    } else {
-      status.textContent = err.message;
-    }
-  } finally {
-    btn.disabled = false;
-    setTimeout(() => {
-      btn.classList.remove('error', 'success');
-      if (status.classList.contains('success')) {
-        status.className = 'status';
-        status.textContent = '';
-      }
-    }, 5000);
-  }
-}
-</script>
-</body>
+                    if (data.ok) {
+                        status.className = "status success";
+                        status.textContent =
+                            "Repo added and catalog refreshed.";
+                        btn.classList.add("success");
+                    } else {
+                        throw new Error(data.error || "Refresh failed");
+                    }
+                } catch (err) {
+                    status.className = "status error";
+                    btn.classList.add("error");
+                    if (
+                        err.message.includes("Failed to fetch") ||
+                        err.message.includes("NetworkError")
+                    ) {
+                        status.textContent =
+                            "ZenPM daemon not reachable. Is it running on this device?";
+                    } else {
+                        status.textContent = err.message;
+                    }
+                } finally {
+                    btn.disabled = false;
+                    setTimeout(() => {
+                        btn.classList.remove("error", "success");
+                        if (status.classList.contains("success")) {
+                            status.className = "status";
+                            status.textContent = "";
+                        }
+                    }, 5000);
+                }
+            }
+        </script>
+    </body>
 </html>
