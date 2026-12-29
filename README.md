@@ -3,9 +3,7 @@
 An unofficial package repository for [Zen Package Manager (ZenPM)](https://github.com/xZenLabs/zen-pm) on jailbroken Kindle and Kobo devices.
 
 > [!WARNING]
-> This repository is unofficial and is not affiliated with, endorsed by, or sponsored by Zen Package Manager, KOReader, or the authors of any package listed here.
-> Packages are discovered automatically from public GitHub repositories. I have no control over and assume no responsibility for the content, safety, legality, or functionality of any listed package, and I do not review or validate them.
-> All packages are provided "as is" and "as available", without warranty of any kind, express or implied. **I shall not be liable for any damages, losses, or harm — including the installation of malware or other unwanted software — arising from the use of this repository or any package obtained through it.** You are solely responsible for reviewing a package's source and deciding whether to install it. Use at your own risk.
+> This repository is unofficial and is not affiliated with, endorsed by, or sponsored by Zen Package Manager, KOReader, or the authors of any package listed here. Packages are discovered automatically from public GitHub repositories. I have no control over and assume no responsibility for the content, safety, legality, or functionality of any listed package, and I do not review or validate them. All packages are provided "as is" and "as available", without warranty of any kind, express or implied. **I shall not be liable for any damages, losses, or harm — including the installation of malware or other unwanted software — arising from the use of this repository or any package obtained through it.** You are solely responsible for reviewing a package's source and deciding whether to install it. Use at your own risk.
 
 ## Install
 
