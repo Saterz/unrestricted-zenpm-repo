@@ -9,6 +9,8 @@ on:
         description: Existing plugin or icon pack ID to refresh (leave blank for a full scrape)
         required: false
         type: string
+  schedule:
+    - cron: "0 * * * *"
 
 permissions:
   actions: write
