@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "repo": {
-    "id": "unrestricted-zenpm-repo",
+    "id": "ZenLabs",
     "name": "Unrestricted ZenPM Repo",
     "url": "https://unrestricted-zenpm-repo.saterz.dev/",
     "icon_url": "https://unrestricted-zenpm-repo.saterz.dev/favicon.svg"
@@ -34626,8 +34626,8 @@
       "dependencies": [],
       "source": "https://github.com/xZenLabs/zen-os",
       "source_type": "release",
-      "stars": "1124",
-      "updated_at": "2026-12-29T16:50:04Z",
+      "stars": "1125",
+      "updated_at": "2026-12-29T17:55:21Z",
       "published_at": "2026-12-13T21:04:52Z",
       "prerelease_version": "4.5.0-beta1",
       "prerelease_published_at": "2026-12-18T06:25:35Z",
