@@ -1,0 +1,23 @@
+# Underlex plugin for KOReader
+# https://github.com/kovalama/underlex.koplugin
+# zenpm:auto-scraped
+id=underlex
+name=Underlex
+version=1.1
+description=Underlex is a KOReader plugin that explains words while you read, using only the dictionaries and vocabulary list that are already on your device. There is no AI agent, no network access, no API ke...
+author=kovalama
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/kovalama/underlex.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-02T12:37:24Z
+readme_url=packages/koreader/underlex.koplugin/README.md
+readme_hash=0d6347892623f2ad8906592d4eaf1bb202406a5d
+release_notes_url=packages/koreader/underlex.koplugin/RELEASE_NOTES.md
+release_notes_hash=6c559fd37585df85ab24a31834e18483e30d88ef650d45b3736ec244b80f540d
+releases=[{"tag_name":"v1.1","assets":[{"name":"underlex.koplugin.zip","url":"https://github.com/kovalama/underlex.koplugin/releases/download/v1.1/underlex.koplugin.zip","size":54433,"digest":"sha256:73fcb4584d4ab87acdfb916e0b5ca64d3dedea67db857ba9c20ac044149d30e8"}],"name":"underlex.koplugin v1.1"},{"tag_name":"v1.0","assets":[{"name":"underlex.koplugin.zip","url":"https://github.com/kovalama/underlex.koplugin/releases/download/v1.0/underlex.koplugin.zip","size":54433,"digest":"sha256:73fcb4584d4ab87acdfb916e0b5ca64d3dedea67db857ba9c20ac044149d30e8"}],"name":"v1.0"}]
+source_type=release
+source_asset=underlex.koplugin.zip
+size=54433

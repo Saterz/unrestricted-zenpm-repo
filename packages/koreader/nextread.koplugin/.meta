@@ -1,0 +1,18 @@
+# Nextread plugin for KOReader
+# https://github.com/indicreader/nextread.koplugin
+# zenpm:auto-scraped
+id=nextread
+name=Nextread
+version=source
+description=Offline KOReader book recommender combining statistics.sqlite3, Goodreads CSV, and Hardcover GraphQL shelves with E-Ink QR beam & Z-Library clipboard bridge.
+author=indicreader
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/indicreader/nextread.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/nextread.koplugin/README.md
+readme_hash=0ee21a1235e879318f7fc846ddf21e599e1c2390
+source_type=source
+source_url=https://codeload.github.com/indicreader/nextread.koplugin/zip/refs/heads/main

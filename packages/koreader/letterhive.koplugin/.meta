@@ -1,0 +1,23 @@
+# Letterhive plugin for KOReader
+# https://github.com/kovalama/letterhive.koplugin
+# zenpm:auto-scraped
+id=letterhive
+name=Letterhive
+version=1.1
+description=A 7-letter honeycomb word puzzle game for KOReader, inspired by Spelling Bee / Harf Kovanı. Form words of at least 4 letters using the 7 letters in the hive—always including the center letter—using...
+author=kovalama
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/kovalama/letterhive.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-18T22:09:57Z
+readme_url=packages/koreader/letterhive.koplugin/README.md
+readme_hash=bfe7014032ec533e8e86798b012620a0e63035b1
+release_notes_url=packages/koreader/letterhive.koplugin/RELEASE_NOTES.md
+release_notes_hash=97839a1ca82489c38737721ec6229cd263dfe1ad1384cc3b3148ff31944828d6
+releases=[{"tag_name":"v1.1","assets":[{"name":"letterhive-v1.1.zip","url":"https://github.com/kovalama/letterhive.koplugin/releases/download/v1.1/letterhive-v1.1.zip","size":26577,"digest":"sha256:eaa8fccd7ef073de8be68721002b72450f62d61e86b185225cb4004ee5ac281a"}],"name":"v1.1"},{"tag_name":"v1.0.0","assets":[{"name":"letterhive.koplugin.zip","url":"https://github.com/kovalama/letterhive.koplugin/releases/download/v1.0.0/letterhive.koplugin.zip","size":22165,"digest":"sha256:c6fab3517f2be5b1e91afe04da2bfd36fba6e8e572840fc19fff5e097c05a02f"}],"name":"v1.0"}]
+source_type=release
+source_asset=letterhive-v1.1.zip
+size=26577

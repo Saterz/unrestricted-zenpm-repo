@@ -1,0 +1,23 @@
+# Arrodes plugin for KOReader
+# https://github.com/thefoolwholovestheworld/arrodes.koplugin
+# zenpm:auto-scraped
+id=arrodes
+name=Arrodes
+version=0.1
+description=A read-only Reddit client for KOReader e-readers. No account or API key needed.
+author=thefoolwholovestheworld
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/thefoolwholovestheworld/arrodes.koplugin
+stars=2
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-23T19:53:38Z
+readme_url=packages/koreader/arrodes.koplugin/README.md
+readme_hash=6c9b4675ffc16cd95d84a4a17ebcd22f2cf75d17
+release_notes_url=packages/koreader/arrodes.koplugin/RELEASE_NOTES.md
+release_notes_hash=fb498cf5ecf4fbe324a2b7b6583c6ad9728741147567e054f0b64a7fca424f90
+releases=[{"tag_name":"v0.1","assets":[{"name":"arrodes.koplugin.zip","url":"https://github.com/thefoolwholovestheworld/arrodes.koplugin/releases/download/v0.1/arrodes.koplugin.zip","size":150952,"digest":"sha256:7ed49459ad3ecd956438f5c76001f6793430933b030d258580b3536ef2b3343d"}],"name":"arrodes v0.1"}]
+source_type=release
+source_asset=arrodes.koplugin.zip
+size=150952

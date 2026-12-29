@@ -1,0 +1,23 @@
+# Koweb plugin for KOReader
+# https://github.com/fbxyz13/KOweb
+# zenpm:auto-scraped
+id=koweb
+name=Koweb
+version=0.1.1
+description=KOReader plugin for local Chromium browsing on Kindle
+author=fbxyz13
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/fbxyz13/KOweb
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-19T13:00:21Z
+readme_url=packages/koreader/koweb.koplugin/README.md
+readme_hash=d8044ff326f6317a0da6b54591f4930d67609bbc
+release_notes_url=packages/koreader/koweb.koplugin/RELEASE_NOTES.md
+release_notes_hash=06f8f0c73a95e436d8d4a71457b7ed90f8b4001a0f07e1b185b1d128e8987b52
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"KOweb.koplugin-0.1.1.zip","url":"https://github.com/fbxyz13/KOweb/releases/download/v0.1.1/KOweb.koplugin-0.1.1.zip","size":234960121,"digest":"sha256:9b4398ef0d12e2e3f8671f1d539878ff157977060d4105f014aef920a9a21148"}],"name":"KOweb 0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"KOweb.koplugin-0.1.0.zip","url":"https://github.com/fbxyz13/KOweb/releases/download/v0.1.0/KOweb.koplugin-0.1.0.zip","size":234998114,"digest":"sha256:4273613756edd480eab9bb52120009f09b49f95c44608d527ea33611858e2b36"}],"name":"KOweb 0.1.0"}]
+source_type=release
+source_asset=KOweb.koplugin-0.1.1.zip
+size=234960121

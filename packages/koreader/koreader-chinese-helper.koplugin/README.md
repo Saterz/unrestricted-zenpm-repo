@@ -26,7 +26,7 @@ never modified.
 
 KOReader 中文阅读插件：点一个字，即可看到它在本句中组成的词及其释义，并标出它在此处的读音；还可在字上方显示拼音，从只标生僻字到每个字都标（学习模式），学会一个读音点一下即可隐去，初学者和熟练读者都适用。
 
-![The opening of 三国演义 第一回 on a Boox Go 7: the chapter title, then the popup on 密. At its top, the line 时有宦官曹节等弄权，窦武、陈蕃谋诛之，作事不密，反为所害，中涓自此愈横。 with 密 in bold and underlined; the title bar, 密 on the left and the buttons 文言 Mode and Remind me: mì on the right; first the word around it, labelled Wikt: 不密 bùmì "(literary) not well thought out; (literary) not secret"; then 字频 646 in small grey and, on the row below, the label CEDICT; 密 mì, "dense; close; … (bound form) secret; confidential …", "Mì: surname Mi"; its parts, labelled Wikt: 宓 mì still; silent → sound (same sound), 山 shān mountain → meaning; buttons 密 and 不密, then Translate & analyze the surrounding sentence [AI] on its own row, then Close at the bottom. Below the popup, the end of the paragraph's last line, 密，反为所害，中涓自此愈横。, with 密 underlined on the page](docs/main.png)
+![The opening of 三国演义 第一回 on a Boox Go 7: the chapter title, then the popup on 密. At its top, the line 时有宦官曹节等弄权，窦武、陈蕃谋诛之，作事不密，反为所害，中涓自此愈横。 with 密 in bold and underlined; the title bar, 密 on the left and the buttons 文言 Mode and Remind me: mì on the right; first the word around it, labelled Wikt: 不密 bùmì "(literary) not well thought out; (literary) not secret"; then 字频 646 in small grey and, on the row below, the label CEDICT; 密 mì, "dense; close; … (bound form) secret; confidential …", "Mì: surname Mi"; its parts, labelled Wikt: 宓 mì still; silent → sound (same sound), 山 shān mountain → meaning; then Translate & analyze the surrounding sentence [AI] on its own row, then Close at the bottom. Below the popup, the paragraph's last two lines, ending 作事不密，反为所害，中涓自此愈横。, with 密 underlined on the page](docs/main.png)
 
 It has only been tested on a Boox Go 7, but it should work on any e-reader that runs KOReader:
 Kobo, Kindle, PocketBook, and Android devices such as Boox.
@@ -45,15 +45,15 @@ Kobo, Kindle, PocketBook, and Android devices such as Boox.
 <td><img src="docs/traditional.png" alt="Popup for 观 in 阿Q正传's 观音娘娘: at the top the line …而且又不见了观音娘娘座前的一个宣德炉。 with 观 marked; the 文言 Mode and reading-mark buttons in the title bar; first, labelled CEDICT, 观音 • 觀音 Guānyīn · decides 观's reading; then 字频 407, the label CEDICT and 观 • 觀 guān · likely here, the same size, with guàn and Guàn after it; traditional 觀: 雚 guàn (archaic) stork; heron → sound (same sound), 見 jiàn see → meaning, simplified: 雚 → 又"><br><a href="#character-components"><b>Parts the simplification hid</b></a>: 观 is read through 觀, 雚 <i>guàn</i> → sound</td>
 </tr>
 <tr>
-<td><img src="docs/chengyu.png" alt="Popup for 也 in 孔乙己's 满口之乎者也: at the top the line 他对人说话，总是满口之乎者也，教人半懂不懂的。 with 也 marked; the 文言 Mode and reading-mark buttons in the title bar; first 之乎者也, labelled CEDICT, with a Chinese line labelled 新华: 这四个字都是文言虚词，讽刺人说话喜欢咬文嚼字。也形容半文不白的话或文章。; then 满口之乎者也 • 滿口之乎者也, labelled CEDICT; then 字频 38, the label CEDICT, 也 yě and its Wikt line pictogram (象形); a 成语 Origin &amp; Usage button"><br><a href="#chengyu"><b>Chengyu explained</b></a>: 之乎者也 with Xinhua's line (optional file) …</td>
+<td><img src="docs/chengyu.png" alt="Popup for 也 in 孔乙己's 满口之乎者也: at the top the line 他对人说话，总是满口之乎者也，教人半懂不懂的。 with 也 marked; the 文言 Mode and reading-mark buttons in the title bar; first 之乎者也, labelled CEDICT, with a Chinese line labelled 新华: 这四个字都是文言虚词，讽刺人说话喜欢咬文嚼字。也形容半文不白的话或文章。; then 满口之乎者也 • 滿口之乎者也, labelled CEDICT; then 字频 38, the label CEDICT, 也 yě and its Wikt line pictogram (象形); then the buttons 成语 Origin &amp; Usage, Translate &amp; analyze the surrounding sentence [AI] and Close"><br><a href="#chengyu"><b>Chengyu explained</b></a>: 之乎者也 with Xinhua's line (optional file) …</td>
 <td><img src="docs/chengyu-2.png" alt="The Origin &amp; Usage view titled 也 › 之乎者也 · Origin &amp; Usage · 新华成语: 释义; 出处 宋·文莹《湘山野录》：“之乎者也，助得甚事？”; 例句 他对人说话，总是满口之乎者也，叫人半懂不懂的。"><br>… and its <a href="#chengyu"><b>Origin &amp; Usage</b></a> view: the classical source and an example from this same passage of 孔乙己</td>
 </tr>
 <tr>
-<td><img src="docs/classical.png" alt="Popup for 之 in 三国演义's 窦武、陈蕃谋诛之: the line 时有宦官曹节等弄权，窦武、陈蕃谋诛之，作事不密，反为所害，中涓自此愈横。 with 之 marked; the title bar, 之 on the left and the buttons 文言 Mode ✓ and Remind me: zhī on the right; first 字频 69, then the label 文言 on a row of its own and the Classical entry, its senses numbered: 之, 1. him; her; them; that, 2. it (object pronoun), 3. genitive marker; of (possession), 4. attributive marker…, 5. particle infixed in a subject-predicate construction…, 6. to go, 7. to arrive; to go to, and on to 18, with a scroll bar; then the buttons 之, Translate & analyze the surrounding sentence [AI] and Close"><br><a href="#classical-mode"><b>Classical mode</b></a>: one tap on 文言 Mode puts the senses classical texts use first, here 之 as <i>him; her; them</i> in 窦武、陈蕃谋诛之</td>
-<td><img src="docs/nested.png" alt="The popup for 歡, tapped in MOE's quotation of 〈琵琶行〉 in the popup for 秋 in the 临江仙, which it replaces on the screen: its line at the top is 「今年歡笑復明年，秋月春風等閒度。」 with 歡 marked, its title 秋 › 歡 with no buttons, then, labelled CEDICT, 欢笑 • 歡笑 huānxiào; then 字频 443, the label CEDICT, 欢 • 歡 huān and its parts 雚 and 欠 labelled Wikt; the buttons 歡 and 歡笑, then Close at the bottom (no Translate in a popup opened from a popup)"><br><a href="#tapping-a-character-in-the-popup"><b>Read the dictionary by tapping</b></a>: 歡, tapped in MOE's quotation of 〈琵琶行〉, opens its own popup in place of the first, titled 秋 › 歡</td>
+<td><img src="docs/classical.png" alt="Popup for 之 in 三国演义's 窦武、陈蕃谋诛之: the line 时有宦官曹节等弄权，窦武、陈蕃谋诛之，作事不密，反为所害，中涓自此愈横。 with 之 marked; the title bar, 之 on the left and the buttons 文言 Mode ✓ and Remind me: zhī on the right; first 字频 69, then the label 文言 on a row of its own and the Classical entry, its senses numbered: 之, 1. him; her; them; that, 2. it (object pronoun), 3. genitive marker; of (possession), 4. attributive marker…, 5. particle infixed in a subject-predicate construction…, 6. to go, 7. to arrive; to go to, and on to 18, with a scroll bar; then the buttons Translate & analyze the surrounding sentence [AI] and Close"><br><a href="#classical-mode"><b>Classical mode</b></a>: one tap on 文言 Mode puts the senses classical texts use first, here 之 as <i>him; her; them</i> in 窦武、陈蕃谋诛之</td>
+<td><img src="docs/nested.png" alt="The popup for 歡, tapped in MOE's quotation of 〈琵琶行〉 in the popup for 秋 in the 临江仙, which it replaces on the screen: its line at the top is 「今年歡笑復明年，秋月春風等閒度。」 with 歡 marked, its title 秋 › 歡 with no buttons, then, labelled CEDICT, 欢笑 • 歡笑 huānxiào; then 字频 443, the label CEDICT, 欢 • 歡 huān and its parts 雚 and 欠 labelled Wikt; then Close at the bottom (no Translate in a popup opened from a popup)"><br><a href="#tapping-a-character-in-the-popup"><b>Read the dictionary by tapping</b></a>: 歡, tapped in MOE's quotation of 〈琵琶行〉, opens its own popup in place of the first, titled 秋 › 歡</td>
 </tr>
 <tr>
-<td><img src="docs/labels.png" alt="Popup for 秋 in the 临江仙's 惯看秋月春风: at the top the line 白发渔樵江渚上，惯看秋月春风。 with 秋 marked; the 文言 Mode and reading-mark buttons in the title bar; first 秋月 labelled Wikt; then 字频 1,442, the label CEDICT on a row of its own, 秋 • 鞦 qiū (used in 鞦韆|秋千 qiūqiān) and its parts 禾 and 火 labelled MMAH; last, 秋月春风 • 秋月春風 labelled 國語辭典 with MOE's definition in its own traditional characters, in larger type, quoting 白居易's 〈琵琶行〉: 「今年歡笑復明年，秋月春風等閒度。」; a 成语 Origin &amp; Usage button"><br><a href="#fallback-dictionaries"><b>Several dictionaries, each labelled</b></a>: CC-CEDICT for 秋, Wiktionary for 秋月, and MOE (optional) for 秋月春风, in larger type</td>
+<td><img src="docs/labels.png" alt="Popup for 秋 in the 临江仙's 惯看秋月春风: at the top the line 白发渔樵江渚上，惯看秋月春风。 with 秋 marked; the 文言 Mode and reading-mark buttons in the title bar; first 秋月 labelled Wikt; then 字频 1,442, the label CEDICT on a row of its own, 秋 • 鞦 qiū (used in 鞦韆|秋千 qiūqiān) and its parts 禾 and 火 labelled MMAH; last, 秋月春风 • 秋月春風 labelled 國語辭典 with MOE's definition in its own traditional characters, in larger type, quoting 白居易's 〈琵琶行〉: 「今年歡笑復明年，秋月春風等閒度。」; then Translate &amp; analyze the surrounding sentence [AI] and Close"><br><a href="#fallback-dictionaries"><b>Several dictionaries, each labelled</b></a>: CC-CEDICT for 秋, Wiktionary for 秋月, and MOE (optional) for 秋月春风, in larger type</td>
 <td><img src="docs/translate-result.png" alt="KOAssistant's Translate &amp; Analyze viewer, titled with the model gemini-3.5-flash-lite, its whole reply shown as its two pages, joined by a dashed line. Highlighted text: 孔乙己便涨红了脸，额上的青筋条条绽出，争辩道：“窃书不能算偷……窃书！ Translation: Kong Yiji flushed red right away, the veins on his forehead bulging out one by one, and he argued, &quot;Stealing books cannot be considered stealing... stealing books!&quot; Then one line per word, in bold characters with pinyin: 孔乙己 (Kǒng Yǐjǐ) Kong Yiji, the name of the character; 便 (biàn) right away, then; 涨红了脸 (zhǎng hóng le liǎn) flushed red in the face [涨 swell/flush + 红 red + 了 shows change + 脸 face]; 额 (é) forehead; 上 (shàng) on, placed after a noun; 的 (de) connects the forehead to the veins that belong to it; 青筋 (qīng jīn) blue veins; 条条 (tiáo tiáo) strip by strip, one by one, repeated to show multiple veins standing out; 绽出 (zhàn chū) burst out, bulge out; 争辩 (zhēng biàn) argue, debate; 道 (dào) say, used here to introduce spoken words; 窃书 (qiè shū) stealing books, literary, old-fashioned words [窃 steal secretly + 书 book]; 不能 (bù néng) cannot; 算 (suàn) count as; 偷 (tōu) steal, the everyday, common word for stealing, unlike the literary 窃 used earlier. Below, the viewer's buttons: Reply, Copy, Save to Note, Notebook, Pin, Close and others"><br><a href="#translating-the-sentence"><b>Translate &amp; Analyze the sentence</b></a> with KOAssistant: a translation and a plain-English, word-by-word breakdown of 孔乙己's 窃书不能算偷, down to why he says 窃 and not 偷 (your own AI provider, while Wi-Fi is on)</td>
 </tr>
 </table>
@@ -63,7 +63,8 @@ Kobo, Kindle, PocketBook, and Android devices such as Boox.
 
 All screenshots were taken on a Boox Go 7 in landscape, with the [sample book](#the-sample-book),
 default settings and every [optional dictionary](#optional-dictionaries) installed. The two
-learner-mode shots use All characters, and the second has 80 readings marked known.
+learner-mode shots use All characters, and the second has 80 readings marked known; the
+[tone marks](#tone-marks) shot is the first one's paragraph with Annotations set to tone marks.
 `tools/make_screenshots.py` retakes them all except KOAssistant's response, which has to be taken
 on its own because the AI's answer changes from run to run.
 
@@ -84,6 +85,10 @@ on its own because the AI's answer changes from run to run.
   (单 in 单于) get pinyin too ([Unusual readings](#unusual-readings-of-common-characters)).
 - **Mark readings known as you learn them**, with one tap in the popup: that reading loses its
   pinyin everywhere, in every book ([Known and remind-me readings](#known-and-remind-me-readings)).
+- **Tone marks instead of pinyin**: just ˉ ˊ ˇ ˋ (and · for the neutral tone) above the
+  characters, with their own known and remind-me list, and Gesture Manager actions to switch
+  between off, pinyin and tone marks from any gesture ([Tone marks](#tone-marks),
+  [Gestures](#gestures)).
 - **The sentence at the top of every popup**, with the character marked, and the character
   underlined on the page while the popup is open ([The popup](#the-popup)).
 - **Classical Chinese**: the popup's 文言 Mode button puts the Classical dictionary's entries first,
@@ -109,7 +114,7 @@ two lines ([MOE Always](#moe-always)).
 |---|---|---|---|---|
 | CC-CEDICT | CEDICT | 125,000 | bundled | modern vocabulary, in English |
 | Wiktionary | Wikt | 61,000 | bundled | historical and literary terms, chengyu, technical terms, some slang |
-| CBDB | CBDB | 61,500 | [optional](#optional-dictionaries) | well-known historical people (dates, 字, 號, home town, 進士), office titles of every dynasty, book titles in 《》 ([CBDB](#cbdb)) |
+| CBDB | CBDB | 59,400 | bundled, [CC BY-NC-SA 4.0](#cbdb) | well-known historical people (dates, 字, 號, home town, 進士), office titles of every dynasty, book titles in 《》 ([CBDB](#cbdb)) |
 | MOE dictionary | 國語辭典 | 90,500 (of its 161,000) | bundled, [unmodified](#moes-dictionaries) | historical and literary vocabulary (in Chinese) |
 | MOE idioms | 成语典 | 3,700\* | bundled, [unmodified](#moes-dictionaries) | chengyu, with source texts and stories (in Chinese) |
 | Xinhua idioms | 新华 | 23,500\* | [optional](#optional-dictionaries) | chengyu and set phrases, with classical sources (in Chinese) |
@@ -137,8 +142,8 @@ Tested on a Boox Go 7 (Android, 300 dpi) with KOReader v2026.07.1.
 1. Download `chinesehelper.koplugin.zip` from the
    [latest release](https://github.com/scartoon/koreader-chinese-helper/releases/latest) and unzip
    it. You get a `chinesehelper.koplugin` folder, which includes the database
-   (`data/chinesehelper.sqlite`, about 54 MB) and MOE's two dictionaries (`data/moe/`, about
-   79 MB).
+   (`data/chinesehelper.sqlite`, about 54 MB), MOE's two dictionaries (`data/moe/`, about
+   79 MB) and CBDB (`data/cbdb/`, about 8 MB).
 2. Copy that folder into KOReader's `plugins` folder:
    - **Android** (Boox and others): `/sdcard/koreader/plugins/`, which appears as
      `koreader/plugins` in the device's internal storage over USB. With adb:
@@ -146,7 +151,7 @@ Tested on a Boox Go 7 (Android, 300 dpi) with KOReader v2026.07.1.
    - Other devices: the `plugins` folder inside KOReader's own folder.
 3. Restart KOReader.
 4. Optional: [build the optional dictionaries](#optional-dictionaries) on a computer: Xinhua
-   idioms, CBDB and Moegirlpedia slang.
+   idioms and Moegirlpedia slang.
 
 The folder must keep its name, `chinesehelper.koplugin`. To install from a clone instead, [build
 the database](#building-the-database) first: the repository doesn't contain it.
@@ -158,27 +163,30 @@ Tools menu). Settings apply to all books.
 
 | Menu item | |
 |---|---|
-| Show pinyin | On / off (off when first installed); **Which characters** sets which ones get it |
+| Annotations | Off (when first installed) / Pinyin / Tone marks. **Which characters** sets which characters get them. With **Tone marks mode** off, this is the **Show pinyin** on/off item. See [Tone marks](#tone-marks) |
 | Tap characters for popup | On / off (on when first installed) |
+| Tone marks mode | On (default) / off. Off turns tone marks off entirely: the menu, the popup and the cycle action work as before 2.31.0 (your tone marks list is kept). See [Tone marks](#tone-marks) |
 | Which characters | **All characters (learner mode)**, or pinyin for characters outside the 500 / 1,000 / 1,500 / 2,500 / 3,500 / 5,000 / 7,000 most common (default 3,500). See [Learner mode](#learner-mode) |
 | Frequency ranks | **Bundled: web, books, news, subtitles** (default) / **From my books**, once you have built your own file. See [Your own frequency ranks](#your-own-frequency-ranks) |
-| Pinyin size | 35–55% of the book's text size (default 40%) |
+| Pinyin size | 35–55% of the book's text size (default 40%); tone marks are drawn 1.5 times this size |
 | When the reading is uncertain | Show both readings (default) / show the most likely reading / don't annotate |
 | Spoken tones for 一 and 不 | In learner mode (default) / always / never: 一个 *yí gè*, 不是 *bú shì* in the pinyin, as beginners' textbooks write them. See [Readings](#readings) |
 | Mark unusual readings of common characters (names, historical terms) | On (default) / off. See [Unusual readings](#unusual-readings-of-common-characters) |
-| Known & remind-me readings | The counts; **Show marks** lists them (a tap clears one), **Clear all marks** (asks first). See [Known and remind-me readings](#known-and-remind-me-readings) |
+| Known & remind-me readings | The counts; **Show marks** lists them (a tap clears one), **Clear all marks** (asks first); with Tone marks mode on, the same for the tone marks list. See [Known and remind-me readings](#known-and-remind-me-readings) |
 | Edge pass-through width | 0 mm (off) / 2.5 mm / 5 mm (default) / 7.5 mm / 10 mm. See [What a tap does](#what-a-tap-does) |
 | Popup text size | 40 to 120% of the book's text size, in 10% steps (default 60%) |
 | Chinese text size | 100 / 115 / 130 (default) / 150 / 175% of the popup text size, for the Chinese dictionaries' text (MOE, 成語典, Xinhua, Moegirlpedia) and the line of text at the top of the popup. See [Tapping a character in the popup](#tapping-a-character-in-the-popup) |
 | Show character components | On (default) / off. See [Character components](#character-components) |
 | Words first | On (default): the words around the tapped character come before the character's own entry (and its MOE entry and components). Off: the character comes first. See [The popup](#the-popup) |
 | Show character frequency rank | On (default) / off. The small grey 字频 line on the tapped character's entry |
+| Show dictionary lookup buttons | Off (default) / on: one button per word at the bottom of the popup, for KOReader's own dictionary lookup. See [The popup](#the-popup) |
+| Show 成语 Origin & Usage buttons | Off (default) / on: a button for each chengyu with a classical source, story and examples. See [Chengyu](#chengyu) |
 | Headwords | How each entry's heading shows the two forms. Simplified • traditional (default): **头发** • 頭髮 / As written • other form: the book's form first, **頭髮** • 头发 in a traditional book / As written only: 頭髮 in a traditional book, 头发 in a simplified one / Simplified only |
 | Show the text around the character in the popup | On (default) / off; drawn at the Chinese text size. See [The popup](#the-popup) |
 | Underline the tapped character on the page | On (default) / off. See [The popup](#the-popup) |
 | Try to match the book's font | On (default) / off: show the popup's Chinese text in the book's font. See [The popup](#the-popup) |
 | Dictionaries | A submenu: see the table below |
-| Status | The plugin's version, its data versions and load times, each fallback dictionary (version, entries, on, off or not installed; for MOE, its modes, its attribution and licence, and any MOE file you built before 2.28.0 that can now be deleted), and the work the current page needed |
+| Status | The plugin's version, its data versions and load times, each fallback dictionary (version, entries, on, off or not installed; for MOE and CBDB, their modes and licences, and any MOE or CBDB file you built before it came with the plugin, which can now be deleted), and the work the current page needed |
 
 The **Dictionaries** submenu:
 
@@ -199,7 +207,8 @@ The **Dictionaries** submenu:
 For beginners: pinyin above every Chinese character on the page, so you can read a real book
 from the start. As you learn, you take the pinyin away one reading at a time.
 
-1. Turn it on: **Tools (🔧) → Chinese helper → Show pinyin** on, then
+1. Turn it on: **Tools (🔧) → Chinese helper → Annotations → Pinyin** (**Show pinyin** with
+   Tone marks mode off), then
    **Which characters → All characters (learner mode)**.
 2. Read. Every character, every time it appears, shows the reading it has in that sentence (了 is
    *le* after a verb, *liǎo* in 了解; see [Readings](#readings)). 一 and 不 get their spoken
@@ -222,6 +231,38 @@ On a Boox Go 7 a page with pinyin on every character takes about 56 ms to prepar
 default level; see [Speed](#speed)). About one character in a hundred in 鲁迅's stories shows two
 readings, because nothing in the sentence decides between them (得 *de/děi*, 长 *cháng/zhǎng*).
 **When the reading is uncertain → Show the most likely reading** shows just the first.
+
+### Tone marks
+
+If you know a character but not its tone, the page can show only the tone: ˉ ˊ ˇ ˋ above the
+characters, and a dot · for the neutral tone, in place of pinyin. Choose **Annotations → Tone
+marks** in the menu. **Which characters**, spoken tones for 一 and 不 (一个 gets ˊ) and **When the
+reading is uncertain** work as they do for pinyin.
+
+![The paragraph of 阿Q正传 from the learner-mode shot, with only a tone mark above every character: ˋ over 那, ˊ over 还, a dot over 是 in 还是, ˋ ˇ over 上午, a dot over 的, and so on to ˉ ˊ over 宣德 and ˊ over 炉](docs/learner-tones.png)
+
+<details>
+<summary>The tone marks list, switching from a gesture, and switching it all off</summary>
+
+- **A list of their own**: with tone marks on the page, the popup's button marks the tone, not
+  the pinyin: **I know the tone of háng** (that tone mark is never drawn again) or **Remind me:
+  tone of háng** (always drawn). These marks are kept apart from your pinyin marks, in
+  `koreader/settings/chinesehelper_tone_marks.lua`: knowing 行 *háng*'s tone leaves its pinyin
+  mark alone, and the reverse. With pinyin on the page, the button works on pinyin marks as
+  before. **Known & remind-me readings** in the menu lists and clears each list on its own.
+- **The uncertainty pair**: when two readings are possible and both have the same tone (覃 *qín*
+  or *tán*), the one mark is drawn whatever the setting. When the tones differ (得 *de/děi*), the
+  setting decides: both marks side by side (· ˇ), the most likely one's, or none.
+- **Switching from a gesture**: bind **Chinese helper: cycle annotations** (off, pinyin, tone
+  marks, then off again) or **Chinese helper: set annotations** to a corner tap, a swipe or any
+  other gesture in KOReader's Gesture Manager ([Gestures](#gestures)).
+- **Tone marks mode** turns the whole feature off: the menu's item is **Show pinyin** again, the
+  popup's button is the pinyin one, the cycle action switches between off and pinyin, and the tone
+  marks list is hidden (kept on disk for when you turn it back on).
+- Tone marks take the same room between lines as pinyin, so a page looks the same apart from
+  what's above the characters.
+
+</details>
 
 ### Your own frequency ranks
 
@@ -289,13 +330,44 @@ Inside the text, every tap opens the popup for the nearest Chinese character, an
   KOReader, even on a character, so page turns stay reliable with small margins. The width is
   converted to pixels using the screen resolution KOReader reports (300 dpi if it reports none,
   where 5 mm is 59 px), follows the screen's rotation, and applies from the next tap.
-- KOReader's menu and corner zones are bigger than the band. Inside them, a tap on the text opens
-  the popup; to open the menus, tap in the band or outside the text.
+- **Corners with a Gesture Manager action**: a single tap in one of KOReader's four tap corners
+  (each 1/8 of the screen's width and height) goes to KOReader whenever that corner has any
+  action bound in Gesture Manager, even on a character, before the band or anything else is
+  checked ([Gestures](#gestures)). A corner with nothing bound works like the rest of the text.
+- KOReader's menu zones are bigger than the band. Inside them, a tap on the text opens the popup;
+  to open the menus, tap in the band or outside the text.
 - The plugin's **Status** screen shows what the last tap did: the character chosen, how far the
   tap was from it, and how long it took (a few milliseconds).
 - PDF and DjVu aren't supported: in them, KOReader handles every tap and no pinyin is drawn.
 
 </details>
+
+### Gestures
+
+The plugin adds three actions to KOReader's Gesture Manager (**⚙ → Taps and gestures → Gesture
+manager**, with a book open), in its Reader list, so you can put them on any gesture: a corner
+tap, a swipe, a long-press on a corner, a two-finger tap and so on.
+
+| Action | What it does |
+|---|---|
+| Chinese helper: cycle annotations | Off → pinyin → tone marks → off. With **Tone marks mode** off, off ↔ pinyin |
+| Chinese helper: set annotations | Off, pinyin or tone marks, chosen when you bind it. With Tone marks mode off, tone marks turns the mode back on |
+| Chinese helper: toggle tap popups | **Tap characters for popup** on or off |
+
+Each one saves the setting, redraws the page and shows KOReader's brief notification (unless
+you've turned KOReader's notifications for gestures off).
+
+**Corner taps**: the popup takes single taps on the text, and KOReader's four tap corners are
+mostly text. So a single tap in a corner that has **any** action bound (one of these, or one of
+KOReader's own, such as the bookmark toggle) always goes to KOReader, even on a character. In a
+corner with nothing bound, a tap on a character opens the popup as before. Other gestures
+(swipes, long-press, double and two-finger taps) never reach the popup, so their bindings always
+work.
+
+**The old bottom-left square**: 2.31.0's **Bottom-left corner cycles annotations (2 cm)** is
+gone. To get the same thing, bind **Chinese helper: cycle annotations** to **Tap corner → Bottom
+left**; KOReader's corner is a little bigger (1/8 of the screen each way). If you had the square
+turned on, the plugin tells you this once after the update.
 
 ### Line spacing
 
@@ -335,7 +407,8 @@ way. In more detail:
   at the Chinese text size (130% of the popup's by default), with the character in bold and
   underlined. It extends outwards from the character until it reaches the end of the sentence,
   a paragraph break or the edge of the page, and "…" shows where it was cut short. The KOReader
-  dictionary popups that the word buttons open show this line too, with the whole word marked.
+  dictionary popups that the word lookup buttons open (when they're on) show this line too, with
+  the whole word marked.
 - **The title bar**: the tapped character on the left and, in a popup opened from the page, a
   button on the right that marks its reading here: **I know …** or **Remind me: …**
   ([Known and remind-me readings](#known-and-remind-me-readings)).
@@ -382,10 +455,12 @@ way. In more detail:
 - **The word that decides the reading** is labelled **· decides X's reading**, even when
   CC-CEDICT doesn't have it. In that case it shows another dictionary's definition, the short
   note for an unusual reading (冒顿 *mòdú*), or just its reading (for a word from pypinyin's list).
-- **Buttons**: one for each entry, labelled with the character or word, which looks it up in
-  KOReader's dictionary; **成语 Origin & Usage** for a chengyu that has one; **Translate** on its
-  own row while Wi-Fi is connected ([below](#translating-the-sentence)); and **Close** on the
-  bottom row. Tapping outside the popup also closes it.
+- **Buttons**: **Translate** on its own row while Wi-Fi is connected
+  ([below](#translating-the-sentence)), and **Close** on the bottom row. Two more kinds are off
+  when first installed: turn on **Show dictionary lookup buttons** for one button per entry,
+  labelled with the character or word, which looks it up in KOReader's dictionary, and **Show 成语
+  Origin & Usage buttons** for a chengyu's [Origin & Usage](#chengyu) view. Tapping outside the
+  popup also closes it.
 - If no dictionary has the character or any word around it, the tap opens KOReader's own
   dictionary lookup instead.
 
@@ -428,7 +503,7 @@ the components, or the rest of the English definitions.
 <details>
 <summary>How popups on popups work</summary>
 
-![The popup for 歡, tapped in MOE's quotation of 〈琵琶行〉 in the popup for 秋 in the 临江仙, which it replaces on the screen: its line at the top is 「今年歡笑復明年，秋月春風等閒度。」 with 歡 marked, its title 秋 › 歡 with no buttons, then, labelled CEDICT, 欢笑 • 歡笑 huānxiào; then 字频 443, the label CEDICT, 欢 • 歡 huān and its parts 雚 and 欠 labelled Wikt; the buttons 歡 and 歡笑, then Close at the bottom (no Translate in a popup opened from a popup)](docs/nested.png)
+![The popup for 歡, tapped in MOE's quotation of 〈琵琶行〉 in the popup for 秋 in the 临江仙, which it replaces on the screen: its line at the top is 「今年歡笑復明年，秋月春風等閒度。」 with 歡 marked, its title 秋 › 歡 with no buttons, then, labelled CEDICT, 欢笑 • 歡笑 huānxiào; then 字频 443, the label CEDICT, 欢 • 歡 huān and its parts 雚 and 欠 labelled Wikt; then Close at the bottom (no Translate in a popup opened from a popup)](docs/nested.png)
 
 - **Its top line comes from the popup, not the book.** It's the sentence around the character
   in the popup's text, ending at 。！？；, a line break, or a closing quote after one of those
@@ -450,7 +525,7 @@ the components, or the rest of the English definitions.
 - **Chinese text size**: the Chinese dictionaries' text (definitions, short lines, the Origin &
   Usage view) is drawn larger than the rest of the popup, 130% by default, so its characters are
   easier to tap. The line of text at the top of the popup uses the same size, including in the
-  KOReader dictionary popups opened from a word button. English definitions, source labels and
+  KOReader dictionary popups opened from a word lookup button. English definitions, source labels and
   buttons stay at the popup text size. On a Boox Go 7 (300 dpi) with 64 px book text and the
   default 60% popup text, that's 38 px (3.2 mm) for English and 49 px (4.2 mm) for Chinese.
 
@@ -511,7 +586,7 @@ Characters with none are mostly those whose only analyses use characters that ca
 
 ### Chengyu
 
-A chengyu gets a line of Chinese explanation from MOE idioms (bundled) or the optional Xinhua idioms file, and a **成语 Origin & Usage** button: its classical source, the story behind it, and examples. With MOE's two dictionaries and Xinhua idioms, every chengyu in the 46 test books gets an entry.
+A chengyu gets a line of Chinese explanation from MOE idioms (bundled) or the optional Xinhua idioms file, and, with **Show 成语 Origin & Usage buttons** on (off when first installed), a **成语 Origin & Usage** button: its classical source, the story behind it, and examples. With MOE's two dictionaries and Xinhua idioms, every chengyu in the 46 test books gets an entry.
 
 <details>
 <summary>What the idiom dictionaries add, and how much they cover</summary>
@@ -520,7 +595,8 @@ A chengyu gets a line of Chinese explanation from MOE idioms (bundled) or the op
   small label: 一毛不拔 → *形容人非常吝嗇。貶義。* (成语典). It comes from MOE idioms if it has the
   chengyu, and otherwise from Xinhua idioms. Entries that are already in Chinese don't get the
   extra line.
-- **A 成语 Origin & Usage button** opens a full-screen view in the larger Chinese text size. Its
+- **A 成语 Origin & Usage button** (turn on **Show 成语 Origin & Usage buttons** in the Chinese
+  helper menu) opens a full-screen view in the larger Chinese text size. Its
   only button, **Close**, takes you back to the popup, and any character in it can be tapped
   ([above](#tapping-a-character-in-the-popup)). From MOE idioms it shows 释义, the 典源 passage
   with its notes, 典故说明 (the story retold in modern Chinese), 书证, usage, examples, 辨识, and
@@ -585,7 +661,7 @@ it. Some plain senses shared with modern Chinese (一 *one*, 有 *to have*) are 
 CC-CEDICT entry below. The order is still the model's judgement, so if a sense looks odd, check
 it against CC-CEDICT or MOE. Details below.
 
-<img src="docs/classical.png" alt="Popup for 之 in 三国演义's 窦武、陈蕃谋诛之: the line 时有宦官曹节等弄权，窦武、陈蕃谋诛之，作事不密，反为所害，中涓自此愈横。 with 之 marked; the title bar, 之 on the left and the buttons 文言 Mode ✓ and Remind me: zhī on the right; first 字频 69, then the label 文言 on a row of its own and the Classical entry, its senses numbered: 之, 1. him; her; them; that, 2. it (object pronoun), 3. genitive marker; of (possession), 4. attributive marker…, 5. particle infixed in a subject-predicate construction…, 6. to go, 7. to arrive; to go to, and on to 18, with a scroll bar; then the buttons 之, Translate & analyze the surrounding sentence [AI] and Close">
+<img src="docs/classical.png" alt="Popup for 之 in 三国演义's 窦武、陈蕃谋诛之: the line 时有宦官曹节等弄权，窦武、陈蕃谋诛之，作事不密，反为所害，中涓自此愈横。 with 之 marked; the title bar, 之 on the left and the buttons 文言 Mode ✓ and Remind me: zhī on the right; first 字频 69, then the label 文言 on a row of its own and the Classical entry, its senses numbered: 之, 1. him; her; them; that, 2. it (object pronoun), 3. genitive marker; of (possession), 4. attributive marker…, 5. particle infixed in a subject-predicate construction…, 6. to go, 7. to arrive; to go to, and on to 18, with a scroll bar; then the buttons Translate & analyze the surrounding sentence [AI] and Close">
 
 <details>
 <summary>How the Classical dictionary was built, and how well it does</summary>
@@ -635,7 +711,7 @@ The button is on a row of its own in the popup from the page (not in popups open
 popup's text). It closes the popup and sends **the whole sentence containing the tapped
 character**:
 
-![Popup for 窃 at the top of the page, its line 孔乙己便涨红了脸，额上的青筋条条绽出，争辩道：“窃书不能算偷……窃书！ with 窃 marked; the buttons 文言 Mode and Remind me: qiè in the title bar; 字频 2,026, the label CEDICT, 窃 • 竊 qiè to steal; secretly; (humble) I, its parts 穴 xué and 切 qiè labelled MMAH, then a 窃 button, Translate & analyze the surrounding sentence [AI] and Close; above and below it the page of 孔乙己, the popup covering 窃's own line](docs/translate.png)
+![Popup for 窃 at the top of the page, its line 孔乙己便涨红了脸，额上的青筋条条绽出，争辩道：“窃书不能算偷……窃书！ with 窃 marked; the buttons 文言 Mode and Remind me: qiè in the title bar; 字频 2,026, the label CEDICT, 窃 • 竊 qiè to steal; secretly; (humble) I, its parts 穴 xué and 切 qiè labelled MMAH, then Translate & analyze the surrounding sentence [AI] and Close; above and below it the page of 孔乙己, the popup covering 窃's own line](docs/translate.png)
 
 - **With [KOAssistant](https://github.com/zeeyado/koassistant.koplugin) installed** (tested with
   0.23.0; the button relies on KOAssistant's internals, so with a later version it may fall back
@@ -804,7 +880,9 @@ simplified form, so they apply to traditional books too.
 **Known & remind-me readings** in the menu lists your marks (`行  háng  known`). Tap one to clear
 it, or use **Clear all marks**, which asks first. The marks are stored in
 `koreader/settings/chinesehelper_marks.lua`, outside the plugin's folder, so updates and
-reinstalls keep them; back that file up, or copy it to another device. It's only written when a
+reinstalls keep them; back that file up, or copy it to another device. Tone marks have their
+own list, in `chinesehelper_tone_marks.lua` next to it, handled the same way
+([Tone marks](#tone-marks)). It's only written when a
 mark changes, and in a way that leaves the previous file intact if the write is interrupted. If
 the plugin can't read the file, it never overwrites it: it renames it
 (`chinesehelper_marks.lua.unreadable-<time>`) before saving the next mark.
@@ -985,19 +1063,19 @@ common characters).
 
 ### CBDB
 
-The [China Biographical Database](https://cbdb.hsites.harvard.edu/) documents about 660,000 people
-of imperial China and the offices they held. Built from it ([Optional
-dictionaries](#optional-dictionaries)), the CBDB dictionary adds three kinds of entry:
+The [China Biographical Database](https://cbdb.hsites.harvard.edu/) documents about 650,000 people
+of imperial China and the offices they held. The CBDB dictionary built from it comes with the
+plugin (`data/cbdb/`, licence below) and adds three kinds of entry:
 
 - **Well-known people.** 曾国藩: *Qing · 1811–1872 · 字 伯涵 · 號 求闕齋 · 諡 文正 · 湘鄉 · 進士
   1838*. A name is there only when another dictionary of the plugin also knows it and CBDB has at
-  least 10 records for the person: 381 names. Several people with one name are listed best
+  least 10 records for the person: 398 names. Several people with one name are listed best
   documented first, at most three, then "+N more in CBDB".
 - **Office titles** of three or more characters, from every dynasty, with CBDB's English where it
   has one: 侍讲学士, *office title · Ming, Qing: Academician Expositor-in-waiting*. Modern titles
-  (副总裁, 副局长) are left out: 25,822 titles.
+  (副总裁, 副局长) are left out: 25,667 titles.
 - **Book titles**, only when the tapped text is exactly a title in 《》 (or the book before a ·, as
-  in 《新唐书·地理志》), with its authors: 35,297 titles.
+  in 《新唐书·地理志》), with its authors: 33,323 titles.
 
 **CBDB** under CBDB's switch in the **Dictionaries** menu is **always** by default: CBDB's entry
 comes right after CC-CEDICT's for the same word, even when CC-CEDICT has the word, collapsed like
@@ -1013,7 +1091,8 @@ reading whose letters match CBDB's (单 *Shàn*, 解 *Xiè* as surnames).
 <summary>What was left out, and how accurate it is</summary>
 
 Before it was built, CBDB was tested on 150,000 simulated taps in 50 books, and 1,358 of the
-matches were judged in context (`tools/measure_cbdb.py`). Without filters every category was
+matches were judged in context (`tools/measure_cbdb.py`; the table below is the same on the
+standalone release the file is now built from). Without filters every category was
 mostly wrong, because CBDB's names include ordinary words: 知道 and 皇帝 are both somebody's 字, and
 美国 is a place. With the filters above:
 
@@ -1026,6 +1105,33 @@ mostly wrong, because CBDB's names include ordinary words: 知道 and 皇帝 are
 Left out: alternative names (字, 號; at best 13% right: 姚汝能's 汝能 is 陳亮's name in CBDB);
 people no other dictionary knows (51% per tap: a novel's hero who shares a name with a Tang
 official appears on every page); and places (太平军 is a Song prefecture in CBDB).
+
+</details>
+
+<details>
+<summary>Its licence, and what was changed</summary>
+
+The file, `data/cbdb/chinesehelper-cbdb.sqlite`, is licensed
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not under the plugin's GPL
+or the CC BY-SA licence of its other data: you may share and adapt it for non-commercial use,
+crediting CBDB (Harvard University, Academia Sinica and Peking University), under the same
+licence. It is built from CBDB's standalone release CBDB_20250520, all of it within the current
+standalone release (CBDB BJ 20260602, 649,533 people), which section 1 of
+[CBDB's data licensing terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms) puts
+under that licence. `tools/build_cbdb.py` builds it ([The sources](#the-sources)).
+
+Changed from CBDB's data:
+
+- only a selection: the people, office titles and book titles above;
+- each name condensed into one entry (a person's dynasty, dates, 字, 號, 諡, home town and 進士
+  year on one line; an office title's English with its dynasties, cut at 50 characters);
+- tones added to CBDB's pinyin from CC-CEDICT;
+- simplified headwords and text added for **Dictionary text → Simplified**.
+
+`data/cbdb/LICENSE.txt`, next to the file, says the same and gives the source file's checksum;
+**Status** names the licence and the release. Until 2.30.0 CBDB was a file you built yourself; a
+`chinesehelper-cbdb.sqlite` left in KOReader's data folder is no longer read, and **Status** says
+you can delete it.
 
 </details>
 
@@ -1049,23 +1155,21 @@ technical compounds are covered in part (典史 and 红夷大炮 are in; 赵老�
 
 ## Optional dictionaries
 
-Three of the dictionaries can't come with the plugin: their licences let you copy them for your
+Two of the dictionaries can't come with the plugin: their licences let you copy them for your
 own use, but don't let this project distribute them. Instead, you build each one on a computer
 with a script from this repository, then copy the file to the e-reader. The plugin works without
 them; Xinhua idioms takes the share of chengyu in the 46 test books that get an entry to 100%
-([Chengyu](#chengyu)). The screenshots on this page were taken with all three installed. (MOE's
-two dictionaries were optional files too until 2.28.0; they now come with the plugin:
-[MOE's dictionaries](#moes-dictionaries).)
+([Chengyu](#chengyu)). The screenshots on this page were taken with both installed. (MOE's
+two dictionaries were optional files too until 2.28.0, and CBDB until 2.30.0; they now come with
+the plugin: [MOE's dictionaries](#moes-dictionaries), [CBDB](#cbdb).)
 
-**Which to build.** For most readers: Xinhua idioms. Add CBDB if you read history or historical
-novels. Moegirlpedia slang adds only 350 internet-slang
+**Which to build.** For most readers: Xinhua idioms. Moegirlpedia slang adds only 350 internet-slang
 words but needs a 1.4 GB download and an extra library ([below](#moegirlpedia-slang)), so skip
 it unless you read web fiction.
 
 | Dictionary | Script | Download | File | Licence |
 |---|---|---|---|---|
 | Xinhua idioms | `tools/build_xinhua.py` | 10 MB | 14.9 MB | none for the text ([below](#the-sources)) |
-| CBDB | `tools/build_cbdb.py` | 140 MB (590 MB unzipped) | 8.7 MB | [CBDB Data Licensing Terms](https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms) |
 | Moegirlpedia slang | `tools/build_moegirl.py` | 1.4 GB | 0.1 MB | [CC BY-NC-SA 3.0 CN](https://creativecommons.org/licenses/by-nc-sa/3.0/cn/) |
 
 The downloads go into `build/sources/` in your copy of the repository, and you can delete them
@@ -1093,18 +1197,17 @@ One command builds the recommended one, Xinhua idioms:
 ```
 
 It first tells you how much it will download and how much disk space it needs, and at the end
-lists each file it wrote and where it goes on the device. `--all` adds CBDB, and
-`--only xinhua,cbdb` builds just the ones you name (`xinhua`, `cbdb`, `moegirl`).
+lists each file it wrote and where it goes on the device. `--only xinhua,moegirl` builds just the
+ones you name (`xinhua`, `moegirl`).
 Files that are already built are skipped; `--force` builds them again.
 
 The scripts also need the plugin's database, to leave out words CC-CEDICT already has. It isn't in
 the repository, so the first time they download it from the latest release (22 MB).
 
-Or run one script for each dictionary you want:
+Or run the script for each dictionary you want:
 
 ```sh
 .venv/bin/python tools/build_xinhua.py
-.venv/bin/python tools/build_cbdb.py
 ```
 
 Each writes `build/chinesehelper-NAME.sqlite` (`chinesehelper-xinhua.sqlite` and so on).
@@ -1146,17 +1249,20 @@ and copy the file as in step 3. Reading every page of the 1.4 GB snapshot takes 
 ### The sources
 
 <details>
-<summary>Where each optional dictionary comes from</summary>
+<summary>Where each optional dictionary, and CBDB, comes from</summary>
 
 - **Xinhua idioms**: `data/idiom.json` of [chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua).
   The repository's MIT licence covers its code; the text was scraped from a published
   dictionary. The build puts back punctuation lost in scraping where that is reliable
   (首鼠鼠性多疑 → 首鼠：鼠性多疑) and shows symbols standing for lost text as …; typos stay.
 - **CBDB**: from the [China Biographical Database](https://cbdb.hsites.harvard.edu/)'s
-  [SQLite release](https://huggingface.co/datasets/cbdb/cbdb-sqlite). Its terms are CC BY-NC-SA
-  4.0 for the standalone release's data and CBDB's own non-commercial, no-derivatives,
-  no-redistribution terms beyond it; this project follows the stricter: the file is for your own
-  non-commercial reading.
+  standalone release CBDB_20250520, as SQLite from its
+  [Hugging Face history folder](https://huggingface.co/datasets/cbdb/cbdb-sqlite/tree/main/history/CBDB_20250520)
+  (`build_cbdb.py` pins it, and stops on any copy whose people count isn't the current standalone
+  release's, CBDB BJ 20260602: 649,533). Data within the standalone release is CC BY-NC-SA 4.0;
+  CBDB's newer weekly snapshots are under CBDB's own no-derivatives, no-redistribution terms, so
+  they aren't used. The bundled file is built from it with `tools/build_cbdb.py`
+  ([its licence and changes](#cbdb)).
 - **Moegirlpedia slang**: from the offline snapshot
   [zhmoegirl-20230507-alpha.slob](https://github.com/aisuneko/dicts_for_aard2/releases/tag/moegirl-alpha)
   (listed on the [slob project's dictionary page](https://github.com/itkach/slob/wiki/Other-projects))
@@ -1171,7 +1277,7 @@ Whatever the licence, the files you build are for your own reading: don't share 
 
 ### Bundled data
 
-Everything the plugin needs is in one SQLite database (about 54 MB): CC-CEDICT, the Wiktionary and Wikipedia fallback dictionaries, the Classical dictionary, character components and the reading tables. MOE's two dictionaries are a second, separate folder, `data/moe/` (about 79 MB, [MOE's dictionaries](#moes-dictionaries)), built by `tools/build_moe.py` from MOE's own downloads.
+Everything the plugin needs is in one SQLite database (about 54 MB): CC-CEDICT, the Wiktionary and Wikipedia fallback dictionaries, the Classical dictionary, character components and the reading tables. MOE's two dictionaries are a second, separate folder, `data/moe/` (about 79 MB, [MOE's dictionaries](#moes-dictionaries)), built by `tools/build_moe.py` from MOE's own downloads, and CBDB a third, `data/cbdb/` (about 8 MB, [CBDB](#cbdb)), built by `tools/build_cbdb.py` from CBDB's standalone release (a 146 MB download, 1.75 GB unpacked). Both read the database, so run them after rebuilding it.
 
 <details>
 <summary>What the database holds</summary>
@@ -1300,7 +1406,7 @@ Measured on a Boox Go 7:
 - **A tap**: from the tap to the finished popup, a median 21.5 ms, or 25 ms with
   [MOE Always](#moe-always) (measured in 2.5.0). Each fallback dictionary adds at most one
   database query per tap, and each idiom file up to one more (not timed). The first tap after
-  opening a book takes 20–30 ms, because MOE's data and the optional files are only opened when
+  opening a book takes 20–30 ms, because MOE's and CBDB's data and the optional files are only opened when
   first needed (MOE's in 1–3 ms).
 - **Memory**: the dictionaries are read from the database as needed, not loaded into memory, and
   add about 2 MB (KOReader uses about 133 MB in all).
@@ -1407,7 +1513,8 @@ like WordGloss.
 
 The data (the database and the files in `data/`) is derived from sources under, and distributed
 under, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), except as noted below for
-Make Me a Hanzi and yi-bai/ids, and except MOE's dictionaries in `chinesehelper.koplugin/data/moe/`:
+Make Me a Hanzi and yi-bai/ids, and except MOE's dictionaries in `chinesehelper.koplugin/data/moe/`
+and CBDB in `chinesehelper.koplugin/data/cbdb/`:
 
 **MOE's dictionaries** are not under the plugin's GPL or the CC BY-SA licence. They are
 中華民國教育部《[重編國語辭典修訂本](https://dict.revised.moe.edu.tw/)》 and
@@ -1421,6 +1528,12 @@ with MOE's usage notes (使用說明), from MOE's
 
 The usage notes, the licence and the source files' checksums are in `data/moe/`
 ([MOE's dictionaries](#moes-dictionaries)).
+
+**CBDB** is not under the plugin's GPL or the CC BY-SA licence either. It is built from the
+[China Biographical Database](https://cbdb.hsites.harvard.edu/) (Harvard University, Academia
+Sinica and Peking University), standalone release CBDB_20250520, and distributed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) with our changes listed in
+`data/cbdb/LICENSE.txt` ([CBDB's licence](#cbdb)).
 
 <details>
 <summary>The bundled data's sources and licences</summary>
@@ -1470,8 +1583,6 @@ links each licence):
 <details>
 <summary>The optional dictionaries' sources and licences</summary>
 
-- CBDB (people, office titles, book titles), from the China Biographical Database (Harvard University, Academia Sinica
-  and Peking University), CBDB Data Licensing Terms and CC BY-NC-SA 4.0 (`tools/build_cbdb.py`);
 - Xinhua idioms, from chinese-xinhua's `data/idiom.json` (text scraped from a published
   dictionary) (`tools/build_xinhua.py`);
 - Moegirlpedia slang, from 萌娘百科 by its contributors, CC BY-NC-SA 3.0 CN, via a third party's

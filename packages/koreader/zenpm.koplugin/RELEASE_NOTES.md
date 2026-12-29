@@ -1,3 +1,36 @@
+# v1.8.0 · 2026-12-23
+
+## What's Changed
+
+- Updates for ZenOS v5
+- Installs run in the background with a progress banner showing download progress
+- Actions started while the queue runs join the queue
+- Cancel the current action or the rest of the queue
+- Faster uninstalls
+- Fix: slow changelogs
+- Say why a README or release notes could not load
+- Keep ZenPM responsive during repository refreshes and show which sources could not load
+- ZenPM updates and reinstalls download in the background and show progress in the banner
+- Start update downloads without a separate probe and retry timeouts
+- Limit memory used by bug report logs and show where to report submission errors
+- Fix: plugins failing to install when the zip name doesn't match the plugin folder, e.g. Paperdots
+
+# v1.7.5 · 2026-12-12
+
+## What's Changed
+
+- Update wallpapers/screensavers api
+
+# v1.7.4 · 2026-12-04
+
+## What's Changed
+
+- Fix blank update count badge for 10+ updates on high-res screens
+- ReaderBackdrop is no longer added by default, and is removed from existing installs that got it automatically
+- Wallpapers and Screensavers are temporarily unavailable
+- Replace Nerd Font glyphs with Material Design icons that ZenOS icon packs can theme
+- Bug fixes
+
 # v1.7.3 · 2026-11-07
 
 ## What's Changed
@@ -12,27 +45,3 @@
 - Round button feedback
 - Show all stable + beta release notes on betas
 - Fix icon pack installed name
-
-# v1.7.1 · 2026-10-15
-
-## What's Changed
-
-- Fix categories centering
-
-# v1.7.0 · 2026-10-15
-
-## What's Changed
-
-- Add support for Zen Icon Packs
-- Update screensaver tags and categories sections
-- Add sort by date to screensavers
-- Add ZenOS button feedback + accent colors
-
-# v1.6.1 · 2026-10-03
-
-## What's Changed
-
-- Fix a bug matching version to GH tag in direct to github fetch
-- Update top menu tap zone
-- Better wifi edge case handling (no IP/no DNS)
-- Bug fixes

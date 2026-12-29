@@ -1,5 +1,7 @@
 # randomizer.koplugin
 
+[![Release](https://github.com/ko-toolbox/randomizer.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/randomizer.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/randomizer.koplugin?label=version)](https://github.com/ko-toolbox/randomizer.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Random draw** (FR « Tirage au sort ») for [KOReader](https://github.com/koreader/koreader) — the e-reader decides, fairly, for everyone around the table: lay it in the middle or pass it round.
 
 ## Screenshot

@@ -1,8 +1,44 @@
-# v0.8.1 · 2026-11-26
+# v0.8.14 · 2026-12-23
 
-## 月读 v0.8.1
+本次为 `v0.8.13` 之后的问题修复版本，修复了书籍软删除或彻底删除后重新加入书库、重新同步时书架上看不到这本书的问题。
 
-KOReader 插件包：`book.koplugin-v0.8.1.zip`
+### 问题修复
+- **删除后重新入库书架不可见**：修复书籍被软删除后再彻底删除，或残留软删除标记（`hidden=1`）时，之后在书城点「加入书库」、在书源 App 重新加架后同步，或本地重新扫盘入库，书虽然已回到库中却仍被隐藏、默认书架上看不到的问题。现在这些重新入库的路径都会清掉软删除标记，书籍会重新显示在书架上；仍在架的软删除书籍在同步后依旧保持隐藏，软删除语义不变。
+- **彻底删除残留软删除标记**：彻底删除时同步清掉软删除标记，不再留下「已删除且隐藏」的残留状态。
+- **软删除书籍在书城详情页**：修复已软删除的书在书城详情页显示「开始阅读」而不是「加入书库」的问题；现在会显示「加入书库」，点按后即可重新回到书架。
+
+**完整变更对比**：https://github.com/AnkioTomas/moon/compare/v0.8.13...v0.8.14
+
+# v0.8.13 · 2026-12-23
+
+本次为 `v0.8.12` 之后的问题修复版本，集中修复了输入弹窗、Android 外置存储卡路径选择、书内字体映射提示、Kindle 书源开书崩溃以及夜间模式状态同步等问题。
+
+### 问题修复
+- **输入弹窗崩溃（#221）**：修复部分安卓双屏设备（如 Yota3 墨水屏面）在月读同步页点击含 webdav 字样的链接打开输入弹窗时，因设备未报告触屏且无实体键盘布局而触发 `physicalkeyboard` 报错的问题；此类设备现在会回落到虚拟键盘。
+- **Android 外置存储卡选择（#201 / #220）**：修复 Android 上界面壁纸「选一张图片」以及本地书库目录选择器无法上翻到 `/storage` 并进入外置存储卡（`/storage/XXXX-XXXX`）的问题。
+- **书内字体映射提示（#217）**：在不满足条件时不再笼统显示「当前设备不可用」，改为明确提示所需的 KOReader 版本（v2026.07.2-46 及以上）或功能总开关未开启。
+- **Kindle 书源开书崩溃（#224）**：打开带 DRM 或未完成转换的 AZW3 等书籍时，提前拦截并给出提示，避免触发 crengine 致命错误导致 KOReader 退出。
+- **夜间模式状态同步（#233）**：修复夜间模式模块被加载两份时桌面与阅读页的反色状态可能脱节的问题，离开桌面进入阅读页后夜间模式能正确生效。
+
+**完整变更对比**：https://github.com/AnkioTomas/moon/compare/v0.8.12...v0.8.13
+
+# v0.8.12 · 2026-12-23
+
+本次为 `v0.8.11` 的紧急兼容性修复版本，恢复了因主仓代码清理误删的外部书源插件公共接口，并补充了对应的回归测试。
+
+### 问题修复
+- **微信读书等书源兼容**：恢复 `StatsDB.bookTotals`、`BookDB.hideMissing` 与 `Mem.chapterUnpackWhat`，修复微信读书同步阅读统计、书架分批导入及章节解包时报错的问题。
+- **书源详情页落库兼容**：恢复 `Store.rememberDetail`，修复 31 个外部书源插件在拉取书籍详情落库时报错的问题。
+- **番茄漫画等书源解密兼容**：恢复 `Gcm.ctr` 与 `crypto.des` 模块，修复番茄漫画页图解密及依赖 DES 的旧版书源兼容问题。
+- **旧版外部书源模块兼容**：恢复 `source.ua_setting` 与 `source.with_chapter_uid` 模块，兼容仍引用主仓旧模块的已安装书源插件。
+
+**完整变更对比**：https://github.com/AnkioTomas/moon/compare/v0.8.11...v0.8.12
+
+# v0.8.11 · 2026-12-23
+
+## 月读 v0.8.11
+
+KOReader 插件包：`book.koplugin-v0.8.11.zip`
 
 输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
 
@@ -13,143 +49,39 @@ KOReader 插件包：`book.koplugin-v0.8.1.zip`
 
 ### 更新内容
 
-相对上一版本 `v0.8.0`：
-
-#### 修复
-
-- :bug: 修复模块加载器来源判断与数据源切换提示 (84daff3f)
-- :bug: 修复模块加载器来源判断与数据源切换提示 (ec3a0e4b)
-
-#### 界面
-
-- :lipstick: (update): 更新日志经 md2html 转 HTML 渲染 (aef5e6c8)
-
-#### 变更
-
-- :fire: (setting): 删除书库页第三方书源插件扫码入口 (378fd8f3)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.8.0...v0.8.1
-
-# v0.8.0 · 2026-11-26
-
-## 月读 v0.8.0
-
-KOReader 插件包：`book.koplugin-v0.8.0.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.7.2`：
+相对上一版本 `v0.8.10`：
 
 #### 新功能
 
-- :sparkles: (moon_sync): 同步书籍附属数据（X-Ray 与 AI 章节摘要） (1670fc4e)
-- :sparkles: (translate): 翻译时选择粒度，并接上书中译文 (a900b5b8)
-- :sparkles: (reviews): 关联书评可以按作者搜索 (214b3c6f)
-- :sparkles: (reviews): 段评气泡透明度做成全局设置 (eb43fe99)
-- :sparkles: (marketplace): 已安装插件可以停用和删除 (b550bd63)
-- :sparkles: (moon_sync): 添加 WebDAV 月读同步 (22f1d979)
-- :sparkles: (settings): 添加 WebDAV 同步设置入口 (1e2ad9a5)
-- :sparkles: (db): 添加 sidecarBooks 查询月读同步书 (1d08eeec)
-- :sparkles: (marketplace): 插件市场改为本地目录浏览安装 (13c8582c)
-- :sparkles: (webdav): 支持关闭 1% 进度差阈值 (8d9cde6e)
-- :sparkles: (convert): 新增通用 Markdown 转安全 HTML 转换器 (5aade455)
-- :sparkles: (webdav): 上传阅读进度前检查远端版本 (4bfc9bdb)
-- :sparkles: (zlib): 接入动态镜像目录、反爬识别与持久化钉住镜像 (50ec11db)
-- :sparkles: (storage): 接入诊断文件清理页并修复列表确认框溢出 (2b38ff60)
-- :sparkles: (storage): 新增 Kindle 存储转储文件扫描与删除 (a57188b0)
-- :sparkles: (ui): 抽出横向下划线页签组件 (421ad9d5)
-- :sparkles: (ui): 添加设置页面自定义导航栏与右侧动作图标 (54ee52a6)
-- :sparkles: (reviews): 新增段评回复按钮位置设置 (1947f9a0)
+- **年度阅读回顾（Rewind）**：新增全屏故事流年度总结、年度热力图、记忆瞬间、AI 年度关键词与海报截图分享，支持设置项开关，并针对黑白水墨屏做了纯白无底色高对比适配。
+- **书架与缓存管理**：支持书籍置顶排在最前；账号设置页新增「清理本源全部缓存」（#210）；软删除筛选列表支持恢复已删的书源书籍（#206）。
+- **阅读与同步**：打开 TXT 时提示转为 EPUB；月读同步支持按需关闭书籍配置同步，空快照不再覆盖本地排版；段评支持点赞。
+- **插件与存储**：插件市场已安装列表显示本地版本号（#208），第三方扩展支持声明月读最低版本要求；新增 `cvm` 崩溃转储文件自动清理。
 
-#### 修复
+#### 体验与性能优化
 
-- :bug: (reader): 章节目录适配器补 bookinfo，修在线书快捷面板目录崩溃 (#167) (6d72f888)
-- :bug: (local): 换设备后失效书库目录引导重选，不再当同步失败 (b88a6ef4)
-- :bug: (features): 每个 feature 只加载一次，加载失败的不再分发 (fc1ed661)
-- :bug: (http): 续传重定向先判断再收头，跨主机不带 Authorization (213d6ac1)
-- :bug: (bluetooth): 关不掉原生蓝牙时再试一次并提示重启 (b2ad5510)
-- :bug: (local): 阅读章号按卷首对齐，长文件名改哈希 (964f693d)
-- :bug: (wallpaper): 阅读壁纸时降级 REAGL，减轻翻页闪屏残影 (003baf08)
-- :bug: (azw3): .mobi 也走 KF8 重建，修漫画 PDB 打不开 (cd4d059f)
-- :bug: (reader): 条漫换章不再丢掉缩放和视图默认 (c5d7e592)
-- :bug: (wallpaper): 阅读壁纸不再触发图片页全刷 (2bff90bc)
-- :bug: (progress): 删除用 1% 判断同一阅读位置 (94ca3b68)
-- :bug: (desktop): 目录名非 book.koplugin 时关书回桌面不再崩 (d4e7c0d2)
-- :bug: (zlib): 去掉 iread.ink 错误的 HTTP Basic 门禁 (62150057)
-- :bug: (ui): HtmlBox 透明叠画，TextViewer 支持 HTML 正文 (79524ecc)
-- :bug: (fonts): 系统字体名含 %1 时预览不再崩页 (ee3f9c31)
-- :bug: (legado): 修复书架时间戳与排序缺失导致书架展示乱序的问题 (a0bc2229)
-- :bug: (wallpaper): 修复非全屏弹窗壁纸遮盖下层页面的问题 (ca0f2ec8)
-- :bug: (lockscreen): 合成锁屏图前等待主体内封面落定，统计页封面不再只画占位 (49a3d2ec)
+- 大文件上传下载改走后台子进程，避免阻塞界面。
+- X-Ray 划词取字改为时间片分批并在翻页重绘后预取，减少翻页卡顿；换书后立即终止旧书任务。
+- 页内标记长句优先占位，避免实体拆碎段评；关闭本地上传不再误删本地书，删书前增加确认提示。
+- 桌面编辑模式放行斜滑截屏手势；清理缓存后立即刷新内存封面缓存，封面写入改原子替换避免损坏旧图。
 
-#### 界面
+#### 问题修复
 
-- :lipstick: (translate): 双语颜色和字号收成一张表单 (e1cc1fb0)
-
-#### 性能
-
-- :zap: (subscribe): DNS 结果缓存，目录复用旧锚点，解析输入截断 (87d2a6ea)
-- :zap: (lockscreen): 合成后释放控件，壁纸释放位图，投屏节流 (f71fa14e)
-- :zap: (desktop): 首页只构建一次，图书馆翻页复用旧页 (7ece9af1)
-- :zap: (source): 本地扫盘与 Kavita 回填合成一次提交，远端回包先校验 (ebaf905c)
-- :zap: (ui): 纯白 HTML 直贴，长列表只建当前页 (48c9cf4f)
-
-#### 重构
-
-- :recycle: (reader): 阅读侧功能减负，双语章改走挂点 (c1b490d2)
-- :recycle: (utils): 收拢文件与文本工具，事务可嵌套，入口补 guard (65fb7f7d)
-- :recycle: (moon_sync): WebDAV 连接改挂月读同步并自动搬迁 (bc567481)
-- :recycle: (setting): 账号页按书源自己的分组展开 (d5e9fa7c)
-- :recycle: (source): 重构本地源设置与进度接口 (cd02ba1d)
-- :recycle: (progress): 开书前把精确位置交给进度 (e8dc0337)
-- :recycle: (local): 本地进度只按静读天下的位置同步 (cc7a09f8)
-- :recycle: (http): 合并 GitHub 镜像与 Release 探测并接入动态镜像目录 (a5b9539c)
-- :recycle: (fonts): 重构字体管理与在线字体分类下载 (c77136a3)
-- :recycle: (ui): 重构标题栏以支持右侧多个操作按钮 (f01f50cd)
-
-#### 其他
-
-- :wrench: (remote): 调整 WebDAV 设置与保存逻辑 (181da4b8)
-
-#### 变更
-
-- :fire: (remote): 删除远程管理投屏（屏幕镜像与点击注入） (8c00fe0e)
-- :rewind: (reader): 恢复刷新诊断与 Lua 模块占用分析，诊断关闭时不挂钩子 (f5bc1a10)
-- :globe_with_meridians: (l10n): 本地书源文案归回书源词典，删孤儿译文 (3e31d48c)
-- :fire: (reader): 删除刷新诊断，开书身份只解析一次 (93f1b0f3)
-- :children_crossing: (setting): 智能提到设置根目录 (8c9cf761)
-- :children_crossing: (tasks): 后台任务一次清掉已结束记录 (c99ba111)
-- :children_crossing: (store): 非混合时书城来源跟随当前书源 (4ba6a510)
-- :white_check_mark: (remote): 设置接口测试补上月读同步分区 (a23b7ad7)
-- :fire: (l10n): 删掉未使用的 AI 多接口文案 (c75ff225)
-- :children_crossing: (setting): 书库组加上 Z-Library 和 OPDS 入口 (5bd51c15)
-- :children_crossing: (lookup): 查词面板点击给出明确反馈 (#163) (d5233f74)
-- :children_crossing: (marketplace): 插件下载可以转到后台 (18e260a3)
-- :children_crossing: (desktop): 登录成功留在书源账号页 (514c8be1)
-- :truck: (http): WebDAV 客户端从本地源挪到 http (7d57597f)
-- fix(webdav): restore small progress changes and keep retry confirmation (d8fd197e)
-- :children_crossing: (settings): 搜索不再展开动态长目录 (77fc7059)
-- :lock: (install): 解压插件包时拒绝路径穿越 (e2dfea14)
-- 🐛 (reviews): 段评标记/面板增加 generation 请求代号，防止旧异步回调覆盖新数据 (1f8c6bbd)
+- 修复 KOReader 2026.07 同步注解排序崩溃（#199）。
+- 修复 Komga 等非默认端口 OPDS 因 `Host` 头缺端口无法进入书库（#200）。
+- 修复远程管理进入已删除目录列表失败后无法返回上一级（#234）。
+- 修复 1px 封面或极窄排版触发 `makeLine` 宽度崩溃、划词搜索后选区手柄残留及选区已清时 X-Ray 查询崩溃。
+- 修复壁纸大图解码内存溢出、扫描版 PDF 取上下文卡顿、字体下载文件名兼容、插件自更新后市场仍提示更新、恢复备份跨挂载点失败等问题。
 
 ### 完整对比
 
-https://github.com/AnkioTomas/moon/compare/v0.7.2...v0.8.0
+https://github.com/AnkioTomas/moon/compare/v0.8.10...v0.8.11
 
-# v0.7.2 · 2026-11-19
+# v0.8.10 · 2026-12-05
 
-## 月读 v0.7.2
+## 月读 v0.8.10
 
-KOReader 插件包：`book.koplugin-v0.7.2.zip`
+KOReader 插件包：`book.koplugin-v0.8.10.zip`
 
 输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
 
@@ -160,89 +92,12 @@ KOReader 插件包：`book.koplugin-v0.7.2.zip`
 
 ### 更新内容
 
-相对上一版本 `v0.7.1`：
+相对上一版本 `v0.8.9`：
 
 #### 新功能
 
-- :sparkles: feat: 锁屏海报墙可只用指定书源的书生成 (725b4242)
-- :sparkles: feat: 混合模式封面左上角显示书源，可在图书馆封面设置关闭 (372c70b6)
-- :sparkles: feat: 占位封面竖排书名中括号、标点与英文单词顺时针转 90° (45817db8)
-
-#### 修复
-
-- :bug: (toc): 空目录拉取失败不再每次翻页重试，目录重读加次数上限 (d5987fab)
-
-#### 性能
-
-- :zap: perf: 开书进度回调只重画弹窗面板，不再重复画遮罩与壁纸 (986f54f2)
+- :sparkles: (bionic): 章节源支持仿生阅读，按书开关、每章现生成仿生章 (11a0e673)
 
 ### 完整对比
 
-https://github.com/AnkioTomas/moon/compare/v0.7.1...v0.7.2
-
-# v0.7.1 · 2026-11-18
-
-## 月读 v0.7.1
-
-KOReader 插件包：`book.koplugin-v0.7.1.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.7.0`：
-
-#### 新功能
-
-- :sparkles: (home): 首页文字封面改为独立选项，默认仍显示真实封面 (#140) (632e26fc)
-- :sparkles: (home): 首页组件可全部删除，空配置不再回填默认 (#141) (6c6ffb0f)
-- :sparkles: (reader): 追踪到期任务回调位置以辅助诊断阻塞 (c8fa0e6f)
-- :sparkles: (animation): 翻页动画风格新增「不显示」，可免重启临时关闭 (#139) (80fffa19)
-
-#### 修复
-
-- :bug: (animation): 补上「不显示」繁中译文，并修复风格开关测试桩 (55d19366)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.7.0...v0.7.1
-
-# v0.7.0 · 2026-11-17
-
-## 月读 v0.7.0
-
-KOReader 插件包：`book.koplugin-v0.7.0.zip`
-
-输入法词库（整库，手动 sideload）：`dictionary.sqlite3 dictionary-wubi.sqlite3 dictionary-cangjie.sqlite3 dictionary-zhuyin.sqlite3`
-
-安装：解压后将 `book.koplugin` 复制到 `koreader/plugins/`，然后重启。
-
-词库 sideload：下载对应布局的词库，直接放入 `koreader/.moon/`
-（与 `book.sqlite3` 同级）。附件已使用最终文件名，无需重命名。
-
-### 更新内容
-
-相对上一版本 `v0.6.5`：
-
-#### 新功能
-
-- :sparkles: (lockscreen): 实时主体和从未生成过的锁屏在锁屏瞬间同步生成 (808f3558)
-- :sparkles: (lockscreen): 文字按背景明暗自动反色，设置改动改为手动刷新锁屏图 (485c09ab)
-
-#### 修复
-
-- :bug: (lockscreen): 没有划线时锁屏句子改用一言缓存和内置随机句 (8016b943)
-- :bug: (toc): 目录不再被空列表覆盖，读库被打断时自动重读并联网重拉 (6265ca72)
-
-#### 性能
-
-- :zap: (toc) 目录冷读每批 16 章改为 256 章，避免大目录开书后长时间为空 (ff55f6eb)
-
-### 完整对比
-
-https://github.com/AnkioTomas/moon/compare/v0.6.5...v0.7.0
+https://github.com/AnkioTomas/moon/compare/v0.8.9...v0.8.10

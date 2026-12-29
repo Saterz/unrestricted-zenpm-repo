@@ -1,0 +1,23 @@
+# Zengarden plugin for KOReader
+# https://github.com/DeadlySunset/zengarden.koplugin
+# zenpm:auto-scraped
+id=zengarden
+name=Zengarden
+version=0.1.0
+description=Zen Garden — a quiet Japanese garden builder plugin for KOReader (Kindle, Kobo, PocketBook)
+author=DeadlySunset
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/DeadlySunset/zengarden.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T13:04:18Z
+readme_url=packages/koreader/zengarden.koplugin/README.md
+readme_hash=94f527a34a42ed3e82363f965d57516461284048
+release_notes_url=packages/koreader/zengarden.koplugin/RELEASE_NOTES.md
+release_notes_hash=e2d9039ca1f91f5a805613443147eb6f90c00c2827f784688b1a0caf6773430a
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"zengarden.koplugin.zip","url":"https://github.com/DeadlySunset/zengarden.koplugin/releases/download/v0.1.0/zengarden.koplugin.zip","size":4002347,"digest":"sha256:92d8a38997fb938c87e8f4ecc94e851e9d208cc0bb574b0cfc602b5eb8fad96a"}],"name":"Zen Garden v0.1.0"}]
+source_type=release
+source_asset=zengarden.koplugin.zip
+size=4002347

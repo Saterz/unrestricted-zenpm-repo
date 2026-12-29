@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0","assets":[{"name":"sleepwaketracker-v1.0.zip","url":"https://github.com/right9code/sleepwaketracker.koplugin/releases/download/v1.0/sleepwaketracker-v1.0.zip","size":7166,"digest":"sha256:f2cd3ec4b4af05611dcabeb57a760dcca66152ab2fc1a2be083be8cb27939e49"}],"name":"SleepWakeTracker v1.0"}]
+}

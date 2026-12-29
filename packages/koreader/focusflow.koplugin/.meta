@@ -1,0 +1,23 @@
+# Focusflow plugin for KOReader
+# https://github.com/joshua-d-marcus/focusflow.koplugin
+# zenpm:auto-scraped
+id=focusflow
+name=Focusflow
+version=2.1.3
+description=Speed reading for KOReader on Kindle: one word at a time, on one spot, at a speed your screen can really show.
+author=joshua-d-marcus
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/joshua-d-marcus/focusflow.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-27T00:33:30Z
+readme_url=packages/koreader/focusflow.koplugin/README.md
+readme_hash=4baead7fae9cfb63d1473e5a221fac704045e65d
+release_notes_url=packages/koreader/focusflow.koplugin/RELEASE_NOTES.md
+release_notes_hash=31e60c2ff9821f171a016f89d4d485309ea08af563e3e3a2acd6555634f3f264
+releases=[{"tag_name":"v2.1.3","assets":[{"name":"focusflow.koplugin.zip","url":"https://github.com/joshua-d-marcus/focusflow.koplugin/releases/download/v2.1.3/focusflow.koplugin.zip","size":34447,"digest":"sha256:89179d04050680431368f204d0a0de759de4ee6b8bde2d914ebf531be24574c1"}],"name":"FocusFlow 2.1.3"}]
+source_type=release
+source_asset=focusflow.koplugin.zip
+size=34447

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.4.0","assets":[{"name":"matter.koplugin-v1.4.0.zip","url":"https://github.com/jenningsb2/matter.koplugin/releases/download/v1.4.0/matter.koplugin-v1.4.0.zip","size":41928,"digest":"sha256:d2b70e99c31d063b8effbcd86339f04e0537cd2860eb074ffa8f021c63a148b6"}],"name":"v1.4.0"}]
+}

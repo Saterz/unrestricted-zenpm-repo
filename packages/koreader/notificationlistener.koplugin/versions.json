@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"notificationlistener.koplugin.zip","url":"https://github.com/omer-faruq/notificationlistener.koplugin/releases/download/v1.0.0/notificationlistener.koplugin.zip","size":21907,"digest":"sha256:cb17cad7f513a4f7f203fb70db031cd5f00a339ae89866a1b84426ac468da609"}],"name":"v1.0.0"}]
+}

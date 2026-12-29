@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.0.0","assets":[{"name":"pomodoro.koplugin.zip","url":"https://github.com/Alsharifs/Pomodoro/releases/download/v2.0.0/pomodoro.koplugin.zip","size":3297,"digest":"sha256:6d8a587cdec8a688d6a2af57df4649346c304fab1cd56767951cbc2a0dd7cc8c"}],"name":"v2.0.0"}]
+}

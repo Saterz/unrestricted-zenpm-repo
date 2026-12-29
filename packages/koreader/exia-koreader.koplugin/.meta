@@ -1,0 +1,18 @@
+# Exia Koreader plugin for KOReader
+# https://github.com/tronschell/exia-koreader
+# zenpm:auto-scraped
+id=exia-koreader
+name=Exia Koreader
+version=source
+description=KOReader manga plugin for Kindle, Kobo, PocketBook, Boox and reMarkable
+author=tronschell
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/tronschell/exia-koreader
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/exia-koreader.koplugin/README.md
+readme_hash=98cacd4e8942f933016dbbce1ab6f1fb1f7f1f52
+source_type=source
+source_url=https://codeload.github.com/tronschell/exia-koreader/zip/refs/heads/main

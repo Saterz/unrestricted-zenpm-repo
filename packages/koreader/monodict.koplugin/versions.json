@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"Improvment","assets":[{"name":"v1.1.monodict.koplugin.zip.zip","url":"https://github.com/christ123456327/monodict.koplugin/releases/download/Improvment/v1.1.monodict.koplugin.zip.zip","size":15761,"digest":"sha256:71d88c5da99c097beee3f5e6f3e64e5f4302c8365e8b502b32f84e3717885e92"}],"name":"v1.1 monodict.koplugin.zip"},{"tag_name":"First-Release","assets":[{"name":"v1.0.monodict.koplugin.zip","url":"https://github.com/christ123456327/monodict.koplugin/releases/download/First-Release/v1.0.monodict.koplugin.zip","size":14579,"digest":"sha256:db682d6576e3806c9ee72d0277a2d52f4bb796bdf331110468f7c121cf8ccbca"}],"name":"v1.0 monodict.koplugin.zip"}]
+}

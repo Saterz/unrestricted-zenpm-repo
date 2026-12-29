@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"patch1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jopidovba-a11y/Refresh-per-filetype---Koreader-patch/zipball/patch1.0"}],"name":"2-refresh-per-filetype.lua"}]
+}

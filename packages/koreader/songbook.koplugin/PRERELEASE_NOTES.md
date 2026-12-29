@@ -1,3 +1,9 @@
+# v1.3.3-beta.4 · 2026-12-06
+
+
+- A chord longer than the word under it no longer leaves a gap before the next
+  word: when that word has no chord, the chord reaches over it.
+
 # v1.3.3-beta.3 · 2026-11-29
 
 
@@ -32,10 +38,3 @@
   while sharing) and start again a few seconds after it wakes.
 - The diagnostic log also writes the reader's sleep and wake-up events, slow
   steps of the jam session, and its state every 15 seconds.
-
-# v1.3.2-beta.1 · 2026-11-21
-
-
-- *Settings → Diagnostic log*: for finding problems (a reader that froze),
-  writes what the songbook does and every minute its state to
-  `koreader/songbook/diag.log`. Off by default.

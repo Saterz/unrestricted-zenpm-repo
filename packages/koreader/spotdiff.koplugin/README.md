@@ -1,5 +1,7 @@
 # spotdiff.koplugin
 
+[![Release](https://github.com/ko-toolbox/spotdiff.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/spotdiff.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/spotdiff.koplugin?label=version)](https://github.com/ko-toolbox/spotdiff.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Hidden Differences** (*Différences cachées*) is a cooperative game for
 [KOReader](https://github.com/koreader/koreader), played by two people with a
 reader each. Both readers show a grid of symbols; the two grids are the same

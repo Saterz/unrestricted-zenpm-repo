@@ -1,0 +1,23 @@
+# Miau Estante plugin for KOReader
+# https://github.com/claralimasilva/miau-estante.koplugin
+# zenpm:auto-scraped
+id=miau-estante
+name=Miau Estante
+version=2.0.3
+description=Estante local para KOReader no Kindle: capas, lombadas, busca e favoritos.
+author=claralimasilva
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/claralimasilva/miau-estante.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-21T17:28:33Z
+readme_url=packages/koreader/miau-estante.koplugin/README.md
+readme_hash=87dc717877b8fed7d848e363db8254e941f6c98c
+release_notes_url=packages/koreader/miau-estante.koplugin/RELEASE_NOTES.md
+release_notes_hash=608f42bdb88fee29cc47c3bfc854d3af2d358873ad6e87c6593833a1263c0c9e
+releases=[{"tag_name":"v2.0.3","assets":[{"name":"Miau-Estante-2.0.3.zip","url":"https://github.com/claralimasilva/miau-estante.koplugin/releases/download/v2.0.3/Miau-Estante-2.0.3.zip","size":25600,"digest":"sha256:24b8dfc06a75f5796cd8b87f97277d2a060ad81b8b255cf5a23d6e8d8993fe7b"}],"name":"Miau Estante 2.0.3"}]
+source_type=release
+source_asset=Miau-Estante-2.0.3.zip
+size=25600

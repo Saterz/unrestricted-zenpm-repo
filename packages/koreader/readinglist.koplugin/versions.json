@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1","assets":[{"name":"readinglist-v1-1.zip","url":"https://github.com/maxcaplan/readinglist.koplugin/releases/download/v1.1/readinglist-v1-1.zip","size":37649,"digest":"sha256:677a76e84abd1575f2e026ac8eee6a99722c28ed2d7db00a2ccab51fdcdc2c0e"}],"name":"readinglist.koplugin v1.1"}]
+}

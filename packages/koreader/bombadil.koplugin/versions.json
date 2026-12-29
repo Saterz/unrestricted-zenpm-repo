@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"koreader-v0.6.0","assets":[{"name":"readingtracker.koplugin.zip","url":"https://github.com/papa-yoda/bombadil/releases/download/koreader-v0.6.0/readingtracker.koplugin.zip","size":9889,"digest":"sha256:7157cb71ed751f7840fdba63321a99e4cb56341b68832af3b0c6b6fd29570c43"}],"name":"Bombadil for KOReader 0.6.0"},{"tag_name":"koreader-v0.5.0","assets":[{"name":"readingtracker.koplugin.zip","url":"https://github.com/papa-yoda/bombadil/releases/download/koreader-v0.5.0/readingtracker.koplugin.zip","size":9818,"digest":"sha256:8bc1caccf34aef4f655fddd610e7bfa3cb8f41eda74034c72cf9aab9f87756b7"}],"name":"Bombadil for KOReader 0.5.0"}]
+}

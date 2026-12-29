@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"momentsofzen.koplugin-v1.0.0.zip","url":"https://github.com/titandrive/momentsofzen.koplugin/releases/download/v1.0.0/momentsofzen.koplugin-v1.0.0.zip","size":5559,"digest":"sha256:76051949a0d7c248b382a224595b2c4fffc645c26dfa75aeb2de6245f0f27b1d"}],"name":"Moments of Zen v1.0.0"}]
+}

@@ -1,0 +1,23 @@
+# Koreader Github Quotes plugin for KOReader
+# https://github.com/echrs/koreader-github-quotes
+# zenpm:auto-scraped
+id=koreader-github-quotes
+name=Koreader Github Quotes
+version=0.1.1
+description=Automatically sync KOReader highlights and notes over Wi-Fi to a private GitHub repo, rendered into Markdown via GitHub Actions
+author=echrs
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/echrs/koreader-github-quotes
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T20:30:25Z
+readme_url=packages/koreader/koreader-github-quotes.koplugin/README.md
+readme_hash=00e16e6c7b92ede174535ff3679414b00cc99989
+release_notes_url=packages/koreader/koreader-github-quotes.koplugin/RELEASE_NOTES.md
+release_notes_hash=468d64028b2a25f613e3964b7bceb8051fa4635f87fdeb1f1b3bf44b9ad8f88d
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"githubquotes.koplugin.zip","url":"https://github.com/echrs/koreader-github-quotes/releases/download/v0.1.1/githubquotes.koplugin.zip","size":10454,"digest":"sha256:bfc99741e9362051dc2ad4450609e6b61656a0f79d7863b35c1727545ba53aba"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"githubquotes.koplugin.zip","url":"https://github.com/echrs/koreader-github-quotes/releases/download/v0.1.0/githubquotes.koplugin.zip","size":10454,"digest":"sha256:6e7205e7602f4d3b462011664bd8882be4aa304a9b734069c446ed4050268f23"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=githubquotes.koplugin.zip
+size=10454

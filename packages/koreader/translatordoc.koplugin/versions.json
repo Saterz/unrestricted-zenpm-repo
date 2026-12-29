@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"2.0.0","assets":[{"name":"translator.koplugin.zip","url":"https://github.com/rayanestefani8-collab/translatordoc.koplugin/releases/download/2.0.0/translator.koplugin.zip","size":9678,"digest":"sha256:5a5871fbf1e5e0307062d6fd72fecc228d63b399b72b13f6e8d0a05b17106c75"}],"name":"bug fix for KoReader/07"},{"tag_name":"1.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/rayanestefani8-collab/translatordoc.koplugin/zipball/1.2.0"}],"name":"1.2.0 - Corrections and improvements"}]
+}

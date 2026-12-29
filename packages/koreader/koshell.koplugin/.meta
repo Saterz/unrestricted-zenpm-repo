@@ -1,0 +1,23 @@
+# Koshell plugin for KOReader
+# https://github.com/myviscariaalc-droid/koshell.koplugin
+# zenpm:auto-scraped
+id=koshell
+name=Koshell
+version=source
+description=An e-ink AI workspace for KOReader with saved chats, web search, and an optional bridge for running approved commands and transferring files. Build apps, plugins, files on device or your computer.
+author=myviscariaalc-droid
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/myviscariaalc-droid/koshell.koplugin
+stars=2
+updated_at=2026-12-29T14:50:41Z
+prerelease_version=1.11.0-rc.1
+prerelease_published_at=2026-12-10T20:12:38Z
+readme_url=packages/koreader/koshell.koplugin/README.md
+readme_hash=57fee8a0d489a2885b23aaa9919e9a0cba399230
+prerelease_notes_url=packages/koreader/koshell.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=b13e15376ca6e4f80bffc074170195564bb33d36b2e32e073d19de151a29a3c3
+releases=[{"tag_name":"v1.11.0-rc.1","assets":[{"name":"koshell-bridge-v1.11.0.zip","url":"https://github.com/myviscariaalc-droid/koshell.koplugin/releases/download/v1.11.0-rc.1/koshell-bridge-v1.11.0.zip","size":79092,"digest":"sha256:7a9747c70a7f23191ab2ccbda89494c8a39972eae6f217de5a5fc8b4f49881b4"},{"name":"koshell-koplugin-v1.11.0.zip","url":"https://github.com/myviscariaalc-droid/koshell.koplugin/releases/download/v1.11.0-rc.1/koshell-koplugin-v1.11.0.zip","size":534324,"digest":"sha256:662d522d1cdde5bb358893569e8cfc10091df30aedc88f393e8d7f7b94098bae"}],"name":"KOShell v1.11.0-rc.1","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/myviscariaalc-droid/koshell.koplugin/zip/refs/heads/main

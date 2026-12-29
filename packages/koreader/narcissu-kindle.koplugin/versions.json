@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0","assets":[{"name":"narcissu-kindle.zip","url":"https://github.com/thatnameistaken/narcissu-kindle/releases/download/v1.0/narcissu-kindle.zip","size":506584768,"digest":"sha256:b0cad1d5470da0e8abbe8f5943f0c563eb05730287eca5a9cc1dc94cc7513364"}],"name":"v1.0"}]
+}

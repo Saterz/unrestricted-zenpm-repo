@@ -1,0 +1,18 @@
+# Koreader Reading Achievements plugin for KOReader
+# https://github.com/AA-2109/koreader-reading-achievements
+# zenpm:auto-scraped
+id=koreader-reading-achievements
+name=Koreader Reading Achievements
+version=source
+description=KOReader plugin: kids unlock parent rewards by verified reading. Anti-cheat dwell-time credit blocks fast flipping and page jumping; no reward secret stored on device — completion certificate with...
+author=AA-2109
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AA-2109/koreader-reading-achievements
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-reading-achievements.koplugin/README.md
+readme_hash=cc0b0c4ff66b3564fbd37f21f42e6fe9b95d5d8a
+source_type=source
+source_url=https://codeload.github.com/AA-2109/koreader-reading-achievements/zip/refs/heads/main

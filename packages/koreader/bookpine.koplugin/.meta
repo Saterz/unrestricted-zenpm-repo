@@ -1,0 +1,23 @@
+# Bookpine plugin for KOReader
+# https://github.com/bookpine/bookpine.koplugin
+# zenpm:auto-scraped
+id=bookpine
+name=Bookpine
+version=0.1.0
+description=KOReader plugin that sends your reading progress, highlights and reviews to BookPine.
+author=bookpine
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/bookpine/bookpine.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-27T15:23:33Z
+readme_url=packages/koreader/bookpine.koplugin/README.md
+readme_hash=0f48dee5e54042d3e6ee35359cdbd1747c7dd2c9
+release_notes_url=packages/koreader/bookpine.koplugin/RELEASE_NOTES.md
+release_notes_hash=9284e7910cce044bec40cfd947725a2b4c58b9b16208ef84221633df12b5ac14
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"bookpine.koplugin.zip","url":"https://github.com/bookpine/bookpine.koplugin/releases/download/v0.1.0/bookpine.koplugin.zip","size":30063,"digest":"sha256:ed1768b5f1b6af596e2dc13fbd32295baac6ed0e9878aa250c044fd022c817f7"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=bookpine.koplugin.zip
+size=30063

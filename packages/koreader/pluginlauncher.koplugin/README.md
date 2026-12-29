@@ -99,6 +99,25 @@ KOReader's own icons. To add one, download an SVG from
 [Material Design Icons](https://pictogrammers.com/library/mdi/) into `icons/`.
 Putting a file with the same name in `koreader/icons/` replaces a bundled icon.
 
+## Badges
+
+A plugin can show a small badge in the corner of its tile, such as an unread
+count. [Kindle Inbox](https://github.com/SpeedGP/KindleInbox.koplugin) uses it to show
+how many new chats are waiting. For plugin authors:
+
+```lua
+-- Return a short string or number, or nil for no badge.
+function MyPlugin:getLauncherBadge()
+    return self.unread > 0 and self.unread or nil
+end
+
+-- When the value changes:
+UIManager:broadcastEvent(Event:new("LauncherBadgesChanged"))
+```
+
+PluginLauncher only redraws when a badge actually changed, and not at all
+while something else is covering it.
+
 ## Works with
 
 - Zen UI, SimpleUI and other file-browser themes. PluginLauncher draws on top of

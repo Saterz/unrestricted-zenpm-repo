@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.0.0","assets":[{"name":"tapsleep.koplugin-v2.0.0.zip","url":"https://github.com/optimus-ook-prime-gluk/tapsleep.koplugin/releases/download/v2.0.0/tapsleep.koplugin-v2.0.0.zip","size":8771,"digest":"sha256:248ae3091acfc564f19c9137436d389923c1a2f8fae0318330049f8751ff720d"}],"name":"Tap Sleep v2.0.0 (beta)","prerelease":true}]
+}

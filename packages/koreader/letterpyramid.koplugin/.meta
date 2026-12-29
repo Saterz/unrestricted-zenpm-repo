@@ -1,23 +1,23 @@
 # Letterpyramid plugin for KOReader
-# https://github.com/t2ym5u/letterpyramid.koplugin
+# https://github.com/ko-toolbox/letterpyramid.koplugin
 # zenpm:auto-scraped
 id=letterpyramid
 name=Letterpyramid
-version=1.1.0
-description=KOReader plugin: letterpyramid
+version=1.2.4
+description=Build a pyramid of words, one letter more on every row. KOReader plugin.
 author=t2ym5u
 category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/t2ym5u/letterpyramid.koplugin
+source=https://github.com/ko-toolbox/letterpyramid.koplugin
 stars=1
-updated_at=2026-11-29T10:54:23Z
-published_at=2026-11-24T16:42:35Z
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T10:51:51Z
 readme_url=packages/koreader/letterpyramid.koplugin/README.md
-readme_hash=1950f9d6e8d464ed2357afe0082f474b537bc77e
+readme_hash=b7517b7769f889284af06ec59d55bd86555a1b5a
 release_notes_url=packages/koreader/letterpyramid.koplugin/RELEASE_NOTES.md
-release_notes_hash=e6e0143bee98a4ce42ee7e932fbd15f198892cdbd2a782b959d34be5d2850cdf
-releases=[{"tag_name":"v1.1.0","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/t2ym5u/letterpyramid.koplugin/releases/download/v1.1.0/letterpyramid.koplugin.zip","size":342829,"digest":"sha256:009596cdc70c2a09b258cbe0b327cabdbedb2fe3053075a9bdb57d286829a2a7"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/t2ym5u/letterpyramid.koplugin/releases/download/v1.0.3/letterpyramid.koplugin.zip","size":336955,"digest":"sha256:7b26b4da13e70e1d69cfa9288c11e35d5e9883a031be7ed524f428f313e1cccf"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/t2ym5u/letterpyramid.koplugin/releases/download/v1.0.2/letterpyramid.koplugin.zip","size":331798,"digest":"sha256:5a148951bcb59662634ab140381aa0033955b5c014d9d826fea361c86a4729c3"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/t2ym5u/letterpyramid.koplugin/releases/download/v1.0.1/letterpyramid.koplugin.zip","size":329652,"digest":"sha256:f66d41093c2e6e9efb91d8fb78c5f6e55ee35520500ed3bb67608a2843c67e0f"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/t2ym5u/letterpyramid.koplugin/releases/download/v1.0.0/letterpyramid.koplugin.zip","size":327152,"digest":"sha256:1df579d48d92788643ead5931bac2cdbc97e0b47dd4ac9cb8684010dc3caeace"}],"name":"v1.0.0"}]
+release_notes_hash=ff77d038ac6ad0f18f53a9dd20f144d9d7151e84ef74af5a236850027598af12
+releases=[{"tag_name":"v1.2.4","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.2.4/letterpyramid.koplugin.zip","size":435058,"digest":"sha256:1110006a6555a1bb61d45e3673917e5da65b165b2104e007f7da30a5f1d85dcb"}],"name":"v1.2.4"},{"tag_name":"v1.2.3","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.2.3/letterpyramid.koplugin.zip","size":435114,"digest":"sha256:ef02ad670c537e1e6098b853ced29c653799759d6d705f62cdae88759ab09618"}],"name":"v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.2.2/letterpyramid.koplugin.zip","size":405586,"digest":"sha256:f6e55d76af2fa534790c57fd9c74c37d8b867936db70c8a08355723c55c1def5"}],"name":"v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.2.1/letterpyramid.koplugin.zip","size":402210,"digest":"sha256:6dde73758d519ef2752a5888b361fb953313f1da416271ec6ecf0462282a6b89"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.2.0/letterpyramid.koplugin.zip","size":398814,"digest":"sha256:210851d59b1cf4ae6b14df6961ba9ac9edd75c0ee9bf6e245124eca106fed137"}],"name":"v1.2.0"},{"tag_name":"v1.1.3","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.1.3/letterpyramid.koplugin.zip","size":364664,"digest":"sha256:5c6b201142f53c4b8d2c117b07831925d06ff61393ab5d48ff50aa605069b8eb"}],"name":"v1.1.3"},{"tag_name":"v1.1.2","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.1.2/letterpyramid.koplugin.zip","size":355150,"digest":"sha256:1484da96217023913581f5ea2b32a387fbb15326acb72f4cd9f82e9e300089a7"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.1.1/letterpyramid.koplugin.zip","size":354953,"digest":"sha256:576e627e5a34f0f35f7637ad41114e7f669c7bacd773dfa1d7876eb2bab14b29"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.1.0/letterpyramid.koplugin.zip","size":342829,"digest":"sha256:009596cdc70c2a09b258cbe0b327cabdbedb2fe3053075a9bdb57d286829a2a7"}],"name":"v1.1.0"},{"tag_name":"v1.0.3","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.0.3/letterpyramid.koplugin.zip","size":336955,"digest":"sha256:7b26b4da13e70e1d69cfa9288c11e35d5e9883a031be7ed524f428f313e1cccf"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.0.2/letterpyramid.koplugin.zip","size":331798,"digest":"sha256:5a148951bcb59662634ab140381aa0033955b5c014d9d826fea361c86a4729c3"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.0.1/letterpyramid.koplugin.zip","size":329652,"digest":"sha256:f66d41093c2e6e9efb91d8fb78c5f6e55ee35520500ed3bb67608a2843c67e0f"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"letterpyramid.koplugin.zip","url":"https://github.com/ko-toolbox/letterpyramid.koplugin/releases/download/v1.0.0/letterpyramid.koplugin.zip","size":327152,"digest":"sha256:1df579d48d92788643ead5931bac2cdbc97e0b47dd4ac9cb8684010dc3caeace"}],"name":"v1.0.0"}]
 source_type=release
 source_asset=letterpyramid.koplugin.zip
-size=342829
+size=435058

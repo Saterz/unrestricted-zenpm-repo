@@ -1,5 +1,7 @@
 # mosaic.koplugin
 
+[![Release](https://github.com/ko-toolbox/mosaic.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/mosaic.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/mosaic.koplugin?label=version)](https://github.com/ko-toolbox/mosaic.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Mosaic (Fill-a-Pix) puzzle plugin for [KOReader](https://github.com/koreader/koreader).
 
 ## Screenshot
@@ -15,6 +17,7 @@ The shaded cells form a picture.
 ## Features
 
 - **Four sizes** — 8×8, 10×10, 12×12, 15×15
+- **Hexagonal board** (option) — a number counts its cell and the six around it
 - **Three difficulty levels** — every puzzle has exactly one solution, proven
   by a logical solver at generation. Easy is solvable one clue at a time;
   Medium needs reasoning on two overlapping clues somewhere; Hard has fewer

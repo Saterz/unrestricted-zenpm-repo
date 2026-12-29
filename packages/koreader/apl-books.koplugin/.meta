@@ -1,0 +1,23 @@
+# Apl Books plugin for KOReader
+# https://github.com/KirillovDV/APL-Books
+# zenpm:auto-scraped
+id=apl-books
+name=Apl Books
+version=source
+description=A touch-first KOReader interface for e-ink readers. Library, reading themes, sleep screens and optional AI chat. English & Russian.
+author=KirillovDV
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/KirillovDV/APL-Books
+stars=1
+updated_at=2026-12-29T14:50:41Z
+prerelease_version=0.3.0-beta.1
+prerelease_published_at=2026-12-22T13:02:41Z
+readme_url=packages/koreader/apl-books.koplugin/README.md
+readme_hash=01982c8458d800687dc36d5c198586b24875d6f5
+prerelease_notes_url=packages/koreader/apl-books.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=efa1c178b59a65390a24fabd7160b5edd84ff1e10a8d43a25036d33d7103cec4
+releases=[{"tag_name":"v0.3.0-beta.1","assets":[{"name":"APL-Books.zip","url":"https://github.com/KirillovDV/APL-Books/releases/download/v0.3.0-beta.1/APL-Books.zip","size":9140263,"digest":"sha256:0abf3ed783f400bd62e86fbe45e0d47ca0fe128c1e5eac9f96668cadb97ac571"}],"name":"APL-Books 0.3.0-beta.1 · Public Beta","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/KirillovDV/APL-Books/zip/refs/heads/main

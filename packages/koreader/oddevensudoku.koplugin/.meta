@@ -1,0 +1,23 @@
+# Oddevensudoku plugin for KOReader
+# https://github.com/ko-toolbox/oddevensudoku.koplugin
+# zenpm:auto-scraped
+id=oddevensudoku
+name=Oddevensudoku
+version=1.0.4
+description=Sudoku where marked cells must hold an even or an odd digit, with fewer given digits. KOReader plugin.
+author=ko-toolbox
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/ko-toolbox/oddevensudoku.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T10:56:01Z
+readme_url=packages/koreader/oddevensudoku.koplugin/README.md
+readme_hash=42f240cc5f056d009a5244e804f28ca5f13434d4
+release_notes_url=packages/koreader/oddevensudoku.koplugin/RELEASE_NOTES.md
+release_notes_hash=58e989ce23fef84d6b3c0ae74ec756696edcaba410f85037b585d826114c0a0a
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"oddevensudoku.koplugin.zip","url":"https://github.com/ko-toolbox/oddevensudoku.koplugin/releases/download/v1.0.4/oddevensudoku.koplugin.zip","size":224695,"digest":"sha256:32550491c078b847994a282955a005e7233f120a846c9bd684292ee84bf1af44"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"oddevensudoku.koplugin.zip","url":"https://github.com/ko-toolbox/oddevensudoku.koplugin/releases/download/v1.0.3/oddevensudoku.koplugin.zip","size":179563,"digest":"sha256:37c2fc363b285f242bbc77f6e306cab03c49b1cfd7ae537f0d57fe9b8cf6518d"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"oddevensudoku.koplugin.zip","url":"https://github.com/ko-toolbox/oddevensudoku.koplugin/releases/download/v1.0.2/oddevensudoku.koplugin.zip","size":179206,"digest":"sha256:2a7e917054cf135e9c3a0840bcd8b69223571604f5ec114dd5c110d1b7b2a572"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"oddevensudoku.koplugin.zip","url":"https://github.com/ko-toolbox/oddevensudoku.koplugin/releases/download/v1.0.1/oddevensudoku.koplugin.zip","size":166406,"digest":"sha256:4d426f5b325a8c34d3ebe584e6466367285b3c4a5fa9248296dfbc660ca595f9"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"oddevensudoku.koplugin.zip","url":"https://github.com/ko-toolbox/oddevensudoku.koplugin/releases/download/v1.0.0/oddevensudoku.koplugin.zip","size":150562,"digest":"sha256:e18e55923ea6f864827d42677e660add4323e793521dab9e360f81ef178a0632"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=oddevensudoku.koplugin.zip
+size=224695

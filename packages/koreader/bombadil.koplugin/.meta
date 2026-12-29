@@ -1,0 +1,23 @@
+# Bombadil plugin for KOReader
+# https://github.com/papa-yoda/bombadil
+# zenpm:auto-scraped
+id=bombadil
+name=Bombadil
+version=koreader-v0.6.0
+description=Self-hosted reading tracker for books, progress, and highlights
+author=papa-yoda
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/papa-yoda/bombadil
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-07T05:46:44Z
+readme_url=packages/koreader/bombadil.koplugin/README.md
+readme_hash=01b22f9d493bcc45276b72b5a7daf5b89863c967
+release_notes_url=packages/koreader/bombadil.koplugin/RELEASE_NOTES.md
+release_notes_hash=f577db95c3b9476c7f5eb975c6115a997c452474013f206d7e2b7fe044c39c82
+releases=[{"tag_name":"koreader-v0.6.0","assets":[{"name":"readingtracker.koplugin.zip","url":"https://github.com/papa-yoda/bombadil/releases/download/koreader-v0.6.0/readingtracker.koplugin.zip","size":9889,"digest":"sha256:7157cb71ed751f7840fdba63321a99e4cb56341b68832af3b0c6b6fd29570c43"}],"name":"Bombadil for KOReader 0.6.0"},{"tag_name":"koreader-v0.5.0","assets":[{"name":"readingtracker.koplugin.zip","url":"https://github.com/papa-yoda/bombadil/releases/download/koreader-v0.5.0/readingtracker.koplugin.zip","size":9818,"digest":"sha256:8bc1caccf34aef4f655fddd610e7bfa3cb8f41eda74034c72cf9aab9f87756b7"}],"name":"Bombadil for KOReader 0.5.0"}]
+source_type=release
+source_asset=readingtracker.koplugin.zip
+size=9889

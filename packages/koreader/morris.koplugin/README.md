@@ -1,5 +1,7 @@
 # morris.koplugin
 
+[![Release](https://github.com/ko-toolbox/morris.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/morris.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/morris.koplugin?label=version)](https://github.com/ko-toolbox/morris.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 Nine Men's Morris (jeu du moulin, Mühle) for
 [KOReader](https://github.com/koreader/koreader): form mills and take your
 opponent's pieces, against the AI or a friend on the same device.

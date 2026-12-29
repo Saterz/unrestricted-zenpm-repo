@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"usbms.koplugin-v1.0.0.zip","url":"https://github.com/jtorregrosa/usbms.koplugin/releases/download/v1.0.0/usbms.koplugin-v1.0.0.zip","size":1168703,"digest":"sha256:ec9658d3093f49f026c86b98b971d0f63e2a375279aaba3a886013923d73e343"}],"name":"usbms.koplugin v1.0.0"}]
+}

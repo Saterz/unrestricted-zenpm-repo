@@ -1,0 +1,27 @@
+# Repouso plugin for KOReader
+# https://github.com/idontknowtocodeanything/repouso.koplugin
+# zenpm:auto-scraped
+id=repouso
+name=Repouso
+version=7.31.2
+description=Sleep screen and daily panel for KOReader, made for e-ink: agenda, weather, tasks, notes, news and books.
+author=idontknowtocodeanything
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/idontknowtocodeanything/repouso.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-25T13:38:18Z
+prerelease_version=1
+prerelease_published_at=2026-12-24T01:18:57Z
+readme_url=packages/koreader/repouso.koplugin/README.md
+readme_hash=1dd1250341f220763e6acec0aa719f9782d9d4f0
+release_notes_url=packages/koreader/repouso.koplugin/RELEASE_NOTES.md
+release_notes_hash=0b5677cacfb228233bd1aa8347c525d3ac689ed3b5f40538ffeb608dd9937f43
+prerelease_notes_url=packages/koreader/repouso.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=d16dc983e9d922a5ef4e5705d0a3f84609f4df5f5184c68b341d1617bb4148c4
+releases=[{"tag_name":"v7.31.2","assets":[{"name":"repouso.koplugin-7.31.2.zip","url":"https://github.com/idontknowtocodeanything/repouso.koplugin/releases/download/v7.31.2/repouso.koplugin-7.31.2.zip","size":1580863,"digest":"sha256:babe57307dfc0beb1156ec33661f0b0a9df2046cc68115ee8fd0e232148671ca"}],"name":"Repouso 7.31.2"},{"tag_name":"v7.31.1","assets":[{"name":"repouso.koplugin-7.31.1.zip","url":"https://github.com/idontknowtocodeanything/repouso.koplugin/releases/download/v7.31.1/repouso.koplugin-7.31.1.zip","size":1580351,"digest":"sha256:3181d1a7ab04a29ea1f076f360598f5ae7745935ccfe8ab90b16e63e7a481af1"}],"name":"Repouso 7.31.1"},{"tag_name":"v7.31","assets":[{"name":"repouso.koplugin-7.31.zip","url":"https://github.com/idontknowtocodeanything/repouso.koplugin/releases/download/v7.31/repouso.koplugin-7.31.zip","size":1589967,"digest":"sha256:02705f7e86bf48edefbf420ef257b5771f4cdccabca3d287f3fc579e38c19b77"}],"name":"Repouso 7.31"},{"tag_name":"v1","assets":[{"name":"repouso.koplugin-7.22.zip","url":"https://github.com/idontknowtocodeanything/repouso.koplugin/releases/download/v1/repouso.koplugin-7.22.zip","size":4261705,"digest":"sha256:2b6e4d91b3aa6a235172b1df2b95e18d931a03bba660bacb1eddbf469b2f114a"}],"name":"Repouso 1 (versão 7.22)","prerelease":true}]
+source_type=release
+source_asset=repouso.koplugin-7.31.2.zip
+size=1580863

@@ -1,0 +1,23 @@
+# Goodnightbook plugin for KOReader
+# https://github.com/WBlack79/goodnightbook.koplugin
+# zenpm:auto-scraped
+id=goodnightbook
+name=Goodnightbook
+version=1.1
+description=Themed, rotating "Closing Book…" messages for KOReader's SimpleUI plugin. 22+ book-series themes.
+author=WBlack79
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/WBlack79/goodnightbook.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T01:08:42Z
+readme_url=packages/koreader/goodnightbook.koplugin/README.md
+readme_hash=8164946f3afc7c35b525c190b404f6f34b9d402f
+release_notes_url=packages/koreader/goodnightbook.koplugin/RELEASE_NOTES.md
+release_notes_hash=dd7a006fe912179725bdcfa86458a1d08755d3965ab58fffe08df216ef570c5c
+releases=[{"tag_name":"1.1","assets":[{"name":"goodnightbook.koplugin.zip","url":"https://github.com/WBlack79/goodnightbook.koplugin/releases/download/1.1/goodnightbook.koplugin.zip","size":49838,"digest":"sha256:4a8bafcda27e3e0895bce3ea9617d1fb70a4b25de3a9f7e3b155c42eb0f5d4c1"}],"name":"v1.1"},{"tag_name":"1.0","assets":[{"name":"goodnightbook.koplugin.zip","url":"https://github.com/WBlack79/goodnightbook.koplugin/releases/download/1.0/goodnightbook.koplugin.zip","size":39547,"digest":"sha256:7ad4636d7dbe2f24d57f7e51debb2e982c66a733fec433a472e15012cb81b4c1"}],"name":"v1.0"}]
+source_type=release
+source_asset=goodnightbook.koplugin.zip
+size=49838

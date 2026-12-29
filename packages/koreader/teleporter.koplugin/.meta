@@ -1,0 +1,23 @@
+# Teleporter plugin for KOReader
+# https://github.com/evilpug/teleporter.koplugin
+# zenpm:auto-scraped
+id=teleporter
+name=Teleporter
+version=1.0.0
+description=TelePorter: send books to your e-reader via your own Telegram bot. KOReader plugin.
+author=evilpug
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/evilpug/teleporter.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T18:40:59Z
+readme_url=packages/koreader/teleporter.koplugin/README.md
+readme_hash=6bfb68bd7c2fac117d602cbeed65793d7f0afd896844371a7c1b06b633e2878f
+release_notes_url=packages/koreader/teleporter.koplugin/RELEASE_NOTES.md
+release_notes_hash=0bfd0a79e59d0df0472ffd6a2b41c4e025e5c0bbbbf171b3e95d24da5ca6238a
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"teleporter.koplugin.zip","url":"https://github.com/evilpug/teleporter.koplugin/releases/download/v1.0.0/teleporter.koplugin.zip","size":100020,"digest":"sha256:65179444f984218da3f58416c62b799cf5a2b82348bcd2e69bea500f3f65d31a"}],"name":"TelePorter v1.0.0"}]
+source_type=release
+source_asset=teleporter.koplugin.zip
+size=100020

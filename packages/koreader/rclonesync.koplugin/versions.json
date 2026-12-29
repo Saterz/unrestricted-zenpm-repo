@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"rclonesync.koplugin.zip","url":"https://github.com/FlorianSchroevers/rclonesync.koplugin/releases/download/v1.0.0/rclonesync.koplugin.zip","size":12124,"digest":"sha256:d036c1c2128cc5a7f0b0fcc5a239f205efbdfdf36deae4ea3622ebc6ecc1c511"}],"name":"rclone sync v1.0.0"}]
+}

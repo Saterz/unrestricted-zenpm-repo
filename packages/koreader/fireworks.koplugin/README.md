@@ -1,5 +1,7 @@
 # Fireworks — KOReader Plugin
 
+[![Release](https://github.com/ko-toolbox/fireworks.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/fireworks.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/fireworks.koplugin?label=version)](https://github.com/ko-toolbox/fireworks.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 > Cooperative hidden-hand card game (Feux d'artifice): build five fireworks
 > together while seeing every hand but your own. Pass the reader around for
 > 2-5 players, or play solo with computer teammates.

@@ -1,5 +1,7 @@
 # detective.koplugin
 
+[![Release](https://github.com/ko-toolbox/detective.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/detective.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/detective.koplugin?label=version)](https://github.com/ko-toolbox/detective.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Detective** (*Enquêtes*) for [KOReader](https://github.com/koreader/koreader):
 solo logic-deduction cases. Someone ate Napoleon's cheese — was it Mozart at
 the Louvre with the umbrella, or Marie Curie on the Great Wall with the
@@ -72,7 +74,7 @@ lay the reader in the middle of the table and investigate together.
 - **Show solution** fills the grid and closes the case.
 - Cases in French or English (*Language* setting, defaults to KOReader's
   language): in French about 330 crimes, 310 suspects, 200 places and 190
-  objects; in English about 90 crimes, 180 suspects, 116 places and 125
+  objects; in English about 360 crimes, 320 suspects, 180 places and 190
   objects; with a *Theme* setting (all, history, art, science, fiction,
   world) to pick which ones a case draws from.
   Interface in English, French, Spanish and German.

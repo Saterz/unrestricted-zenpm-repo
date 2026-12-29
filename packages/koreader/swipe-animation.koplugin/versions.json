@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v4.3.0-plugin-only.1","assets":[{"name":"Swipe_Animation_v4.3_Plugin_Only.zip","url":"https://github.com/ManXiangTAS/Swipe_Animation.koplugin/releases/download/v4.3.0-plugin-only.1/Swipe_Animation_v4.3_Plugin_Only.zip","size":37243,"digest":"sha256:1f9ffee2433f5cb4bcab354b5c03f565c73550f751e51d97bb946e477e783cd1"}],"name":"Swipe Animation v4.3 插件独立安装版（实验版）","prerelease":true}]
+}

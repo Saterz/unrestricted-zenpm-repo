@@ -1,3 +1,46 @@
+# v1.5.11 · 2026-12-01
+
+## VTerm 增强终端 v1.5.11
+
+### 本版改动
+- **代码重构**：单体 main.lua (4351 行) / vterm_view.lua (2045 行) 按职责拆成 8 个模块（终端运行时、UI、双语、IME 条带、输入沙箱、手势、共享常量）；对外方法集合与行为完全不变。
+- **启动提速**：2840 行自动化测试套件改为按需加载，正常启动零开销。
+- **修复**：提示符宽度学习未剥离 CSI 私有参数（`\27[?2004h`），导致输入命令被推到提示符右侧很远（大空格）；模拟器缺 `ls_utf8.sh` 时报「没有那个文件或目录」——现跳过注入。
+
+### 安装
+下载 `vterm.koplugin-v1.5.11.zip`，解压后把整个 `vterm.koplugin/` 放入 KOReader 插件目录（Kindle 为 `koreader/plugins/`），重启 KOReader。
+
+`:help` 文档未打进 zip（控制体积），需要时下载 `vimruntime.zip` 解压到插件目录。
+
+### 测试
+模拟器全模块语法 + 冒烟测试 10 项全绿；219 Voyage 实机启动无报错。
+
+### English
+Refactored the 4351-line monolith into focused modules with no behavior change; test suites now load on demand. Fixed command text appearing far right of the prompt (CSI private params in prompt-width learning) and a missing-file error on systems without `ls_utf8.sh`.
+
+# v1.5.10 · 2026-12-01
+
+v1.5.10 — fix candidate band overlapping keyboard function keys on repeated zh/en layout switches
+
+- Repeatedly switching Chinese/English keyboard layouts could make the pinyin
+  candidate band slide down over the soft keyboard's special function keys /
+  vterm's Esc-⇄ button bar. Root cause: every VirtualKeyboard:setKeyboardLayout
+  rebuilds the key layout (addKeys) and resets kb.dimen.y to 0 until the next
+  paint; the live imebar anchor provider is queried at exactly that moment, so
+  the keyboard clamp and button-bar scan were skipped and the band bottom was
+  over-computed by one inner padding (+22px on a Voyage), pushing the band into
+  the function-key row.
+- The band bottom now falls back to (screen height - keyboard height) when
+  kb.dimen.y is not yet valid, so the rect stays identical during a switch.
+- Added a liveness guard so a stale VTermView left behind by
+  InputDialog:reinit can no longer re-register or unregister the live view's
+  global imebar anchor from late retry timers.
+- Regression: suite14 A2d asserts the band bottom is unchanged with kb.dimen.y=0.
+
+安装: 解压 zip 得 vterm.koplugin/, 放入 koreader/plugins/ 覆盖旧版, 重启 KOReader。
+配合 imebar.koplugin v0.6.12+; 未装辣条时行为不变。
+vim :help 文档仍走单独的 vimruntime.zip 资产。
+
 # v1.5.9 · 2026-11-29
 
 v1.5.9 — IME preedit visible on reverse-video TUI inputs (pi agent)
@@ -57,48 +100,4 @@ Three real-device input fixes on top of the v1.5.6-line anchor integration:
 
 安装: 解压 zip 得 vterm.koplugin/, 放入 koreader/plugins/ 覆盖旧版, 重启 KOReader。
 需配合 imebar.koplugin v0.6.5+ 使用完整候选条体验; 未装辣条时行为不变。
-vim :help 文档仍走单独的 vimruntime.zip 资产。
-
-# v1.5.5 · 2026-11-21
-
-v1.5.5 — fix white screen on keyboard layout switch + disconnect notice + keepalive
-
-- White screen when switching keyboard layouts (zh/ja/en): native
-  setKeyboardLayout triggers InputDialog:reinit when the keyboard row count
-  changes. Reinit rebuilds the input widget but never reattached vt/screen/pty
-  to the new VTermView (only the keyboard-toggle and font-resize paths did).
-  paintTo then painted a white background and early-returned -> blank grid;
-  a title-bar full refresh brought the stale view back. Now the dialog's
-  onKeyboardHeightChanged is hooked to reattach the terminal state after reinit,
-  plus a guard so a view without screen paints nothing.
-- dbclient keepalive (-K 10): sleep/WiFi drops left a half-open TCP that looked
-  alive (typing went nowhere, screen frozen); dead sessions now close with a
-  'connection lost' notice instead of silently freezing.
-- VISUAL selection gray lightened by 1/3 toward white; passthrough preview
-  limited to printable ASCII so multibyte kana cannot corrupt preedit.
-
-安装: 解压 zip 得 vterm.koplugin/, 放入 koreader/plugins/ 覆盖旧版, 重启 KOReader。
-需配合 imebar.koplugin v0.6.4+ 使用完整候选条体验; 未装辣条时行为不变。
-vim :help 文档仍走单独的 vimruntime.zip 资产。
-
-# v1.5.4 · 2026-11-21
-
-v1.5.4 — fix cell.s FFI crash (tmux 'tp') + background rendering off, selection whitelisted
-
-Two follow-ups to v1.5.3's background rework, driven by real-device use:
-
-- v1.5.3's bce fix read cell.s on the FFI VTermScreenCell struct - there is no
-  such member (chars[] uint32 codepoints; the s seen in render code is a local
-  conversion). Any app emitting dark backgrounds (tmux status line, e.g. via
-  an alias like 'tp') crashed KOReader on the spot. Blank detection now uses
-  chars[0] == 0/32 with chars[1] == 0.
-- Background rendering is disabled entirely per user preference: gray
-  backgrounds from tmux/pi panels and status lines are pure noise on e-ink.
-  Only the local vim VISUAL selection (indexed 248 light gray) is whitelisted
-  so touch selection keeps its visual feedback; reverse (black-on-white) is
-  text semantics and stays. Restores white background everywhere else - the
-  bce gray blocks from v1.5.3's report are gone by construction.
-
-安装: 解压 zip 得 vterm.koplugin/, 放入 koreader/plugins/ 覆盖旧版, 重启 KOReader。
-需配合 imebar.koplugin v0.6.3+ 使用完整候选条体验; 未装辣条时行为不变。
 vim :help 文档仍走单独的 vimruntime.zip 资产。

@@ -1,70 +1,82 @@
-# Legado for KOReader
+# Legado Server for KOReader
 
-将 Legado 的书源、书架和阅读记录带到已越狱的 Kindle 上，并使用 KOReader 负责最终阅读。
+将 Legado 书源解析、正文缓存和 EPUB 生成放在服务端完成，通过 KOReader 插件同步到已越狱的 Kindle 上阅读。
 
-项目主要面向 Kindle Paperwhite 4，当前以文本小说为主。
+项目主要面向 Kindle Paperwhite 4，当前 Kindle 侧以文本书为主。
 
-## 功能特性
+## 仓库组成（Monorepo）
 
-- 从 Android Legado 备份包导入书源、书架和阅读记录。
-- 支持从 WebDAV 服务器浏览并直接导入备份 ZIP，无需手动拷贝文件。
-- 兼容普通书源和聚合书源，支持搜索、目录、登录、书源 Actions 和换源。
-- 书架提供全部、在读、未读、已读动态分类。
-- 支持上一章、下一章连续阅读，章节预加载和连载目录刷新。
-- 按需下载章节，也支持带进度的整本下载。
-- 清理章节 HTML 后交给 KOReader 排版。
-- 字体、字号、间距和其他阅读设置由 KOReader 管理。
-- 支持 emoji 回退字体。
+| 目录 | 说明 | 技术栈 |
+| --- | --- | --- |
+| `server/` | Legado Server 服务端，内嵌 `server/web/` WebUI 静态前端构建；自包含 Gradle 单模块工程与 Docker 构建上下文 | Kotlin / Ktor / SQLite、Astro + React |
+| `plugin/legado-server.koplugin/` | 运行在 Kindle KOReader 上的同步插件：配对、下载已上架 EPUB、双向阅读进度 | Lua（KOReader API） |
+| `extensions/chrome/` | 浏览器 Cookie 同步扩展原型（**当前尚未适配服务端会话/CSRF 鉴权与完整书源 ID，暂不可用**，见目录内 README） | Chrome Extension Manifest V3 |
+| `tools/backup-cli/` | Python 离线备份工具 `legado-backup`（包名 `legado_kindle`，基于早期设备端备份模型，独立于当前服务端主流程） | Python 标准库 |
+| `docs/` | 文档（`backup-format.md` 为当前服务端 Android 备份导入边界；`md3-llms.txt` 为 UI 设计参考） | Markdown |
+| `android-reference/` | 本地可选 clone 的 Android Legado 只读参照仓库（被 `.gitignore` 忽略，不参与构建） | — |
 
-Android 备份中的主题、字体、阅读界面设置和书架分组不会导入 Kindle。插件只提供 Android → Kindle 的导入，不提供 Kindle 端导出。
+## 构建和安装 Kindle 插件
 
-## 安装
-
-### 从源码构建
-
-在 Linux/macOS 环境准备 Python 3、`zip`、`msgfmt`、QuickJS 构建所需工具，以及 Kindle 使用的 ARM 交叉编译器，然后执行：
+在 Linux 或 macOS 环境准备 `zip` 和 `gettext`（`msgfmt`），然后执行：
 
 ```bash
-make plugin-zip
+make plugin-server-zip
 ```
 
-构建完成后会生成：
-
-```text
-dist/legado.koplugin.zip
-```
-
-### 安装到 Kindle
-
-将生成的 ZIP 复制到 Kindle 的 `/mnt/us/`，解压到 KOReader 的插件目录，并保持目录名为 `legado.koplugin`：
+构建完成后生成 `dist/legado-server.koplugin.zip`。将 ZIP 复制到 Kindle 的 `/mnt/us/`，解压到 KOReader 的插件目录：
 
 ```bash
 mkdir -p /mnt/us/koreader/plugins
-unzip -o /mnt/us/legado.koplugin.zip -d /mnt/us/koreader/plugins
+unzip -o /mnt/us/legado-server.koplugin.zip -d /mnt/us/koreader/plugins
 ```
 
-也可以直接将完整的 `legado.koplugin` 目录复制到：
+也可以直接将完整的 `plugin/legado-server.koplugin` 目录复制到 Kindle 的 `/mnt/us/koreader/plugins/legado-server.koplugin/`。重启 KOReader 后，在 Legado server 菜单中使用插件。
 
-```text
-/mnt/us/koreader/plugins/legado.koplugin/
+## 构建和运行服务端
+
+### Docker Compose（推荐）
+
+在私有环境文件（例如仓库根的 `.env`，已被 git 忽略，权限设为 `0600`）中设置至少 12 位的 `ENTRANCE_PASSWD`，然后执行：
+
+```bash
+# 构建并后台启动（发布端口见 server/compose.server.yml）
+make server-rebuild
+
+# 或使用 compose 直接命令
+docker compose --env-file .env -f server/compose.server.yml up -d --build
 ```
 
-重启 KOReader 后，在 `Legado` 菜单中使用插件。
+从仓库根执行 `make server-reload` / `make server-reload-web` 可进行宿主机增量编译并热替换容器内的 JAR。
 
-`server/` 是合并进来的 Legado Server 子树。构建该子树时，先进入 `server/`
-目录，再按其 README 使用 `./gradlew` 和 `npm --prefix web`。
+详细配置、环境变量、独立 JAR 打包与本地 `./gradlew` 运行方式见 [`server/README.md`](./server/README.md)。
 
-## 导入备份并开始阅读
+### 本地 Gradle 构建（JDK 21）
 
-1. 将 Android Legado 导出的备份 ZIP 复制到 Kindle。
-2. 打开 `Legado → Backup & restore → Import Android backup`。
-3. 导入完成后，从 `Legado bookshelf` 打开书籍。
-4. 选择书籍和章节即可阅读；阅读到章节末尾会自动进入下一章。
+```bash
+cd server
+./gradlew jar fatJar distZip
+# 产物位于 server/build/libs/ 与 server/build/distributions/
+```
 
-也可以从 WebDAV 服务器直接导入：在 `Legado → Backup & restore → WebDAV server settings` 填入服务器地址、用户名和应用密码（如坚果云的 WebDAV 密码），然后选择 `Import backup from WebDAV` 浏览服务器目录并选中备份 ZIP。配置保存在 Kindle 端，支持 HTTP Basic 认证和 HTTPS。
+## 使用流程
 
-需要登录或依赖浏览器验证的书源，功能取决于 Kindle 上可用的浏览器环境；文本内容会由 KOReader 打开和排版。
+1. 在 WebUI 的 Kindle 设备页创建设备配对码。
+2. 在 Kindle 的 KOReader 中打开 Legado server 菜单，完成配对。
+3. 在 WebUI 将书加入书架，等待服务端全本缓存完成并自动上架。
+4. Kindle 同步完成后，从我的书架打开书籍。
 
-## 相关项目
+## 离线备份检查工具（tools/backup-cli）
 
-- [legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)：Android 客户端及备份格式参考。
+`legado-backup` 是纯 Python 标准库实现的离线工具，与运行中的服务端和 KOReader 插件主流程相互独立。它基于早期「设备端五成员导入」模型：检查要求 5 个固定 JSON 成员齐全，`source-report` 统计的是 Python 参考引擎的子串规则能力（不执行规则，且把服务端实际支持的 XPath 和 JS 列为不支持），`materialize` 写出的本地状态目录当前也不被插件或服务端读取。当前服务端的备份导入规则见 [`docs/backup-format.md`](./docs/backup-format.md)。
+
+```bash
+python3 -m pip install --no-deps ./tools/backup-cli
+legado-backup --help
+
+# 或无需安装直接在 tools/backup-cli 目录运行
+cd tools/backup-cli && python3 -m legado_kindle --help
+```
+
+## 来源与许可
+
+服务端部分源自上游 [lukelzlz/legado-server](https://github.com/lukelzlz/legado-server)，遵循 `server/LICENSE`（GPLv3）及其原始版权声明。

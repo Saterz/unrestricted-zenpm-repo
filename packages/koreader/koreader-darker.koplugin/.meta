@@ -1,0 +1,23 @@
+# Koreader Darker plugin for KOReader
+# https://github.com/bkruggel/koreader-darker
+# zenpm:auto-scraped
+id=koreader-darker
+name=Koreader Darker
+version=1.0.0
+description=Android KOReader plugin extending screen brightness below 0 for OLED reading in total darkness
+author=bkruggel
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bkruggel/koreader-darker
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-11-29T19:07:10Z
+readme_url=packages/koreader/koreader-darker.koplugin/README.md
+readme_hash=dad2c002891441c6378abc29ce49158feafcca9e
+release_notes_url=packages/koreader/koreader-darker.koplugin/RELEASE_NOTES.md
+release_notes_hash=e7599e0a4ea779840385982030095849a7eea92d9626e26aa43ec8ab5d46138b
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"darker.koplugin.zip","url":"https://github.com/bkruggel/koreader-darker/releases/download/v1.0.0/darker.koplugin.zip","size":9814,"digest":"sha256:38f0f767c115c4e98268d80473e4dcdfff04c72fb0a95bdc0ee627b8cd9ae7b1"}],"name":"v1.0.0 — Initial Release"}]
+source_type=release
+source_asset=darker.koplugin.zip
+size=9814

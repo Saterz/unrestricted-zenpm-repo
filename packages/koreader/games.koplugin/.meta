@@ -1,0 +1,18 @@
+# Games plugin for KOReader
+# https://github.com/x1y9/games.koplugin
+# zenpm:auto-scraped
+id=games
+name=Games
+version=source
+description=KOReader game collection plugin
+author=x1y9
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/x1y9/games.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/games.koplugin/README.md
+readme_hash=a17753be0ac0ce706e27517c76509ed89615c53b
+source_type=source
+source_url=https://codeload.github.com/x1y9/games.koplugin/zip/refs/heads/main

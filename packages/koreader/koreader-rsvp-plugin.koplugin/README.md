@@ -6,7 +6,7 @@ A powerful RSVP (Rapid Serial Visual Presentation) plugin that enables speed rea
 
 - Tap-to-Launch RSVP: Tap directly on text to instantly start RSVP reading
 - Resume Reading: Automatically remembers your last reading position on each page
-- Flexible Speed Control: Adjustable reading speed from 50 to 1000 WPM
+- Flexible Speed Control: Any integer speed from 1 to 1000 WPM, with quick presets
 - Multi-Word Preview: Display multiple words simultaneously (1-10 words configurable)
 - Optimal View Point Alignment: Optionally anchor each word on a focus crosshair for faster fixation
 - Fixed-Width Display: Stable reading widget that doesn't "jump" between words
@@ -24,11 +24,19 @@ Reading at 400 words per minute
 
 ## Installation
 
-1. Run `make package` and extract `dist/fastreader.koplugin.zip` into KOReader's
-   `plugins/` directory. For a source installation, copy `main.lua`, `_meta.lua`
-   and the complete `fastreader/` directory into `plugins/fastreader.koplugin/`.
-2. Restart KOReader
-3. Enable the plugin in Settings → More Tools -> Plugins → FastReader
+Download `fastreader.koplugin.zip` from the [latest release][releases] and
+extract it into KOReader's `plugins/` directory. The archive already contains the
+`fastreader.koplugin/` folder.
+
+To install from Git, run this command from KOReader's `plugins/` directory:
+
+```sh
+git clone https://github.com/karpushchenko/fastreader.koplugin.git
+```
+
+Restart KOReader and enable FastReader in Settings → More Tools → Plugins.
+
+[releases]: https://github.com/karpushchenko/fastreader.koplugin/releases/latest
 
 ## Usage
 
@@ -66,7 +74,29 @@ Reading at 400 words per minute
 - **250 WPM**: Fast (experienced readers)
 - **300 WPM**: Very fast (advanced users)
 - **400 WPM**: Extreme (speed reading experts)
-- **500 WPM**: Ultra fast (maximum speed)
+- **500 WPM**: Ultra fast
+
+For a custom speed, open **RSVP Speed → Set speed… → Enter speed…** and type
+an exact value from 1 to 1000 WPM, then confirm and press **Apply**. You can also
+tap the number directly. Arrow buttons adjust by 1 WPM; holding an
+arrow adjusts by 25 WPM. The chosen value survives a restart.
+
+### E-ink screens
+
+FastReader uses KOReader's screen capability detection, including Android
+e-ink readers. Ordinary Android LCD/OLED devices retain all speed presets.
+On e-ink, presets above 250 WPM are hidden. To set 250 WPM or higher,
+choose **Test speed** to play a sample at the selected speed. Press
+**Keep this speed** within 10 seconds to save it. **Back** and the timeout
+return to the speed picker with that value ready to adjust.
+At 250 WPM or higher, playback shows a small warning at the top of the screen
+that leaves the reading widget and stop gestures available.
+
+Reports in [issue #5](https://github.com/karpushchenko/fastreader.koplugin/issues/5)
+confirm that stopping worked after the [refresh-setting workaround in #7](https://github.com/karpushchenko/fastreader.koplugin/issues/7),
+while words could remain unclear at 250 WPM or higher on a Kindle Paperwhite.
+Start at 200 WPM or lower and adjust for your screen. These controls do not
+increase the panel's physical refresh speed.
 
 ## Tips for Effective Speed Reading
 
@@ -93,6 +123,10 @@ Reading at 400 words per minute
 - Reduce preview word count if the interface feels slow
 - Lower the reading speed if words appear too quickly
 - Restart KOReader if the plugin becomes unresponsive
+- On e-ink, try 200 WPM or lower if words do not fully appear. For repeated
+  full-screen flashes, check KOReader's **Screen → E-ink settings → Full refresh
+  rate**. Disabling periodic full refresh was a reported workaround in #7;
+  it may increase ghosting and does not solve a panel's speed limit.
 
 ## Technical Details
 
@@ -112,10 +146,9 @@ MIT license and repository URL. KOReader uses the display metadata; ZenPM reads
 the literal version when identifying an installed plugin. A `-dev` suffix marks
 an unreleased development build.
 
-ZenPM's catalog metadata comes from its repository index. The plugin is already
-listed there as `koreader-rsvp-plugin`; adding fields locally does not publish a
-GitHub release or replace the catalog's source-package version. Release archives
-use a single `fastreader.koplugin/` directory with all runtime modules.
+ZenPM's catalog metadata comes from its repository index. The canonical
+repository is `karpushchenko/fastreader.koplugin`. Release archives use a single
+`fastreader.koplugin/` directory with all runtime modules.
 
 ## Contributing
 

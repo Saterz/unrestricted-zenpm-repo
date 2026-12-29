@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.1","assets":[{"name":"omarchy-theme.koplugin.zip","url":"https://github.com/Glitch-art/omarchy-koreader-theme/releases/download/v1.0.1/omarchy-theme.koplugin.zip","size":26573,"digest":"sha256:ea3458fa2286b53d4d7bf2af7398c37abb27128a8ed0a0ef4252e67081bb63ee"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"omarchy-theme.koplugin.zip","url":"https://github.com/Glitch-art/omarchy-koreader-theme/releases/download/v1.0.0/omarchy-theme.koplugin.zip","size":26507,"digest":"sha256:f0c87e5c7b391667a292fb6b6a34c20b0743304bc934fcdbc0faecb4c6e2844a"}],"name":"v1.0.0"}]
+}

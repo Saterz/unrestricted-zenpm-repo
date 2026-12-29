@@ -1,0 +1,18 @@
+# Kindle Complications plugin for KOReader
+# https://github.com/ashwinexe/kindle-complications
+# zenpm:auto-scraped
+id=kindle-complications
+name=Kindle Complications
+version=source
+description=Customisable e-ink home screens for KOReader on Kindle. Reading, weather, calendar and optional developer tiles.
+author=ashwinexe
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/ashwinexe/kindle-complications
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/kindle-complications.koplugin/README.md
+readme_hash=84174fd470672f937e7615283b3726aa5b7f3b86
+source_type=source
+source_url=https://codeload.github.com/ashwinexe/kindle-complications/zip/refs/heads/main

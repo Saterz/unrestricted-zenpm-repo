@@ -1,5 +1,7 @@
 # quickcalc.koplugin
 
+[![Release](https://github.com/ko-toolbox/quickcalc.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/quickcalc.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/quickcalc.koplugin?label=version)](https://github.com/ko-toolbox/quickcalc.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A calculator for [KOReader](https://github.com/koreader/koreader), with
 scientific keys, memory and history, plus fill-in forms for VAT and
 percentages, splitting a bill, and loans and savings.

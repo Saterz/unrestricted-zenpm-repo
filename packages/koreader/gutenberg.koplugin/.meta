@@ -1,0 +1,23 @@
+# Gutenberg plugin for KOReader
+# https://github.com/indicreader/gutenberg.koplugin
+# zenpm:auto-scraped
+id=gutenberg
+name=Gutenberg
+version=2.1.0
+description=Unlimited Library KOReader plugin (Kindle & Kobo) with 6 free global libraries, custom OPDS support, and SimpleUI integration.
+author=indicreader
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/indicreader/gutenberg.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-05T05:02:25Z
+readme_url=packages/koreader/gutenberg.koplugin/README.md
+readme_hash=a88a6360213476618e6fc89433f811e53a65b620
+release_notes_url=packages/koreader/gutenberg.koplugin/RELEASE_NOTES.md
+release_notes_hash=233d722600afce4f75ca88f0095a6e1d95e3c70a65d896f33c41eb8d830bd99d
+releases=[{"tag_name":"v2.1.0","assets":[{"name":"gutenberg.koplugin-v2.1.0.zip","url":"https://github.com/indicreader/gutenberg.koplugin/releases/download/v2.1.0/gutenberg.koplugin-v2.1.0.zip","size":13663,"digest":"sha256:4895a05aa090d670cbec0c0a8c28a88d3ecf6a0f89b4a780e2d54d4a6db325a5"}],"name":"Unlimited Library v2.1.0"}]
+source_type=release
+source_asset=gutenberg.koplugin-v2.1.0.zip
+size=13663

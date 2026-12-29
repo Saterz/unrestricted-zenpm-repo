@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"3.3.22","assets":[{"name":"Weatherdash-v3.3.22-koreader.koplugin.zip","url":"https://github.com/RC-APC/weatherdash.koplugin/releases/download/3.3.22/Weatherdash-v3.3.22-koreader.koplugin.zip","size":68084,"digest":"sha256:c6706f47f58f1505b21a03fc7b7d8da4749c54d8d3cc7682356529e690a50a46"}],"name":"Weatherdash。koplugin v3.3.22"}]
+}

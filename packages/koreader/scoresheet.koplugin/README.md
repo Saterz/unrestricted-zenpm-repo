@@ -1,5 +1,7 @@
 # scoresheet.koplugin
 
+[![Release](https://github.com/ko-toolbox/scoresheet.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/scoresheet.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/scoresheet.koplugin?label=version)](https://github.com/ko-toolbox/scoresheet.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Score sheets** (FR « Feuilles de score ») for [KOReader](https://github.com/koreader/koreader) — keep the score of the card and board games you play around a real table, with the e-reader as the score pad.
 
 ## Screenshot

@@ -1,6 +1,8 @@
 # pluginmanager.koplugin
 
-A plugin manager for [KOReader](https://github.com/koreader/koreader) that lets you install, update, and remove game plugins from the [koreader-plugins](https://github.com/t2ym5u/koreader-plugins) repository directly on your device — no computer required.
+[![Release](https://github.com/ko-toolbox/pluginmanager.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/pluginmanager.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/pluginmanager.koplugin?label=version)](https://github.com/ko-toolbox/pluginmanager.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
+A plugin manager for [KOReader](https://github.com/koreader/koreader) that lets you install, update, and remove game plugins from the [koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) repository directly on your device — no computer required.
 
 ## Features
 
@@ -24,6 +26,7 @@ A plugin manager for [KOReader](https://github.com/koreader/koreader) that lets 
 - **Categories** — the plugin list is split into sections (logic puzzles, sudoku, word games, board games…), with a category filter
 - **Restore previous version** — an update keeps the version it replaced, one tap brings it back
 - **Integrity check** — every download is checked against the plugin list's SHA-256, and every `.lua` must compile, before anything is installed
+- **Checked connections** — downloads only come from GitHub, over HTTPS, with the server's certificate checked against KOReader's own CA list: another network cannot answer in GitHub's place
 - **One download per plugin** — each plugin is installed from the ready zip the repository publishes for it, instead of file by file (much faster on a slow reader)
 - **Progress and Stop** — a bulk run shows one progress window (*12/110 · Boggle*) with a **Stop** button, and keeps the reader awake until it is done
 - **Minimum KOReader version** — a plugin that needs a newer KOReader is flagged, asks before installing, and is skipped by bulk updates
@@ -96,6 +99,16 @@ listed in `manifest.json`, or an entry inside a downloaded archive, names where
 it wants to land, and one naming a place outside the plugin's own directory is
 refused rather than written. The same check covers deletion, so a plugin entry
 can neither escape the plugins folder nor remove anything beside it.
+
+### Checked connections
+
+Every download goes through `tls.lua`:
+
+- **Allowed addresses only**: `https://` on `raw.githubusercontent.com`, `github.com`, `codeload.github.com`, `api.github.com` or `objects.githubusercontent.com`. Anything else (plain `http`, another host, a `user@host` or `host:port` form) is refused before any request is sent.
+- **Certificates checked** against the CA list KOReader ships (`data/ca-bundle.crt`, since mid-2026), or the system's. Up to 1.7.7 certificates were not checked at all, so anyone on the same Wi-Fi could have served a forged plugin list with matching files and hashes.
+- **Host name checked**: KOReader's LuaSec does it itself from its October 2026 builds on; on older ones (v2026.07.2 among them) Plugin Manager checks that the certificate names the host of each connection, redirects included.
+- A refused connection says why: a server that is not the expected one, or a certificate that could not be checked (most often a wrong date on the reader).
+- On a KOReader with no CA list at all, downloads still work, unchecked, as before.
 
 ### Installing safely: staging, compile check, SHA-256
 
@@ -172,6 +185,12 @@ files in `koreader/patches/` that KOReader applies at startup (see
 of this plugin manages `.koplugin` plugins, and the same feature
 [appstore.koplugin](https://github.com/omer-faruq/appstore.koplugin) offers.
 
+- **Collection patches** lists every patch of the repositories the plugin
+  list names (`patch_repos` in `manifest.json`: `ko-toolbox/koreader-user-patches`),
+  each tagged **Installed** or **Update available**, with **Update N
+  patches** on top when some are out of date. A patch on the device is
+  compared with the repository's by content (git blob SHA), so one copied by
+  hand is recognised too. Tap a patch to install or update it.
 - **Discover patches…** searches GitHub for repositories tagged
   `koreader-user-patch`, merged with a name/description fallback search (same
   two-query strategy as Discover plugins), since plenty of real patch
@@ -181,7 +200,7 @@ of this plugin manages `.koplugin` plugins, and the same feature
   **Install**, **README…**, or **Install all N patches…** for the whole
   repository at once.
 - Type `user:NAME` in the search box to list one GitHub account's patch
-  repositories instead (e.g. `user:t2ym5u`), the same way Discover plugins
+  repositories instead (e.g. `user:ko-toolbox`), the same way Discover plugins
   does for `.koplugin` repositories. A repository is listed when it carries
   the `koreader-user-patch` topic, has "patch" in its name, or a description
   mentioning both KOReader and patches. Listing an account costs one request
@@ -194,8 +213,9 @@ of this plugin manages `.koplugin` plugins, and the same feature
   **Disable**/**Enable** renames the file to/from `<name>.lua.disabled` —
   KOReader's loader still matches the numbered prefix but skips anything not
   ending in `.lua`, so the patch stops running without being deleted.
-- Patches carry no version metadata, so update checks compare the file's
-  GitHub blob SHA against the one recorded at install time, rather than a
+- Patches carry no version metadata, so update checks compare GitHub's blob
+  SHA of the file with the one of the copy on the device (or, where that
+  cannot be computed, the one recorded at install time), rather than a
   version number.
 - **Enable/Disable all patches** toggles KOReader's own global patch switch
   (the same one behind `patches/.patches_disabled`), independent of any
@@ -231,7 +251,7 @@ koreader-plugins repository, which `update_manifest.py` copies into
 `manifest.json`:
 
 ```json
-"patch_repos": ["t2ym5u/koreader-user-patches"]
+"patch_repos": ["ko-toolbox/koreader-user-patches"]
 ```
 
 ## Configuration (optional GitHub token)
@@ -257,7 +277,7 @@ Use a **classic** token (Settings → Developer settings → Personal access tok
 ## Requirements
 
 - KOReader with network access (Wi-Fi or mobile data)
-- `ssl.https` and `ltn12` (bundled with KOReader on all supported devices)
+- `ssl.https` and `ltn12` (bundled with KOReader on all supported devices); KOReader's CA list (`data/ca-bundle.crt`, shipped since mid-2026) for checked connections
 - `rapidjson` for JSON parsing (bundled with KOReader)
 - `ffi/archiver` for extracting plugin zips and Discover's zip downloads (bundled with KOReader)
 

@@ -1,3 +1,37 @@
+# v2.2.17 · 2026-12-06
+
+New
+
+Everything OrbitShelf saves now lives in its own folder (koreader/settings/orbitshelf/) instead of KOReader's settings file. Big libraries no longer bloat that file or cause hangs when it saves. Each BookOrbit library gets its own folder and follows it if you rename the library.
+
+Book popups show the cover, year, format, size and a short description. There's an optional faded "cover across the top" look in Settings › Look › Book Sheet Cover.
+
+The Book Page shows every genre now. Tap one to open its shelf. (Only if opened inside BookShelf)
+
+Genre pills follow your Popup Style (Standard, Rainbow or Solid).
+
+Popups lost the extra Cancel button. Tap ✕ or anywhere outside to close.
+
+Opening the Book Page or Stats from inside a book flashes cleanly, and the back button shows the book's name.
+
+Español
+
+Side Panel: settings got a makeover and there's a gear at the bottom right to open them. It also has a Refresh Lists Now button, and it no longer freezes while it waits for BookOrbit.
+
+Fixes
+
+Genres come from BookOrbit first, so tag and genre edits you make there show up.
+
+Downloads started with Wi-Fi off now wait for the network instead of failing.
+
+BookOrbit collections no longer vanish from the Side Panel after a failed refresh.
+
+Going back to an older OrbitShelf keeps your settings.
+
+# v2.2.16 · 2026-11-29
+
+**2.2.16:** Translations (Português (Brasil), a Tamil draft) with Language and Translation Diagnostics; gestures for Reading Stats and All Time (this device or BookOrbit); the hero's Manage Downloads and Book Icon Opens; Bulk Download / Remove's new picker (Two columns, Detailed, Covers; From / Sort / View); Edit Cards with presets and a book's own stats rows; Get Setup reworked; Side Panel / Reading Log / Quick Shelf work with Use BookOrbit off; saved BookOrbit stats open at once and refresh in the background; the stats tiles sized to fit, with friendlier device names. Tested as 2.2.1–2.2.16. Nothing you set is changed by the update.
+
 # v2.2.0 · 2026-11-26
 
 ## 2.2.0 (2026-11-26)
@@ -57,26 +91,3 @@ The big one since 2.0.2, tested on the Kobo as 2.1.7 to 2.1.37 (their notes are 
 - Waking to Simple UI's home (its Start With Home Screen) with Bookshelf left open closes Bookshelf under the home, so it no longer pops up by itself when Wi-Fi connects.
 - Fix: paging a series strip past the book shown jumped back to the books around it, so a long series' later books never showed.
 - Clean-up: the start-up environment lines (versions, patches, plugins) only with Diagnostics on; unused code removed.
-
-# v1.2.26 · 2026-11-11
-
-Spines need Bookshelf 6.4 (or its feat-588 test branch) — until 6.4 lands for everyone, Spines stay off on stock Bookshelf.
-
-1.2.26
-- Shelf > Mark Style for the Not On Device mark: Auto (the default) draws it black on a light cover corner and white on a dark one, with a thin outline in the other colour so it reads on a busy corner too; Badge puts it on a small round disc in Bookshelf's badge colours, like its page-count pill. Night mode keeps the contrast either way.
-
-1.2.25
-- Shelf > Mark Books Not On Device (off by default): BookOrbit's download mark on the bottom-left of a BookOrbit cover whose book isn't on the device; books on the device stay as they are. Covers view only.
-- Footer > Home Button (off by default): a house in the footer corner opposite the close X / hamburger, back to page 1. Home Goes To: This Shelf or a shelf you pick.
-
-# v1.2.24 · 2026-11-10
-
-1.2.24 — Extras menu: Bulk Download, Bulk Remove, Reading Status, Next In Series. Shelf filter (On Device / Not On Device). Download progress %.
-
-Bulk Download / Remove: hold a book, tap Bulk Download… or Bulk Remove…, tick books from that shelf (All, Same Series, Same Author or None). Downloads check size and free space first, then go one at a time. Off by default.
-Reading Status: set a book's BookOrbit status (Read, Reading, Want To Read …) from its hold menu. Off by default.
-Next In Series: finish a book and, back on the home screen, get asked whether to download the next one in the series. Off by default.
-Show On Device / Not On Device: a shelf can show only the books on the device, or only the ones that aren't.
-Download progress: big downloads show their % in the corner.
-
-Note: Spines (Series / Authors / Genres shelves as runs of book spines) needs Bookshelf 6.4 — on older Bookshelf everything works as before, the option just isn't there.

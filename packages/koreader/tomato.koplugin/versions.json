@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0-alpha.2","assets":[{"name":"tomato.koplugin-v0.1.0-alpha.2.zip","url":"https://github.com/finlater/tomato.koplugin/releases/download/v0.1.0-alpha.2/tomato.koplugin-v0.1.0-alpha.2.zip","size":78569,"digest":"sha256:d0db44fe3ee214bc049835d55e8ce1107dc2e4b4481f35c12fd011fd2b341552"}],"name":"番茄小说 v0.1.0-alpha.2","prerelease":true}]
+}

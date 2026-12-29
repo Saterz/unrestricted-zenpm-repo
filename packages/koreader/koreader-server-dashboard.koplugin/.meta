@@ -1,0 +1,18 @@
+# Koreader Server Dashboard plugin for KOReader
+# https://github.com/tedin7/koreader-server-dashboard
+# zenpm:auto-scraped
+id=koreader-server-dashboard
+name=Koreader Server Dashboard
+version=source
+description=Live Linux server dashboard for KOReader e-ink readers: flicker-free partial refresh, stays awake, your own numbers via JSON
+author=tedin7
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/tedin7/koreader-server-dashboard
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-server-dashboard.koplugin/README.md
+readme_hash=2230aa628801c46d73b70f25ba9ddc7598d3239d
+source_type=source
+source_url=https://codeload.github.com/tedin7/koreader-server-dashboard/zip/refs/heads/main

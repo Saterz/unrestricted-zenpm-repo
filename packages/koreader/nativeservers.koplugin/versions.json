@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"nativeservers.koplugin.zip","url":"https://github.com/fiksr/nativeservers.koplugin/releases/download/v1.0.0/nativeservers.koplugin.zip","size":17176,"digest":"sha256:defa851316fdca9a91bdd6b7a418ea7cbdb9fbc8c30b489b9fd44e2a3aac5cfd"}],"name":"v1.0.0 - Initial Community Release"}]
+}

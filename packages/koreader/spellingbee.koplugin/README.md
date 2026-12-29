@@ -1,5 +1,7 @@
 # spellingbee.koplugin
 
+[![Release](https://github.com/ko-toolbox/spellingbee.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/spellingbee.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/spellingbee.koplugin?label=version)](https://github.com/ko-toolbox/spellingbee.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Spelling Bee word game for [KOReader](https://github.com/koreader/koreader):
 seven letters in a honeycomb, as many words as you can find.
 

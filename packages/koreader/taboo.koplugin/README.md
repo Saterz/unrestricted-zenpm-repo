@@ -1,5 +1,7 @@
 # taboo.koplugin
 
+[![Release](https://github.com/ko-toolbox/taboo.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/taboo.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/taboo.koplugin?label=version)](https://github.com/ko-toolbox/taboo.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A **Forbidden Words** (FR « Mots interdits ») display plugin for [KOReader](https://github.com/koreader/koreader) — describe the word to your team without saying any of its forbidden words, around the table with your own card deck.
 
 ## Screenshot
@@ -89,7 +91,7 @@ game-common/     → alongside plugins/ (shared library)
 ## Development
 
 `taboo.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo.
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo.
 
 `taboo_cards_fr.lua` is the bundled deck. It is **generated** — do not edit it
 by hand, the next build would overwrite the change. The sources are

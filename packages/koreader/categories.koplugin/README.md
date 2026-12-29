@@ -1,5 +1,7 @@
 # categories.koplugin
 
+[![Release](https://github.com/ko-toolbox/categories.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/categories.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/categories.koplugin?label=version)](https://github.com/ko-toolbox/categories.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Categories** (French: *Petit Bac*) for [KOReader](https://github.com/koreader/koreader) — the classic pen-and-paper word game, with the e-reader drawing the letter, the categories and keeping the scores.
 
 ## Screenshot
@@ -37,7 +39,7 @@ New game · Language · Players · Categories (6–12) · Timer · Category pack
 ## Development
 
 `categories.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo. Game logic is in `game.lua` (no UI);
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo. Game logic is in `game.lua` (no UI);
 the categories are plain Lua tables in `content_fr.lua` / `content_en.lua`. Specs:
 
 ```

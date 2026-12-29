@@ -1,0 +1,23 @@
+# Smartchargelimit plugin for KOReader
+# https://github.com/athrvk/smartchargelimit.koplugin
+# zenpm:auto-scraped
+id=smartchargelimit
+name=Smartchargelimit
+version=0.2.1
+description=KOReader plugin for Kindle: battery charge limit that keeps the battery between 40% and 80% on USB and Qi / MagSafe charging stands. Includes an API for other plugins.
+author=athrvk
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/athrvk/smartchargelimit.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-29T11:08:07Z
+readme_url=packages/koreader/smartchargelimit.koplugin/README.md
+readme_hash=895ab077d58cc7a93aef67d1422ff2725be41372
+release_notes_url=packages/koreader/smartchargelimit.koplugin/RELEASE_NOTES.md
+release_notes_hash=d2a429169dec7d44313e5af36c9120594e3f789cbd424426a7c90e6e23cdb621
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"smartchargelimit.koplugin-v0.2.1.zip","url":"https://github.com/athrvk/smartchargelimit.koplugin/releases/download/v0.2.1/smartchargelimit.koplugin-v0.2.1.zip","size":32502,"digest":"sha256:78aaccdcc9e8c72e7ca9ca3489287ba6701346e69294268464ebc2eb1406b579"}],"name":"v0.2.1: switching it off works right away"},{"tag_name":"v0.2.0","assets":[{"name":"smartchargelimit.koplugin-v0.2.0.zip","url":"https://github.com/athrvk/smartchargelimit.koplugin/releases/download/v0.2.0/smartchargelimit.koplugin-v0.2.0.zip","size":31943,"digest":"sha256:1df4285b00263ab9a6eeef399de230181a94b358a779938952184a03163ea3e2"}],"name":"v0.2.0: the limit holds through sleep"},{"tag_name":"v0.1.1","assets":[{"name":"smartchargelimit.koplugin-v0.1.1.zip","url":"https://github.com/athrvk/smartchargelimit.koplugin/releases/download/v0.1.1/smartchargelimit.koplugin-v0.1.1.zip","size":30262,"digest":"sha256:fffc7512e5925709d55bf2bff9dc3ec87498c669165530ce7d7e7649d9e38430"}],"name":"v0.1.1: clearer menu"},{"tag_name":"v0.1.0","assets":[{"name":"smartchargelimit.koplugin-v0.1.0.zip","url":"https://github.com/athrvk/smartchargelimit.koplugin/releases/download/v0.1.0/smartchargelimit.koplugin-v0.1.0.zip","size":29043,"digest":"sha256:36ff8204b1f791f995f122962a0c9eca2bbb98cadf8dc94060d66eccee148a9d"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=smartchargelimit.koplugin-v0.2.1.zip
+size=32502

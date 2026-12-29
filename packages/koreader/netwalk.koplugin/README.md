@@ -1,5 +1,7 @@
 # netwalk.koplugin
 
+[![Release](https://github.com/ko-toolbox/netwalk.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/netwalk.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/netwalk.koplugin?label=version)](https://github.com/ko-toolbox/netwalk.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 Net (also known as NetWalk), after Simon Tatham's puzzle, for
 [KOReader](https://github.com/koreader/koreader).
 
@@ -18,6 +20,8 @@ the middle; tiles it reaches are drawn solid, the others hollow.
 ## Features
 
 - **Four sizes** — 5×5, 7×7, 9×9, 11×11
+- **Three boards** — square, square with connected edges (pipes may cross
+  the border and come back on the other side), and hexagonal tiles
 - **Unique solutions** — every puzzle has exactly one answer, proven by the
   generator's own solver before it is shown
 - **Three difficulty levels**, rated by the reasoning needed:

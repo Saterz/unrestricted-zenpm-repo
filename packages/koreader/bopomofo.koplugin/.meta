@@ -1,0 +1,23 @@
+# Bopomofo plugin for KOReader
+# https://github.com/aminztw/bopomofo.koplugin
+# zenpm:auto-scraped
+id=bopomofo
+name=Bopomofo
+version=2.0.3
+description=Offline Traditional Chinese Bopomofo (Zhuyin) keyboard / IME for KOReader (Kindle/Kobo/Android) | 離線中文注音輸入法虛擬鍵盤，內建 17 萬詞庫、繁簡切換與選字記憶
+author=aminztw
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/aminztw/bopomofo.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T02:16:22Z
+readme_url=packages/koreader/bopomofo.koplugin/README.md
+readme_hash=b2355fd533bf78c71054f87eade8e4ea0228995f
+release_notes_url=packages/koreader/bopomofo.koplugin/RELEASE_NOTES.md
+release_notes_hash=9d655ce9316eb28fe14d5919b55ceb334d17f197c99370b0357ad655450af1d4
+releases=[{"tag_name":"v2.0.3","assets":[{"name":"bopomofo.koplugin.zip","url":"https://github.com/aminztw/bopomofo.koplugin/releases/download/v2.0.3/bopomofo.koplugin.zip","size":6169779,"digest":"sha256:9d14b7a05dd0760e8ae5ccd5f9343e227a607d3008f9fda20b26a6f9087aeaad"}],"name":"v2.0.3"},{"tag_name":"v2.0.2","assets":[{"name":"bopomofo.koplugin.zip","url":"https://github.com/aminztw/bopomofo.koplugin/releases/download/v2.0.2/bopomofo.koplugin.zip","size":6169766,"digest":"sha256:e4089ef9eba11fff79a990b8b08e049186d9676ba960ff226429977adcb6a9fe"}],"name":"v2.0.2"},{"tag_name":"v2.0.1","assets":[{"name":"bopomofo.koplugin.zip","url":"https://github.com/aminztw/bopomofo.koplugin/releases/download/v2.0.1/bopomofo.koplugin.zip","size":6169502,"digest":"sha256:5ae1183df7f7c1d7e504741687d66bd3664bfd82c44bfe982bd23f41f6cb4265"}],"name":"v2.0.1"}]
+source_type=release
+source_asset=bopomofo.koplugin.zip
+size=6169779

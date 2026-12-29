@@ -1,5 +1,7 @@
 # pegsolitaire.koplugin
 
+[![Release](https://github.com/ko-toolbox/pegsolitaire.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/pegsolitaire.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/pegsolitaire.koplugin?label=version)](https://github.com/ko-toolbox/pegsolitaire.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Peg Solitaire** (FR « Solitaire à billes ») — the classic one-player board
 game for [KOReader](https://github.com/koreader/koreader): jump the pegs over
 each other until only one is left, in the goal hole.

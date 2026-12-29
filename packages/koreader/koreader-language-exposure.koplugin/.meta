@@ -1,0 +1,23 @@
+# Koreader Language Exposure plugin for KOReader
+# https://github.com/seanpatrickmay/koreader-language-exposure
+# zenpm:auto-scraped
+id=koreader-language-exposure
+name=Koreader Language Exposure
+version=0.1.0
+description=KOReader plugin that weaves French, Mandarin, German and Spanish words into the books you read. Offline by default.
+author=seanpatrickmay
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/seanpatrickmay/koreader-language-exposure
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T17:42:31Z
+readme_url=packages/koreader/koreader-language-exposure.koplugin/README.md
+readme_hash=cf8fd568c2ecb723f580676ba23110ba433d7b6c
+release_notes_url=packages/koreader/koreader-language-exposure.koplugin/RELEASE_NOTES.md
+release_notes_hash=342f4aaf0f7e747d05245ef00517e20fb364ea1c61c5521a48313415f0f8028a
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"languageexposure.koplugin-v0.1.0.zip","url":"https://github.com/seanpatrickmay/koreader-language-exposure/releases/download/v0.1.0/languageexposure.koplugin-v0.1.0.zip","size":248632,"digest":"sha256:630abf698beb15850daf1a23d8b862e8b76d03afa1d5fe86830d32c205bd04e6"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=languageexposure.koplugin-v0.1.0.zip
+size=248632

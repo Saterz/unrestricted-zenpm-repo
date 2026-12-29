@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1","assets":[{"name":"note-templates-v0.1.1.zip","url":"https://github.com/Kageetai/note-templates.koplugin/releases/download/v0.1.1/note-templates-v0.1.1.zip","size":7601,"digest":"sha256:17308a7bad74125327cc5a38b666372e6787ed5f73052ef16b8fbd3e79ab612d"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"note-templates-v0.1.0.zip","url":"https://github.com/Kageetai/note-templates.koplugin/releases/download/v0.1.0/note-templates-v0.1.0.zip","size":6944,"digest":"sha256:539c2989c07d64b85c22838da795aeda403e64bf5b5c006ec58fd2b4ce129bb8"}],"name":"v0.1.0"}]
+}

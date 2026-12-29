@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"languageexposure.koplugin-v0.1.0.zip","url":"https://github.com/seanpatrickmay/koreader-language-exposure/releases/download/v0.1.0/languageexposure.koplugin-v0.1.0.zip","size":248632,"digest":"sha256:630abf698beb15850daf1a23d8b862e8b76d03afa1d5fe86830d32c205bd04e6"}],"name":"v0.1.0"}]
+}

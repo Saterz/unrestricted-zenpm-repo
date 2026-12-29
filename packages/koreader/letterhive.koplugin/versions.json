@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1","assets":[{"name":"letterhive-v1.1.zip","url":"https://github.com/kovalama/letterhive.koplugin/releases/download/v1.1/letterhive-v1.1.zip","size":26577,"digest":"sha256:eaa8fccd7ef073de8be68721002b72450f62d61e86b185225cb4004ee5ac281a"}],"name":"v1.1"},{"tag_name":"v1.0.0","assets":[{"name":"letterhive.koplugin.zip","url":"https://github.com/kovalama/letterhive.koplugin/releases/download/v1.0.0/letterhive.koplugin.zip","size":22165,"digest":"sha256:c6fab3517f2be5b1e91afe04da2bfd36fba6e8e572840fc19fff5e097c05a02f"}],"name":"v1.0"}]
+}

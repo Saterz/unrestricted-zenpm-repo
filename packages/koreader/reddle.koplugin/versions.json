@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.0.1","assets":[{"name":"reddle.koplugin.zip","url":"https://github.com/DroidThug/reddle.koplugin/releases/download/v0.0.1/reddle.koplugin.zip","size":129539,"digest":"sha256:0df05c636afc00d717491e22dceb5d09c5ffd8683b684f0b1c5557e3f91a454e"}],"name":"v0.0.1"}]
+}

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0","assets":[{"name":"simplezoom.zip","url":"https://github.com/jopidovba-a11y/simplezoom.koplugin/releases/download/v1.0/simplezoom.zip","size":3454,"digest":"sha256:69bf6dccac5399a54ccf5437b94fadb93ccef7c789dc0e8ed2343a4453624f30"}],"name":"v1.0"}]
+}

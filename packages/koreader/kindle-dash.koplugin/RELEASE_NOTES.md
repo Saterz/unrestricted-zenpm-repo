@@ -1,0 +1,68 @@
+# v2.4.1 · 2026-12-22
+
+Fixes a fault that could make a Kindle stop answering, even to touch, while the dashboard was open on battery power.
+
+**Already using Kindle Dash?** Update the app on your computer, then tap the top of the Kindle's screen and choose **Update this plugin to 2.4.1**. Until then, keep the Kindle on its charger.
+
+**What was wrong**
+
+- The dashboard blocks the Kindle's screensaver. KOReader kept resetting the Kindle's sleep timer at the same time, which KOReader's own code warns can crash the Kindle's power service. The dashboard now tells KOReader to leave that timer alone.
+- After the Kindle had slept once, the dashboard no longer asked it to stay awake. It now asks again after every sleep and every few minutes.
+
+# New here?
+
+**1. Start the app on a computer**
+
+| Computer | Download |
+| --- | --- |
+| Mac with Apple silicon | [KindleDash-macOS-arm64.zip](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-macOS-arm64.zip) |
+| Windows 10 or 11 | [KindleDash-Windows-x64.exe](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Windows-x64.exe) |
+| Linux, Intel or AMD | [KindleDash-Linux-x64.tar.gz](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Linux-x64.tar.gz) |
+| Linux, 64-bit ARM such as a Raspberry Pi | [KindleDash-Linux-arm64.tar.gz](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Linux-arm64.tar.gz) |
+
+Intel Macs: [install from source](https://github.com/nileshkant/kindle-dash/blob/main/docs/DEPLOY.md#from-source).
+
+The app is not signed, so the first start needs one extra step. **Mac:** System Settings > Privacy & Security > Open Anyway. **Windows:** More info > Run anyway, then allow private networks. [More help](https://github.com/nileshkant/kindle-dash/blob/main/docs/DEPLOY.md#the-app)
+
+**2. Put the plugin on the Kindle**
+
+Download [KindleDash-Kindle.zip](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Kindle.zip), unzip it and copy the folder `kindledash.koplugin` into `koreader/plugins/`. You need [KOReader](https://koreader.rocks) on the Kindle. It finds the app on your Wi-Fi by itself.
+
+[Everything it does](https://github.com/nileshkant/kindle-dash#readme)
+
+# v2.4.0 · 2026-12-22
+
+The first release. Kindle Dash turns a jailbroken Kindle into a live desk display, and you can now install it without Python.
+
+**1. Start the app on a computer**
+
+| Computer | Download |
+| --- | --- |
+| Mac with Apple silicon | [KindleDash-macOS-arm64.zip](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-macOS-arm64.zip) |
+| Windows 10 or 11 | [KindleDash-Windows-x64.exe](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Windows-x64.exe) |
+| Linux, Intel or AMD | [KindleDash-Linux-x64.tar.gz](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Linux-x64.tar.gz) |
+| Linux, 64-bit ARM such as a Raspberry Pi | [KindleDash-Linux-arm64.tar.gz](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Linux-arm64.tar.gz) |
+
+Intel Macs: [install from source](https://github.com/nileshkant/kindle-dash/blob/main/docs/DEPLOY.md#from-source).
+
+The app is not signed, so the first start needs one extra step. **Mac:** System Settings > Privacy & Security > Open Anyway. **Windows:** More info > Run anyway, then allow private networks. [More help](https://github.com/nileshkant/kindle-dash/blob/main/docs/DEPLOY.md#the-app)
+
+**2. Put the plugin on the Kindle**
+
+Download [KindleDash-Kindle.zip](https://github.com/nileshkant/kindle-dash/releases/latest/download/KindleDash-Kindle.zip), unzip it and copy the folder `kindledash.koplugin` into `koreader/plugins/`. You need [KOReader](https://koreader.rocks) on the Kindle. It finds the app on your Wi-Fi by itself.
+
+**What it does**
+
+- Clock, weather, calendar, to-dos, habits, focus timer, markets, news, quotes and photos, drawn for e-ink
+- News with pictures, from any RSS feed, as a front page or one big story at a time
+- Hindi and other Indian scripts drawn correctly
+- Tick tasks on the Kindle or on your phone
+- Brightness from the web page, with a daily schedule
+- **Only my devices**: refuses everyone except you
+- Works without any API key. Add your own Unsplash or Pexels key on the web page for more photos
+
+**Good to know**
+
+- Google News feeds have no pictures in them. Most newspapers' own feeds do.
+- Made for the Paperwhite 3. Other models are scaled and have not been tested on real devices.
+- The apps are started and checked automatically on each system before they are published.

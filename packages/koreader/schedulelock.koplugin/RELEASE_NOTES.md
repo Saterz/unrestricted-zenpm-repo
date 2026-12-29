@@ -1,3 +1,11 @@
+# 0.9.1 · 2026-12-16
+
+Bug fix: fixed leftover dialog remnants on the screen after adding time from the lock screen
+- The screen now does one clean refresh after unlocking with the passcode, so no part of the passcode box, keyboard or menu stays behind
+- No extra refresh when the lock screen clears on its own, such as when the allowed hours open
+
+Install: download schedulelock.koplugin.zip below, copy the schedulelock.koplugin folder into KOReader's plugins folder, and restart. Already on v0.7 or later? Use Check For Update to install it from inside KOReader.
+
 # 0.9 · 2026-11-24
 
 New: Add time from the lock screen, per-day settings, and warnings for both limits
@@ -21,28 +29,3 @@ What's New:
 
 What's New:
 - 'Check For Update' now gives the option to download and install the new version directly from your reader.
-
-# 0.6 · 2026-11-21
-
-# Update
-Moved the placement of the menu to the parent Tools level. It is no longer hidden within the "more tools" section.
-
-## Install or update
-
-1. Download `schedulelock.koplugin.zip` from the Releases page and unzip it. You should have a folder named `schedulelock.koplugin`.
-2. Connect your e-reader to a computer with USB.
-3. Copy the whole `schedulelock.koplugin` folder into KOReader's `plugins` folder. When updating, replace the existing folder.
-4. Eject the device and restart KOReader.
-
-Your settings are kept when you update. To uninstall, delete the plugin folder (and `settings/schedulelock.lua` to remove your saved settings).
-
-# 0.5 · 2026-11-21
-
-## Install or update
-
-1. Download `schedulelock.koplugin.zip` from the Releases page and unzip it. You should have a folder named `schedulelock.koplugin`.
-2. Connect your e-reader to a computer with USB.
-3. Copy the whole `schedulelock.koplugin` folder into KOReader's `plugins` folder. When updating, replace the existing folder.
-4. Eject the device and restart KOReader.
-
-Your settings are kept when you update. To uninstall, delete the plugin folder (and `settings/schedulelock.lua` to remove your saved settings).

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1","assets":[{"name":"myexport.koplugin.zip","url":"https://github.com/Wolfazzo/myexport.koplugin/releases/download/v1.1/myexport.koplugin.zip","size":10124,"digest":"sha256:dfc578a3ddb2c06b0b9fc02d29bcfbb36a60dc9ce878cf22c594c2d5fe66b000"}],"name":"Myexport"}]
+}

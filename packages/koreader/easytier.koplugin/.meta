@@ -1,0 +1,18 @@
+# Easytier plugin for KOReader
+# https://github.com/Eslzzyl/easytier.koplugin
+# zenpm:auto-scraped
+id=easytier
+name=Easytier
+version=source
+description=
+author=Eslzzyl
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Eslzzyl/easytier.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/easytier.koplugin/README.md
+readme_hash=823f69653b8f90a2b328742466f88f5cdf4e6b7f
+source_type=source
+source_url=https://codeload.github.com/Eslzzyl/easytier.koplugin/zip/refs/heads/main

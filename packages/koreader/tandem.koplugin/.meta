@@ -1,0 +1,23 @@
+# Tandem plugin for KOReader
+# https://github.com/tymurb-pm/tandem.koplugin
+# zenpm:auto-scraped
+id=tandem
+name=Tandem
+version=0.9.0
+description=Your phone as a second screen for KOReader: read aloud in sync, type, see pictures in colour, highlight, and send books over Wi-Fi. No app needed. For Kobo and other e-readers.
+author=tymurb-pm
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/tymurb-pm/tandem.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T14:43:56Z
+readme_url=packages/koreader/tandem.koplugin/README.md
+readme_hash=49fd6ff5234c8e1fda6f6b55aa01d885dd933957
+release_notes_url=packages/koreader/tandem.koplugin/RELEASE_NOTES.md
+release_notes_hash=0c3019daaffb6da0278a2fe240700001737581577bb1fe706d23c25e42d24b1c
+releases=[{"tag_name":"v0.9.0","assets":[{"name":"tandem.koplugin.zip","url":"https://github.com/tymurb-pm/tandem.koplugin/releases/download/v0.9.0/tandem.koplugin.zip","size":51600,"digest":"sha256:f755ba432fde3e52e55ed295ce234938a7259423f293d54237840dbf19b868e5"}],"name":"Tandem 0.9.0"}]
+source_type=release
+source_asset=tandem.koplugin.zip
+size=51600

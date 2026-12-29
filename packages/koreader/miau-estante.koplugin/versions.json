@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.0.3","assets":[{"name":"Miau-Estante-2.0.3.zip","url":"https://github.com/claralimasilva/miau-estante.koplugin/releases/download/v2.0.3/Miau-Estante-2.0.3.zip","size":25600,"digest":"sha256:24b8dfc06a75f5796cd8b87f97277d2a060ad81b8b255cf5a23d6e8d8993fe7b"}],"name":"Miau Estante 2.0.3"}]
+}

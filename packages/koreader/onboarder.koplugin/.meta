@@ -1,0 +1,18 @@
+# Onboarder plugin for KOReader
+# https://github.com/SpeedGP/onboarder.koplugin
+# zenpm:auto-scraped
+id=onboarder
+name=Onboarder
+version=source
+description=
+author=SpeedGP
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SpeedGP/onboarder.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/onboarder.koplugin/README.md
+readme_hash=31f27511a288732f515fb147dd11e8a69bede12d
+source_type=source
+source_url=https://codeload.github.com/SpeedGP/onboarder.koplugin/zip/refs/heads/main

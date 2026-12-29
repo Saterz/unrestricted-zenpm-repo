@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"quickmenu_bookshelf.koplugin.zip","url":"https://github.com/Dukko/quickmenu_bookshelf.koplugin/releases/download/v1.0.0/quickmenu_bookshelf.koplugin.zip","size":2591,"digest":"sha256:193e64738328910c023795d7077d11b7f2fd3f14ddffafadb00b515e17314568"}],"name":"v1.0.0"}]
+}

@@ -1,0 +1,18 @@
+# Bigmereadstandby plugin for KOReader
+# https://github.com/katsukibtw/bigmereadstandby.koplugin
+# zenpm:auto-scraped
+id=bigmereadstandby
+name=Bigmereadstandby
+version=source
+description=Custom configurable standby screens for Bigme Read with KOReader plugin
+author=katsukibtw
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/katsukibtw/bigmereadstandby.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/bigmereadstandby.koplugin/README.md
+readme_hash=7a736aee619450e7ac1dc59d748e66a2040aeb7e
+source_type=source
+source_url=https://codeload.github.com/katsukibtw/bigmereadstandby.koplugin/zip/refs/heads/main

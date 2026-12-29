@@ -1,0 +1,23 @@
+# Touchlock plugin for KOReader
+# https://github.com/Craftwork2720/touchlock.koplugin
+# zenpm:auto-scraped
+id=touchlock
+name=Touchlock
+version=0.1.0
+description=Swipe-only mode for KOReader. Blocks all gestures except page turns.
+author=Craftwork2720
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Craftwork2720/touchlock.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-22T17:15:56Z
+readme_url=packages/koreader/touchlock.koplugin/README.md
+readme_hash=72b6416cfe031e65fb8a32bdfa15266ddb422b0e
+release_notes_url=packages/koreader/touchlock.koplugin/RELEASE_NOTES.md
+release_notes_hash=0bc6112a633cae672937f4fc87afb010837e2a6cf23e52f91159cb5b7b32112d
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"touchlock.koplugin.zip","url":"https://github.com/Craftwork2720/touchlock.koplugin/releases/download/v0.1.0/touchlock.koplugin.zip","size":17793,"digest":"sha256:2ef9ed1caf1f3155384d5b3b08552f1d98c4298e60f1077bd86450ea18ee4028"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=touchlock.koplugin.zip
+size=17793

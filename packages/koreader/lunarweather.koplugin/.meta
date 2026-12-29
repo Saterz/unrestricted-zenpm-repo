@@ -1,0 +1,22 @@
+# Lunarweather plugin for KOReader
+# https://github.com/hak2c/lunarweather.koplugin
+# zenpm:auto-scraped
+id=lunarweather
+name=Lunarweather
+version=1.2.0
+description=Calendar & Weather for KOReader: weather, Vietnamese lunar calendar, current book and sleep screen image
+author=hak2c
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/hak2c/lunarweather.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-10T07:59:22Z
+readme_url=packages/koreader/lunarweather.koplugin/README.md
+readme_hash=d373acadf9fc62236ae6c548f31b55819e1f7f45
+release_notes_url=packages/koreader/lunarweather.koplugin/RELEASE_NOTES.md
+release_notes_hash=9ef3691404407f5b202854ca751865b5d2999993da3727bcf130447c26cb6298
+releases=[{"tag_name":"v1.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/hak2c/lunarweather.koplugin/zipball/v1.2.0"}],"name":"v1.2.0"},{"tag_name":"v1.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/hak2c/lunarweather.koplugin/zipball/v1.1.1"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/hak2c/lunarweather.koplugin/zipball/v1.1.0"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/hak2c/lunarweather.koplugin/zipball/v1.0.1"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/hak2c/lunarweather.koplugin/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/hak2c/lunarweather.koplugin/zip/refs/heads/main

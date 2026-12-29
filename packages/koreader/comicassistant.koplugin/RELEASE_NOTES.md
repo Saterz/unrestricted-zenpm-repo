@@ -1,0 +1,34 @@
+# v1.1.0 · 2026-12-29
+
+## 漫画助手 v1.1.0
+
+- 修复 `activate_menu="swipe"`（顶部下滑呼出系统菜单）与插件全屏拖动手势的冲突：新增最高优先级 `comicassistant_menu_swipe` zone 直接调用原生 `ReaderMenu:onSwipeShowMenu`，并在 `onDragPan`/`onDragSwipe` 共用系统热区放行
+- 菜单整理：实时自动灰度强度/实时锐化强度紧随各自开关；右侧上/下拉合并为「右侧上/下拉：旋转屏幕」；子菜单设 `max_per_page=12` 全部一页显示
+- 阅读顺序菜单点击后保持打开（`keep_menu_open`）
+- 保留 v1.0.0 全部功能：实时灰度+锐化（C/NEON）、增强页 DocCache 缓存、去白边跨页拼接、右旋/缩放/拖动/底部下拉全刷
+
+### 安装
+下载 `comicassistant.koplugin-v1.1.0.zip`，解压到 `koreader/plugins/`（zip 内已含 comicassistant.koplugin 目录，不含说明图片），重启 KOReader。
+
+### English
+Fixes top-swipe system menu conflict when `activate_menu="swipe"`, merges rotation toggle, single-page submenu layout, keep-menu-open reading order toggle. Extract into koreader/plugins/ and restart KOReader.
+
+# v1.0.0 · 2026-12-29
+
+## 漫画助手 v1.0.0
+
+- 实时自动灰度（黑场校正，KCC autolevel + 暗部 8% 分位兜底），强度可调
+- 实时锐化（3x3 十字 unsharp，10 挡 50%–500%，默认 200%），C + NEON 原生加速并自动回落 Lua
+- 增强页直接缓存进 KOReader DocCache，翻回已读页免重算
+- 右侧上/下拉旋转、横屏双指缩放记忆、横屏单指拖动、屏幕下方 1/5 下拉（或慢拖）全刷
+- 捏合转横屏跨页拼接：逐像素扫描裁白边无缝合并，可选「从右往左（日漫）/从左往右」阅读顺序
+- 主菜单「工具 → 漫画助手」左侧复选框为总开关
+
+### 安装
+下载 `comicassistant.koplugin-v1.0.0.zip`，解压到 `koreader/plugins/`（zip 内已含 comicassistant.koplugin 目录），重启 KOReader。
+
+### 兼容
+KOReader v2026.07.2，Kobo Daylight (186) 实测；预编译 armv7_hardfp / armv7_softfp / x86_64 三套 ABI 原生库，自动选择。纯运行时实现，不修改系统文件。
+
+### English
+KOReader manga assistant: real-time auto gray + sharpening (C/NEON), enhanced-page DocCache cache, rotation/zoom/drag gestures, margin-cropped cross-page stitching with RTL/LTR reading order. Extract the zip into koreader/plugins/ and restart KOReader.

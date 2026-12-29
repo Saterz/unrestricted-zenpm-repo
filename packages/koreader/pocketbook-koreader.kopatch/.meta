@@ -1,0 +1,33 @@
+# Pocketbook.Koreader patch for KOReader
+# https://github.com/alefaraci/PocketBook.KOReader.patches
+# zenpm:auto-scraped
+id=pocketbook-koreader
+name=Pocketbook.Koreader
+version=source
+description=KOReader user patches for PocketBook: quiet book opening, clean book switch, dark mode at start, interface text size
+author=alefaraci
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/alefaraci/PocketBook.KOReader.patches
+stars=0
+updated_at=2026-12-29T15:17:29Z
+readme_url=packages/koreader/pocketbook-koreader.kopatch/README.md
+readme_hash=e985469b2cda157467bc3d4f2f3a88a7bf44ca43
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-pocketbook-book-switch.lua
+assets.0.url=https://raw.githubusercontent.com/alefaraci/PocketBook.KOReader.patches/main/2-pocketbook-book-switch.lua
+assets.0.size=5089
+assets.1.arch=any
+assets.1.asset=2-pocketbook-dark-mode.lua
+assets.1.url=https://raw.githubusercontent.com/alefaraci/PocketBook.KOReader.patches/main/2-pocketbook-dark-mode.lua
+assets.1.size=2489
+assets.2.arch=any
+assets.2.asset=2-pocketbook-no-opening-notice.lua
+assets.2.url=https://raw.githubusercontent.com/alefaraci/PocketBook.KOReader.patches/main/2-pocketbook-no-opening-notice.lua
+assets.2.size=5574
+assets.3.arch=any
+assets.3.asset=2-pocketbook-ui-text-size.lua
+assets.3.url=https://raw.githubusercontent.com/alefaraci/PocketBook.KOReader.patches/main/2-pocketbook-ui-text-size.lua
+assets.3.size=1797

@@ -1,0 +1,22 @@
+# Streaksleepscreen plugin for KOReader
+# https://github.com/dyoghenes/streaksleepscreen.koplugin
+# zenpm:auto-scraped
+id=streaksleepscreen
+name=Streaksleepscreen
+version=Main
+description=A separate KOReader plugin that overlays a past-seven-days reading streak meter on the current book cover.
+author=dyoghenes
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/dyoghenes/streaksleepscreen.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-10T11:43:14Z
+readme_url=packages/koreader/streaksleepscreen.koplugin/README.md
+readme_hash=88bb61d0fd985b018bac359e536a1408c43fcc0d
+release_notes_url=packages/koreader/streaksleepscreen.koplugin/RELEASE_NOTES.md
+release_notes_hash=ea3a623c9bec3c9e6c2cfecf9ea1031ee585dde40fd3f2b138cd7199112ac63a
+releases=[{"tag_name":"Main","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/dyoghenes/streaksleepscreen.koplugin/zipball/Main"}],"name":"v0.1"}]
+source_type=source
+source_url=https://codeload.github.com/dyoghenes/streaksleepscreen.koplugin/zip/refs/heads/main

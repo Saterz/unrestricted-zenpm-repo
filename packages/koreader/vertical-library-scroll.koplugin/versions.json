@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"vertical_library_scroll.koplugin-v1.0.0.zip","url":"https://github.com/nessnos/vertical_library_scroll.koplugin/releases/download/v1.0.0/vertical_library_scroll.koplugin-v1.0.0.zip","size":12225,"digest":"sha256:31bb7f2373e060e8b17cb8df39889cffc0db809758af52c9d794ee12e418ff57"}],"name":"Initial release"}]
+}

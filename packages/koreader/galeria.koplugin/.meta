@@ -1,0 +1,23 @@
+# Galeria plugin for KOReader
+# https://github.com/Daraul5/galeria
+# zenpm:auto-scraped
+id=galeria
+name=Galeria
+version=0.1.1
+description=A quiet corner for KOReader on Kindle: your pictures, framed and hung on a wall.
+author=Daraul5
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Daraul5/galeria
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T18:16:47Z
+readme_url=packages/koreader/galeria.koplugin/README.md
+readme_hash=9819787d51b7a8b3c020c18c66ffbcbf4b9cf147
+release_notes_url=packages/koreader/galeria.koplugin/RELEASE_NOTES.md
+release_notes_hash=cced622516f691ad948d0d354db59442b5f05fd47efcb546234b24df015a867b
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"galeria.koplugin-0.1.1.zip","url":"https://github.com/Daraul5/galeria/releases/download/v0.1.1/galeria.koplugin-0.1.1.zip","size":223950,"digest":"sha256:9e3ca72596a4605e204283c996a4b006fbb77634928014bfad8891897f8d7d66"}],"name":"Galería 0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"galeria.koplugin-0.1.0.zip","url":"https://github.com/Daraul5/galeria/releases/download/v0.1.0/galeria.koplugin-0.1.0.zip","size":223323,"digest":"sha256:a715b1ad5af4eafbcb21cf66ac797f9cd51fee358e472d3933aedf811dea360c"}],"name":"Galería 0.1.0"}]
+source_type=release
+source_asset=galeria.koplugin-0.1.1.zip
+size=223950

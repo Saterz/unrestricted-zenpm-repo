@@ -1,0 +1,23 @@
+# Welibgl plugin for KOReader
+# https://github.com/Pandipanda-afk/welibgl.koplugin
+# zenpm:auto-scraped
+id=welibgl
+name=Welibgl
+version=1.0.0
+description=A KOReader plugin for Welib.gl, a website where you can download ebooks for free
+author=Pandipanda-afk
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Pandipanda-afk/welibgl.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-15T09:16:31Z
+readme_url=packages/koreader/welibgl.koplugin/README.md
+readme_hash=be55d2c585ebb46c2c8190bf6a104e1285128e90
+release_notes_url=packages/koreader/welibgl.koplugin/RELEASE_NOTES.md
+release_notes_hash=4bfe690619b5a6066349e8faa4c8dda742698b202292d789e692b25ade8e7939
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"welibgl.koplugin.zip","url":"https://github.com/Pandipanda-afk/welibgl.koplugin/releases/download/v1.0.0/welibgl.koplugin.zip","size":6294,"digest":"sha256:7d3c7dac6ea0ac7a23b9385c8ae5f78b4d9596972e9d147a11558c70fda9ec2f"}],"name":"welibgl.koplugin - v1.0.0"}]
+source_type=release
+source_asset=welibgl.koplugin.zip
+size=6294

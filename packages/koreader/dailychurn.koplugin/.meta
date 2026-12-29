@@ -1,0 +1,18 @@
+# Dailychurn plugin for KOReader
+# https://github.com/VeryRandomness/dailychurn.koplugin
+# zenpm:auto-scraped
+id=dailychurn
+name=Dailychurn
+version=source
+description=Morning newspaper for KOReader, built on your own server
+author=VeryRandomness
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/VeryRandomness/dailychurn.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/dailychurn.koplugin/README.md
+readme_hash=c9586379b32e13e339c625dfe1eca2b2974e1a70
+source_type=source
+source_url=https://codeload.github.com/VeryRandomness/dailychurn.koplugin/zip/refs/heads/main

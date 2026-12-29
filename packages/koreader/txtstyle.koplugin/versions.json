@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.2.1","assets":[{"name":"txtstyle.koplugin.zip","url":"https://github.com/doudou-xsz/txtstyle.koplugin/releases/download/v1.2.1/txtstyle.koplugin.zip","size":38848,"digest":"sha256:af7e37140396b6a5e09dccad162d67042e0a9e3bea91908e9a9abe0231653be5"}],"name":"txtstyle.koplugin v1.2.1"},{"tag_name":"v1.1.0","assets":[{"name":"txtstyle.koplugin.zip","url":"https://github.com/doudou-xsz/txtstyle.koplugin/releases/download/v1.1.0/txtstyle.koplugin.zip","size":25888,"digest":"sha256:4a0a2f22f1e064411544572f24a65f2b3905e6916b02f0df8619f2787f466c3d"}],"name":"txtstyle.koplugin v1.1.0"}]
+}

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"ruledlines.koplugin-v1.0.0.zip","url":"https://github.com/k4ttitude/ruledlines.koplugin/releases/download/v1.0.0/ruledlines.koplugin-v1.0.0.zip","size":6975,"digest":"sha256:079b27bb336d3f2d785264cd8923686030c9377906799f03c757ad1a07c29dc9"}],"name":"v1.0.0"}]
+}

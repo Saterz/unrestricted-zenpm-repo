@@ -1,0 +1,25 @@
+# X Ray Story So Far Patch patch for KOReader
+# https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch
+# zenpm:auto-scraped
+id=x-ray-story-so-far-patch
+name=X Ray Story So Far Patch
+version=1.0.0
+description=KOReader user patch that adds a spoiler-free "Story So Far" AI recap to the X-Ray plugin, with no changes to the plugin's files
+author=Pepe-PL
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch
+stars=2
+updated_at=2026-12-29T15:17:29Z
+published_at=2026-12-08T07:25:41Z
+readme_url=packages/koreader/x-ray-story-so-far-patch.kopatch/README.md
+readme_hash=e8c898910808ea6bfe89c58d50c3d6724e9c7757
+release_notes_url=packages/koreader/x-ray-story-so-far-patch.kopatch/RELEASE_NOTES.md
+release_notes_hash=bd4bd6bcb0fbd11c7ecaed258d191111e5d5d2aca2e2ead71fb1d35499c2a75f
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"xray-story-so-far-v1.0.0.zip","url":"https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch/releases/download/v1.0.0/xray-story-so-far-v1.0.0.zip","size":37812,"digest":"sha256:a4a303b6dca73d61bd3a5015f8596c16ea9074f363b076302c122af9ab48f19b"}],"name":"v1.0.0 – Story So Far (AI Recap)"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-xray-story-so-far.lua
+assets.0.url=https://raw.githubusercontent.com/Pepe-PL/X-Ray_Story-So-Far-Patch/main/2-xray-story-so-far.lua
+assets.0.size=101721

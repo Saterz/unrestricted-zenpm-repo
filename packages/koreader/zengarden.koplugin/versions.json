@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"zengarden.koplugin.zip","url":"https://github.com/DeadlySunset/zengarden.koplugin/releases/download/v0.1.0/zengarden.koplugin.zip","size":4002347,"digest":"sha256:92d8a38997fb938c87e8f4ecc94e851e9d208cc0bb574b0cfc602b5eb8fad96a"}],"name":"Zen Garden v0.1.0"}]
+}

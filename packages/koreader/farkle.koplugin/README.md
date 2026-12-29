@@ -1,5 +1,7 @@
 # Farkle — KOReader Plugin
 
+[![Release](https://github.com/ko-toolbox/farkle.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/farkle.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/farkle.koplugin?label=version)](https://github.com/ko-toolbox/farkle.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 > Push-your-luck dice game to 10,000 points (Dix mille / 10000 in French).
 > Hotseat for 2-4 players, with computer opponents at three levels.
 

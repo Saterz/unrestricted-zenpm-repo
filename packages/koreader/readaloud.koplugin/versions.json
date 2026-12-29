@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"readaloud.koplugin.zip","url":"https://github.com/jgarcia24n/readaloud.koplugin/releases/download/v1.0.0/readaloud.koplugin.zip","size":49420,"digest":"sha256:8dff2fff5f4c0b6e103a9568fa01d51bbed5aed786fc26261922c53002b40372"}],"name":"v1.0.0 - Initial Release"}]
+}

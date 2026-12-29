@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"mangashelf.koplugin.zip","url":"https://github.com/shamirandres/mangashelf.koplugin/releases/download/v0.1.0/mangashelf.koplugin.zip","size":30359,"digest":"sha256:36a320e33223dc9765f3b2f0bc0305542b7f1b73a3a0692c7b975af235fa7ad9"}],"name":"v0.1.0"}]
+}

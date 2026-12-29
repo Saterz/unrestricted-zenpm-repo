@@ -1,5 +1,7 @@
 # mazeguide.koplugin
 
+[![Release](https://github.com/ko-toolbox/mazeguide.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/mazeguide.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/mazeguide.koplugin?label=version)](https://github.com/ko-toolbox/mazeguide.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Guide & Explorer** (*Le guide et l'explorateur*) is a cooperative maze game
 for [KOReader](https://github.com/koreader/koreader), played by two people
 with a reader each. The guide has the map; the explorer is lost inside and

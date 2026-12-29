@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"quotecraft.koplugin.zip","url":"https://github.com/fiksr/quotecraft.koplugin/releases/download/v1.0.0/quotecraft.koplugin.zip","size":10292,"digest":"sha256:1cdcac9fec21b1906bdd84fdbf961ba7c80c28d9ba7f4bed5300767912d91269"}],"name":"v1.0.0 - Initial Community Release"}]
+}

@@ -1,167 +1,154 @@
 # Paperknight
 
-**Offline chess training for e-ink readers.** Paperknight is a
-[KOReader](https://koreader.rocks) plugin that turns an e-reader into
-a chess trainer: rated tactics puzzles, Lichess studies, your own opening
-repertoire with spaced repetition, an analysis board and Stockfish, all on
-the e-ink screen and without a network connection.
+**An offline chess trainer for e-readers.** Paperknight is a
+[KOReader](https://koreader.rocks) plugin for Kindle, Kobo and PocketBook.
+Solve puzzles, drill your own openings, guess the moves of the masters and
+play Stockfish. It works offline and needs no account.
 
-It is designed for the **Kindle Paperwhite 2** and its 6" e-ink screen: the
-board is drawn and refreshed so that moves don't flash. It should run on any
-e-reader with KOReader (other Kindles, Kobo, PocketBook), but has only been
-tested on the Paperwhite 2: if you try it on another one,
-[say how it went](https://github.com/corentingi/paperknight/issues/new/choose).
+[Install](#install) · [Features](#features) · [Devices](docs/devices.md) ·
+[Project page](https://corentingi.github.io/paperknight/)
 
-| Puzzles | Studies | Openings |
+| Puzzles | Openings | Master games |
 |---|---|---|
-| ![A solved puzzle with its themes and rating change](docs/screenshots/puzzle.png) | ![A study chapter with its move list and comments](docs/screenshots/study.png) | ![The openings drill on a repertoire](docs/screenshots/openings.png) |
-| **Analysis board** | **Play** | **Master games** |
-| ![The analysis board with the opening named](docs/screenshots/analysis.png) | ![A game against Stockfish, as Black](docs/screenshots/play.png) | ![Guess the move in the Opera Game: Morphy's move found](docs/screenshots/games.png) |
-| **Puzzle stats** | **Night mode** | |
-| ![Results per puzzle theme](docs/screenshots/stats.png) | ![A puzzle in night mode](docs/screenshots/night.png) | |
+| ![A solved puzzle with its themes and rating change](docs/screenshots/puzzle.png) | ![The openings drill on a repertoire](docs/screenshots/openings.png) | ![Guess the move in the Opera Game: Morphy's move found](docs/screenshots/games.png) |
+| **Studies** | **Play** | **Analysis board** |
+| ![A study chapter with its move list and comments](docs/screenshots/study.png) | ![A game against Stockfish, as Black](docs/screenshots/play.png) | ![The analysis board with the opening named](docs/screenshots/analysis.png) |
+| **Puzzle stats** | **Night mode** | **Zen mode** |
+| ![Results per puzzle theme](docs/screenshots/stats.png) | ![A puzzle in night mode](docs/screenshots/night.png) | ![Zen mode, face to face with a clock](docs/screenshots/zen.png) |
 
 ## Features
 
-- **Puzzles** from the Lichess puzzle database, fully offline: a Glicko-2
-  rating, puzzles picked around your level, a theme filter (forks, mates in
-  2…), hints and solutions, and missed puzzles that come back after 3, 7
-  and 21 days. A stats page shows your rating over time and your results per theme, weakest first.
-  Like a puzzle to come back to it later, or open any puzzle of the pack by
-  its Lichess id.
-- **Studies**: any PGN or Lichess study, with chapters, variations,
-  comments, arrows and circles, interactive lessons, and a move list you can
-  tap to jump to a move.
-- **Openings**: drill your own repertoire (a PGN or a Lichess study) with
-  spaced repetition. New moves are shown first, then tested on the days
-  after; moves you know are played for you, and the trainer stops on what is
-  due.
-- **Analysis board**: play both sides, step through the line, set a position
-  from a FEN, save the line as a study, open the position on Lichess with a
-  phone (QR code), and see Stockfish's evaluation and best line.
-- **Play** against Stockfish (your side, its strength from 1350 Elo to full
-  strength, an optional clock), or two players face to face on one Kindle
-  (Black's pieces upside down). A game in progress comes back when you open
-  Play again; take back, resign, save it as a study, or analyse it.
-- **Master games**: guess the moves of 75 famous games, from the Immortal
-  Game (1851) to Ding – Gukesh (2024), women's world champions included. Moves as good as the master's count too
-  (judged by Stockfish beforehand: no engine needed), key moments are
-  announced, and your best score per game is kept.
-- **Opening names** ("C50 Italian Game") everywhere a line is played.
-- **Made for e-ink**: no flashing moves, a night mode, and links in
-  comments shown as QR codes to open on a phone.
+**Train**
 
-Everything runs on the device: no account, no tracking, no network needed
-once installed. In English and French (KOReader's language);
-[other languages](docs/translations.md) are welcome. A problem, or news of
-how it runs on your e-reader: *Settings… → Report a problem…*, or
-[an issue](https://github.com/corentingi/paperknight/issues/new/choose).
+- **Puzzles**: about 60,000 from Lichess, picked around your rating. Filter by
+  theme, ask for a hint. Missed puzzles come back after 3, 7 and 21 days.
+- **Openings**: drill your own repertoire (PGN or Lichess study) with spaced
+  repetition. The moves you know are played for you.
+- **Master games**: guess the moves of 75 famous games, from the Immortal
+  Game (1851) to Ding – Gukesh (2024). Moves as good as the master's count
+  too.
+- **Studies**: read any PGN or Lichess study, with variations, comments and
+  interactive lessons.
+- **Stats**: your puzzle rating over time and your results per theme.
+
+**Play and analyse**
+
+- **Play** Stockfish, from 1350 Elo to full strength, or a friend on the same
+  e-reader, with a clock if you want one. Zen mode shows only the board and
+  the clocks.
+- **Analysis board**: set a position from a FEN, see Stockfish's evaluation
+  and best line, save the line as a study, or open it on Lichess with a QR
+  code.
+
+**Made for e-ink**
+
+- Moves don't flash the screen.
+- Night mode.
+- Links in comments become QR codes to open on your phone.
+
+Paperknight is in English and French.
+[Other languages](docs/translations.md) are welcome.
+
+It doesn't play online. For games on Lichess, see
+[Ink Knight](https://github.com/beater-studios/ink_knight.koplugin).
+
+## Devices
+
+Paperknight is tested on a Kindle Paperwhite 3, and a user reports it works on a
+Kindle Scribe 2024. It should work on the other e-readers KOReader runs on.
+[The device list](docs/devices.md) has the details. If you try another one,
+[say how it went](https://github.com/corentingi/paperknight/issues/new/choose).
 
 ## Install
 
-You need an e-reader with [KOReader](https://koreader.rocks) installed (a
-jailbroken Kindle, a Kobo, a PocketBook…; tested on a Kindle Paperwhite 2
-with KOReader 2026.07). KOReader's folder is `koreader` at the root of a
-Kindle, `.adds/koreader` on a Kobo, `applications/koreader` on a PocketBook.
+You need [KOReader](https://koreader.rocks) on your e-reader.
 
-**Over USB** (no terminal needed):
+**From KOReader**, with the
+[App Store plugin](https://github.com/omer-faruq/appstore.koplugin):
+
+1. Search for `paperknight` and install it.
+2. In the download options, choose `paperknight-<version>-usb.zip`. It includes
+   the puzzles and Stockfish.
+3. Restart KOReader. Paperknight is in the **Tools** menu.
+
+If you chose *Direct download from repo* instead, open **Puzzles** and tap
+**Download** to get the puzzles.
+
+**Over USB:**
 
 1. Download `paperknight-<version>-usb.zip` from the
    [latest release](https://github.com/corentingi/paperknight/releases/latest).
-2. Unzip it, connect the e-reader over USB, and copy **what is inside** the
-   zip's `koreader` folder (`plugins`, `fonts`, `paperknight`) into the
-   device's KOReader folder. Don't replace that folder itself (on a Mac,
-   Finder would delete KOReader's own files).
-3. Restart KOReader: **Paperknight** is in the **Tools** menu (KOReader's
-   gesture settings can also open it with one tap, *Paperknight* action).
+2. Unzip it and connect the e-reader.
+3. Copy **what is inside** the zip's `koreader` folder into the device's
+   KOReader folder: `koreader` on a Kindle, `.adds/koreader` on a Kobo,
+   `applications/koreader` on a PocketBook. Don't replace the folder itself:
+   on a Mac, Finder would delete KOReader's files.
+4. Restart KOReader. Paperknight is in the **Tools** menu.
 
-The zip holds everything: the plugin, the puzzle pack, an emoji font and
-**Stockfish**, the engine behind the analysis board and *Play* against the
-engine (Stockfish 18 built for the Paperwhite 2's ARMv7 processor, about
-3 MB, [details](docs/stockfish.md); it should run on most ARMv7 e-readers,
-and the installer checks that it starts).
+The zip includes the puzzle pack and Stockfish for ARMv7 e-readers
+([details](docs/stockfish.md)).
 
-**In a terminal** on the e-reader (kterm or SSH; the installer finds
-KOReader on a Kindle, a Kobo or a PocketBook):
+**From a terminal** on the e-reader (kterm or SSH):
 
-    curl -fkL https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
+    curl -fkL https://corentingi.github.io/paperknight/install.sh | sh
 
-The installer shows what it will install and offers Stockfish. It checks
-every download before changing anything, and your own studies and
-repertoires are kept.
-
-**To update**, either way: **Settings… → Check for updates…** in Paperknight
-(Wi-Fi on). It lists what changed, downloads only that, and offers to
-restart KOReader. It runs the same installer, which you can also run again
-from a terminal.
-
-**Checked downloads**: the in-app update checks GitHub's certificate with
-KOReader's own certificate list, and the installer then checks every
-archive against the checksum it holds. A device whose `curl` is too old to
-check the certificate downloads the installer without that check, and the
-update says so ([ADR-0019](docs/adr/0019-in-app-update-runs-the-installer.md)).
-The terminal command above uses `curl -k` (no certificate check) so that it
-works everywhere; where the device's `curl` can check it, use KOReader's
-list instead, e.g. on a Kindle:
+It runs the latest release's installer. `-k` skips the certificate check so
+it works on any device. If your `curl` can check it, on a Kindle:
 
     curl -fL --cacert /mnt/us/koreader/data/ca-bundle.crt https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
 
-Or install over USB with a zip downloaded on your computer.
+The installer checks every download and keeps your studies and repertoires.
 
-**Your progress** (rating, puzzles to review, repertoires, games in
-progress) is copied once a day; *Settings… → Restore progress from its
-copy…* puts the copy back, and Paperknight offers it if the file is ever
-damaged.
+**Update:** *Settings… → Check for updates…* in Paperknight, with Wi-Fi
+on.
 
-**Your own studies and repertoires**: copy PGN files (for example a Lichess
-study exported as PGN) to `koreader/paperknight/studies/` or
-`koreader/paperknight/repertoires/` on the Kindle. See
+**Progress backup:** your progress is copied once a day. *Settings… → Restore
+progress from its copy…* puts it back.
+
+**Your own studies and repertoires:** copy PGN files to
+`koreader/paperknight/studies/` or `koreader/paperknight/repertoires/`. See
 [studies](docs/studies.md) and [openings](docs/openings.md).
+
+**Report a problem:** *Settings… → Report a problem…*, or
+[open an issue](https://github.com/corentingi/paperknight/issues/new/choose).
 
 ## Using it
 
-- The **home screen** lists the modes: Puzzles, Studies, Openings, Analysis
-  board, Play, Master games.
-- A tap on a screen's **title** opens the quick menu: frontlight, night
-  mode, switching mode, home.
-- **☰** (top left) has the actions of the screen you are on: themes and
-  stats for puzzles, chapters and *Flip board* for studies, *Save line as a
-  study* for the analysis board…
+- The **home screen** lists the modes.
+- Tap a screen's **title** for the quick menu: frontlight, night mode,
+  switch mode, home.
+- **☰** (top left) has the actions of the current screen.
 - The disc in the board's bottom-left corner shows whose move it is
   (○ White, ● Black).
 
 ## Development
 
-The plugin is Lua (KOReader's LuaJIT); the data packs are built by a Python
-pipeline; a headless desktop KOReader runs end-to-end tests.
+Lua plugin, a Python pipeline for the data packs, and headless KOReader
+end-to-end tests. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```sh
 make help          # list targets
-make check         # linters, unit tests (plugin + pipeline), installer tests, headless end-to-end scenarios
+make check         # linters and all tests
 make emulator      # the plugin in a desktop KOReader window
-make packs         # download the Lichess puzzle database (~300 MB, once) and build the puzzle pack
-make dist          # device files in build/dist/out: install.sh, one archive per part, a USB zip
+make packs         # build the puzzle pack (downloads ~300 MB once)
+make dist          # device files in build/dist/out
 ```
-
-`make dist` needs `PAPERKNIGHT_DIST_URL`, the address the files will be
-served from (set it in the environment or in a `local.mk` file).
-
-Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Path | What lives there |
 |---|---|
 | [`plugin/paperknight.koplugin/`](plugin/) | The KOReader plugin (Lua) |
-| [`pipeline/`](pipeline/) | Python tools that download public datasets and build the data packs |
-| [`tools/emulator/`](tools/emulator/) | The desktop KOReader that runs the end-to-end tests |
-| [`tools/dist/`](tools/dist/) | The installer, the release files and the Stockfish build |
-| [`docs/`](docs/) | [Architecture](docs/architecture.md), [development guide](docs/development.md), [releasing](docs/releasing.md), [e-ink refreshes](docs/eink-refresh.md), [decision records](docs/adr/), [roadmap](docs/roadmap.md) |
-| [`site/`](site/) | The project's web page (GitHub Pages) |
+| [`pipeline/`](pipeline/) | Python tools that build the data packs |
+| [`tools/emulator/`](tools/emulator/) | The desktop KOReader for end-to-end tests |
+| [`tools/dist/`](tools/dist/) | The installer, release files and Stockfish build |
+| [`docs/`](docs/) | [Devices](docs/devices.md), [architecture](docs/architecture.md), [development guide](docs/development.md), [releasing](docs/releasing.md), [e-ink refreshes](docs/eink-refresh.md), [decision records](docs/adr/), [roadmap](docs/roadmap.md) |
+| [`site/`](site/) | The project's web page |
 
 ## Credits and license
 
 Paperknight started as a fork of [Kochess](https://github.com/bateast/kochess)
 and uses [chess.lua](https://github.com/arizati/chess.lua). Puzzles and
 opening names come from [Lichess](https://lichess.org)'s open databases
-(CC0); the engine is [Stockfish](https://stockfishchess.org) (GPLv3). See
+(CC0). The engine is [Stockfish](https://stockfishchess.org) (GPLv3). See
 [`docs/credits.md`](docs/credits.md).
 
 GPL-3.0-or-later, see [`LICENSE`](LICENSE).

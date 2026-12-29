@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"squarechess.koplugin-1.0.0.zip","url":"https://github.com/chriotte/squarechess.koplugin/releases/download/v1.0.0/squarechess.koplugin-1.0.0.zip","size":4178428,"digest":"sha256:363c6297197c4e4ca205f7c079ea8a8b97d5476d0d3ee90e69b35a56d78976fc"}],"name":"Square Chess for KOReader 1.0.0"}]
+}

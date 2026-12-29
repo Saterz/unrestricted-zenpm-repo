@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"WiKOpedia-v1.1","assets":[{"name":"wikopedia_koplugin.zip","url":"https://github.com/critterforks/wiKOpedia.koplugin/releases/download/WiKOpedia-v1.1/wikopedia_koplugin.zip","size":79837,"digest":"sha256:a30d302a664dbe1301c7256af0deb27b9499ec46711bce2e2b9488e475713df0"}],"name":"WiKOpedia v1.1"},{"tag_name":"WiKOpedia-v1.0","assets":[{"name":"wikopedia_koplugin.zip","url":"https://github.com/critterforks/wiKOpedia.koplugin/releases/download/WiKOpedia-v1.0/wikopedia_koplugin.zip","size":75484,"digest":"sha256:fc67957b2acc6ed345540f0ba97e16467bf06a2d9e98be551389d8cb5474f1f2"}],"name":"WiKOpedia v1.0"}]
+}

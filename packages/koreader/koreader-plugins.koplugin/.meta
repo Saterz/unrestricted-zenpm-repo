@@ -1,0 +1,18 @@
+# Koreader Plugins plugin for KOReader
+# https://github.com/Jefik/koreader-plugins
+# zenpm:auto-scraped
+id=koreader-plugins
+name=Koreader Plugins
+version=source
+description=Small KOReader plugins: memory after dictionary popups, column spacing and automatic vertical reading for Japanese
+author=Jefik
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/Jefik/koreader-plugins
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-plugins.koplugin/README.md
+readme_hash=4a26dae95711e11d091d9ee39b0304c9ba8693ad
+source_type=source
+source_url=https://codeload.github.com/Jefik/koreader-plugins/zip/refs/heads/main

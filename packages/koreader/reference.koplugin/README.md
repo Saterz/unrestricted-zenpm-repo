@@ -1,5 +1,7 @@
 # reference.koplugin
 
+[![Release](https://github.com/ko-toolbox/reference.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/reference.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/reference.koplugin?label=version)](https://github.com/ko-toolbox/reference.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A pocket reference for [KOReader](https://github.com/koreader/koreader):
 periodic table, spelling and Greek alphabets, Morse code, number tables and
 an on-screen ruler. French name: **Aide-mémoire**.

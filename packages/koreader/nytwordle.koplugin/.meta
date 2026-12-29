@@ -1,0 +1,23 @@
+# Nytwordle plugin for KOReader
+# https://github.com/vaaski/nytwordle.koplugin
+# zenpm:auto-scraped
+id=nytwordle
+name=Nytwordle
+version=2.0.0
+description=KOReader plugin: NYT/Spiegel.de daily Wordle
+author=vaaski
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/vaaski/nytwordle.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-10-02T18:42:46Z
+readme_url=packages/koreader/nytwordle.koplugin/README.md
+readme_hash=cf2fcc66de56acbe766100fe03554d964a0a8d2a
+release_notes_url=packages/koreader/nytwordle.koplugin/RELEASE_NOTES.md
+release_notes_hash=eb7409718f3e9a772d01192334a61241f19a3320bee0e7bff1c6ace3fe484e3b
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"nytwordle.koplugin.zip","url":"https://github.com/vaaski/nytwordle.koplugin/releases/download/v2.0.0/nytwordle.koplugin.zip","size":176981,"digest":"sha256:7e6084623cdccb684e96685a0957be8617bc3ab031f636b07e93fb8b1eef2bc0"}],"name":"v2.0.0"},{"tag_name":"v1.2.1","assets":[{"name":"nytwordle.koplugin.zip","url":"https://github.com/vaaski/nytwordle.koplugin/releases/download/v1.2.1/nytwordle.koplugin.zip","size":172170,"digest":"sha256:2cae44cfadb6bf25c117c00a5024a46057e6c14abb45359e4ea598a4c846bde1"}],"name":"v1.2.1"}]
+source_type=release
+source_asset=nytwordle.koplugin.zip
+size=176981

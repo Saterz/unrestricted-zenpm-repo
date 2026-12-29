@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"yueyi.koplugin-v1.0.0.zip","url":"https://github.com/Yuki-1panda/yueyi.koplugin/releases/download/v1.0.0/yueyi.koplugin-v1.0.0.zip","size":100530,"digest":"sha256:89c1c887e4d52a059ae2fbe802e36ab5af8d72461229bfe6c28d93de6a952892"}],"name":"v1.0.0"}]
+}

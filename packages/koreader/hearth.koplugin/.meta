@@ -1,0 +1,23 @@
+# Hearth plugin for KOReader
+# https://github.com/Daraul5/hearth
+# zenpm:auto-scraped
+id=hearth
+name=Hearth
+version=1.0.1
+description=A cozy home screen for KOReader on Kindle: swipeable views with widgets.
+author=Daraul5
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Daraul5/hearth
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-14T03:53:37Z
+readme_url=packages/koreader/hearth.koplugin/README.md
+readme_hash=593f810941ef280deba945e2216824466761b4e8
+release_notes_url=packages/koreader/hearth.koplugin/RELEASE_NOTES.md
+release_notes_hash=5774f0ed1c128cb697cf0ed22af19e73e47a8dd34be6e5fcb4666cf13cca103b
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"hearth.koplugin-1.0.1.zip","url":"https://github.com/Daraul5/hearth/releases/download/v1.0.1/hearth.koplugin-1.0.1.zip","size":462636,"digest":"sha256:eac75a7becde7f21a6c94e894d7b131eb519ff1ce36004cbd4e4dbea574c57d6"}],"name":"Hearth 1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"hearth.koplugin-1.0.0.zip","url":"https://github.com/Daraul5/hearth/releases/download/v1.0.0/hearth.koplugin-1.0.0.zip","size":462256,"digest":"sha256:87cf52ea9141f1f07b3b28def641cdef893849af2fb71b6a33dd0e9380848b11"}],"name":"Hearth 1.0.0"}]
+source_type=release
+source_asset=hearth.koplugin-1.0.1.zip
+size=462636

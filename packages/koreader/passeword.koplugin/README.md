@@ -1,5 +1,7 @@
 # passeword.koplugin
 
+[![Release](https://github.com/ko-toolbox/passeword.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/passeword.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/passeword.koplugin?label=version)](https://github.com/ko-toolbox/passeword.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Pass the Word** (FR *Passe-mot*) — a word-guessing party game for four
 players around one [KOReader](https://github.com/koreader/koreader) device.
 Two teams of two: one player gives one-word clues, the partner guesses.

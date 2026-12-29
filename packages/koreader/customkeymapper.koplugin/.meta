@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=customkeymapper
 name=Customkeymapper
-version=2.2.5
+version=2.2.6
 description=KOReader plugin that maps an external USB HID page-turner/remote to actions on Kindle PW3
 author=Blithe-Chiang
 category=utility
@@ -11,12 +11,12 @@ platforms=koreader
 dependencies=
 source=https://github.com/Blithe-Chiang/customkeymapper.koplugin
 stars=0
-updated_at=2026-11-29T10:54:23Z
-published_at=2026-11-29T06:39:44Z
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-11-29T12:07:19Z
 readme_url=packages/koreader/customkeymapper.koplugin/README.md
-readme_hash=375f7f1bdd268a251d74aaaed5a33b828f6def1b
+readme_hash=dc7e329a330a5321839ee645d675f9d003bfdf6b
 release_notes_url=packages/koreader/customkeymapper.koplugin/RELEASE_NOTES.md
-release_notes_hash=7536fb62eb75a622351c26ce8cdded57a65f98c864985e9540b59f6fa541cf5a
-releases=[{"tag_name":"v2.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Blithe-Chiang/customkeymapper.koplugin/zipball/v2.2.5"}],"name":"v2.2.5 — 修复休眠/屏保事件"}]
+release_notes_hash=a8fb7e56fd3ee6a183e5b14d1dea0e7e4078c397aa17ea2125a0217fdbc581b3
+releases=[{"tag_name":"v2.2.6","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Blithe-Chiang/customkeymapper.koplugin/zipball/v2.2.6"}],"name":"v2.2.6 — 明确 MIT / GPL / AGPL 许可边界"},{"tag_name":"v2.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/Blithe-Chiang/customkeymapper.koplugin/zipball/v2.2.5"}],"name":"v2.2.5 — 修复休眠/屏保事件"}]
 source_type=source
 source_url=https://codeload.github.com/Blithe-Chiang/customkeymapper.koplugin/zip/refs/heads/main

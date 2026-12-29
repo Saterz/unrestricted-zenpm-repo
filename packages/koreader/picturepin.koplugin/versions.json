@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"latest","assets":[{"name":"picturepin.koplugin.zip","url":"https://github.com/rspilk/picturepin.koplugin/releases/download/latest/picturepin.koplugin.zip","size":17765,"digest":"sha256:d4df95bf594b32fffb4888be4de17f8f461ef1b3cf7e682f3cd40b6ea6237858"}],"name":"Latest build (v0.8.0)"}]
+}

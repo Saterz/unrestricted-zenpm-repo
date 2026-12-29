@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"0.1.1","assets":[{"name":"provider-wallabaghighlights.koplugin.zip","url":"https://github.com/agentoprimus/wallabag-highlights.koplugin/releases/download/0.1.1/provider-wallabaghighlights.koplugin.zip","size":9464,"digest":"sha256:3a0da0d4c7e80f075e6c10bcdd107197f883b2d3796f12c4fd5ba4dad87644cc"}],"name":"0.1.1"},{"tag_name":"0.1.0","assets":[{"name":"provider-wallabaghighlights.koplugin.zip","url":"https://github.com/agentoprimus/wallabag-highlights.koplugin/releases/download/0.1.0/provider-wallabaghighlights.koplugin.zip","size":9348,"digest":"sha256:31de32a065d082ac916104ae376bc1e61b2f8e0ccc0149847156008f25179a43"}],"name":"0.1.0"}]
+}

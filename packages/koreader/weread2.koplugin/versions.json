@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"weread.koplugin-v1.0.0.zip","url":"https://github.com/pengcw/weread2.koplugin/releases/download/v1.0.0/weread.koplugin-v1.0.0.zip","size":785185,"digest":"sha256:3a5ca8afa86ada2932cbd597ee03921106e55bd9754ca6fa3fd963633e69a803"}],"name":"Version 1.0.0"}]
+}

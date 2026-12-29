@@ -1,0 +1,23 @@
+# Irc plugin for KOReader
+# https://github.com/divelikeaphantom/irc.koplugin
+# zenpm:auto-scraped
+id=irc
+name=Irc
+version=0.2.0
+description=IRC KOReader Plugin.
+author=divelikeaphantom
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/divelikeaphantom/irc.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-11T14:56:08Z
+readme_url=packages/koreader/irc.koplugin/README.md
+readme_hash=736b5937ba5a4746e4992cdcde15adcfe3d1bb06
+release_notes_url=packages/koreader/irc.koplugin/RELEASE_NOTES.md
+release_notes_hash=b22a91fff264e35fa4060dacb15ed13fa41f811e0fd19ae1944a8dc7191d6a55
+releases=[{"tag_name":"0.2.0","assets":[{"name":"irc.koplugin.zip","url":"https://github.com/divelikeaphantom/irc.koplugin/releases/download/0.2.0/irc.koplugin.zip","size":21252,"digest":"sha256:ead011098a3f83405d7a3a2ac73ef8a9635a92f248e4d0864bc93178098410d1"}],"name":"IRC v0.2.0"},{"tag_name":"0.1.0","assets":[{"name":"irc.koplugin.zip","url":"https://github.com/divelikeaphantom/irc.koplugin/releases/download/0.1.0/irc.koplugin.zip","size":20415,"digest":"sha256:449171ca16fda4f65800ba1e76111fa54ebcdce7b341f07463c0525b413eec9f"}],"name":"IRC v0.1.0"}]
+source_type=release
+source_asset=irc.koplugin.zip
+size=21252

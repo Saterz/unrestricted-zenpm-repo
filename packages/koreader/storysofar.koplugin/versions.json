@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"storysofar.koplugin.zip","url":"https://github.com/heavybool/storysofar.koplugin/releases/download/v0.1.0/storysofar.koplugin.zip","size":18238,"digest":"sha256:062de3ca9f555744ffa836d8588549158878efb137ebd49846fcbcd2b7686442"}],"name":"First public release"},{"tag_name":"main","assets":[{"name":"story-so-far-for-duet.zip","url":"https://github.com/heavybool/storysofar.koplugin/releases/download/main/story-so-far-for-duet.zip","size":1100313,"digest":"sha256:9f82a5605aa8dd02e5d41e9c33a2c371d0e5bca8e8c79e81db8abe8ca8fbf4e0"}],"name":"V1"}]
+}

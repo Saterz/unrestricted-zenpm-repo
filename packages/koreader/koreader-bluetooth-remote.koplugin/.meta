@@ -1,0 +1,23 @@
+# Koreader Bluetooth Remote plugin for KOReader
+# https://github.com/MuazT/koreader-bluetooth-remote
+# zenpm:auto-scraped
+id=koreader-bluetooth-remote
+name=Koreader Bluetooth Remote
+version=1.1.0
+description=Bluetooth Remote for KOReader on MediaTek Kobos
+author=MuazT
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/MuazT/koreader-bluetooth-remote
+stars=3
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-24T18:51:09Z
+readme_url=packages/koreader/koreader-bluetooth-remote.koplugin/README.md
+readme_hash=011015199a46234735be76767815216646b49e20
+release_notes_url=packages/koreader/koreader-bluetooth-remote.koplugin/RELEASE_NOTES.md
+release_notes_hash=2518a4f1bb0f6e5ef9347960819d5dac0593387d3134b10dac36c40e05e7dc15
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"bluetoothremote.koplugin.zip","url":"https://github.com/MuazT/koreader-bluetooth-remote/releases/download/v1.1.0/bluetoothremote.koplugin.zip","size":28373,"digest":"sha256:4ca747fc938b0b4e1a4585e67fcd70ffd11db8c22c9d0b8779c368872e4f7d32"}],"name":"v1.1.0"},{"tag_name":"v1.0.0-beta","assets":[{"name":"bluetoothremote.koplugin.zip","url":"https://github.com/MuazT/koreader-bluetooth-remote/releases/download/v1.0.0-beta/bluetoothremote.koplugin.zip","size":24875,"digest":"sha256:d7d55ccf58c2314bfdf2ea68cba21bad9ec64cb26a89380bca633c4e6181395a"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=bluetoothremote.koplugin.zip
+size=28373

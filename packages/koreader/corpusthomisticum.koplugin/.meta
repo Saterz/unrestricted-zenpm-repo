@@ -1,0 +1,18 @@
+# Corpusthomisticum plugin for KOReader
+# https://github.com/jperon/corpusthomisticum.koplugin
+# zenpm:auto-scraped
+id=corpusthomisticum
+name=Corpusthomisticum
+version=source
+description=
+author=jperon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jperon/corpusthomisticum.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/corpusthomisticum.koplugin/README.md
+readme_hash=5aa629f64598919468e0c1177194406da1acd1a9
+source_type=source
+source_url=https://codeload.github.com/jperon/corpusthomisticum.koplugin/zip/refs/heads/master

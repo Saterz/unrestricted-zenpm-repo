@@ -1,0 +1,23 @@
+# Ink Transfer plugin for KOReader
+# https://github.com/Lrkes/ink-transfer.koplugin
+# zenpm:auto-scraped
+id=ink-transfer
+name=Ink Transfer
+version=1.0.9
+description=An on-demand local Wi-Fi file transfer and download helper for KOReader on Kindle.
+author=Lrkes
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Lrkes/ink-transfer.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-22T22:44:37Z
+readme_url=packages/koreader/ink-transfer.koplugin/README.md
+readme_hash=b2cff3acac67fe8b2de93198ebd652ed0aee820f
+release_notes_url=packages/koreader/ink-transfer.koplugin/RELEASE_NOTES.md
+release_notes_hash=f32fd5c6f97462bb1986e830c7850dd557f0c29d88df8d4a07b00457d18fb593
+releases=[{"tag_name":"v1.0.9","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.9/audiobookdownloader.koplugin.zip","size":4050123,"digest":"sha256:704ff4e23f5a20406ea7fba82373f33a5e575b65db14931c3ffd274c96190ee7"}],"name":"Ink Transfer v1.0.9 — active-download keepalive & one-click resume"},{"tag_name":"v1.0.8","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.8/audiobookdownloader.koplugin.zip","size":4048745,"digest":"sha256:5cfe540ddc1a7e78eab657f8aa515d3b3c63529d82509cd9d1583313d4c1168e"}],"name":"Ink Transfer v1.0.8 — speed + UX polish"},{"tag_name":"v1.0.7","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.7/audiobookdownloader.koplugin.zip","size":4047302,"digest":"sha256:d54895a6d6e44be474863f0291fa45fbc045305231aaf27c6e2a033d07620bc8"}],"name":"Ink Transfer v1.0.7 — speed optimizations"},{"tag_name":"v1.0.6","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.6/audiobookdownloader.koplugin.zip","size":4047694,"digest":"sha256:14e83994d5376bc503c7b8f38606ebed79710cacbed9851507dc21d2b2187c7a"}],"name":"Ink Transfer v1.0.6 — faster peer discovery on IPv4 Kindles"},{"tag_name":"v1.0.5","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.5/audiobookdownloader.koplugin.zip","size":4046124,"digest":"sha256:38640b88ce125bdfb5152220812ef6069bda4c28b4f02cee01c0a6fb17ce2630"}],"name":"Ink Transfer v1.0.5 — fix DHT peer discovery"},{"tag_name":"v1.0.4","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.4/audiobookdownloader.koplugin.zip","size":4045564,"digest":"sha256:89ff477e0a04b2954c3738d56ea4bdab6ea49fd3eb60f40b555c8c7ea95336a9"}],"name":"Ink Transfer v1.0.4 — continuous download feedback"},{"tag_name":"v1.0.3","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.3/audiobookdownloader.koplugin.zip","size":4031184,"digest":"sha256:721bd0e0eeede6df8b41b1a9c6a182a3eb31790f93d4840def586c6c40b57576"}],"name":"Ink Transfer v1.0.3 — easier pairing"},{"tag_name":"v1.0.2","assets":[{"name":"audiobookdownloader.koplugin.zip","url":"https://github.com/Lrkes/ink-transfer.koplugin/releases/download/v1.0.2/audiobookdownloader.koplugin.zip","size":4030688,"digest":"sha256:65c7b63c9d5a4ed03b588f0bda13b753f3fcab4f8dbc4f1ee7aae45ddf88f615"}],"name":"Ink Transfer v1.0.2"}]
+source_type=release
+source_asset=audiobookdownloader.koplugin.zip
+size=4050123

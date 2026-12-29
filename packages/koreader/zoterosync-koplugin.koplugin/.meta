@@ -1,0 +1,23 @@
+# Zoterosync Koplugin plugin for KOReader
+# https://github.com/pad-mac/ZoteroSync-koplugin
+# zenpm:auto-scraped
+id=zoterosync-koplugin
+name=Zoterosync Koplugin
+version=0.13.1
+description=
+author=pad-mac
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/pad-mac/ZoteroSync-koplugin
+stars=3
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-02T10:51:54Z
+readme_url=packages/koreader/zoterosync-koplugin.koplugin/README.md
+readme_hash=c69227731a8d789c94c6d62d59d06ac7816c414b
+release_notes_url=packages/koreader/zoterosync-koplugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=08e0bce45ddfe843e33468a9b9f866b26dd2faff7e7fcdceb22aee9c54e69233
+releases=[{"tag_name":"v0.13.1","assets":[{"name":"zoteroatelier.koplugin.zip","url":"https://github.com/pad-mac/ZoteroSync-koplugin/releases/download/v0.13.1/zoteroatelier.koplugin.zip","size":241286,"digest":"sha256:3a704263b024ea9ad865b5731c120daa41b060a3be8a285fe4007cc5f7cc164b"}],"name":"v0.13.1 — v0.13 did not start with debug logging on"},{"tag_name":"v0.13","assets":[{"name":"zoteroatelier.koplugin.zip","url":"https://github.com/pad-mac/ZoteroSync-koplugin/releases/download/v0.13/zoteroatelier.koplugin.zip","size":241036,"digest":"sha256:84e9299e2210a21476be8e518742ba84b81800b36690deae35cbe7113ef71042"}],"name":"v0.13 — syncs in the background, faster; group libraries; sorting"},{"tag_name":"v0.12","assets":[{"name":"zoteroatelier.koplugin.zip","url":"https://github.com/pad-mac/ZoteroSync-koplugin/releases/download/v0.12/zoteroatelier.koplugin.zip","size":200316,"digest":"sha256:3c5025f422c7fbaecd6e07b4e497683caba95e04425e96b0513c1bdaedaeb050"}],"name":"v0.12 — updates from GitHub"}]
+source_type=release
+source_asset=zoteroatelier.koplugin.zip
+size=241286

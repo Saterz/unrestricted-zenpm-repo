@@ -1,0 +1,18 @@
+# Bigmereadlight plugin for KOReader
+# https://github.com/katsukibtw/bigmereadlight.koplugin
+# zenpm:auto-scraped
+id=bigmereadlight
+name=Bigmereadlight
+version=source
+description=Control the Bigme Read 6 front light (cold/warm) from KOReader via menu or gestures
+author=katsukibtw
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/katsukibtw/bigmereadlight.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/bigmereadlight.koplugin/README.md
+readme_hash=d9f9e2165c22e1fd210b453c15c46e3a66475d31
+source_type=source
+source_url=https://codeload.github.com/katsukibtw/bigmereadlight.koplugin/zip/refs/heads/main

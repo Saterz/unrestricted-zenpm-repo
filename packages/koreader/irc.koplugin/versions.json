@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"0.2.0","assets":[{"name":"irc.koplugin.zip","url":"https://github.com/divelikeaphantom/irc.koplugin/releases/download/0.2.0/irc.koplugin.zip","size":21252,"digest":"sha256:ead011098a3f83405d7a3a2ac73ef8a9635a92f248e4d0864bc93178098410d1"}],"name":"IRC v0.2.0"},{"tag_name":"0.1.0","assets":[{"name":"irc.koplugin.zip","url":"https://github.com/divelikeaphantom/irc.koplugin/releases/download/0.1.0/irc.koplugin.zip","size":20415,"digest":"sha256:449171ca16fda4f65800ba1e76111fa54ebcdce7b341f07463c0525b413eec9f"}],"name":"IRC v0.1.0"}]
+}

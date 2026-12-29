@@ -1,25 +1,9 @@
-# v1.4 · 2026-10-22
+# v2636308977 · 2026-12-29
 
-**Full Changelog**: https://github.com/RaelAles/FineKo/compare/v1.2...v1.4
+## What's Changed
+* chore(deps): bump softprops/action-gh-release from 2.6.2 to 3.0.5 by @dependabot[bot] in https://github.com/RaelAles/FineKo/pull/3
 
-# v1.3 · 2026-09-30
+## New Contributors
+* @dependabot[bot] made their first contribution in https://github.com/RaelAles/FineKo/pull/3
 
-**Full Changelog**: https://github.com/RaelAles/FineKo/compare/v1.2...v1.3
-
-# v1.2 · 2026-09-26
-
-**Full Changelog**: https://github.com/raelales/FineKo/compare/v1.1...v1.2
-
-**Full Changelog**: https://github.com/RaelAles/FineKo/compare/v1.1...v1.2
-
-# v1.1 · 2026-09-26
-
-**Full Changelog**: https://github.com/raelales/FineKo/compare/v1.0...v1.1
-
-**Full Changelog**: https://github.com/RaelAles/FineKo/compare/v1.0...v1.1
-
-# v1.0 · 2026-09-26
-
-**Full Changelog**: https://github.com/raelales/FineKo/commits/v1.0
-
-**Full Changelog**: https://github.com/RaelAles/FineKo/commits/v1.0
+**Full Changelog**: https://github.com/RaelAles/FineKo/compare/v1.4...v2636308977

@@ -19,10 +19,21 @@ This plugin changes the last three, which have no setting:
 
 - a touch that has started scrolling keeps scrolling, whatever its angle from the starting point (EPUB and other
   reflowable documents, PDF and other paged documents; on every touch screen, eInk included);
-- the pan threshold is halved (17 density-independent pixels instead of 35);
+- the pan threshold goes from 35 to 8 density-independent pixels, the touch slop Android's own scrolling views use
+  (about 1.5 mm instead of 7);
 - the redraw cap goes from 30 to 120 per second, for dragging and for inertial scrolling.
 
 The last two do not apply to eInk devices, where KOReader keeps its low redraw rate on purpose.
+
+It also fixes a bug of continuous mode, on every device: when the top edge of the screen cuts the last line of a
+highlight, KOReader stops drawing that highlight while part of the line still shows. KOReader looks up a highlight
+only if the top of its last line is below the top of the screen; while it draws the highlights, the plugin makes it
+look from the top of the line the screen's edge cuts, and crengine returns only the parts still on screen.
+
+KOReader's development version already has two of these changes, which no release includes yet (the latest is
+v2026.07.1): the scrolling that keeps going whatever the angle (PR #16451) and the highlights cut by the top edge
+(PR #16498, which replaced the plugin's own proposal, PR #16476). Once a release includes them, the plugin should
+keep only the pan threshold and the redraw cap.
 
 ## Measured
 

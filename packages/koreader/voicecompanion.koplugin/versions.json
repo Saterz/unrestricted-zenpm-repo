@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"voicecompanion.koplugin.zip","url":"https://github.com/imanedr/voicecompanion.koplugin/releases/download/v0.1.0/voicecompanion.koplugin.zip","size":66998,"digest":"sha256:e78743f51c48b7e56c9cc8ec485f3d571035e8b82a0ec615c1845c16f52c87ca"}],"name":"v0.1.0"}]
+}

@@ -1,0 +1,18 @@
+# Typefolio Autorotate plugin for KOReader
+# https://github.com/bincat233/typefolio-autorotate.koplugin
+# zenpm:auto-scraped
+id=typefolio-autorotate
+name=Typefolio Autorotate
+version=source
+description=KOReader plugin for reMarkable 2 that auto-rotates on Type Folio (rM_Keyboard) attach/detach
+author=bincat233
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/bincat233/typefolio-autorotate.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/typefolio-autorotate.koplugin/README.md
+readme_hash=bc1f133d18149047847349fe27711ad3e92e62ae
+source_type=source
+source_url=https://codeload.github.com/bincat233/typefolio-autorotate.koplugin/zip/refs/heads/main

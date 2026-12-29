@@ -1,0 +1,23 @@
+# Kindledashboard plugin for KOReader
+# https://github.com/thaitgetit/kindledashboard.koplugin
+# zenpm:auto-scraped
+id=kindledashboard
+name=Kindledashboard
+version=2.3.1
+description=Full-screen E-Ink desk clock, weather, market & crypto ticker, and dual Life/Year/Day progress dashboard plugin for KOReader.
+author=thaitgetit
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/thaitgetit/kindledashboard.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T02:25:04Z
+readme_url=packages/koreader/kindledashboard.koplugin/README.md
+readme_hash=6aa5e652f3dc140d43d864cac44af2b18b3e346d
+release_notes_url=packages/koreader/kindledashboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=e5ca9d98b5a025b03ff888b340fbaa6d3f77d967666d520c4bdd56b95b71edc8
+releases=[{"tag_name":"v2.3.1","assets":[{"name":"kindledashboard.koplugin.zip","url":"https://github.com/thaitgetit/kindledashboard.koplugin/releases/download/v2.3.1/kindledashboard.koplugin.zip","size":20370,"digest":"sha256:623eca3e12cd09e946df24ea2816fac9d5ba4010d2f5da50112b69c3db79d314"}],"name":"E-Ink Dashboard Pro"}]
+source_type=release
+source_asset=kindledashboard.koplugin.zip
+size=20370

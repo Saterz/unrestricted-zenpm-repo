@@ -1,0 +1,23 @@
+# Androidkeyboard plugin for KOReader
+# https://github.com/Wolfazzo/androidKeyboard
+# zenpm:auto-scraped
+id=androidkeyboard
+name=Androidkeyboard
+version=1.2
+description=An Android-style keyboard for KOReader with swipe typing, based on Tapless.
+author=Wolfazzo
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Wolfazzo/androidKeyboard
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-19T11:39:56Z
+readme_url=packages/koreader/androidkeyboard.koplugin/README.md
+readme_hash=4bcdf9564355fc70150a0653d2241bf00155b9e4
+release_notes_url=packages/koreader/androidkeyboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=81dffc10f4f9bd0d5f69c0e4409f4a6cfea1d84c40665735667fb9bbac8d50c3
+releases=[{"tag_name":"v1.2","assets":[{"name":"keyboard-android.koplugin.zip","url":"https://github.com/Wolfazzo/androidKeyboard/releases/download/v1.2/keyboard-android.koplugin.zip","size":1790441,"digest":"sha256:a4011a898d2206aaecb1ac09531bdcf479ae764d6122a602b9e837019669d480"}],"name":"androidKeyboard"}]
+source_type=release
+source_asset=keyboard-android.koplugin.zip
+size=1790441

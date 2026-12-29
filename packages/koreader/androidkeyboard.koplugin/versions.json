@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.2","assets":[{"name":"keyboard-android.koplugin.zip","url":"https://github.com/Wolfazzo/androidKeyboard/releases/download/v1.2/keyboard-android.koplugin.zip","size":1790441,"digest":"sha256:a4011a898d2206aaecb1ac09531bdcf479ae764d6122a602b9e837019669d480"}],"name":"androidKeyboard"}]
+}

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"piclo.koplugin.zip","url":"https://github.com/jipsierksma/piclo.koplugin/releases/download/v1.0.0/piclo.koplugin.zip","size":150158,"digest":"sha256:eb250db5cecd1dd21a8a97f6c3856ef665fe96703d761679436d5c725f041c11"}],"name":"Piclo 1.0.0"}]
+}

@@ -1,0 +1,23 @@
+# Ask Llm Koreader plugin for KOReader
+# https://github.com/Bradsta/ask-llm-koreader
+# zenpm:auto-scraped
+id=ask-llm-koreader
+name=Ask Llm Koreader
+version=0.1.0
+description=KOReader plugin: ask an LLM to find articles and turn them into EPUBs on your Kindle. Works with Claude, OpenAI, OpenRouter, Ollama and more.
+author=Bradsta
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Bradsta/ask-llm-koreader
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-23T21:09:15Z
+readme_url=packages/koreader/ask-llm-koreader.koplugin/README.md
+readme_hash=c77be9a3fce4e9723d0b58bea964da0b4b08077f
+release_notes_url=packages/koreader/ask-llm-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=a587790470c645948c59b060638a316c3a62dc6d722c3130decfc3e97052ebf3
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"askllm.koplugin.zip","url":"https://github.com/Bradsta/ask-llm-koreader/releases/download/v0.1.0/askllm.koplugin.zip","size":6645173,"digest":"sha256:4d31ceda0d4c758c9d273fa47a2a2884e5423e8d58bad235221adf0b2edf8c43"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=askllm.koplugin.zip
+size=6645173

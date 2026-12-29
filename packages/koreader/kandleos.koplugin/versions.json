@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"kandleos-1.0.0.zip","url":"https://github.com/khasbilegt/KandleOS/releases/download/v1.0.0/kandleos-1.0.0.zip","size":43536196,"digest":"sha256:55e20756925a20a93b900e9af9d125f515a7753f98e3d0a1c6f163b0aa9a38db"}],"name":"KandleOS 1.0.0"}]
+}

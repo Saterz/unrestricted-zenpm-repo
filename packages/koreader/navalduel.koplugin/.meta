@@ -1,23 +1,23 @@
 # Navalduel plugin for KOReader
-# https://github.com/t2ym5u/navalduel.koplugin
+# https://github.com/ko-toolbox/navalduel.koplugin
 # zenpm:auto-scraped
 id=navalduel
 name=Navalduel
-version=1.0.4
-description=KOReader plugin: navalduel
+version=1.1.2
+description=Two players, two readers: hide your fleet, call your shots aloud, your reader answers for you. KOReader plugin.
 author=t2ym5u
 category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/t2ym5u/navalduel.koplugin
+source=https://github.com/ko-toolbox/navalduel.koplugin
 stars=0
-updated_at=2026-11-29T10:54:23Z
-published_at=2026-11-24T16:15:58Z
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T10:52:51Z
 readme_url=packages/koreader/navalduel.koplugin/README.md
-readme_hash=549d7f067f84469d5b8fa00784fa2559ca27cae1
+readme_hash=3d36b677310fe52b0491ac733e311a4e1b1ea48d
 release_notes_url=packages/koreader/navalduel.koplugin/RELEASE_NOTES.md
-release_notes_hash=e7e899320338fe5a1cd6df5e609d47753cfcd73a402f83f3669d56115d7cd784
-releases=[{"tag_name":"v1.0.4","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/t2ym5u/navalduel.koplugin/releases/download/v1.0.4/navalduel.koplugin.zip","size":147667,"digest":"sha256:90e47553e91e8b8e4a1360c248d20f12474b1a0ed63d19f16fdc600074a50f6d"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/t2ym5u/navalduel.koplugin/releases/download/v1.0.3/navalduel.koplugin.zip","size":142526,"digest":"sha256:199aa9c236098dd0a39257610f68aed81dcc0b7c4e0c4bd5bb7e069d24377700"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/t2ym5u/navalduel.koplugin/releases/download/v1.0.2/navalduel.koplugin.zip","size":140395,"digest":"sha256:ddbaeaf78e2655c95a0df7476c4348aa6acba0964726d733291186d4904111dc"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/t2ym5u/navalduel.koplugin/releases/download/v1.0.1/navalduel.koplugin.zip","size":137923,"digest":"sha256:c27002da57ac99849c234fe9b8a1c5658a13fb53768b778deb0c532452518efb"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/t2ym5u/navalduel.koplugin/releases/download/v1.0.0/navalduel.koplugin.zip","size":136317,"digest":"sha256:46a28f6258d15469fb7248b62b07ccfd2993395a501bb739f6e1625e8ecc5eca"}],"name":"v1.0.0"}]
+release_notes_hash=b4051c34e32ec3c29f0a09dbaea4ba23b2495201c5e3037a53331cc6f4297f49
+releases=[{"tag_name":"v1.1.2","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.1.2/navalduel.koplugin.zip","size":234720,"digest":"sha256:309085f18e2c2f0202838eefee8ad9d819835d5d8ab48fc9a09fd4051c551bc2"}],"name":"v1.1.2"},{"tag_name":"v1.1.1","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.1.1/navalduel.koplugin.zip","size":234751,"digest":"sha256:ceef89040200261338f126c673ce71cdae16106b05d8ba980408130ede3bde6b"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.1.0/navalduel.koplugin.zip","size":210510,"digest":"sha256:70f7853492475d6113fe9e5959e83a686508ec3699fab3033ae5959c11d619a8"}],"name":"v1.1.0"},{"tag_name":"v1.0.9","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.9/navalduel.koplugin.zip","size":206649,"digest":"sha256:8ac18e34ae5499226549236b8dc8ccc84f8ebe09f661dfbdd2a184c7a970ed78"}],"name":"v1.0.9"},{"tag_name":"v1.0.8","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.8/navalduel.koplugin.zip","size":203118,"digest":"sha256:120311bffac254db427bd91a1b0a7786c2948eae1013552fe5bad2d07c06fdb6"}],"name":"v1.0.8"},{"tag_name":"v1.0.7","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.7/navalduel.koplugin.zip","size":169451,"digest":"sha256:c116973bcd3b9ad0f644d904f06ab0ea0282254e189a364a054fc42493d078ba"}],"name":"v1.0.7"},{"tag_name":"v1.0.6","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.6/navalduel.koplugin.zip","size":159962,"digest":"sha256:5f6bf89e83a1287e4e31e1bac7eb70a5b99393d5182bd46a96be3a1ae1b330de"}],"name":"v1.0.6"},{"tag_name":"v1.0.5","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.5/navalduel.koplugin.zip","size":159763,"digest":"sha256:6746b05f0d0d28db77dcd18613de4418991d9495f1056eafdc9fc8ffc0c6d296"}],"name":"v1.0.5"},{"tag_name":"v1.0.4","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.4/navalduel.koplugin.zip","size":147667,"digest":"sha256:90e47553e91e8b8e4a1360c248d20f12474b1a0ed63d19f16fdc600074a50f6d"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.3/navalduel.koplugin.zip","size":142526,"digest":"sha256:199aa9c236098dd0a39257610f68aed81dcc0b7c4e0c4bd5bb7e069d24377700"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.2/navalduel.koplugin.zip","size":140395,"digest":"sha256:ddbaeaf78e2655c95a0df7476c4348aa6acba0964726d733291186d4904111dc"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.1/navalduel.koplugin.zip","size":137923,"digest":"sha256:c27002da57ac99849c234fe9b8a1c5658a13fb53768b778deb0c532452518efb"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"navalduel.koplugin.zip","url":"https://github.com/ko-toolbox/navalduel.koplugin/releases/download/v1.0.0/navalduel.koplugin.zip","size":136317,"digest":"sha256:46a28f6258d15469fb7248b62b07ccfd2993395a501bb739f6e1625e8ecc5eca"}],"name":"v1.0.0"}]
 source_type=release
 source_asset=navalduel.koplugin.zip
-size=147667
+size=234720

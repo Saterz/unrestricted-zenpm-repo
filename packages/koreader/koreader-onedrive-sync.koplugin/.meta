@@ -1,0 +1,18 @@
+# Koreader Onedrive Sync plugin for KOReader
+# https://github.com/krzysztof-cislo/koreader-onedrive-sync
+# zenpm:auto-scraped
+id=koreader-onedrive-sync
+name=Koreader Onedrive Sync
+version=source
+description=KOReader plugin: OneDrive for Cloud storage, plus sync of reading position, highlights, book status and a settings backup
+author=krzysztof-cislo
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/krzysztof-cislo/koreader-onedrive-sync
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-onedrive-sync.koplugin/README.md
+readme_hash=e84c4def26e91a63a12b0a6670fd8305ce744ebc
+source_type=source
+source_url=https://codeload.github.com/krzysztof-cislo/koreader-onedrive-sync/zip/refs/heads/main

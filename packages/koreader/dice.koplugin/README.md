@@ -1,5 +1,7 @@
 # dice.koplugin
 
+[![Release](https://github.com/ko-toolbox/dice.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/dice.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/dice.koplugin?label=version)](https://github.com/ko-toolbox/dice.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A **Dice** plugin for [KOReader](https://github.com/koreader/koreader) — roll one or more virtual dice, with a real dice look, right from the Tools menu.
 
 ## Screenshot
@@ -49,7 +51,7 @@ game-common/    → alongside plugins/ (shared library)
 ## Development
 
 `dice.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo.
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo.
 
 ## License
 

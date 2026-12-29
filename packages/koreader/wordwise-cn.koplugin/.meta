@@ -1,0 +1,23 @@
+# Wordwise Cn plugin for KOReader
+# https://github.com/yuhouhong1981/wordwise-cn.koplugin
+# zenpm:auto-scraped
+id=wordwise-cn
+name=Wordwise Cn
+version=3.5
+description=KOReader 英文阅读插件：在难词上方显示可高度定制的中文释义（Word Wise 中文版）
+author=yuhouhong1981
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/yuhouhong1981/wordwise-cn.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-21T02:27:51Z
+readme_url=packages/koreader/wordwise-cn.koplugin/README.md
+readme_hash=e68540969c56d1b29b877ba7adcefc2799d566fa
+release_notes_url=packages/koreader/wordwise-cn.koplugin/RELEASE_NOTES.md
+release_notes_hash=92b31ab4d43417ade8d9d36be2eadc7f55521b8369aab412f585c3857749abc6
+releases=[{"tag_name":"v3.5","assets":[{"name":"wordwise.koplugin_v3.5.zip","url":"https://github.com/yuhouhong1981/wordwise-cn.koplugin/releases/download/v3.5/wordwise.koplugin_v3.5.zip","size":3046349,"digest":"sha256:7ad1aa3eb3ab51ac715e012d057beb553e7478f6e778be60f6f8f97f30622a50"}],"name":"v3.5"},{"tag_name":"v.3.2.12","assets":[{"name":"wordwise-cn-v3.2.12.koplugin.zip","url":"https://github.com/yuhouhong1981/wordwise-cn.koplugin/releases/download/v.3.2.12/wordwise-cn-v3.2.12.koplugin.zip","size":3296327,"digest":"sha256:a5a6f71156b09954550b421251aa67ae735a6892092fb38c807073924623af1f"}],"name":"v.3.2.12"},{"tag_name":"v.2.6.1","assets":[{"name":"wordwise-cn-v2.6.1.koplugin.zip","url":"https://github.com/yuhouhong1981/wordwise-cn.koplugin/releases/download/v.2.6.1/wordwise-cn-v2.6.1.koplugin.zip","size":2231501,"digest":"sha256:ebcba6783d750771831bbd7ac032f8aa2367fe20f404289110107576a5876647"}],"name":"v.2.6.1"}]
+source_type=release
+source_asset=wordwise.koplugin_v3.5.zip
+size=3046349

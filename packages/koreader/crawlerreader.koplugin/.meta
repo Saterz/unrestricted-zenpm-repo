@@ -1,0 +1,23 @@
+# Crawlerreader plugin for KOReader
+# https://github.com/adriankuntner/crawlerreader.koplugin
+# zenpm:auto-scraped
+id=crawlerreader
+name=Crawlerreader
+version=1.0.0
+description=Reading as a dungeon crawl – a silly KOReader plugin: XP per page, bosses, floors, loot boxes & achievements
+author=adriankuntner
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/adriankuntner/crawlerreader.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T22:51:02Z
+readme_url=packages/koreader/crawlerreader.koplugin/README.md
+readme_hash=5c5578c4a95642df5c5076b8d027dd6d339d0ad1
+release_notes_url=packages/koreader/crawlerreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=91c446df163b83500348b87b3c3603f35badec572172c6443aac915a42cdb93e
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"crawlerreader.koplugin.zip","url":"https://github.com/adriankuntner/crawlerreader.koplugin/releases/download/v1.0.0/crawlerreader.koplugin.zip","size":21076,"digest":"sha256:e4a68f96922de55bb87d27dd977580a72c1214381079af221705740f1c486b02"}],"name":"Crawler Reader 1.0.0"}]
+source_type=release
+source_asset=crawlerreader.koplugin.zip
+size=21076

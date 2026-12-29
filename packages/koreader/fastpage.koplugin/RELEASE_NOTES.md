@@ -1,3 +1,16 @@
+# v0.5.4 · 2026-12-05
+
+## 极速翻页 (fastpage) v0.5.4 — 屏幕中央下拉全刷
+
+- 新增「屏幕中央下拉全刷」独立开关：开启后在屏幕中央（横向中间 50%、纵向 30%~70%）向下滑动（≥ 屏幕高度 15%），立即整屏全刷清除 FAST 残影
+- 独立于主开关，随时可用；通过 InputContainer 手势区注册 swipe-down，覆盖 paging/rolling 的 swipe/pan/pan_release，避免下拉被当成翻页/滚动
+- 相关：Menu → Tools → 极速翻页 子菜单新增该开关（带说明），README/_meta 同步更新
+
+**安装**: 解压 zip 得 fastpage.koplugin/，放入 koreader/plugins/ 覆盖旧版，重启 KOReader。纯运行时包裹，不改系统文件。
+
+### English
+v0.5.4: adds an independent 'center pull-down full refresh' toggle — swipe down in the screen center (middle 50% width, 30%~70% height, >=15% of screen height) to immediately full-refresh and clear FAST ghosting. Works regardless of the master switch, via an InputContainer swipe-down zone overriding paging/rolling gestures.
+
 # v0.5.3 · 2026-11-21
 
 ## 极速翻页 (fastpage) v0.5.3 — 修复菜单消失

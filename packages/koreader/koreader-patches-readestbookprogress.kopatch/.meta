@@ -1,25 +1,29 @@
-# Koreader.Patches Readestbookprogress patch for KOReader
-# https://github.com/thevanburenboy/KOReader.patches-readestbookprogress
+# Koreader patch for KOReader
+# https://github.com/thevanburenboy/KOReader.patches
 # zenpm:auto-scraped
 id=koreader-patches-readestbookprogress
-name=Koreader.Patches Readestbookprogress
-version=0.1.0
+name=Koreader
+version=patches
 description=Patches Koreader to use the same book/page progress calculation as Readest
 author=thevanburenboy
 category=patches
 platforms=koreader
 dependencies=
-source=https://github.com/thevanburenboy/KOReader.patches-readestbookprogress
+source=https://github.com/thevanburenboy/KOReader.patches
 stars=0
-updated_at=2026-11-29T11:56:44Z
-published_at=2026-11-04T03:23:20Z
+updated_at=2026-12-29T15:17:29Z
+published_at=2026-12-17T20:15:06Z
 readme_url=packages/koreader/koreader-patches-readestbookprogress.kopatch/README.md
-readme_hash=3e5bc44e63ec884e50e11653e1c306513ff8b87d
+readme_hash=97f5f5cd4b6c95cdf0980e1222db09febdf584cf
 release_notes_url=packages/koreader/koreader-patches-readestbookprogress.kopatch/RELEASE_NOTES.md
-release_notes_hash=e1c0baf598f65fcb3f8b11c3e754c94069f48896a888bda6090aaa599ec759d3
-releases=[{"tag_name":"0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/thevanburenboy/KOReader.patches-readestbookprogress/zipball/0.1.0"}],"name":"0.1.0"}]
+release_notes_hash=48d5884caee09faa384a149208c56ab940cbb5bb67fb2e117b1c413937ef621f
+releases=[{"tag_name":"patches","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/thevanburenboy/KOReader.patches/zipball/patches"}],"name":"Latest Patches"}]
 source_type=source
 assets.0.arch=any
-assets.0.asset=2-readest-progress-koreader-override.lua
-assets.0.url=https://raw.githubusercontent.com/thevanburenboy/KOReader.patches-readestbookprogress/main/2-readest-progress-koreader-override.lua
-assets.0.size=40191
+assets.0.asset=2-confirm-internal-links.lua
+assets.0.url=https://raw.githubusercontent.com/thevanburenboy/KOReader.patches/main/2-confirm-internal-links.lua
+assets.0.size=1502
+assets.1.arch=any
+assets.1.asset=2-readest-progress-koreader-override.lua
+assets.1.url=https://raw.githubusercontent.com/thevanburenboy/KOReader.patches/main/2-readest-progress-koreader-override.lua
+assets.1.size=40191

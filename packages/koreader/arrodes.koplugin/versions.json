@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1","assets":[{"name":"arrodes.koplugin.zip","url":"https://github.com/thefoolwholovestheworld/arrodes.koplugin/releases/download/v0.1/arrodes.koplugin.zip","size":150952,"digest":"sha256:7ed49459ad3ecd956438f5c76001f6793430933b030d258580b3536ef2b3343d"}],"name":"arrodes v0.1"}]
+}

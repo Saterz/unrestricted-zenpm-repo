@@ -1,3 +1,74 @@
+# 26.12.18 · 2026-12-18
+
+## 26.12.18
+
+### Fixes
+- **KOReader OTA update check on Kobo.** With Storefront enabled, checking for a KOReader update failed with "Unable to contact OTA server". The check worked again once Storefront was disabled. The cause was Storefront's process hook, which dropped part of the value KOReader's updater needs to talk to its download process. This happened even with Memory Conductor turned off. The hook now passes everything through unchanged.
+
+### Notes
+- Kindle and Android were not affected, because they update through a different path.
+- I couldn't test this on a Kobo. If you were hit by it, please confirm the OTA check now works.
+
+Thanks to everyone who reported and confirmed the problem on the issue tracker.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.17.1...26.12.18
+
+# 26.12.17.1 · 2026-12-17
+
+Screensavers get faster downloads, a way to submit your own, new collection covers, and ReaderBackdrop is back.
+
+## ReaderBackdrop is back
+- **Over 3,000 ReaderBackdrop wallpapers are back in Screensavers**, mixed in with Storefront's own as before. Thanks to ReaderBackdrop for approving it.
+- Each one is credited to its creator and ReaderBackdrop. On its page, tap the ReaderBackdrop link to open it in your browser on Android and desktop. On Kindle and Kobo it shows a QR code to scan with your phone.
+- Thumbnails come straight from ReaderBackdrop. The few without one show a placeholder.
+
+## Faster, more reliable downloads
+Screensaver images and catalogs now come from the new Storefront CDN. If the CDN can't be reached, Storefront switches to GitHub automatically, so browsing and downloading keep working either way. No settings to change.
+
+## Submit your own screensavers
+- Screensaver Settings has a new **Submit your own** button. It shows a QR code: scan it with your phone to open the submit page.
+- **New submission process:** No GitHub account needed. Just your email (we send one link to confirm it's you, only the first time on that browser).
+- Every submission is reviewed before it appears, to keep the catalog safe for all ages.
+- You'll get an email when yours is approved.
+
+## Fixes
+- **Screensaver tiles are no longer stretched on phones.** On tall, narrow screens, tiles were taller than their pictures and showed blank space above and below. They now match the picture's shape. Kindles and tablets are unchanged.
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.12.17...26.12.17.1
+
+# 26.12.15 · 2026-12-15
+
+This release is mostly about making Storefront safer and steadier, especially on older devices and flaky connections.
+
+## Safer installs
+- **Storefront now checks that its plugin and font lists really come from us** and haven't been tampered with along the way. You can see the result under *Settings > Catalog & Search*.
+- **Downloads are checked** to make sure they match what was published.
+- Storefront **refuses plugin files that try to write outside their own folder**.
+
+## Steadier on low-memory devices
+- **New: Memory Conductor** *(experimental)*. It helps stop KOReader from running out of memory by making plugins take turns with heavy background work. It's off by default; turn it on in *Settings*. If KOReader closes unexpectedly, Storefront may offer to turn it on for you.
+- Storefront no longer loads two copies of the catalog at once while refreshing.
+- A full disk no longer damages the catalog cache.
+
+## Offline fixes
+- Fixed freezes and stalls when your device has no connection, or Wi-Fi without internet (thanks @thaiphucc!)
+- Your cached catalog is kept when a refresh fails.
+
+## Other improvements
+- **Featured screensavers** are now sorted properly
+- Patches only list files KOReader can actually run, so test and build files no longer appear.
+- The Back button now closes Storefront's confirmation messages on devices with physical buttons.
+
+## Heads up
+- **Direct GitHub API mode is being retired.** The Storefront catalog updates every hour, so you shouldn't need it. If you do, please [let me know why](https://github.com/ultimatejimmy/storefront.koplugin/discussions).
+- Adding a GitHub token no longer switches you to Direct API mode.
+- Update checks for private repositories no longer work.
+
+## New Contributors
+* @thaiphucc made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5097
+
+**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.20...26.12.15
+
 # 26.11.20 · 2026-11-20
 
 ## What's New
@@ -35,38 +106,3 @@ Expanded the font catalog with 35 new open-license fonts across classic book ser
 - Update version check logic to be more robust
 
 **Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.11.1...26.11.9
-
-# 26.11.1 · 2026-11-02
-
-- fix bug with branch install feature
-- Add cache limit feature/setting
-- Update the logic for the "Check for updates" button
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.28...26.11.1
-
-# 26.10.28 · 2026-10-28
-
-Mostly back-end performance improvements and bug fixes:
-- Fix bug with suspend https://github.com/ultimatejimmy/storefront.koplugin/issues/5079
-- Fix https://github.com/ultimatejimmy/storefront.koplugin/issues/5080
-- Fix https://github.com/ultimatejimmy/storefront.koplugin/issues/5081
-- Update font https://github.com/ultimatejimmy/storefront.koplugin/issues/5082
-
-New feature: 
-- Add screensaver collections feature
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.20...26.10.28
-
-# 26.10.20 · 2026-10-20
-
-## What's Changed
-* Fix archive root detection for plugins with embedded components by @komadorirobin in https://github.com/ultimatejimmy/storefront.koplugin/pull/5078
-* Fix patch update logic https://github.com/ultimatejimmy/storefront.koplugin/issues/5076
-* Fix updates with native libraries https://github.com/ultimatejimmy/storefront.koplugin/issues/5077
-* Catalog logic tweak
-* memory fix
-
-## New Contributors
-* @komadorirobin made their first contribution in https://github.com/ultimatejimmy/storefront.koplugin/pull/5078
-
-**Full Changelog**: https://github.com/ultimatejimmy/storefront.koplugin/compare/26.10.16...26.10.20

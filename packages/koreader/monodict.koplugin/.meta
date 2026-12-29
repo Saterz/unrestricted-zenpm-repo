@@ -1,0 +1,23 @@
+# Monodict plugin for KOReader
+# https://github.com/christ123456327/monodict.koplugin
+# zenpm:auto-scraped
+id=monodict
+name=Monodict
+version=Improvment
+description=KOReader plugin for reading Japanese.
+author=christ123456327
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/christ123456327/monodict.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-29T03:23:10Z
+readme_url=packages/koreader/monodict.koplugin/README.md
+readme_hash=c62b2900f0f6082397eb2ccc0994c02da45bce71
+release_notes_url=packages/koreader/monodict.koplugin/RELEASE_NOTES.md
+release_notes_hash=035151a6e52e03ed56099dc233209165f0d223d3cccf5bbacbcf8ac8115c0f79
+releases=[{"tag_name":"Improvment","assets":[{"name":"v1.1.monodict.koplugin.zip.zip","url":"https://github.com/christ123456327/monodict.koplugin/releases/download/Improvment/v1.1.monodict.koplugin.zip.zip","size":15761,"digest":"sha256:71d88c5da99c097beee3f5e6f3e64e5f4302c8365e8b502b32f84e3717885e92"}],"name":"v1.1 monodict.koplugin.zip"},{"tag_name":"First-Release","assets":[{"name":"v1.0.monodict.koplugin.zip","url":"https://github.com/christ123456327/monodict.koplugin/releases/download/First-Release/v1.0.monodict.koplugin.zip","size":14579,"digest":"sha256:db682d6576e3806c9ee72d0277a2d52f4bb796bdf331110468f7c121cf8ccbca"}],"name":"v1.0 monodict.koplugin.zip"}]
+source_type=release
+source_asset=v1.1.monodict.koplugin.zip.zip
+size=15761

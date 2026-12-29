@@ -1,5 +1,7 @@
 # dashboard.koplugin
 
+[![Release](https://github.com/ko-toolbox/dashboard.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/dashboard.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/dashboard.koplugin?label=version)](https://github.com/ko-toolbox/dashboard.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A full-screen home screen for [KOReader](https://github.com/koreader/koreader):
 pick up your book, resume your game or play today's challenge in one tap.
 
@@ -23,14 +25,36 @@ targets, one repaint per page.
   bar); one tap reopens it. Hidden when there is no last book or the file is
   gone. Optionally up to two more books in progress below it, the next ones
   of your reading history (finished and on-hold books are left out).
+- **Reading** — beside the book (below it in landscape), when KOReader's
+  Reading statistics plugin is on and you have read this week: the time
+  read today across all books, a bar per day over the last 7 days (today's
+  initial in bold), the 7 days' total and your streak of days with some
+  reading. Tap it to open KOReader's reading calendar. Never shown to
+  someone who doesn't use the Reading statistics.
+- **News** — when KOReader's News downloader (*Tools → News downloader*)
+  is on and has already downloaded articles: how many the last sync
+  brought and when. Tap the card to open the news folder, or **Update** to
+  download the latest articles; Wi-Fi then goes back to what *Network →
+  Action when done with Wi-Fi* says. Never shown to someone who doesn't
+  use the News downloader. In landscape, when the column runs out of room,
+  Try a game, then the Daily Challenge, give way to it and the Reading
+  card, and its **Update** button goes under the text.
 - **Back from a game** — while the Dashboard is installed, the house at the
   top right of every game brings you back here.
+- **Gesture** — the action **Dashboard** (*Gesture manager → General*)
+  opens this screen from anywhere, in the file browser or while reading.
 - **Resume** — the game you played most recently, with when you last played
   (in the mode you last played it: alone, or with friends).
 - **Daily Challenge** — today's puzzle in one of your puzzle games. The game
   changes every day (every game of the pool once before any repeats), or you
   pin one in the settings. A ✓ shows once you have started today's challenge;
   tapping it again reopens the game without regenerating the puzzle.
+- **Try a game** — a game you have never played, or once you have played
+  them all, one of those you have played the least (with how many times).
+  It changes every day and is drawn from every installed game, on the grid
+  or not, other than the ones Resume and the Daily Challenge already offer.
+  In portrait, Resume, the Daily Challenge and this card sit side by side.
+  It can be turned off in the settings.
 - **Game grid** — your chosen games as large tiles (2–3 columns depending on
   the screen width), grouped by category (Logic puzzles, Sudoku, Word games,
   Board games, Card & dice games, Classic puzzles, Party & quiz, Other), paged
@@ -42,7 +66,8 @@ targets, one repaint per page.
   hidden until you tick them in **Choose games** (or hold them in **All
   games**); they sit under Party & quiz. The game's own tile still opens
   the one-player game, and each tile keeps its own "last played", so
-  **Last played first** sorts them apart.
+  **Last played first** sorts them apart (**Least played first** gives them
+  their game's session count, which is not kept per mode).
 - **All games** — every installed game, one category at a time: pick a
   category, then tap a game to play it, or hold it to add it to the grid (or
   take it off — a ✓ marks the games on it).
@@ -52,6 +77,8 @@ targets, one repaint per page.
 - **Statistics** (title bar menu ☰) — the former dashboard list: reading
   history, recent games, sessions and play time per game, and quick actions
   (update plugins, back to the library).
+- **Check for new books** (title bar menu ☰) — runs Book Drop's check, when
+  the Book Drop plugin is on and has a server set.
 - **Portrait and landscape** — in landscape the cards move to a left column
   and the grid takes the rest of the screen.
 - **Home-button shortcut** — optionally bind the device home button (while
@@ -69,9 +96,10 @@ Open **Tools → Dashboard**:
 | Show automatically | **At KOReader launch only** (default), **Every time the file browser opens** (also after closing a book), or **Never**; plus the startup delay (0.5 / 1 / 2 s). It never opens over a book. |
 | All games | Browse every installed game by category |
 | Choose games | Which games the grid shows, and their order |
-| Game order | **Custom order** (set in Choose games) or **Last played first**; **Group by category** on/off |
+| Game order | **Custom order** (set in Choose games), **Last played first** or **Least played first** (never played games first, then the fewest sessions); **Group by category** on/off |
 | Daily Challenge game | **Automatic** (a different game every day) or one game of your choice |
 | Books in progress shown | **1** (default), **2** or **3**: the last book, then the next books in progress of your reading history |
+| Suggest a game to try | Show the **Try a game** card (on by default) |
 | Home button → Dashboard | While reading, the home button opens the dashboard |
 
 Which games show by default: Sudoku, 2048, Minesweeper and Mastermind plus

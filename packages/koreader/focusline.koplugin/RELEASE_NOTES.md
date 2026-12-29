@@ -1,3 +1,63 @@
+# v0.5.0 · 2026-12-23
+
+## Edge position
+
+- A new **Edge position** setting chooses where the edge image goes: beside every line of the marked text, or only its first or last line, on the left, the right or both sides. Until you choose, everything stays as it was: the left side of every line (the right side for the Arrow).
+- Reachable from the Focusline menu, below **Edge image**, and from the marker and persistent-highlight popups, under **Style**. A persistent highlight keeps its own position, independent of the live marker.
+- The edge image of a persistent highlight that starts or ends in the middle of a line no longer covers the words next to it.
+
+## About and updates
+
+- A new **About** entry at the end of the Focusline menu shows the installed version. Its **Check for updates** button looks for a newer release and, after asking, downloads and installs it. The download is checked before anything is replaced, and imported edge images are kept.
+
+## Importing edge images
+
+- A tap now picks a file. It used to take a long press, without saying so.
+- An imported picture is used right away, instead of only being added to the end of the list.
+- Two pictures with the same file name no longer overwrite each other. (Two that already did still share one file: delete both and import them again.)
+- A file that is not a usable picture, or cannot be copied, now gives a message instead of an entry that shows nothing.
+- Fixed a crash when long-pressing an imported picture to rename or delete it.
+- Deleting a picture that is in use puts the marker back to the default one.
+
+Updating from an older version: install this one by hand as usual. From here on, **About > Check for updates** does it for you.
+
+See [CHANGES.md](https://github.com/MRHRTZ/focusline.koplugin/blob/main/CHANGES.md) for the full changelog.
+
+# v0.4.1 · 2026-12-04
+
+## Drawing notes
+
+- The drawing canvas gained **Undo** and **Redo** buttons, next to Clear and Done. They step back and forward one stroke (or one Clear) at a time, a few steps deep, and gray out when there is nothing to undo or redo. History is per-session: closing and reopening the canvas starts fresh, same as before.
+- Added a drawing-canvas screenshot to the README.
+
+See [CHANGES.md](https://github.com/MRHRTZ/focusline.koplugin/blob/main/CHANGES.md) for the full changelog.
+
+# v0.4.0 · 2026-12-04
+
+## Granularity
+
+- A new **Sentence (until comma)** granularity, alongside the existing Sentence and Word: it marks from one stop (sentence end or comma) to the next, so a long sentence can be read one clause at a time instead of all at once.
+
+## Weight
+
+- A new **Weight** option: **Thin**, **Medium** or **Bold**. It controls how thick the marker's lines are - the box/border outline, the pinned handle and bar, plain Underline, Strikethrough, every underline variant (including the dotted/dashed/wavy/zigzag ornament styles), and the connecting line under an ornament underline - independently of style and color. Medium is the original thickness and stays the default.
+- Reachable from the Focusline menu (a new "Weight" row next to Style and Color) and from the marker and persistent-highlight popups, where tapping **Style** now offers a third option alongside Style and Edge Image.
+- **Invert** draws no line, so it ignores weight; every other style's line gets thinner or thicker.
+- A persistent highlight keeps its own weight, set at the time it was created or last changed, independent of the live marker or other persistent highlights.
+
+## Drawing notes
+
+- A highlight's **Note** button can now hold a freehand drawing as well as a typed note. The first time, it asks which to add: **Text** or **Drawing**. After that it opens straight into the one you last worked on.
+- The drawing canvas is a white sheet you sketch on with a finger, a stylus or the mouse. **Clear** wipes it, **Done** saves it. Closing with Back or a tap outside saves it too.
+- A small toolbar above the sheet controls the pen: **Color** (Black, Red, Blue, Green or a **Custom color** picked with the same hue/saturation dialog as the marker's own custom color), **Size** (Thin, Medium or Bold, each shown with a live preview dot), and **Eraser**, a toggle that paints white instead of ink, at a larger radius than the pen, until switched back. Choosing a color or size turns the eraser off again.
+- The pen's last-used color and size are remembered and carried over to the next drawing, in any book - the same way the marker's own default color and style are.
+- **Swap Drawing** (in the text editor) and **Swap Text** (on the canvas) switch between the two. A highlight keeps both; swapping deletes neither.
+- Works the same for the moving marker and for persistent highlights. The marker's drawing travels with it as it moves, like its typed note does.
+- Drawings are saved as PNG files in a `focusline_drawings` folder inside the book's `.sdr` folder, and removed when the highlight is deleted, the sheet is cleared, or the drawing is replaced.
+- Known limits: no pressure or tilt, no undo (Clear only). A drawing is not shown on the page, in the bookmark list or in exports. If KOReader moves or copies a book, the `focusline_drawings` folder is not taken along. Not tested with a real stylus or on an e-ink screen.
+
+See [CHANGES.md](https://github.com/MRHRTZ/focusline.koplugin/blob/main/CHANGES.md) for the full changelog.
+
 # v0.3.1 · 2026-11-29
 
 ## Hardening
@@ -23,47 +83,3 @@ Adds persistent highlights, a real visual custom color picker, and ten new edge-
 Full instructions and screenshots are in the [README](https://github.com/MRHRTZ/focusline.koplugin#readme). Full history in [CHANGES.md](https://github.com/MRHRTZ/focusline.koplugin/blob/main/CHANGES.md).
 
 focusline.koplugin.zip and focusline.koplugin.v0.3.0.zip are the same file.
-
-# v0.2.0 · 2026-11-25
-
-Adds auto-advance modes, a persistent marker, two new styles, and seven decorative underlines.
-
-## What's new
-
-- Two new styles: **Border** (like Box, but outline only, no fill) and **Pinned** (a pale tinted band with a text-selection-style handle at the very start and very end of the marked text).
-- Seven ornamental underlines modeled on decorative page dividers: diamonds, flourish, leaves, scroll, flower, bow and quill. 17 styles in total.
-- "Lighten" was removed since it looked the same as Box on screen. Books that still have an old "Lighten" marker keep working; it is shown as Box instead.
-- **Auto-advance** now has two modes: **Manual** (a fixed interval you set, as before) and **Auto** (the time is worked out from the sentence's word count and a reading speed you set, so long sentences get more time than short ones).
-- **Persistent marker**, on by default: turning pages yourself no longer moves the marker off its sentence. A new **Move marker to this page** action brings it to the page you are looking at when you want that. Turn this off to get the old jump-to-top behavior back.
-- The default quick-style cycle list now includes Border and Pinned; existing custom cycle lists are left untouched.
-- Style previews, including all the new ones, invert correctly in night mode.
-
-Full instructions and screenshots are in the [README](https://github.com/MRHRTZ/focusline.koplugin#readme). Full history in [CHANGES.md](https://github.com/MRHRTZ/focusline.koplugin/blob/main/CHANGES.md).
-
-`focusline.koplugin.zip` and `focusline.koplugin.v0.2.0.zip` are the same file.
-
-# v0.1.0 · 2026-11-25
-
-First release of Focusline, a reading marker for KOReader that highlights the sentence or word you are reading and moves with you.
-
-## Install
-
-1. Download `focusline.koplugin.zip` below and unzip it.
-2. Copy the `focusline.koplugin` folder into KOReader's `plugins` folder on your device.
-3. Restart KOReader, open a book, tap the page icon in the top menu, then **Focusline reading marker** → **Enable for this book**.
-
-Full instructions with pictures are in the [README](https://github.com/MRHRTZ/focusline.koplugin#readme).
-
-## What's in it
-
-- Marks one sentence or one word at a time. Chapter titles and paragraphs are kept apart.
-- Six styles: Box, Lighten, Underline, Strikethrough, Invert, Underline (wavy).
-- Eight colors, each labelled with its name.
-- Optional small picture beside the marked line (Flower, Star, Leaf, Arrow, or your own PNG/SVG).
-- Page-turn buttons and Bluetooth page turners move the marker; the page turns by itself at the end. On by default.
-- The marker is on the same sentence when you reopen the book. On by default.
-- Auto-advance at a speed you set.
-- Tap the marker to change its color or style, add a note, or adjust it.
-- Works in day and night mode, in EPUB, FB2, MOBI, TXT, HTML, and in PDF/DJVU files that contain real text.
-
-`focusline.koplugin.zip` and `focusline.koplugin.v0.1.0.zip` are the same file.

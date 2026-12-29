@@ -1,0 +1,18 @@
+# Koreader Ecosystem plugin for KOReader
+# https://github.com/JonSmith2017/koreader-ecosystem
+# zenpm:auto-scraped
+id=koreader-ecosystem
+name=Koreader Ecosystem
+version=source
+description=Sync your Calibre library, Kindle KOReader progress, and Hardcover shelves in one local-first Windows companion.
+author=JonSmith2017
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/JonSmith2017/koreader-ecosystem
+stars=2
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-ecosystem.koplugin/README.md
+readme_hash=3119c5170e110285cea930507056bda1f71ca830
+source_type=source
+source_url=https://codeload.github.com/JonSmith2017/koreader-ecosystem/zip/refs/heads/master

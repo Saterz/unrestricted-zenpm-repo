@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"archive.koplugin-0.1.0.zip","url":"https://github.com/Abdulrahman295/archive.koplugin/releases/download/v0.1.0/archive.koplugin-0.1.0.zip","size":33850,"digest":"sha256:c320557aa15ab6790df1dffea4d127453aba3d527f0fd0a75d9488452c1f0bc8"}],"name":"v0.1.0"}]
+}

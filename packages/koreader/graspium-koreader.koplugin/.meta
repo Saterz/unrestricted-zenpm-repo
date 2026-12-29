@@ -1,0 +1,23 @@
+# Graspium Koreader plugin for KOReader
+# https://github.com/Felix-95/graspium-koreader
+# zenpm:auto-scraped
+id=graspium-koreader
+name=Graspium Koreader
+version=0.7.0
+description=Graspium for KOReader: sync books, reading position and highlights with Graspium, and ask questions about the book on your e-reader
+author=Felix-95
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Felix-95/graspium-koreader
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-04T08:06:08Z
+readme_url=packages/koreader/graspium-koreader.koplugin/README.md
+readme_hash=f673a9ed35cfedf2140be3d7aac21d3e25040e42
+release_notes_url=packages/koreader/graspium-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=685316b37d4434256bebe3a4c2b94b8f2037495466c1dbda1dc13f0d9feaac1a
+releases=[{"tag_name":"v0.7.0","assets":[{"name":"graspium.koplugin-0.7.0.zip","url":"https://github.com/Felix-95/graspium-koreader/releases/download/v0.7.0/graspium.koplugin-0.7.0.zip","size":95793,"digest":"sha256:bd7b1b54e6d47e022fe20c1361a0eed74710070ef4f0a6591561ce9a2fd2e572"}],"name":"0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"graspium.koplugin-0.6.0.zip","url":"https://github.com/Felix-95/graspium-koreader/releases/download/v0.6.0/graspium.koplugin-0.6.0.zip","size":94698,"digest":"sha256:1785ff0c2bdcd79dae201f5845ef23fcdce9f1d9dc0bb001f1085c3dc09c6e3f"}],"name":"0.6.0"},{"tag_name":"v0.5.0","assets":[{"name":"graspium.koplugin-0.5.0.zip","url":"https://github.com/Felix-95/graspium-koreader/releases/download/v0.5.0/graspium.koplugin-0.5.0.zip","size":88359,"digest":"sha256:a777228499af54f464e17f5e3131aa74326e299f96ea4c066550980395a273dd"}],"name":"0.5.0"},{"tag_name":"v0.4.0","assets":[{"name":"graspium.koplugin-0.4.0.zip","url":"https://github.com/Felix-95/graspium-koreader/releases/download/v0.4.0/graspium.koplugin-0.4.0.zip","size":78907,"digest":"sha256:f847942590b49a4fd94f4bd646d79b534c64a9fe35089f06015a59be21cd291c"}],"name":"0.4.0"}]
+source_type=release
+source_asset=graspium.koplugin-0.7.0.zip
+size=95793

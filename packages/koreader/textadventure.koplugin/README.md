@@ -1,5 +1,7 @@
 # textadventure.koplugin
 
+[![Release](https://github.com/ko-toolbox/textadventure.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/textadventure.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/textadventure.koplugin?label=version)](https://github.com/ko-toolbox/textadventure.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Text Adventures** (FR « Fictions interactives ») for [KOReader](https://github.com/koreader/koreader) —
 a Z-machine interpreter, so you can play Infocom classics and the thousands of Inform games on your
 e-reader. Pure Lua, no native code.

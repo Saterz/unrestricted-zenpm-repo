@@ -1,5 +1,7 @@
 # almanac.koplugin
 
+[![Release](https://github.com/ko-toolbox/almanac.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/almanac.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/almanac.koplugin?label=version)](https://github.com/ko-toolbox/almanac.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A calendar for [KOReader](https://github.com/koreader/koreader): month view,
 public holidays, moon phases and a date calculator.
 French name: *Calendrier*.

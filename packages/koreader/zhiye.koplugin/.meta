@@ -1,0 +1,23 @@
+# Zhiye plugin for KOReader
+# https://github.com/YanMu-666/zhiye.koplugin
+# zenpm:auto-scraped
+id=zhiye
+name=Zhiye
+version=0.6.2
+description=知页：面向 KOReader / 月读 Moon 的中文墨水屏阅读助手，支持范围分析、概念总结与逐步逻辑图。
+author=YanMu-666
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/YanMu-666/zhiye.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-08T15:28:20Z
+readme_url=packages/koreader/zhiye.koplugin/README.md
+readme_hash=280ec5195c3424422bd096a430b27af7cf23ffe3
+release_notes_url=packages/koreader/zhiye.koplugin/RELEASE_NOTES.md
+release_notes_hash=23a61efe539e8ee57b012649cfc988652b99019b903dce2d30b8e96c9cfec550
+releases=[{"tag_name":"v0.6.2","assets":[{"name":"zhiye.koplugin-v0.6.2.zip","url":"https://github.com/YanMu-666/zhiye.koplugin/releases/download/v0.6.2/zhiye.koplugin-v0.6.2.zip","size":99395,"digest":"sha256:a2157f8beb5c7044de1722c735118a281729386d25f63f23e25aa5d642b869eb"}],"name":"知页 v0.6.2"},{"tag_name":"v0.5.3","assets":[{"name":"zhiye.koplugin-v0.5.3.zip","url":"https://github.com/YanMu-666/zhiye.koplugin/releases/download/v0.5.3/zhiye.koplugin-v0.5.3.zip","size":67609,"digest":"sha256:5c781f5be4d4134381908fd2a7ba694bb7cc61d74b8c8dc9adceae3f54b6ca84"}],"name":"知页 v0.5.3"},{"tag_name":"v0.5.2","assets":[{"name":"zhiye.koplugin-v0.5.2.zip","url":"https://github.com/YanMu-666/zhiye.koplugin/releases/download/v0.5.2/zhiye.koplugin-v0.5.2.zip","size":65149,"digest":"sha256:50f86c4e5855a4b47922d099878251c026b59529cd01f7b3564482251df2c29e"}],"name":"知页 v0.5.2"},{"tag_name":"v0.5.1","assets":[{"name":"zhiye.koplugin-v0.5.1.zip","url":"https://github.com/YanMu-666/zhiye.koplugin/releases/download/v0.5.1/zhiye.koplugin-v0.5.1.zip","size":63728,"digest":"sha256:2789a9de7bec08df75de09a3332cb43ed77f854b69e22e209b8b6bc8de5c9e7c"}],"name":"知页 v0.5.1"},{"tag_name":"v0.5.0","assets":[{"name":"zhiye-media-v0.5.0.zip","url":"https://github.com/YanMu-666/zhiye.koplugin/releases/download/v0.5.0/zhiye-media-v0.5.0.zip","size":5909977,"digest":"sha256:8538c8e3038e8ced244103b8f4583a2398bfea70afce89573d3fd0f248f87b83"},{"name":"zhiye.koplugin-v0.5.0.zip","url":"https://github.com/YanMu-666/zhiye.koplugin/releases/download/v0.5.0/zhiye.koplugin-v0.5.0.zip","size":58159,"digest":"sha256:36496b62d4fcf1d37a30ee15c95102fb7ca4acd47ae3f858f1404f617cd8c95b"}],"name":"知页 v0.5.0"}]
+source_type=release
+source_asset=zhiye.koplugin-v0.6.2.zip
+size=99395

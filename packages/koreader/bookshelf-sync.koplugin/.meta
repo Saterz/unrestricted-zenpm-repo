@@ -1,0 +1,18 @@
+# Bookshelf Sync plugin for KOReader
+# https://github.com/susay/bookshelf-sync
+# zenpm:auto-scraped
+id=bookshelf-sync
+name=Bookshelf Sync
+version=source
+description=Your reading list and finished books on your own WordPress site, viewed and edited on e-readers with KOReader
+author=susay
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/susay/bookshelf-sync
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/bookshelf-sync.koplugin/README.md
+readme_hash=c7932071a243bfc509ba5540654adc30a5e1eb6a
+source_type=source
+source_url=https://codeload.github.com/susay/bookshelf-sync/zip/refs/heads/main

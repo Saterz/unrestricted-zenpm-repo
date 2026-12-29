@@ -71,8 +71,8 @@ token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....
 #language = en-GB
 ```
 
-The plugin can create this template for you: *Tools → Lardo → Connection →
-Configuration file*.
+The plugin can create this template for you: *Tools → More tools → Lardo →
+Connection → Configuration file*.
 
 **The file is re-read on its own whenever it changes** — at start-up, and every time you
 open the recipe list or refresh it from the server. So: edit `lardo.conf` over USB,
@@ -82,6 +82,7 @@ configuration file* is only a shortcut for the impatient.
 It also works **the other way round**: changing the server address or the token from
 inside KOReader (including a successful *Log in*) is written back into `lardo.conf`,
 so the file you see over USB never disagrees with what the plugin is actually using.
+A login that fails changes nothing: the address and the token that worked stay.
 Only the values are rewritten — comments, line order, `username`/`password` and any
 keys the plugin does not know are left untouched. If the file does not exist yet, it is
 created in the default location.
@@ -95,7 +96,8 @@ Two equivalent places:
 
 - *Settings → File browser → Start with → **Lardo*** — the plugin adds itself
   to KOReader's standard list, or
-- *Tools → Lardo → Open Lardo instead of the file browser at start-up*.
+- *Tools → More tools → Lardo → Application settings → Open Lardo instead of the file
+  browser at start-up*.
 
 KOReader then opens the recipe list straight away. *Menu → Close Lardo* closes the list
 and reveals the normal file browser underneath — the device is still an e-reader.
@@ -168,8 +170,8 @@ of them opens the menu**.
 
 **The end of that line is a ✕**, and it is the only thing up there that closes the
 recipe: the way out is drawn where a way out is drawn, and everything else in the header
-is the menu. On a device with a Back key there is no ✕— the key is the way out, and a
-mark nothing can press is a lie. A long press anywhere is also the menu, and *Back to the
+is the menu. On a device without a touch screen there is no ✕ — the Back key is the way
+out, and a mark nothing can press is a lie. A long press anywhere is also the menu, and *Back to the
 list* is in it, so a recipe always has a door.
 
 The plain page keys **never** jump to a different recipe — they scroll within the
@@ -236,7 +238,7 @@ Description   Ingredients   Instructions   Notes            <- every chapter, al
   and survive a restart. A larger font gives the list fewer, taller rows, because a
   `Menu` row caps its text to the row height. The header stays in the interface font so
   that its height is predictable and it cannot break on a typeface missing some glyphs.
-- The same settings appear wherever the menu does — *Tools → Lardo*, the recipe list's
+- The same settings appear wherever the menu does — *Tools → More tools → Lardo*, the recipe list's
   menu, an open recipe's — and they are one set, defined once. Each entry shows its
   current value, so nothing has to be opened to see how things stand.
 - The font list is a plain KOReader menu, not `FontChooser`: 5-way down walks through
@@ -247,7 +249,7 @@ Description   Ingredients   Instructions   Notes            <- every chapter, al
 ### The menu
 
 **There is one menu, and it is KOReader's own.** A tap on the top of either screen (and
-the Menu key) opens it; everything Lardo has is under *Tools → Lardo*:
+the Menu key) opens it; everything Lardo has is under *Tools → More tools → Lardo*:
 
 ```
 Browse recipes
@@ -260,6 +262,7 @@ Refresh (last: 2026-09-20 14:20)
 Screen                  ->  Fonts: 20 pt, Alpha Regular
                             Reading position bar: Under the chapters
                             Keep the recipe on screen        ✓
+                            Tags on the recipe list          ✓
                             Status in the corner: Awake, Battery
 Connection              ->  Server address: http://mealie.lan:9000
                             Log in · API token: set · Test connection · lardo.conf
@@ -300,8 +303,7 @@ activity, and there is no setting for it on the device. KOReader reads the keys 
 off the event devices, so as far as the Kindle is concerned a recipe being read is a
 device nobody has touched — which is how you end up wiping your hands to press a key.
 
-*Keep the recipe on screen* (in the recipe's menu, and in *Tools → Lardo*) says
-otherwise. While a recipe is open it tells KOReader that somebody is still there — on the
+*Keep the recipe on screen* (under *Screen* in the menu) says otherwise. While a recipe is open it tells KOReader that somebody is still there — on the
 same hook a keypress fires, **every four minutes** — and KOReader does the rest: it puts
 off its own sleep and, on a Kindle, keeps resetting the device's screensaver timer, each
 with the checks it already makes (nothing while the device is charging, nothing while
@@ -350,14 +352,14 @@ The letter says what is happening rather than what is set: it is there while the
 is actually going on, and **not** while the device is charging, when nothing is nudged
 and the screen will blank on the device's own schedule. Switching *Keep the recipe on
 screen* on brings the letter with it, so there is always something on screen to say that
-it is; take the letter away afterwards and it stays away, whatever interval you pick.
+it is; take the letter away afterwards and it stays away.
 
 The battery and the clock are refreshed on the same timer as above, and when the device
 wakes up; with *Keep the recipe on screen* switched off they say what was true when the
 recipe was opened or last woken. Only the header is redrawn for it — the recipe's text
 below is not laid out again. **WiFi does not wait for that**: KOReader says when the radio goes up or down, and the corner
 follows it — a refresh that hangs the radio up afterwards would otherwise leave the mark
-sitting there for another ten minutes.
+sitting there until the next tick.
 
 ### When the view cannot be built
 
@@ -377,7 +379,7 @@ the request's `Accept-Language` header
 So a single setting on our side does both jobs: it is sent to the server *and* it picks
 the wording of the chapter names.
 
-Set it in *Tools → Lardo → Language*, or in `lardo.conf`:
+Set it in *Tools → More tools → Lardo → Application settings → Language*, or in `lardo.conf`:
 
 ```ini
 language = pl-PL
@@ -436,7 +438,8 @@ each one means redrawing the message for each one, and every redraw is an e-ink 
 plus the 100 ms KOReader waits to see whether the message was tapped away — more time
 than the few kilobytes of JSON it announces. The counter moves at most once a second
 (which is also how often a cancel is noticed), and what the
-refresh actually did is said once, at the end.
+refresh actually did is said once, at the end — including how many recipes are still to
+be downloaded if it was interrupted.
 
 Independently of that, **opening a recipe** checks `updatedAt`: if the stored copy is
 out of date and the device happens to be online, the server version is fetched on the
@@ -448,6 +451,11 @@ downloaded, a recipe is not fetched again until you clear the cache.
 
 *Delete downloaded recipes* clears the cache.
 
+Recipes are stored already cleaned up (HTML and Markdown taken out, amounts put
+together). When a new version of the plugin does that differently, the first refresh
+after the update downloads every recipe once more; until then the stored ones stay
+readable.
+
 ### Where the recipes live
 
 **One file per recipe**, in `koreader/settings/lardo_recipes/`, next to a small index
@@ -456,7 +464,7 @@ recipe saying which version of it is on the device.
 
 Keeping them all in that one index file would mean KOReader parsing every recipe you had
 ever downloaded at start-up and holding the lot in memory for as long as it ran — in
-order to draw a list of names. For 300 recipes that is ~1.7 MB of Lua against ~190 kB for
+order to draw a list of names. For 300 recipes that is ~1.7 MB of Lua against ~170 kB for
 the index, and a Kindle Keyboard has 256 MB for everything it does. So the list is drawn
 from the index, "is my copy still current?" is answered by the stamp, and **the recipe
 itself is read when you open it** and let go of when you close it. An existing cache is
@@ -465,7 +473,7 @@ is re-downloaded.
 
 ### Doing it without being asked
 
-*Tools → Lardo → Offline → **Refresh at start-up*** does exactly that once when
+*Application settings → Offline → **Refresh at start-up*** does exactly that once when
 KOReader starts, instead of waiting for you to open the list.
 
 ### Wi-Fi
@@ -498,11 +506,10 @@ a DNS lookup on every open.
 KOReader asks every widget to save its settings on the way into suspend
 (`Device:_beforeSuspend()` → `FlushSettings`), and `LuaSettings:flush()` rewrites the
 whole file every time it is called — renames the old one aside, serialises the table,
-fsyncs the result. For us that file is **every recipe on the device**, so the screensaver
-meant writing the entire collection to a Kindle's flash, with input already inhibited,
-every single time the device dozed off. Both of the plugin's files now remember whether
-anything was actually saved since the last flush and skip the write when nothing was:
-recipes change on a refresh, not on a nap.
+fsyncs the result. For us that includes the index of every recipe there is, onto a
+Kindle's flash, with input already inhibited, every single time the device dozes off. So
+both of the plugin's files remember whether anything was actually saved since the last
+flush and skip the write when nothing was: the index changes on a refresh, not on a nap.
 
 Two smaller things in the same corner:
 
@@ -512,7 +519,8 @@ Two smaller things in the same corner:
   screensaver goes away.
 - **A refresh that is running when the device falls asleep stops** at the next recipe:
   nothing is drawn on the screensaver, no "turn Wi-Fi off?" question waits there all
-  night, and the radio goes off with the device (see Wi-Fi above). Whatever arrived is
+  night, and the radio goes off with the device (see Wi-Fi above) — also when it was still
+  connecting as the device fell asleep. Whatever arrived is
   kept, and the next refresh fetches the rest. A recipe that was loading is stored and
   not opened over the screensaver.
 - A download that loses the network mid-sync for any other reason **stops after three
@@ -549,7 +557,7 @@ hardware.
 | `main.lua` | the plugin: menus, settings, start-up screen, network operations |
 | `lardoapi.lua` | Mealie HTTP API client (login, list, single recipe) |
 | `lardorecipe.lua` | Mealie JSON → small Lua tables and recipe chapters |
-| `lardoview.lua` | full screen recipe reader (chapters, progress bar, buttons) |
+| `lardoview.lua` | full screen recipe reader (chapters, progress bar, gestures) |
 | `lardolang.lua` | chapter wording in the language Mealie is set to |
 | `lardoi18n.lua` | the plugin's own menus and messages, translated |
 | `lardobrowser.lua` | full screen recipe list (a `Menu` subclass) |

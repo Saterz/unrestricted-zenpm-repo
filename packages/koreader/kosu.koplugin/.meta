@@ -1,0 +1,18 @@
+# Kosu plugin for KOReader
+# https://github.com/predmore/kosu.koplugin
+# zenpm:auto-scraped
+id=kosu
+name=Kosu
+version=source
+description=Suwayomi plugin for KOReader
+author=predmore
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/predmore/kosu.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/kosu.koplugin/README.md
+readme_hash=b629b6b2dab39d9fb0096423db1e593390fa36e8
+source_type=source
+source_url=https://codeload.github.com/predmore/kosu.koplugin/zip/refs/heads/main

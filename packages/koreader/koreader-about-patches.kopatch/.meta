@@ -1,0 +1,25 @@
+# Koreader About Patches patch for KOReader
+# https://github.com/kaichn/koreader-about-patches
+# zenpm:auto-scraped
+id=koreader-about-patches
+name=Koreader About Patches
+version=1.0.0
+description=KOReader user patch: lists active user patches (✓ / ⚠) in Help → About
+author=kaichn
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/kaichn/koreader-about-patches
+stars=0
+updated_at=2026-12-29T15:17:29Z
+published_at=2026-11-21T12:31:18Z
+readme_url=packages/koreader/koreader-about-patches.kopatch/README.md
+readme_hash=371d707c51585b1e8ee00ddca25d4a70f10d0657
+release_notes_url=packages/koreader/koreader-about-patches.kopatch/RELEASE_NOTES.md
+release_notes_hash=ccda3501f8980933f63cde730c2e5947459d041c687f5d08889110c3b92ac9b5
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/kaichn/koreader-about-patches/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-about-active-patches.lua
+assets.0.url=https://raw.githubusercontent.com/kaichn/koreader-about-patches/main/2-about-active-patches.lua
+assets.0.size=2820

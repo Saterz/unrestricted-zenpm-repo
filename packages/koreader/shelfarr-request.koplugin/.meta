@@ -1,0 +1,23 @@
+# Shelfarr Request plugin for KOReader
+# https://github.com/NunoFilipeSantos/shelfarr_request.koplugin
+# zenpm:auto-scraped
+id=shelfarr-request
+name=Shelfarr Request
+version=1.0.1
+description=KOReader plugin to search and request public domain books from your own Shelfarr server
+author=NunoFilipeSantos
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/NunoFilipeSantos/shelfarr_request.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-27T17:27:00Z
+readme_url=packages/koreader/shelfarr-request.koplugin/README.md
+readme_hash=97b17a352237c28526b4a1be0a78914b3ac10c57
+release_notes_url=packages/koreader/shelfarr-request.koplugin/RELEASE_NOTES.md
+release_notes_hash=7a4c294744e14c1b491a1e3906f877ab627744e8fa59c9d3c59084779073e3df
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"shelfarr_request.koplugin.zip","url":"https://github.com/NunoFilipeSantos/shelfarr_request.koplugin/releases/download/v1.0.1/shelfarr_request.koplugin.zip","size":9262,"digest":"sha256:81a099f47c8cfb19656d80965fdba4c31db3867810652c898a192e438d111884"}],"name":"1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"shelfarr_request.koplugin.zip","url":"https://github.com/NunoFilipeSantos/shelfarr_request.koplugin/releases/download/v1.0.0/shelfarr_request.koplugin.zip","size":8614,"digest":"sha256:32a9b982d4c173dcd3760a04f73625518a3d3a2debd3b29b6c7c5affe7d25680"}],"name":"1.0.0"}]
+source_type=release
+source_asset=shelfarr_request.koplugin.zip
+size=9262

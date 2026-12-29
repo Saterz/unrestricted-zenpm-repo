@@ -1,0 +1,23 @@
+# Kompanion plugin for KOReader
+# https://github.com/vyasvihaanv-cyber/kompanion
+# zenpm:auto-scraped
+id=kompanion
+name=Kompanion
+version=1.4.0
+description=Kompanion: ID-only book queue companion for Android and Kindle (KOReader) with a self-hosted relay server
+author=vyasvihaanv-cyber
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/vyasvihaanv-cyber/kompanion
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T06:04:02Z
+readme_url=packages/koreader/kompanion.koplugin/README.md
+readme_hash=969f6aa8d89d5916165d0345fa20130e3006708b
+release_notes_url=packages/koreader/kompanion.koplugin/RELEASE_NOTES.md
+release_notes_hash=95b9355cce8419fba3ed09349705f2d989f683d0a774ba2c8530222a6031268d
+releases=[{"tag_name":"v1.4.0","assets":[{"name":"kompanion.koplugin.zip","url":"https://github.com/vyasvihaanv-cyber/kompanion/releases/download/v1.4.0/kompanion.koplugin.zip","size":21704,"digest":"sha256:aaf53b92fff53625cc710d0643b95d23a7b12a79c12e1de96d3da614dd85efeb"}],"name":"Kompanion v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"kompanion.koplugin.zip","url":"https://github.com/vyasvihaanv-cyber/kompanion/releases/download/v1.3.0/kompanion.koplugin.zip","size":20089,"digest":"sha256:3f10d2bcc55c393fe0548e664de1384a36d2e30358d1fb5e61665756d4370d34"}],"name":"Kompanion v1.3.0"},{"tag_name":"v1.2.1","assets":[{"name":"kompanion.koplugin.zip","url":"https://github.com/vyasvihaanv-cyber/kompanion/releases/download/v1.2.1/kompanion.koplugin.zip","size":15709,"digest":"sha256:1acb0b018187869311f7002c1dcc93842fec06ad05a6f4aeef9a79b0489bb51a"}],"name":"Kompanion v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"kompanion.koplugin.zip","url":"https://github.com/vyasvihaanv-cyber/kompanion/releases/download/v1.2.0/kompanion.koplugin.zip","size":13686,"digest":"sha256:8f960a87dd2e1a4bbe66e21b8f54ec16fe46d56d880b95c8faa498eb4ea1fb3d"}],"name":"Kompanion v1.2.0"}]
+source_type=release
+source_asset=kompanion.koplugin.zip
+size=21704

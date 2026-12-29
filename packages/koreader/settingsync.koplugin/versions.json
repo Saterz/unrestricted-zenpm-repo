@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.2.1","assets":[{"name":"settingsync.koplugin-0.2.1.zip","url":"https://github.com/Cusanity/settingsync.koplugin/releases/download/v0.2.1/settingsync.koplugin-0.2.1.zip","size":210516,"digest":"sha256:ac68b832568d3cfade03b2624e0078555a295a92e21f486dd3bcac7762ebf81a"}],"name":"SettingSync 0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"settingsync.koplugin-0.2.0.zip","url":"https://github.com/Cusanity/settingsync.koplugin/releases/download/v0.2.0/settingsync.koplugin-0.2.0.zip","size":207113,"digest":"sha256:c9da82064f01f7d110a884c728d1e6b5ac5775a531c37021cb818d35a33cac13"}],"name":"SettingSync 0.2.0"}]
+}

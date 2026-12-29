@@ -1,46 +1,88 @@
-# v0.1.4 · 2026-11-27
+# v0.6.3 · 2026-12-06
 
-0.1.4：
-新增了按照部件类型区分，不同主题的部件可以进行组合使用，每个部件单独删除。
-增加了预览。
-增加了输入法背景。
-输入法背景/界面壁纸/锁屏壁纸可以打包进主题包。O(∩_∩)O
+## 月华美化 v0.6.3
 
-# v0.1.3 · 2026-11-22
+安装：解压 `moon-beautify-0.6.3.zip`，把 `moon-beautify.koplugin` 放进 KOReader 插件目录（与 `book.koplugin` 同级），重启月读后在「拓展」里启用。
 
-## 新功能
+### 更新内容
 
-- 相框组件（相框 / 相框 2 两个实例）：单图铺满，或多图堆叠成扇形——中间彩色大图，四周灰度小图做透视倾斜（一侧近一侧远），左右滑动翻页。
-- 取景选区：吧唧 / 单图相框 / 组件背景 / 组件花边都能全屏拖拽框选，框内拖动、拉四角改大小、底部按钮缩放；没图也能先设比例。
-- 统一「填满裁边」取景渲染，兼容旧九宫格锚点配置。
+- :bookmark: (docs): 版本号写成 0.6.3
+- :white_check_mark: (theme): 补锁屏应用、后台导入和九宫格的回归
+- :lipstick: (theme): 全局应用列表固定行高
+- :bug: (online): 后台导入可取消，并删掉已下完的压缩包
+- :zap: (theme): 未改动的主题不再读图，解包改到后台
+- :bug: (lockscreen): 应用时清掉主题没有的旧项，换图会重合成
+- :zap: (slice): 九宫格缩放改走 MuPDF，缓存按内存淘汰
+- :recycle: refactor(rows): 并排组合改用月读 home_rows，两边共享并保留半宽贴纸
+- :bug: fix(settings): 月读停用壁纸/锁屏功能后不再显示对应入口
+- :bug: (rows): 组合排版尊重「占满剩余」高度
 
-## 优化
+### 完整对比
 
-- 组件背景 / 花边设置时弹窗不再跳回设置页，选完图停在原组件小窗；选图项直接显示当前图片文件名。
+https://github.com/1gqz/moon-beautify/compare/v0.6.2...v0.6.3
 
-# v0.1.2 · 2026-11-19
+# v0.6.2 · 2026-12-04
 
-## 新功能
+## 月华美化 v0.6.2
 
-- **主题包**：设置 → 外观 → 主题。当前整套配置连图片存成主题，可导出 zip 分享、导入直接用；应用后整体切换。
-- **自动更新**：设置 → 检查更新。对比 GitHub 最新 Release，弹窗带更新日志，下载后就地替换并重启；启动后每天静默检查一次。
-- **组件背景增强**：填充方式（拉伸 / 填满 / 居中 / 平铺）、逐组件内边距、内容提亮。
-- **吧唧动图**：支持 GIF / 动态 WebP（0.8s 一帧，帧数自动限缓存）。
+安装：解压 `moon-beautify-0.6.2.zip`，把 `moon-beautify.koplugin` 放进 KOReader 插件目录（与 `book.koplugin` 同级），重启月读后在「拓展」里启用。
 
-## 修复
+### 更新内容
 
-- 花边素材不含 alpha 通道时被解码为 BB8，读取 `px.alpha` 抛 `struct Color8 has no member named 'alpha'`，现改为先探针再分支。
-- 主题「应用中（有修改）」误报：原实现按「内容 → 文件名」归一化，assets 内存在同内容多副本时文件名不确定，刚应用完即误判为有修改；改为两侧统一按内容身份键（大小 + 哈希）比对，并附差异诊断日志。
+- :bookmark: (docs): 版本号写成 0.6.2
+- :bug: (settings): 开关只能开不能关（and nil or 恒取后值）
 
-## 安装
+### 完整对比
 
-下载 `moon-beautify-0.1.2.zip`，解压后把 `moon-beautify.koplugin/` 覆盖到 `/mnt/us/koreader/plugins/`，重启月读。配置存于 `.moon/settings/`，覆盖升级不丢配置。
+https://github.com/1gqz/moon-beautify/compare/v0.6.1...v0.6.2
 
-# v0.1.1 · 2026-11-17
+# v0.6.1 · 2026-12-03
 
-0.1.1
+## 月华美化 v0.6.1
 
-- badge widget: shape circle/round/square, size s/m/l, gloss, spin, effects (glitter/rain/stars), overlay art, 8-slot grid, ring
-- home appearance: tab icons, widget background, widget lace (Deco), side-by-side rows
+安装：解压 `moon-beautify-0.6.1.zip`，把 `moon-beautify.koplugin` 放进 KOReader 插件目录（与 `book.koplugin` 同级），重启月读后在「拓展」里启用。
 
-Install: download the zip, extract, put moon-beautify.koplugin into the KOReader plugins dir (same level as book.koplugin), restart Moon, enable in Extensions.
+### 更新内容
+
+- :bookmark: (docs): 版本号写成 0.6.1
+- :lipstick: (web): 主题页改成订阅同款表格，并链到主题站
+- :bug: (night): 宽键夜间只压暗一次，避免二次反色
+
+### 完整对比
+
+https://github.com/1gqz/moon-beautify/compare/v0.6.0...v0.6.1
+
+# v0.6.0 · 2026-12-03
+
+## 月华美化 v0.6.0
+
+安装：解压 `moon-beautify-0.6.0.zip`，把 `moon-beautify.koplugin` 放进 KOReader 插件目录（与 `book.koplugin` 同级），重启月读后在「拓展」里启用。
+
+### 更新内容
+
+- :white_check_mark: test: moon_check 用例跟上月读 0.8.6 门禁
+- :memo: (skills): 更新壁纸绘制规范
+- :bookmark: (docs): 版本号写成 0.6.0，月读门禁升到 0.8.6
+- :sparkles: feat(theme): 内置月读默认主题与设置入口
+- :zap: perf(theme): 图片内容键改为头中尾采样，首次应用不再整文件 md5
+- :zap: perf(yuehua): 圆角边框、开关、滑块拇指改用月读 Box.paintRounded/paintRing，去掉逐像素绘制
+
+### 完整对比
+
+https://github.com/1gqz/moon-beautify/compare/v0.5.0...v0.6.0
+
+# v0.5.0 · 2026-12-03
+
+## 月华美化 v0.5.0
+
+安装：解压 `moon-beautify-0.5.0.zip`，把 `moon-beautify.koplugin` 放进 KOReader 插件目录（与 `book.koplugin` 同级），重启月读后在「拓展」里启用。
+
+### 更新内容
+
+- :bookmark: (docs): 版本号写成 0.5.0
+- :sparkles: (themes): 在线主题支持更新，商店版本更新时提示并可一键更新
+- :memo: (skills): 主题规范补充壁纸抠透明、圆形徽章和相框
+
+### 完整对比
+
+https://github.com/1gqz/moon-beautify/compare/v0.4.0...v0.5.0

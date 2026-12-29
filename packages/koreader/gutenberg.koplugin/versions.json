@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.1.0","assets":[{"name":"gutenberg.koplugin-v2.1.0.zip","url":"https://github.com/indicreader/gutenberg.koplugin/releases/download/v2.1.0/gutenberg.koplugin-v2.1.0.zip","size":13663,"digest":"sha256:4895a05aa090d670cbec0c0a8c28a88d3ecf6a0f89b4a780e2d54d4a6db325a5"}],"name":"Unlimited Library v2.1.0"}]
+}

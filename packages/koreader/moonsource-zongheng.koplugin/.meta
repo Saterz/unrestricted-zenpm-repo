@@ -1,0 +1,23 @@
+# Moonsource Zongheng plugin for KOReader
+# https://github.com/phase123/moonsource-zongheng
+# zenpm:auto-scraped
+id=moonsource-zongheng
+name=Moonsource Zongheng
+version=0.2.0
+description=纵横中文网书源插件，供月读与 KOReader 使用
+author=phase123
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/phase123/moonsource-zongheng
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-20T05:35:10Z
+readme_url=packages/koreader/moonsource-zongheng.koplugin/README.md
+readme_hash=5ed49fc436b4a2a0609699bba461694492e0f0ba
+release_notes_url=packages/koreader/moonsource-zongheng.koplugin/RELEASE_NOTES.md
+release_notes_hash=763589b53c087af4f68c999de6d110628deb5b2c34b9bf032d3f9eba077bff23
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"moonsource-zongheng.koplugin-0.2.0.zip","url":"https://github.com/phase123/moonsource-zongheng/releases/download/v0.2.0/moonsource-zongheng.koplugin-0.2.0.zip","size":37467,"digest":"sha256:19800dbdbec25e23fce86e451f8298bcbf665d569cc05e8ed99526ac1394d5d8"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"moonsource-zongheng.koplugin-0.1.0.zip","url":"https://github.com/phase123/moonsource-zongheng/releases/download/v0.1.0/moonsource-zongheng.koplugin-0.1.0.zip","size":36160,"digest":"sha256:8376744419748495b0b80e7c62940f415bef9232835612e4559126b7e6e2e284"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=moonsource-zongheng.koplugin-0.2.0.zip
+size=37467

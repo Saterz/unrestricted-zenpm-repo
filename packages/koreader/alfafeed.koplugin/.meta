@@ -1,0 +1,27 @@
+# Alfafeed plugin for KOReader
+# https://github.com/bytesofjose/alfafeed
+# zenpm:auto-scraped
+id=alfafeed
+name=Alfafeed
+version=1.0.0
+description=Koreader Plugin for manage your RSS feeds, you can add sources, sync and read your news with a clean & friendly user experience.
+author=bytesofjose
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/bytesofjose/alfafeed
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-24T05:08:19Z
+prerelease_version=0.1.0-beta.2
+prerelease_published_at=2026-12-16T05:40:34Z
+readme_url=packages/koreader/alfafeed.koplugin/README.md
+readme_hash=d3cf8dfc208415ba65a799bdd3c1c5d30e647366
+release_notes_url=packages/koreader/alfafeed.koplugin/RELEASE_NOTES.md
+release_notes_hash=e0f6cc46d9fd23d78d86d40e21d2acc01b47112c5cc6b6683598046526fc028c
+prerelease_notes_url=packages/koreader/alfafeed.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=eb99a2f70bb8045984722c5aa658a00b7d806f3e67018823d39774d998f90026
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"alfafeed.koplugin-v1.0.0.zip","url":"https://github.com/bytesofjose/alfafeed/releases/download/v1.0.0/alfafeed.koplugin-v1.0.0.zip","size":80655,"digest":"sha256:b02829de03d7c1ecd56b905a424fa3bf98fb587d29e7674559f34f49b720e691"}],"name":"AlfaFeed v1.0.0"},{"tag_name":"v0.1.0-beta.2","assets":[{"name":"alfafeed.koplugin-v0.1.0-beta.2.zip","url":"https://github.com/bytesofjose/alfafeed/releases/download/v0.1.0-beta.2/alfafeed.koplugin-v0.1.0-beta.2.zip","size":13911,"digest":"sha256:14bcbed5e350d98245dbcb4ab0a326ce3079ea4782e23cf90c16615dee4a1096"}],"name":"AlfaFeed v0.1.0-beta.2","prerelease":true},{"tag_name":"v0.1.0-beta.1","assets":[{"name":"news-hub.koplugin-v0.1.0-beta.1.zip","url":"https://github.com/bytesofjose/alfafeed/releases/download/v0.1.0-beta.1/news-hub.koplugin-v0.1.0-beta.1.zip","size":4967,"digest":"sha256:380bcafb333c860b2b52174ceded6fc7c4cf301a6cdcd683d49158ff610d0bca"},{"name":"newsreader.koplugin-v0.1.0-beta.1.zip","url":"https://github.com/bytesofjose/alfafeed/releases/download/v0.1.0-beta.1/newsreader.koplugin-v0.1.0-beta.1.zip","size":10127,"digest":"sha256:b6e144981c62171f2d0bd35ee6f2bb4bd5913219a30e5478bcb9a8aadedab204"}],"name":"AlfaFeed v0.1.0-beta.1","prerelease":true},{"tag_name":"nightly","assets":[{"name":"alfafeed.koplugin-nightly.zip","url":"https://github.com/bytesofjose/alfafeed/releases/download/nightly/alfafeed.koplugin-nightly.zip","size":83813,"digest":"sha256:e75e3fa489579836f7906e0778ef81a587a169aa78c076677c9460ea2f40799c"}],"name":"Nightly (rolling)","prerelease":true}]
+source_type=release
+source_asset=alfafeed.koplugin-v1.0.0.zip
+size=80655

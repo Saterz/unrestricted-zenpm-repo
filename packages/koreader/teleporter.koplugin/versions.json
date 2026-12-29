@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"teleporter.koplugin.zip","url":"https://github.com/evilpug/teleporter.koplugin/releases/download/v1.0.0/teleporter.koplugin.zip","size":100020,"digest":"sha256:65179444f984218da3f58416c62b799cf5a2b82348bcd2e69bea500f3f65d31a"}],"name":"TelePorter v1.0.0"}]
+}

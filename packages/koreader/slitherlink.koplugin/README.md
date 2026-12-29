@@ -1,5 +1,7 @@
 # slitherlink.koplugin
 
+[![Release](https://github.com/ko-toolbox/slitherlink.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/slitherlink.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/slitherlink.koplugin?label=version)](https://github.com/ko-toolbox/slitherlink.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Slitherlink plugin for [KOReader](https://github.com/koreader/koreader).
 
 

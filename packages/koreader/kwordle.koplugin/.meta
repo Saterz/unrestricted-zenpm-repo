@@ -1,0 +1,23 @@
+# Kwordle plugin for KOReader
+# https://github.com/Pepe-PL/KWordle.koplugin
+# zenpm:auto-scraped
+id=kwordle
+name=Kwordle
+version=1.0.0
+description=Wordle game for KOReader. A port of KWordle by crizmo (kurizu).
+author=Pepe-PL
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/Pepe-PL/KWordle.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-01T16:42:47Z
+readme_url=packages/koreader/kwordle.koplugin/README.md
+readme_hash=972bfff3bbdde46bd87c31090afe18994778132c
+release_notes_url=packages/koreader/kwordle.koplugin/RELEASE_NOTES.md
+release_notes_hash=7c2e31e9b7a4a0c88a5a2c6648155bf8cf3a5c5825ae20039b2833db9deaa710
+releases=[{"tag_name":"1.0.0","assets":[{"name":"kwordle.koplugin.zip","url":"https://github.com/Pepe-PL/KWordle.koplugin/releases/download/1.0.0/kwordle.koplugin.zip","size":281779,"digest":"sha256:6ee470421552bf1c62266ef579f6e06919e862f14bd8749398da76b7f711f95f"}],"name":"KWordle v1.0.0 - Wordle for KOReader"}]
+source_type=release
+source_asset=kwordle.koplugin.zip
+size=281779

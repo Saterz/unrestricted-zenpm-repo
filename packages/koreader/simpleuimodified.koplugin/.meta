@@ -1,0 +1,23 @@
+# Simpleuimodified plugin for KOReader
+# https://github.com/microwavegobrrrr/simpleuimodified.koplugin
+# zenpm:auto-scraped
+id=simpleuimodified
+name=Simpleuimodified
+version=3.2.1.1
+description=Modified from https://github.com/doctorhetfield-cmd/simpleui.koplugin on 26 December 2026. Licensed under GPL-3.0.
+author=microwavegobrrrr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/microwavegobrrrr/simpleuimodified.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-27T14:03:13Z
+readme_url=packages/koreader/simpleuimodified.koplugin/README.md
+readme_hash=ad964fe0e9aaedebe3c8d6370f97b598317e9b4d
+release_notes_url=packages/koreader/simpleuimodified.koplugin/RELEASE_NOTES.md
+release_notes_hash=2780b3a07243bcf2894fc06685af05163a225e32c261c525ad135c4d0b5c95dc
+releases=[{"tag_name":"3.2.1.1","assets":[{"name":"simpleui.koplugin.zip","url":"https://github.com/microwavegobrrrr/simpleuimodified.koplugin/releases/download/3.2.1.1/simpleui.koplugin.zip","size":3588699,"digest":"sha256:707b64fff9ee4df7a4f4d972b9b3f38b225ceca7882aa53bac9fe05f4d8aeb95"}],"name":"3.2.1.1"},{"tag_name":"3.2.0.1","assets":[{"name":"simpleui.koplugin.zip","url":"https://github.com/microwavegobrrrr/simpleuimodified.koplugin/releases/download/3.2.0.1/simpleui.koplugin.zip","size":3505218,"digest":"sha256:c78a2506f791d9f55c051f3cb58edcbbaee14c4176a6802e8b2a3d6a47fc3475"}],"name":"3.2.0.1"}]
+source_type=release
+source_asset=simpleui.koplugin.zip
+size=3588699

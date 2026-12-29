@@ -1,5 +1,7 @@
 # stealthsubs.koplugin
 
+[![Release](https://github.com/ko-toolbox/stealthsubs.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/stealthsubs.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/stealthsubs.koplugin?label=version)](https://github.com/ko-toolbox/stealthsubs.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Silent Subs** (*Sous-marins furtifs*) is a hidden-movement duel for
 [KOReader](https://github.com/koreader/koreader), played by two people with a
 reader each. Both readers show the same sea; each player hides a submarine

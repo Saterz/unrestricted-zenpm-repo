@@ -1,0 +1,27 @@
+# Theme Suite plugin for KOReader
+# https://github.com/doudou-xsz/theme-suite.koplugin
+# zenpm:auto-scraped
+id=theme-suite
+name=Theme Suite
+version=1.5.3
+description=KOReader reading background theme suite: colours, wallpaper, margins, page mode, B&W ghosting-free UI layer and colour e-ink support.
+author=doudou-xsz
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/doudou-xsz/theme-suite.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-24T10:29:31Z
+prerelease_version=1.5.11-bg
+prerelease_published_at=2026-12-26T10:21:41Z
+readme_url=packages/koreader/theme-suite.koplugin/README.md
+readme_hash=30bda45ca2d9d75e4164a89fc8405f4d56f2b61c
+release_notes_url=packages/koreader/theme-suite.koplugin/RELEASE_NOTES.md
+release_notes_hash=19e0abf6bfaf0afe4fc12fba173b7c315c2cbe9966ae6bfce67b2fc76ef87a21
+prerelease_notes_url=packages/koreader/theme-suite.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=a504d76a5846f89395c6fd6d7013eafa144fe505181c748410fc3c2d131a381a
+releases=[{"tag_name":"v1.5.11-bg","assets":[{"name":"theme-suite.koplugin.zip","url":"https://github.com/doudou-xsz/theme-suite.koplugin/releases/download/v1.5.11-bg/theme-suite.koplugin.zip","size":77457,"digest":"sha256:a9c1e9fd25c8fff76c31d90c9f878b908cee4a8abe788daf069ed9002bf3310c"}],"name":"阅读背景 v1.5.11-bg（Kindle 测试版 · 慎用）","prerelease":true},{"tag_name":"v1.5.7-bg","assets":[{"name":"theme-suite.koplugin.zip","url":"https://github.com/doudou-xsz/theme-suite.koplugin/releases/download/v1.5.7-bg/theme-suite.koplugin.zip","size":70087,"digest":"sha256:9df228f1b20c0502515b39bcc73024898d361812aa9abe4cc619abf6cf99ec22"}],"name":"阅读背景 v1.5.7-bg（Kindle 测试版 · 慎用）","prerelease":true},{"tag_name":"v1.5.4-bg","assets":[{"name":"theme-suite.koplugin.zip","url":"https://github.com/doudou-xsz/theme-suite.koplugin/releases/download/v1.5.4-bg/theme-suite.koplugin.zip","size":52426,"digest":"sha256:75c27b21e1c76e9aefbf12fd8e3637c732607bc3bbd7db65429b979fa4d04d11"}],"name":"阅读背景 v1.5.4-bg（Kindle 测试版 · 固定背景图）","prerelease":true},{"tag_name":"v1.5.3","assets":[{"name":"theme-suite.koplugin.zip","url":"https://github.com/doudou-xsz/theme-suite.koplugin/releases/download/v1.5.3/theme-suite.koplugin.zip","size":46084,"digest":"sha256:bf7432f340ff8a43d0b0d57891fa6c857ff0c0d69023000747ca6bf665392421"}],"name":"阅读背景 v1.5.3"},{"tag_name":"v1.32","assets":[{"name":"theme-suite.koplugin.zip","url":"https://github.com/doudou-xsz/theme-suite.koplugin/releases/download/v1.32/theme-suite.koplugin.zip","size":75602,"digest":"sha256:5fb59c8b1cb4bb0b7bc6b1d2c5c6c7cda92fbf7df8c10aa5a2094569a4af0f7b"}],"name":"阅读背景 v1.32"},{"tag_name":"v1.31","assets":[{"name":"theme-suite.koplugin.zip","url":"https://github.com/doudou-xsz/theme-suite.koplugin/releases/download/v1.31/theme-suite.koplugin.zip","size":72094,"digest":"sha256:0c5e548afd820068950fb3a2860adadd10b9e163e182ed838645590ce9178e61"}],"name":"阅读背景 v1.31"}]
+source_type=release
+source_asset=theme-suite.koplugin.zip
+size=46084

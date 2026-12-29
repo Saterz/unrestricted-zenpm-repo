@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.0","assets":[{"name":"mangapanel.koplugin.zip","url":"https://github.com/DHaizon/mangapanel.koplugin/releases/download/v2.0/mangapanel.koplugin.zip","size":21713,"digest":"sha256:ae9719965000d761b94e291bfee545d2132201421b0e715c041aec4cc2454ab1"}],"name":"MangaPanel v2.0"}]
+}

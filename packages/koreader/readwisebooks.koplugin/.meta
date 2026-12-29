@@ -1,0 +1,23 @@
+# Readwisebooks plugin for KOReader
+# https://github.com/Kageetai/readwisebooks.koplugin
+# zenpm:auto-scraped
+id=readwisebooks
+name=Readwisebooks
+version=0.2.26
+description=
+author=Kageetai
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Kageetai/readwisebooks.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T13:07:16Z
+readme_url=packages/koreader/readwisebooks.koplugin/README.md
+readme_hash=c9a906d8e9cf8d5aba9646021acb0297090d2791
+release_notes_url=packages/koreader/readwisebooks.koplugin/RELEASE_NOTES.md
+release_notes_hash=a621aac9b386d13e151104f0c87f8a12c40c2b6eeca0ffd90108586d15a76b95
+releases=[{"tag_name":"v0.2.26","assets":[{"name":"readwisebooks-0.2.26.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.26/readwisebooks-0.2.26.zip","size":51586,"digest":"sha256:75aa54407229369bcabe890977cb2157962812e1db5ffe2ae7af6c14390fc596"}],"name":"Readwise Books 0.2.26"},{"tag_name":"v0.2.25","assets":[{"name":"readwisebooks-0.2.25.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.25/readwisebooks-0.2.25.zip","size":50078,"digest":"sha256:7685536b9cdceb66ce5488fb7324c32bb6bc058fdeb22c28ae63830857bc71ff"}],"name":"Readwise Books 0.2.25"},{"tag_name":"v0.2.24","assets":[{"name":"readwisebooks-0.2.24.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.24/readwisebooks-0.2.24.zip","size":50069,"digest":"sha256:42f40dcc7ef00ec68208343037938ae932bcbbabf449b49fce82599c5953cdc4"}],"name":"Readwise Books 0.2.24"},{"tag_name":"v0.2.23","assets":[{"name":"readwisebooks-0.2.23.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.23/readwisebooks-0.2.23.zip","size":48999,"digest":"sha256:9a73d1fe81e00c12c5aeddb2461a7f4e074e1a7ee0017491dd5d65777e862d3d"}],"name":"Readwise Books 0.2.23"},{"tag_name":"v0.2.22","assets":[{"name":"readwisebooks-0.2.22.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.22/readwisebooks-0.2.22.zip","size":44091,"digest":"sha256:b7c0b1a3072d922d300f9f78bb34aab1b5e42bc1e0cb113336cc3953902500d3"}],"name":"Readwise Books 0.2.22"},{"tag_name":"v0.2.21","assets":[{"name":"ReadwiseBooks-0.2.21.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.21/ReadwiseBooks-0.2.21.zip","size":43980,"digest":"sha256:4dcc21acc4fbcf856e3e26be1af15f9aa04107849fb42629f01146cafe48a6b4"}],"name":"Readwise Books 0.2.21"},{"tag_name":"v0.2.20","assets":[{"name":"ReadwiseBooks-0.2.20.zip","url":"https://github.com/Kageetai/readwisebooks.koplugin/releases/download/v0.2.20/ReadwiseBooks-0.2.20.zip","size":43183,"digest":"sha256:5b83ee2a57b061521061736c11d64e9a1c36ac4289e678499f05a3c0df122f76"}],"name":"Readwise Books 0.2.20"}]
+source_type=release
+source_asset=readwisebooks-0.2.26.zip
+size=51586

@@ -1,3 +1,11 @@
+# v1.2.17 · 2026-12-11
+
+Words you delete from KOReader's Vocabulary builder now stay deleted.
+
+Before, a deleted word came back on the next pull, because the cloud copy kept every word it had ever seen. A deletion is now synced as its own record, so the word is removed on your other devices too (and from MoonSync's word notes). Adding the word again later brings it back. The first sync after updating only records which words you have, so deletions count from then on.
+
+Also: Syncest now clears away leftovers of interrupted statistics uploads (`stats.json.syncest-*.tmp` and `.tmp.bak`) and `stats.json.corrupt-*` copies from older versions. It does this during a stats upload while it holds the lock, so it never touches a file another device is uploading.
+
 # v1.2.16 · 2026-11-27
 
 Syncs each book's X-Ray analysis between devices, so a book only has to be processed once.
@@ -36,13 +44,3 @@ Syncs the Silverfish reading pet between devices when the Silverfish plugin is i
 - Manual Push/Pull Silverfish now, dispatcher actions, Push all/Pull all support, sync-setting toggles, and a notification toggle. None of it appears when Silverfish is not installed.
 
 Validated with Lua syntax checks, unit tests of the most-fed rule, and a clean plugin load on device. A live cross-device sync has not been verified yet.
-
-# v1.2.12 · 2026-09-09
-
-Stats uploads now use WebDAV write locks, verified temporary files, backups, and MOVE replacement to prevent interrupted transfers from truncating the live stats file.
-
-- Reconcile complete history, including older sessions and updated durations.
-- Repair missing book page counts and merge duplicate reading events so imported stats appear correctly.
-- Preserve the existing cloud format. Update every device to protect all uploads; the server must support WebDAV write locks and MOVE.
-
-Validated with Lua tests covering interrupted uploads, replacement failures, locks, competing writers, and history merging; Lua syntax checks; and live phone/Boox sync verification.

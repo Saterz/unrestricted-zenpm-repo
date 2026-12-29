@@ -1,0 +1,18 @@
+# Folio plugin for KOReader
+# https://github.com/mistersome01/folio.koplugin
+# zenpm:auto-scraped
+id=folio
+name=Folio
+version=source
+description=Folio, a tablet and e-ink library and reading interface for KOReader
+author=mistersome01
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/mistersome01/folio.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/folio.koplugin/README.md
+readme_hash=578a38e6de8913c75515df82c1072e8ed10ef4b5
+source_type=source
+source_url=https://codeload.github.com/mistersome01/folio.koplugin/zip/refs/heads/main

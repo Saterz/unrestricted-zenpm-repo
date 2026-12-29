@@ -1,0 +1,23 @@
+# Moodcharms plugin for KOReader
+# https://github.com/brinal1/moodcharms.koplugin
+# zenpm:auto-scraped
+id=moodcharms
+name=Moodcharms
+version=3.3
+description=Bookmark charms for KOReader that mark your page and hang from your book covers.
+author=brinal1
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/brinal1/moodcharms.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-29T04:56:45Z
+readme_url=packages/koreader/moodcharms.koplugin/README.md
+readme_hash=e416fd1c6fa09dc6c994ca31261e85938d1765bb
+release_notes_url=packages/koreader/moodcharms.koplugin/RELEASE_NOTES.md
+release_notes_hash=f703504bd97d1a448f9bf815fe6a1d2bf181106af17c87880e4835c16f254c1b
+releases=[{"tag_name":"v3.3","assets":[{"name":"MoodCharms-v3.3.zip","url":"https://github.com/brinal1/moodcharms.koplugin/releases/download/v3.3/MoodCharms-v3.3.zip","size":7188574,"digest":"sha256:7c710a432ab60aba8077e5df4ed9b12655d4ff568ed7d17fe42b37367d6fb651"}],"name":"Mood Charms 3.3"},{"tag_name":"v3.2","assets":[{"name":"MoodCharms-v3.2.zip","url":"https://github.com/brinal1/moodcharms.koplugin/releases/download/v3.2/MoodCharms-v3.2.zip","size":4221196,"digest":"sha256:7e6bbcd98166aff7f776c63fbd4ef703b53edd7213a7484633abdf6eb850041d"}],"name":"Mood Charms 3.2"},{"tag_name":"v3.1","assets":[{"name":"MoodCharms-v3.1.zip","url":"https://github.com/brinal1/moodcharms.koplugin/releases/download/v3.1/MoodCharms-v3.1.zip","size":3989000,"digest":"sha256:fc56de88f77b6a398cba549503e40cd6760a2f3c5479450d5026fef0c460fd79"}],"name":"Mood Charms 3.1"}]
+source_type=release
+source_asset=MoodCharms-v3.3.zip
+size=7188574

@@ -1,0 +1,18 @@
+# Koreader Bookorbit Enhancer plugin for KOReader
+# https://github.com/austinmiddle1/koreader-bookorbit-enhancer
+# zenpm:auto-scraped
+id=koreader-bookorbit-enhancer
+name=Koreader Bookorbit Enhancer
+version=source
+description=Offline-first KOReader plugin for Kobo e-readers: a self-hosted BookOrbit library with every book openable offline, queued downloads, book requests and a Kobo-style reading UI.
+author=austinmiddle1
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/austinmiddle1/koreader-bookorbit-enhancer
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-bookorbit-enhancer.koplugin/README.md
+readme_hash=a5bb24c5cd0d6bdc9ec96515a76f7bb499cef006
+source_type=source
+source_url=https://codeload.github.com/austinmiddle1/koreader-bookorbit-enhancer/zip/refs/heads/main

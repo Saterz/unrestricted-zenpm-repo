@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.19","assets":[{"name":"kavitabrowser-0.1.19.zip","url":"https://github.com/yannickglt/kavita-browser/releases/download/v0.1.19/kavitabrowser-0.1.19.zip","size":139452,"digest":"sha256:49b2e9f906ac80e9e79a382b3c4f13ffee2817c087a66dfede7e8fd7f3e5e131"}],"name":"v0.1.19"}]
+}

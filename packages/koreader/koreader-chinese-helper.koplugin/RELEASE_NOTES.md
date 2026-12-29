@@ -1,3 +1,84 @@
+# v2.32.0 · 2026-12-04
+
+
+Gesture Manager actions, and bound corner taps go to KOReader (#95)
+- Three actions in KOReader's Gesture Manager (reader only), for any gesture: **Chinese helper:
+  cycle annotations** (off → pinyin → tone marks → off, or off ↔ pinyin with Tone marks mode off),
+  **Chinese helper: set annotations** (off / pinyin / tone marks; tone marks turns Tone marks
+  mode back on if it's off) and **Chinese helper: toggle
+  tap popups**. Each saves the setting, redraws the page and shows KOReader's notification.
+- A single tap in one of KOReader's four tap corners that has any Gesture Manager action bound
+  (the plugin's or KOReader's own, such as the bookmark toggle) now goes to KOReader, even on a
+  character. Corners with nothing bound work as before.
+- **Removed: Bottom-left corner cycles annotations (2 cm)** (2.31.0). Bind Chinese helper: cycle
+  annotations to Tap corner → Bottom left instead. A reader who had the square on gets a
+  one-time message saying so.
+- README: [Gestures](README.md#gestures).
+
+The popup's lookup and Origin & Usage buttons are optional, off by default (#96)
+- **Show dictionary lookup buttons** and **Show 成语 Origin & Usage buttons**, two new menu items,
+  both **off by default**: with both off, the bottom of a popup is just Translate (while Wi-Fi is
+  connected) and Close. **If you used the word buttons or the Origin & Usage view, turn them back
+  on** in the Chinese helper menu; they work as before.
+- A tap that no dictionary has still goes straight to KOReader's dictionary.
+- README screenshots retaken with these defaults (the chengyu shot with Origin & Usage on).
+
+# v2.31.0 · 2026-12-02
+
+Tone marks instead of pinyin, and a corner tap to switch (#94)
+- **Annotations: Off / Pinyin / Tone marks** replaces Show pinyin. With Tone marks, each
+  annotated character shows only its tone: ˉ ˊ ˇ ˋ, and · for the neutral tone, centred above it
+  and drawn 1.5 times the pinyin size. Which characters, spoken tones for 一 and 不 and When the
+  reading is uncertain apply as for pinyin; an uncertain pair whose readings share a tone (覃
+  qín/tán) gets its one mark under every setting, one whose tones differ (得 de/děi) gets both
+  (· ˇ), the most likely one's, or none. Line spacing is the same as with pinyin.
+- Tone marks have their own known and remind-me list, in
+  `koreader/settings/chinesehelper_tone_marks.lua`: with tone marks on the page, the popup's
+  button reads **I know the tone of háng** / **Remind me: tone of háng** and changes only that
+  list. Known & remind-me readings in the menu shows, lists and clears each list on its own.
+- **Bottom-left corner cycles annotations (2 cm)**, off by default: when on, a tap in a 2 cm
+  square at the bottom-left corner of the screen switches off → pinyin → tone marks → off, even
+  on a character, a link or a highlight, and before KOReader's own corner and status bar taps,
+  with KOReader's brief notification. Off, nothing is reserved.
+- **Tone marks mode**, on by default: off, the plugin works as before (Show pinyin on/off, the
+  pinyin mark button, the corner tap switching only off ↔ pinyin); the tone marks list is kept.
+  Turning it off while tone marks are shown goes back to pinyin.
+- Settings from earlier versions keep working: Show pinyin on is Annotations: pinyin.
+- README: [Tone marks](README.md#tone-marks), with a new screenshot (`docs/learner-tones.png`,
+  taken by `tools/make_screenshots.py learner-tones`).
+
+# v2.30.0 · 2026-11-30
+
+CBDB comes with the plugin (#91)
+- The CBDB dictionary (398 well-known people, 25,667 office titles, 33,323 book titles, 8.4 MB) is
+  now in the release zip, in the plugin's `data/cbdb/`, so you no longer build it yourself. It is
+  built from CBDB's standalone release CBDB_20250520 and licensed CC BY-NC-SA 4.0 (non-commercial,
+  share-alike), not under the plugin's GPL; `data/cbdb/LICENSE.txt` credits CBDB (Harvard
+  University, Academia Sinica, Peking University), names the release and its checksum, and lists
+  what we changed. Status names the licence and the release.
+- A `chinesehelper-cbdb.sqlite` you built before, in KOReader's data folder, is no longer read,
+  and Status says you can delete it. The entries are the same as 2.29.1's.
+- `tools/build_optional.py` no longer builds CBDB (`--all` is gone; `--only` takes `xinhua` and
+  `moegirl`). `tools/build_cbdb.py` builds the bundled file and its `LICENSE.txt` for a release.
+- README: CBDB is listed as bundled everywhere, with its licence and changes under
+  [CBDB](https://github.com/scartoon/koreader-chinese-helper#cbdb).
+
+# v2.29.1 · 2026-11-30
+
+- `tools/build_cbdb.py`: office glosses that CBDB cut at 50 characters are completed from a longer
+  gloss of the same title (or the only one in CBDB) where there is one (同中书门下平章事, Tang:
+  "Jointly Manager of Affairs with the Secretariat-Chancellery", not "...Secretariat-Ch"), and
+  end in "…" where they are visibly cut. Stray "=" and "/" at the end of glosses are gone
+  (392 office titles change; rebuild the CBDB file to get them) (#89).
+- `tools/build_cbdb.py` builds from CBDB's standalone release CBDB_20250520 (146 MB download,
+  1.75 GB unpacked, into `build/sources/cbdb-standalone/`) instead of the newest weekly snapshot,
+  because only data within the standalone release is CC BY-NC-SA 4.0 and may be adapted. It stops
+  on any copy whose people count isn't the standalone release's (649,533), and the file's `meta`
+  names the release, the licence and what the build changes. The file now has 398 people (was 381,
+  none lost), 25,667 office titles (was 25,822) and 33,323 book titles (was 35,297); in the 52
+  test books, 45 of 6,979 《》 book-title taps lose their entry. Rebuild the CBDB file to get
+  it (#92).
+
 # v2.29.0 · 2026-11-26
 
 
@@ -28,104 +109,3 @@ CBDB on by default, right after CC-CEDICT, even for words CC-CEDICT has (#88)
 - CBDB is now first in the order after CC-CEDICT. **If you had saved your own order, CBDB is moved
   to its front once**; the rest of your order is kept, and you can move CBDB back with **Order**.
 - About 6 taps in 1,000 get a CBDB entry in the books it was tested on.
-
-# v2.28.0 · 2026-11-26
-
-
-MOE's dictionaries come with the plugin, unmodified (#86)
-- 教育部《重編國語辭典修訂本》 and 《成語典》 are now in the release zip (`data/moe/`): nothing to
-  build. They come straight from MOE's own downloads (2026-09-29), not g0v/moedict-data, and hold
-  every record and every field exactly as MOE publishes them. They ship with MOE's usage notes
-  (使用說明) and a `LICENSE.txt` with the CC BY-ND 3.0 TW licence and MOE's attribution, which
-  Status also shows.
-- MOE's text is always shown as MOE writes it, in traditional characters. **Dictionary text:
-  Simplified** no longer applies to MOE or the 成語典, since the licence doesn't allow changing
-  them.
-- A MOE definition now shows MOE's whole definition field, line by line: part-of-speech labels
-  ([名]), sense numbers, examples and quotations (until now: the bare sense from g0v's copy).
-  Collapsed to two lines under MOE Always, as before.
-- A related idiom's short line keeps MOE's own punctuation: 即「胸有成竹」。比喻處事有定見。
-  (it was 即「胸有成竹」：比喻…). A line of the 成語典 holding one of MOE's image codes
-  (&25cd1.jpg;) is now left out instead of shown as code (31 idioms).
-- MOE files you built yourself (`chinesehelper-moe.sqlite`, `chinesehelper-idioms.sqlite` in
-  KOReader's data folder) are no longer read. Status says they can be deleted.
-  `tools/build_idioms.py` is gone; `tools/build_moe.py` now builds the bundled folder.
-- Sizes: release zip 23.4 MB → 57.7 MB; `data/moe/moe.sqlite` 78.6 MB unzipped (the two
-  self-built files were 45.2 MB and 36.3 MB); the main database is unchanged.
-- Entries: 重編國語辭典 163,909 records, all of them in the file (before: 153,041 rows kept from
-  g0v's copy). The popup looks up 153,140, 90,519 of them for words CC-CEDICT lacks (before:
-  90,501); everyday combinations and headwords that are not 1–8 Han characters stay in the file
-  but are not looked up, as before. 成語典 5,489 records, 5,474 looked up, 3,705 for idioms
-  CC-CEDICT lacks (before: 5,473 and 3,704).
-- The reading tables are unchanged: MOE still never decides the pinyin drawn.
-
-# v2.27.0 · 2026-11-25
-
-
-Learner-mode accuracy on the reader's own books (#35)
-- Measured: 300 random occurrences of characters with several readings, from 10 held-out
-  books, judged by Claude. About 98.7% get the right letters and tone; 94.0% counting pairs
-  (得 *de/děi*) and neutral-tone differences as wrong. The README's Accuracy section has the
-  details.
-- Fixed the four errors it found: 咳咳 (a cough) *ké ké*, adverb + 地点头 *de diǎn tóu*, the
-  rank title 五大夫 *wǔ dà fū*, and the name 李泌 *Lǐ Bì*.
-- g2pW (a neural model) was compared over 262,634 sampled occurrences. Most of its
-  disagreements were its own Taiwan readings (和 *hàn*, 包括 *guā*), so no other fixes came from it.
-
-# v2.26.0 · 2026-11-25
-
-Neutral tones of everyday words in learner mode (#83)
-- Learner mode now draws the neutral tone of common words the dictionary gives one: 时候
-  *shí hou*, 事情 *shì qing*, 回来 *huí lai*, 明白 *míng bai*, 名字 *míng zi*, 朋友 *péng you*
-  (447 words). Before, a word whose characters each have only one reading had no reading of
-  its own, so 时候 was drawn *shí hòu*.
-- Also inside longer words that the dictionary writes with full tones: 做生意 *zuò shēng yi*,
-  到时候, 儿媳妇, 发脾气, 晒太阳, 做买卖 and a few more.
-- Only learner mode is affected: the other settings never draw these characters.
-
-Reduplicated words (#77)
-- Repeated characters that no dictionary lists as a word now take one reading instead of the
-  uncertainty pair: 尽尽 *jìn jìn*, 撇撇嘴 *piě piě*, 写写画画 *xiě xiě*, 咋咋呼呼 *zhā zhā*
-  (it showed *zǎ/zé*), 长长的 *cháng cháng*, 晕晕乎乎, 挑挑拣拣 and about 40 more, found in
-  the reader's own books.
-- Repeats that are not one word keep their readings: 都得得罪 (*děi dé*), 吐蕃蕃部.
-
-# v2.25.0 · 2026-11-24
-
-One popup on screen at a time (#82)
-- A popup opened from another (a character tapped in a popup, or Origin & Usage) now takes its
-  place instead of being drawn on top of it, so there is only ever one **Close** row on the
-  screen. It is placed like the first popup, away from the character tapped on the page.
-- **Close** (and the Back key) goes back one step: the popup below comes back as you left it,
-  scrolled where it was, with its title-bar buttons and Translate row. A tap outside still
-  closes them all.
-- A nested popup's title shows the way you came: 崇 › 莞, cut from the left with … when it is
-  too long.
-
-Headwords that follow the text you tapped (#80)
-- **Show traditional in headwords** is replaced by **Headwords**, with four choices:
-  **Simplified • traditional** (the default, as before: **头发** • 頭髮 for any tap),
-  **As written • other form** (the form the text uses first: **頭髮** • 头发 in a traditional
-  book, **髮** • 发 for a single character), **As written only** (頭髮 in a traditional book,
-  头发 in a simplified one) and **Simplified only**.
-- It applies to every head line: the tapped character, the words around it, 文言 Mode and MOE
-  entries, and popups opened from a popup.
-- If you had turned **Show traditional in headwords** off, Headwords starts on Simplified only.
-- Suggested by Generalhooha in #78.
-
-Popup text size in 10% steps (#81)
-- **Popup text size** now offers every 10% from 40 to 120% of the book's text size (50, 70, 90
-  and 110% are new). The default stays 60%.
-- Suggested by Generalhooha in #78.
-
-Word choice by segmentation (#75)
-- The word that decides a character's reading (the pinyin on the page and the popup's "likely
-  here") now comes from the most probable split of the surrounding text into words, using every
-  CC-CEDICT word's frequency, instead of the longest word through the character. 到了 is read
-  dào le (not liǎo from 到了 "finally"), 手中的诏书 zhōng de (not zhòng dì from 中的 "hit the
-  target"), 一个劲敌 yī ge jìngdí (not 一个劲).
-- Checked on three books and the two samples with every character drawn: 3,122 readings change
-  in about 560,000 characters; of 30 checked by hand, 25 are better, 4 the same and 1 worse
-  (占梦). The regression set has no regressions.
-- A learner-mode page (pinyin on every character) builds in about 56 ms on a Boox Go 7, 8 ms
-  more than 2.24.0. The database grows from 53 to 56 MB.

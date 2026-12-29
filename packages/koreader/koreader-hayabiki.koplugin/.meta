@@ -1,0 +1,18 @@
+# Koreader Hayabiki plugin for KOReader
+# https://github.com/Jefik/koreader-hayabiki
+# zenpm:auto-scraped
+id=koreader-hayabiki
+name=Koreader Hayabiki
+version=source
+description=KOReader plugin: Japanese lookups in Yomitan dictionaries, with furigana, tags, frequency, pitch accent and Anki notes
+author=Jefik
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/Jefik/koreader-hayabiki
+stars=2
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-hayabiki.koplugin/README.md
+readme_hash=30377815cfc65ac17ffac03f2e44f59de6515f7b
+source_type=source
+source_url=https://codeload.github.com/Jefik/koreader-hayabiki/zip/refs/heads/main

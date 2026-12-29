@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"watersort-v1.1","assets":[{"name":"watersort.koplugin.zip","url":"https://github.com/appy013-tdl/watersort.koplugin/releases/download/watersort-v1.1/watersort.koplugin.zip","size":7999,"digest":"sha256:88d34718f1a75af933226251471cfa4075d8b58ff342879c500ec457b10e2dcf"}],"name":"v1.1.0"},{"tag_name":"koreader-plugin","assets":[{"name":"watersort.koplugin.zip","url":"https://github.com/appy013-tdl/watersort.koplugin/releases/download/koreader-plugin/watersort.koplugin.zip","size":6732,"digest":"sha256:b566e31b305f99eace4cef896d3c9a1db370f8ac6eb79213d120c66fc3e2452e"}],"name":"v1.0"}]
+}

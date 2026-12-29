@@ -1,0 +1,18 @@
+# Koreader Cover Fallback plugin for KOReader
+# https://github.com/Dylan-Cairns/koreader-cover-fallback
+# zenpm:auto-scraped
+id=koreader-cover-fallback
+name=Koreader Cover Fallback
+version=source
+description=KOReader plugin: typographic screensaver covers for books without embedded cover art
+author=Dylan-Cairns
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Dylan-Cairns/koreader-cover-fallback
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-cover-fallback.koplugin/README.md
+readme_hash=311f14cee9721267fea2a11c2e1f0e5abe45ee8d
+source_type=source
+source_url=https://codeload.github.com/Dylan-Cairns/koreader-cover-fallback/zip/refs/heads/main

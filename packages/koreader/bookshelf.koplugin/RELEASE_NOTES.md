@@ -1,56 +1,112 @@
-# v6.6.1 · 2026-11-25
+# v7.0.2 · 2026-12-26
 
-## Fixes
+- On Android, downloading the Bookshelf guide no longer crashes KOReader, and theme packs install from a phone or computer (#661, reported by @jsartti)
 
-- Fix potential crash using KOReader menu search when accented or non-Latin characters are truncated (#629, thanks @tku137)
-- Search ignores capitals in accented and non-Latin text (#627, thanks @pgrekovich)
-- A book that never finishes rendering no longer holds up the page-count scan
+# v7.0.1 · 2026-12-26
 
-# v6.6.0 · 2026-11-22
+- **Nested series** can split names at a colon as well as a dot, so "Discworld: Witches" and "Discworld: Unseen University" gather under one Discworld without renaming them. It's a choice of three in **Settings** > **Library & search**; if you had it on, it stays on dots
+- The first start after an install or update is quicker: about 11.5 seconds instead of 13 to 18 on a Paperwhite 5 with a lot of plugins
+- Leaving KOReader for USB storage soon after starting it no longer counts as a failed start, which could make later starts slower
 
-## New
-
-- **Vocab Word** module: a word from your Vocabulary builder list, with its dictionary definition and the sentence you looked it up in. Tap the word for KOReader's dictionary popup, or mark it "I know it" to drop it. If Vocabulary builder is off or has no words yet, the card says how to fill it (#263, thanks @xerraires)
-- Extract page counts now counts unopened books at your Characters per page default, so their count no longer changes the first time you open them
-- The see-through parts of a PNG wallpaper now show Color behind wallpaper instead of black (#612)
-- Faded books stay readable over a busy wallpaper, and pick up the blur when Blur wallpaper behind panels is on
-- New Settings > Advanced > Performance tweaks > **Compiled code cache** switch. Bookshelf turns it off by itself if it fails to start twice in a short time
-
-## Fixes
-
-- A start that froze right after the shelf appeared, until the cache folder was emptied by hand, now clears its own start-up caches (#621)
-- Series boxes on a grouped spine shelf stay inside their author or folder group (#620)
-- Countdown counts dates after 2038 correctly on Kobo and older Kindles (#616)
-- A Kindle home folder set to /mnt or / no longer shows every book twice (#619)
-- Opening the previous book from the file browser's menu or gesture while the shelf is open returns to the shelf on close
-- Android: Restart after an update no longer shows KOReader's crash screen
-- Hardcover: the edition list no longer crashes KOReader when the hardcoverapp plugin is installed (#624, thanks @will-darwin)
-- Faster first load of the shelf for anyone who has ever used KOReader's hash sidecar location
-- Translations: "Read now" and the single Series button now translate separately from the "Read" date and the Series group (#618, thanks @johannesbehr)
-
-# v6.5.3 · 2026-11-19
-
-## Fixes
-
-- Taps made while a book is opening no longer turn pages once it appears, on devices where opening a book is slow (#610)
-- Kavita: books downloaded over OPDS show their description instead of the file type (#613, thanks @Charliechin)
-- The analog clock's date is no longer cut off in the top panel on high-resolution screens set to Auto DPI (#615)
-
-# v6.5.2 · 2026-11-15
-
-## Fixes
-
-- Changing the favourite icon (heart, star or rating) or a cover mark's "Show on spine shelves" switch now updates spine shelves straight away, instead of after a restart (#605)
-- Section and series labels on spine shelves no longer go missing or sit behind the books after turning a page (#606, thanks @tku137)
-- Kindle library: books marked as read on the Kindle now show as finished, and title and author corrections made in KOReader are kept (#607, thanks @bezlant)
-
-# v6.5.1 · 2026-11-14
+# v7.0.0 · 2026-12-26
 
 ## New
 
-- Turkish translation
-- Favorites can be sorted by Collection order, then arranged by hand: long-press a book on the shelf to move it
+- **Spine colors**: a Spines shelf's spines can take their colour from the cover as before, or be **Rainbow** along each row, **Ombre** (one colour from light to dark), **Random** (a colour for each book, the same wherever it stands) or **One color**. It's on a new **Book looks** page in the shelf's Spines settings, with Thickness, Book sizes, Untidy shelf and the other options for how books look
+- **Series boxes** > **Lay flat** on a Spines shelf lays each series' books in loose stacks under its name, side by side when one stack would be too tall. Each book can be tapped or held on its own, and the name opens the series
+- **Arrange** opens with a long-press on a book on any Spines shelf, not just collections. A new **Size** setting (70% to 130%) makes a book stand taller or shorter than the ones around it; tap the value to put it back to 100%. The book menu a long-press used to open there is now **Book details…** in Arrange
+- **Online tools** in Bookshelf's menu gathers Hardcover, MangaDex, Find author images online, theme packs and the search sources in one place
+- **Install theme packs and sleep screens from your phone or computer**: **Online tools** > **Browse and install theme packs** shows an address and a QR code. Open it on a phone or computer on the same Wi-Fi to browse the shop and send a pack you've downloaded straight to your e-reader
+- **Bookshelf guide**: download the user guide and read it on your device with no connection (**Online tools** > **Bookshelf guide**). It's in English
+- **Find a description online**: a book's **Description** tab has **Search online**, as the Cover tab does, asking Apple Books, Google Books and Open Library. **Use this** saves the one you pick as the book's description. **Online tools** > **Cover search sources** and **Description search sources** choose where it looks (#623, thanks @frafenaroli)
+- **Nested series**: series named the way Calibre nests them ("Realm of the Elderlings.Farseer") gather under the parent series, with a box for each series inside it. Off by default, in **Settings** > **Library & search** (#638)
+- Books facing out on a Spines shelf can show their series number: **Show series #** > **Show on books facing out** (#653)
+- The count on series boxes ("2/8") can be hidden: **Settings** > **Cover display** > **Show count on series boxes**
+- A shelf inside a shelf of shelves can show a picture of its own on its tile: **Tile image** in its editor (#564)
+- Inside a shelf of shelves, the search button sits at the end of the breadcrumb (#643)
+- **Quote of the day** can leave out highlight styles (Underline, Strikethrough and so on), as it already could colours (#556)
+- `%books_unread` shows how many books in your library are unread, for the top panel and anywhere else tokens work (#652, thanks @shamirandres)
+- Buttons that act straight away (steppers, nudges, choices) are plain outlines with clearer + and - signs, and flash as you tap them; grey cards are kept for buttons that open something
+- Faster on large libraries: Spines shelves with thousands of books no longer lay out every book after an edit (#658), the **Reading streak** module no longer reads through all your statistics each time the start menu opens, and Bookshelf's settings file no longer grows with your library
 
-## Improvements
+## Fixes
 
-- Hardcover ratings round to the nearest half star (3.9 now shows 4 stars, 3.3 shows 3½)
+- On Calibre and Calibre-Web OPDS shelves, authors and categories show as folders instead of mixed in with books (#650)
+- New books show without a refresh when your home folder has a lot of loose books in it, such as a Kindle's documents folder (#648)
+- A book added to a Spines shelf you'd used in the last 30 seconds now shows straight away
+- On Spines shelves, opening a group or switching shelf from partway through a big group no longer starts partway in, and coming back out returns to the page you left
+- Series boxes on Kindle library shelves keep KFX, AZW3 and MOBI books under a Format filter after being reopened (#634)
+- With a shelf showing a folder outside your library (or a flattened folder), Bookshelf no longer walks your whole library again each time KOReader starts
+- On devices short of memory, such as the Kobo Clara Colour, the pages Bookshelf keeps for quick page turns give memory back when it runs low
+- Shelf menu rounded corners show correctly on Android in night mode
+- In the folder, stack and cover image pickers, a tap picks the image instead of needing a long press
+- Tapping a sub-shelf's label on a shelf of shelves opens it again
+- On a shelf of shelves, a shelf's covers and count update when its source brings in new books (#659, thanks @GallowsDove)
+- A full-height stack of flat books no longer reaches into the shelf above on plank designs with a deep front
+- Ornaments are no longer placed right beside each other at the start of a row
+- The footer's page buttons no longer take taps meant for the shelf above
+- On Kindles with a hardware page-turn sweep (Paperwhite 5 and similar), the page number turns with the page instead of flashing afterwards
+- A timed-out update check no longer freezes KOReader on Android (#646, thanks @moopoint-dev)
+- Without a touch screen, the keys now reach the font picker's fonts, the options in **Extract page counts** and a book's highlights. The cursor shows on series boxes and is easier to see on grey cards, and holding works on a series tile
+- Page-turn buttons pressed in a Bookshelf window turn that window's pages, or the shelf's while arranging, instead of the hidden file browser's
+- In right-to-left languages, the Left and Right keys move the way they point
+- Full-screen modules no longer draw their close button, pencil and page dots at the top of the screen after a cover loads behind them
+- Closing Bookshelf also closes any of its menus and windows left open, instead of leaving them over the file browser (#654, reported by @shuvashish76, thanks @shamirandres for the start menu and full-screen modules part)
+- Linking to Hardcover and the online cover search now find a book's ISBN when it's written as `urn:isbn:…`, as many EPUBs have it
+- Some plugins added to the start menu did nothing when tapped; they open now
+- On devices without reading statistics, Bookshelf no longer creates an empty statistics file
+
+# v6.9.0 · 2026-12-11
+
+## New
+
+- **Untidy shelf**: add a little more character to your bookshelf. Instead of everything being perfectly aligned, it adds a bit of random lean or twist to your spines and stacks. It's off by default, and you can find it in your shelf's **View mode** settings
+- Stacks of flat books can now pile up further, to the full height of the row
+- **Search MangaDex** from any shelf's search, beside **Search my library**, while MangaDex is enabled
+- New **Full screen animation**: switching between full screen shelves and the top panel display (by swiping up or down on the shelf) wipes up and down as a transition
+- With Anti-ghosting set to **Ghostbusters**, page turns, full screen shelves and the start menu keep their animation instead of a plain flash
+- Page turn animations are smoother on Kobo colour screens and lighter on recent greyscale Kindles (Paperwhite 5 and similar). **Slow** is now labelled **Smooth**
+- **Shelf menu** > **Rounded corners** is on by default, and a selected currently reading or modules button keeps its bottom curve
+
+## Fixes
+
+- MangaDex downloads in the background no longer flash the screen on colour devices such as the Kobo Libra Colour
+- On colour screens, the strip above the shelf no longer flashes after an animated page turn
+- The status line's **Size** previews as you change it on the expanded shelf and in micro modules
+- If MangaDex can't create its download folder, the message says which folder and why
+- Spines shelf render glitches under a right-to-left UI fixed
+- With a book picked from a flat stack, the shadow down the stack's side no longer breaks off under an overhanging book
+- The close X in a module's settings stays its normal size when the title wraps
+- A page turn's animation stops at the footer
+- Performance improvement for page turns on Spines shelves
+
+# v6.8.0 · 2026-12-06
+
+## New
+
+- **Arrange books** on any Spines shelf, from the shelf editor's **View mode** beside **Face out**. Pick a book on the shelf, then **Face out** or **Lay flat** it whatever the shelf's Face out says, so even a favourite can stand spine out, or **Add ornament…** beside it. The card counts the books set by hand, and its cross resets them
+- On a sorted shelf the books keep the shelf's sort, which Arrange names (**Shelf sort: Title**). On a collection's shelf Arrange moves books as before
+- **Choose for each book** is gone from the Face out page. Shelves that used it now read **All books** and keep the books you turned or laid flat
+- New gesture action **Bookshelf: shuffle face-out books**, for a Spines shelf with Random face out (#626)
+- A series box on a Spines shelf fades once every book in it is read, following **Fade finished books** > **Show on spine shelves** (#639)
+
+## MangaDex
+
+- New **Cover in the downloaded file** (Settings > MangaDex, on by default): each volume you download gets its cover as its first page, so it keeps it after Reset book data and in other apps
+- If MangaDex refuses a sign-in (it does for API clients made since its 4 December sign-in change), **Sign in…** now says why instead of showing you signed in (#642)
+- On the **Downloaded** shelf, a title opened from **Related**, **More like this**, an author, a tag or a search shows its chapters and volumes, instead of "Nothing downloaded yet"
+- On the **Downloaded** shelf, each volume and chapter shows its own cover after a restart, not the title's
+- Picking another list for a MangaDex shelf under **Source** no longer resets **Series boxes**, **Book sizes** or a **Face out** of **Favorites**
+
+## Fixes
+
+- Series boxes work again on shelves from third-party sources (#640)
+- Searching an OPDS catalogue served by calibre 9.18 or later finds the matching books, not the whole library (#636)
+- Refreshing an OPDS catalogue fetches its covers again, so a changed cover shows, and **Clear cover cache** clears catalogue covers too (#637)
+- With %quote in the top panel, tapping a quote opens the highlight even when it fits, and on templates that show %description only when there is no quote (#599)
+- On Android, Bookshelf's cached covers and pack pictures no longer show in the gallery or photo pickers (ones already listed go once the phone restarts)
+- Unlocking with a PIN lock no longer leaves a patch of the sleep screen on the shelf (#641)
+- With Anti-ghosting set to **Ghostbusters**, dialogs over the shelf flash clean as they close, and going into a series, group, folder or search and back clears the old menu tabs
+- Counts in Russian, Ukrainian and Slovak use the right word form for every number (2 to 4 books, for example)
+- Selecting a face-out cover on a Spines shelf no longer turns the wallpaper above it paler on colour screens such as the Kobo Libra Colour
+- In Arrange, a tap beside a stack of flat books picks the book drawn there, a tap on a page's first book no longer opens an ornament from the next page, and **Add ornament…** on a stacked book puts the ornament after the stack

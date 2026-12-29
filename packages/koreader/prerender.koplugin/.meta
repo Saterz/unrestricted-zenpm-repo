@@ -1,0 +1,23 @@
+# Prerender plugin for KOReader
+# https://github.com/xros96905/prerender.koplugin
+# zenpm:auto-scraped
+id=prerender
+name=Prerender
+version=0.2
+description=KOReader plugin: batch pre-render books so big EPUBs open instantly
+author=xros96905
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/xros96905/prerender.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-18T14:43:15Z
+readme_url=packages/koreader/prerender.koplugin/README.md
+readme_hash=b61149ac2298d7caed517b6a0b3cb65c2900b118
+release_notes_url=packages/koreader/prerender.koplugin/RELEASE_NOTES.md
+release_notes_hash=2fce6ad700d1d2f6eb1447eb263fe91f90a209d19735f22af4be3bdd78d81fb9
+releases=[{"tag_name":"v0.2","assets":[{"name":"prerender.koplugin-v0.2.zip","url":"https://github.com/xros96905/prerender.koplugin/releases/download/v0.2/prerender.koplugin-v0.2.zip","size":12003,"digest":"sha256:17675ab20114414f23ed1ee43176b913fa7e6c8e03357351496de0ad700e404f"}],"name":"v0.2"},{"tag_name":"v0.1","assets":[{"name":"prerender.koplugin-v0.1.zip","url":"https://github.com/xros96905/prerender.koplugin/releases/download/v0.1/prerender.koplugin-v0.1.zip","size":10249,"digest":"sha256:9aadd5da1f6f604cc3af1d9fb420021ab970740849cf565a0702ea498b49ca25"}],"name":"v0.1"}]
+source_type=release
+source_asset=prerender.koplugin-v0.2.zip
+size=12003

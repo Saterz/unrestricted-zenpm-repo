@@ -17,8 +17,9 @@ built around the Quran EPUB library from the
 
 - **Explorer**: a Quran library browser with surahs, juz', and per-ayah
   navigation, search, and reading-position restore.
-- **Ayah card & quick panel**: tap an ayah marker for the translation,
-  tafsir, word-by-word grammar, and cross-references.
+- **Ayah card & quick panel**: hold an ayah marker for the translation,
+  tafsir, word-by-word grammar, and cross-references; what a tap on a
+  marker opens is a setting (off by default).
 - **Tafsir reader** with multi-edition switching.
 - **Word dictionary filtering**: dictionary popups automatically show the
   entry for the exact word at the current ayah position.
@@ -54,13 +55,20 @@ folder).
    dictionaries, and data packages install from there, no manual
    unzipping.
 
-The EPUBs themselves (and manual asset ZIPs, as a fallback) live on the
-[quran-ebook releases page](https://github.com/zeeyado/quran-ebook/releases).
+**Where the downloads come from.** There is no official release for this
+plugin's books and packages yet. Until there is one, Library & assets
+downloads from the **test build**: the newest test files, replaced
+often. The last row of Library & assets ("Asset source") shows this and
+lets you change it.
+
+The books of the test build are also listed with direct links, with the
+address for KOReader's OPDS catalog, on the
+[`dev` branch of quran-ebook](https://github.com/zeeyado/quran-ebook/tree/dev).
 
 One KOReader setting the plugin needs for footer juz' display:
 Status bar → Status bar items → check **External content**.
 
-**Setup** (Top Menu → Tool icon → Quran → Setup) looks after seven things.
+**Setup** (Top Menu → Tool icon → Quran → Setup) looks after nine things.
 When the plugin sets up a new Quran book it tells you once, in a short
 list.
 
@@ -87,9 +95,38 @@ list.
   shows the open book's margins and sets what they need on a tap.
 - **The page turns.** KOReader turns pages left to right unless you tell
   it otherwise; it does not read a book's own direction. A new Quran book
-  gets right-to-left page turns (the next page is a tap on the left
-  side). A book that has its own setting keeps it. The Setup menu shows
-  the open book's page turns and switches them on a tap.
+  gets right-to-left page turns (the next page is a tap on the left or a
+  swipe to the right). A book that has its own setting keeps it. The
+  Setup menu shows the open book's page turns and switches them on a tap.
+- **The notes.** A book's notes stand in a part of their own at its end.
+  KOReader counts that part's pages among the book's pages and turns
+  into it after the last surah, unless its switch "Hide non-linear
+  fragments" is on; in a fresh KOReader it is off. A new Quran book that
+  has notes gets the switch on, before it is laid out, and the plugin
+  tells you: the page count is then the count of the Quran's own pages,
+  and the book ends with its last surah. The notes still open from a
+  note's mark and from their entry in the contents list. A book that has
+  its own setting keeps it. The Setup menu has a row for the switch,
+  under KOReader's name for it, and a tap there does what a tap on
+  KOReader's own row does: KOReader lays the book out again by its own
+  steps (in the background, unless you switched its partial renderings
+  off), and its page count follows when that is done. The switch only
+  works in single-page mode, and not while your custom hidden flows are
+  in use for the book; a tap on the row then says so.
+- **The page numbers of the printed mushaf.** The Quran books carry the
+  page numbers of their printed mushaf (KOReader calls them "stable page
+  numbers"). A new Quran book shows them in the margin, where each
+  printed page starts (KOReader's switch "Show stable page numbers in
+  margin"), with side margins that hold them, before it is laid out, and
+  the plugin tells you. A book that has its own setting keeps it, and no
+  numbers are put into side margins of a book's own that are too small
+  for them. Two rows of the Setup menu, under KOReader's names for its
+  two switches, switch the numbers for the open book: "Use stable page
+  numbers" lets KOReader use them wherever it shows a page number (its
+  status bar, Go to, bookmarks; the plugin never sets that one by
+  itself), "Show stable page numbers in margin" shows them in the
+  margin. When the side margins are too small for the numbers, the
+  plugin asks whether to raise them.
 - **The fonts of popups.** KOReader draws a note popup, and a dictionary
   entry shown as HTML, with fonts of its own, whatever the book says:
   Arabic, Urdu, Persian, Bengali and Hindi letters come from a fallback
@@ -112,11 +149,14 @@ list.
 - **Gestures.** Give the quick panel, go to ayah, the Explorer and the
   other actions a gesture, or remove one, without leaving the plugin.
 
-**Set this book up again**, a row in the Setup menu, does the first four
+**Set this book up again**, a row in the Setup menu, does the first six
 anew for the open book, as for a new one. It also lowers a margin that is
 larger than a new book would get, for instance after you made the top bar
-smaller or switched KOReader's page numbers off. It lists what it would
-change and asks first.
+smaller. It lists what it would change and asks first.
+
+A row of the Setup menu that is a switch of KOReader's carries KOReader's
+own name for it, so that you find the same words in KOReader's menus. A
+long-press on a row says more, one sentence on a line.
 
 ## Feedback
 
@@ -137,6 +177,13 @@ rig. See [`dev/README.md`](dev/README.md). The plugin's asset builders
 
 [GPL-3.0](LICENSE). Data and font credits are listed in the
 [quran-ebook README](https://github.com/zeeyado/quran-ebook#credits).
+The plugin carries one font: King Fahd Hafs V22
+(`fonts/UthmanicHafs_V22.ttf`, as the King Fahd Glorious Quran Printing
+Complex publishes it), the face of the Quran text in the plugin's own
+windows. Parts of the page builder and of the window (`quran_page.lua`,
+`quran_window.lua`) follow
+[KOAssistant](https://github.com/zeeyado/koassistant.koplugin) (GPL-3.0),
+as each file says.
 
 ## Corrections and removal
 

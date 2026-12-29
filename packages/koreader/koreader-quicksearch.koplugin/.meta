@@ -1,0 +1,18 @@
+# Koreader Quicksearch plugin for KOReader
+# https://github.com/Milor123/koreader-quicksearch
+# zenpm:auto-scraped
+id=koreader-quicksearch
+name=Koreader Quicksearch
+version=source
+description=Instant library search and in-place filtering for KOReader, built for e-ink hardware
+author=Milor123
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Milor123/koreader-quicksearch
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-quicksearch.koplugin/README.md
+readme_hash=3eb536c12c6d28bcfde526e445e9cfc35a9ee095
+source_type=source
+source_url=https://codeload.github.com/Milor123/koreader-quicksearch/zip/refs/heads/main

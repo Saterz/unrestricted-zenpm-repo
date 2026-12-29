@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.7.0","assets":[{"name":"dialoghighlight.koplugin.zip","url":"https://github.com/leskaa/dialoghighlight.koplugin/releases/download/v2.7.0/dialoghighlight.koplugin.zip","size":45143,"digest":"sha256:94e44a52b81fb4e58cbeec7040d2353e0e08cbe68c6ccdc159fcd252c30fa43f"}],"name":"Dialogue Highlight v2.7.0"},{"tag_name":"v2.6.0","assets":[{"name":"dialoghighlight.koplugin.zip","url":"https://github.com/leskaa/dialoghighlight.koplugin/releases/download/v2.6.0/dialoghighlight.koplugin.zip","size":25101,"digest":"sha256:5e4fdb2dbd7011ae2504e832a22e47edf327f7d685e5ca71df5a8c004ba892ad"}],"name":"Dialogue Highlight v2.6.0"}]
+}

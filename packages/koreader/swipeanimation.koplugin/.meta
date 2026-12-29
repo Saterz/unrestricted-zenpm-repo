@@ -1,0 +1,23 @@
+# Swipeanimation plugin for KOReader
+# https://github.com/glaucon1984/swipeanimation.koplugin
+# zenpm:auto-scraped
+id=swipeanimation
+name=Swipeanimation
+version=5.5.0
+description=Software page-turn wipe animation for KOReader as a self-contained plugin: drop the folder into koreader/plugins, no KOReader files modified.
+author=glaucon1984
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/glaucon1984/swipeanimation.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-11-02T02:05:13Z
+readme_url=packages/koreader/swipeanimation.koplugin/README.md
+readme_hash=4f45f50cd790d234037d210a6bdf20a59084820a
+release_notes_url=packages/koreader/swipeanimation.koplugin/RELEASE_NOTES.md
+release_notes_hash=2a6b97a2b0544354ce082e532e1c590ba229fa39ed74f6b8466738418ea8914f
+releases=[{"tag_name":"v5.5.0","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.5.0/swipeanimation.koplugin.zip","size":42537,"digest":"sha256:6d7367aceaa0b85c479d7979db37d56bdede681cf0f67306d48e16c2c6760626"}],"name":"v5.5.0"},{"tag_name":"v5.4.1","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.4.1/swipeanimation.koplugin.zip","size":39956,"digest":"sha256:ef6535c4ef7cb604bf2c13a1615ed641582c6563cde7a3a0a898fd9a29b00ef3"}],"name":"v5.4.1"},{"tag_name":"v5.3.0","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.3.0/swipeanimation.koplugin.zip","size":38363,"digest":"sha256:2b8fff3b09db34b649ec46582049ced937278e19eb5a0e50748411252121185d"}],"name":"v5.3.0"},{"tag_name":"v5.2.0","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.2.0/swipeanimation.koplugin.zip","size":34349,"digest":"sha256:a55759d669c5fe9dade2df039c531a5f782a52dadc7612194d556c540e3c2e0b"}],"name":"v5.2.0: pacing against tearing on quick page turns"},{"tag_name":"v5.1.1","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.1.1/swipeanimation.koplugin.zip","size":31342,"digest":"sha256:749e6a2d3798480ecd3e5e2d5a70161a023d247c4e1391d5313990287fc9ec19"}],"name":"Swipe Animation v5.1.1: Kobo MTK fence off by default"},{"tag_name":"v5.1.0","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.1.0/swipeanimation.koplugin.zip","size":31213,"digest":"sha256:967e1e5a0afde6c909b86fd850614b1178207e0e5b00495ffc1f9c326820da1b"}],"name":"Swipe Animation v5.1.0: Android support"},{"tag_name":"v5.0.0","assets":[{"name":"swipeanimation.koplugin.zip","url":"https://github.com/glaucon1984/swipeanimation.koplugin/releases/download/v5.0.0/swipeanimation.koplugin.zip","size":27524,"digest":"sha256:fc2a73b72aeb1995bac1ee4d89ab88429fb0427b4eef7a839d13cb519167e9d2"}],"name":"Swipe Animation v5.0.0"}]
+source_type=release
+source_asset=swipeanimation.koplugin.zip
+size=42537

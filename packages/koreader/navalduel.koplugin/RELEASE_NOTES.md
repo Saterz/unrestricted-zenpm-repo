@@ -1,24 +1,28 @@
-# v1.0.4 · 2026-11-24
+# v1.1.2 · 2026-12-16
+
+### Changed
+- Picks up game-common 1.27.0: the game opens from SimpleUI's custom Quick
+  Actions (PluginBase:launch).
+
+
+Install: unzip into KOReader's `plugins/` folder, or use the Plugin Manager: https://ko-toolbox.github.io
+
+# v1.1.1 · 2026-12-15
 
 Extract `navalduel.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.
 
-# v1.0.3 · 2026-11-24
+# v1.1.0 · 2026-12-09
 
 Extract `navalduel.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.
 
-# v1.0.2 · 2026-11-24
+# v1.0.9 · 2026-12-09
 
 Extract `navalduel.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.
 
-# v1.0.1 · 2026-11-18
-
-Extract `navalduel.koplugin.zip` into your KOReader `plugins/` folder.
-The `common/` subdirectory is bundled in the archive.
-
-# v1.0.0 · 2026-11-12
+# v1.0.8 · 2026-12-09
 
 Extract `navalduel.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.

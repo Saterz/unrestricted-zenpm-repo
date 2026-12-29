@@ -1,0 +1,18 @@
+# Flashcardviewer plugin for KOReader
+# https://github.com/runixlad/flashcardViewer.koplugin
+# zenpm:auto-scraped
+id=flashcardviewer
+name=Flashcardviewer
+version=source
+description=Flashcard utilities for KOReader
+author=runixlad
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/runixlad/flashcardViewer.koplugin
+stars=2
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/flashcardviewer.koplugin/README.md
+readme_hash=e78e1fef14d8d0114cc35c7fa25b8baa7a6502a6
+source_type=source
+source_url=https://codeload.github.com/runixlad/flashcardViewer.koplugin/zip/refs/heads/main

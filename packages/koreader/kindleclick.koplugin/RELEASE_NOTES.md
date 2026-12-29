@@ -1,3 +1,77 @@
+# v1.8.0.1 · 2026-12-12
+
+# Bluetooth and Kindle Click Controller v1.8.0.1
+
+## 中文
+
+### 本次更新
+
+- 文档新增醒目提示：保持 Wi-Fi 开启可显著降低蓝牙假死概率；附用户实测待机耗电（Wi-Fi 关、蓝牙开约 1–1.5%/h；两者都开约 1.5–2%/h）。
+- 明确支持范围：面向 2024 年后、可安装 5.20.1 及以上固件、原生支持 Click 的 Kindle；PW6 已实机验证，Scribe 待验证，其他机型由能力探测决定可用功能。
+- 新增平台探测：读取机型、固件、内核、`/dev/stpbt` 与 upstart 蓝牙服务；「重建蓝牙传输层」只在具备这些条件的设备上显示，其他机型不再出现可能中途失败的入口。
+- 诊断信息新增平台一行，方便用户反馈机型差异。
+- 修正诊断页少量中文字面量，英文界面不再夹带中文。
+- 许可证改为 AGPLv3；1.8.0 及更早版本仍为 MIT。
+
+### 升级
+
+1. 退出 KOReader，覆盖 `plugins/kindleclick.koplugin` 文件夹（或在菜单里使用「检查更新」）；
+2. 重启 KOReader。
+
+---
+
+## English
+
+### Changes
+
+- Added a prominent note to the docs: keeping Wi-Fi on greatly reduces Bluetooth wedge after sleep, with measured standby drain (Wi-Fi off + Bluetooth on ≈ 1–1.5%/h; both on ≈ 1.5–2%/h).
+- Clarified supported devices: 2024 and later Kindles with firmware 5.20.1+ and native Click integration. PW6 is verified, Scribe is being tested, and other models get capabilities by probing rather than a hardcoded allowlist.
+- Added platform detection (model, firmware, kernel, `/dev/stpbt`, upstart Bluetooth jobs). The experimental transport rebuild is now shown only where it can actually run.
+- Diagnostics now include one platform line to make model differences easy to report.
+- Fixed a few Chinese literals in diagnostics so the English UI no longer mixes languages.
+- Relicensed to AGPLv3; versions up to 1.8.0 remain MIT.
+
+### Upgrade
+
+1. Exit KOReader and replace the `plugins/kindleclick.koplugin` folder (or use "Check for updates" in the menu);
+2. restart KOReader.
+
+# v1.8.0 · 2026-12-12
+
+# Bluetooth and Kindle Click Controller v1.8.0
+
+## 中文
+
+### 本次更新
+
+- 文档新增醒目提示：保持 Wi-Fi 开启可显著降低蓝牙假死概率；附用户实测待机耗电（Wi-Fi 关、蓝牙开约 1–1.5%/h；两者都开约 1.5–2%/h）。
+- 明确支持范围：面向 2024 年后、可安装 5.20.1 及以上固件、原生支持 Click 的 Kindle；PW6 已实机验证，Scribe 待验证，其他机型由能力探测决定可用功能。
+- 新增平台探测：读取机型、固件、内核、`/dev/stpbt` 与 upstart 蓝牙服务；「重建蓝牙传输层」只在具备这些条件的设备上显示，其他机型不再出现可能中途失败的入口。
+- 诊断信息新增平台一行，方便用户反馈机型差异。
+- 修正诊断页少量中文字面量，英文界面不再夹带中文。
+
+### 升级
+
+1. 退出 KOReader，覆盖 `plugins/kindleclick.koplugin` 文件夹（或在菜单里使用「检查更新」）；
+2. 重启 KOReader。
+
+---
+
+## English
+
+### Changes
+
+- Added a prominent note to the docs: keeping Wi-Fi on greatly reduces Bluetooth wedge after sleep, with measured standby drain (Wi-Fi off + Bluetooth on ≈ 1–1.5%/h; both on ≈ 1.5–2%/h).
+- Clarified supported devices: 2024 and later Kindles with firmware 5.20.1+ and native Click integration. PW6 is verified, Scribe is being tested, and other models get capabilities by probing rather than a hardcoded allowlist.
+- Added platform detection (model, firmware, kernel, `/dev/stpbt`, upstart Bluetooth jobs). The experimental transport rebuild is now shown only where it can actually run.
+- Diagnostics now include one platform line to make model differences easy to report.
+- Fixed a few Chinese literals in diagnostics so the English UI no longer mixes languages.
+
+### Upgrade
+
+1. Exit KOReader and replace the `plugins/kindleclick.koplugin` folder (or use "Check for updates" in the menu);
+2. restart KOReader.
+
 # v1.7.21 · 2026-11-27
 
 # Kindle Click 蓝牙 v1.7.21 / Kindle Click Bluetooth v1.7.21
@@ -80,72 +154,6 @@ restart KOReader.
 - A "Kindle Click connected" message now appears after a manual connect or a successful automatic reconnect after wake.
 - Update check fixed: it no longer uses the Turbo HTTP client that threw on some Kindle builds and now connects through LuaSocket; downloads fall back across five jsDelivr mirrors plus three raw mirrors, logging the concrete error per mirror instead of just `request_failed`.
 - Everything from 1.7.16 is unchanged: the manual **Check for updates** entry with the current version, the menu under **Settings → Network**, the transport rebuild, and no Bluetooth reads while suspended.
-
-### Upgrade
-
-1. Exit KOReader and replace the `plugins/kindleclick.koplugin` folder;
-2. restart KOReader.
-
-# v1.7.17 · 2026-11-15
-
-# Kindle Click 蓝牙 v1.7.17 / Kindle Click Bluetooth v1.7.17
-
-## 中文
-
-### 本次更新
-
-- 新增 ZenOS 主屏「Kindle Click」小组件：显示蓝牙关闭 / 蓝牙已开启 / 翻页器已连接三种状态，点击组件会打开快捷菜单（开关蓝牙、连接、重建传输层、检查更新、诊断）。组件默认关闭，到 **Zen Settings → Home → Widgets** 打开即可；未安装 ZenOS 时自动跳过。
-- 1.7.16 的「检查更新（带版本号）」、菜单回到 **设置 → 网络**、传输层重建与休眠期不读状态等改动保持不变。
-
-### 升级
-
-1. 退出 KOReader，覆盖 `plugins/kindleclick.koplugin` 文件夹；
-2. 重启 KOReader。
-
----
-
-## English
-
-### Changes
-
-- Adds a **Kindle Click** Home widget for ZenOS that shows one of three states: Bluetooth off, Bluetooth on, or page turner connected. Tapping it opens a quick menu (toggle Bluetooth, connect, rebuild the transport, check for updates, diagnostics). It starts disabled; enable it under **Zen Settings → Home → Widgets**. Plugins without ZenOS skip the registration automatically.
-- Everything from 1.7.16 is unchanged: the manual **Check for updates** entry with the current version, the menu under **Settings → Network**, the transport rebuild, and no Bluetooth reads while suspended.
-
-### Upgrade
-
-1. Exit KOReader and replace the `plugins/kindleclick.koplugin` folder;
-2. restart KOReader.
-
-# v1.7.16 · 2026-11-15
-
-# Kindle Click 蓝牙 v1.7.16 / Kindle Click Bluetooth v1.7.16
-
-## 中文
-
-### 本次更新
-
-- 新增手动「检查更新（带当前版本号）」：联网后点击检查，发现新版本可下载替换，重启 KOReader 生效。
-- 菜单入口回到 **设置 → 网络 → Kindle Click**，并移除「使用说明」菜单项。
-- 「重建蓝牙传输层（实验）」在多次真实断联中验证可用，约 40 秒恢复蓝牙并自动重连 Click。
-- 修正重建日志把 `start/running`、`stop/waiting` 误报为失败的问题。
-- 休眠期间不再读取蓝牙状态，避免挂起/唤醒过渡中的多余 LIPC 调用。
-
-### 升级
-
-1. 退出 KOReader，覆盖 `plugins/kindleclick.koplugin` 文件夹；
-2. 重启 KOReader。
-
----
-
-## English
-
-### Changes
-
-- Adds a manual **Check for updates** entry that shows the current version: tap it while online, and a new version can be downloaded and installed; restart KOReader afterwards.
-- The menu entry is back under **Settings → Network → Kindle Click**, and the **Usage notes** item has been removed.
-- **Rebuild Bluetooth transport (experimental)** is now verified across repeated real disconnects: it restores Bluetooth in about 40 seconds and reconnects the Click automatically.
-- Rebuild logging no longer reports `start/running` / `stop/waiting` as failures.
-- Bluetooth status is no longer read while the device is suspended, avoiding extra LIPC calls around suspend and resume.
 
 ### Upgrade
 

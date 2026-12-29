@@ -1,0 +1,26 @@
+# Ai Lookup plugin for KOReader
+# https://github.com/jpestanasalinas/ai_lookup.koplugin
+# zenpm:auto-scraped
+id=ai-lookup
+name=Ai Lookup
+version=0.7.1
+description=AI dictionary for KOReader: explains words and phrases in context. Works with Groq, Gemini, OpenRouter or any OpenAI-compatible API.
+author=jpestanasalinas
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/jpestanasalinas/ai_lookup.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-23T14:55:03Z
+prerelease_version=0.1.0
+prerelease_published_at=2026-10-17T11:24:00Z
+readme_url=packages/koreader/ai-lookup.koplugin/README.md
+readme_hash=71fca0f887e55d7225993d23c92170f0db8e7d7a
+release_notes_url=packages/koreader/ai-lookup.koplugin/RELEASE_NOTES.md
+release_notes_hash=89004f52220df6e17d56f3a762928096044239f85fefd1e410d2236d1d2ee53c
+prerelease_notes_url=packages/koreader/ai-lookup.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=f57f080e809a1511bb4bb6b3403de9cb7ab32d487346c76ee749a862986c8d8f
+releases=[{"tag_name":"v0.7.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jpestanasalinas/ai_lookup.koplugin/zipball/v0.7.1"}],"name":"AI Lookup v0.7.1"},{"tag_name":"v0.7.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jpestanasalinas/ai_lookup.koplugin/zipball/v0.7.0"}],"name":"AI Lookup v0.7.0"},{"tag_name":"v0.6.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jpestanasalinas/ai_lookup.koplugin/zipball/v0.6.0"}],"name":"AI Lookup v0.6.0"},{"tag_name":"v0.5.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jpestanasalinas/ai_lookup.koplugin/zipball/v0.5.1"}],"name":"AI Lookup v0.5.1"},{"tag_name":"v0.5.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/jpestanasalinas/ai_lookup.koplugin/zipball/v0.5.0"}],"name":"AI Lookup v0.5.0"},{"tag_name":"v0.4.0","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.4.0/ai_lookup.koplugin.zip","size":14715,"digest":"sha256:ab0a42828cebebd7226c7c1314779ae3c9a5e5034ab20c7213ea4a2c179c1e10"}],"name":"AI Lookup v0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.3.0/ai_lookup.koplugin.zip","size":14434,"digest":"sha256:234619b1cbee529be0cd1d9b46bd0c9a97d9f67e59dae8f6cef7a92d7dc64295"}],"name":"AI Lookup v0.3.0"},{"tag_name":"v0.2.6","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.2.6/ai_lookup.koplugin.zip","size":9591,"digest":"sha256:39abdb7b2655751d754214fb82b7bfb9eead3c0e83ab76ffc71c92be95b0a694"}],"name":"AI Lookup v0.2.6"},{"tag_name":"v0.2.5","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.2.5/ai_lookup.koplugin.zip","size":9247,"digest":"sha256:1943a03e9b976a1dc33810c2573260fe9b266d5f783a40065b74b20ab2f29493"}],"name":"AI Lookup v0.2.5"},{"tag_name":"v0.2.4","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.2.4/ai_lookup.koplugin.zip","size":8886,"digest":"sha256:e8a3693b1bebda2cfbed0bd01515036715fd148ff0798f87e04a7944e62dd964"}],"name":"AI Lookup v0.2.4"},{"tag_name":"v0.2.3","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.2.3/ai_lookup.koplugin.zip","size":8615,"digest":"sha256:136267f6bce0af55ba307126fa4b4f9264499f64c29540dff8d4b5d89f3d4ca0"}],"name":"AI Lookup v0.2.3"},{"tag_name":"v0.1.0","assets":[{"name":"ai_lookup.koplugin.zip","url":"https://github.com/jpestanasalinas/ai_lookup.koplugin/releases/download/v0.1.0/ai_lookup.koplugin.zip","size":7512,"digest":"sha256:0e511942a7168837eba52281cd2b4bc30650904a7ca9c3a688f9152e988c4284"}],"name":"v0.1.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/jpestanasalinas/ai_lookup.koplugin/zip/refs/heads/main

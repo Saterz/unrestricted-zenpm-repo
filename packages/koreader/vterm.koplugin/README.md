@@ -10,9 +10,13 @@ Everything lives inside the plugin folder: binaries, `terminfo`, locale sources,
 
 ## Screenshots
 
-vim 9.1 with CJK input on the v1.4.0 quick-key bar (gray-background toggles, `Ctrl` + `/` right-click):
+vim 9.1 in insert mode, typing Chinese on the touch quick-key bar:
 
-![vim with Chinese input and the v1.4.0 quick-key bar](docs/hello-world.jpg)
+![vim with Chinese input and the quick-key bar](docs/hello-world.jpg)
+
+vim 9.1's start screen, launched from the bundled local shell:
+
+![vim 9.1 start screen](docs/vim.jpg)
 
 pi AI agent over SSH (Termux + tmux) — a Chinese weather query with correct fullwidth rendering:
 

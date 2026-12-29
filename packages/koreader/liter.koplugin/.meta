@@ -1,0 +1,23 @@
+# Liter plugin for KOReader
+# https://github.com/siklosi/liter.koplugin
+# zenpm:auto-scraped
+id=liter
+name=Liter
+version=1.0.1
+description=Literotica feeds and offline reading for KOReader
+author=siklosi
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/siklosi/liter.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-07T15:59:05Z
+readme_url=packages/koreader/liter.koplugin/README.md
+readme_hash=10bf8aea6075cba2b7005b7c87c15d6fbc26fa30
+release_notes_url=packages/koreader/liter.koplugin/RELEASE_NOTES.md
+release_notes_hash=b744ef38232f2d68153939a9461a79a665f6024795e14671df2d359954592d67
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"liter.koplugin.zip","url":"https://github.com/siklosi/liter.koplugin/releases/download/v1.0.1/liter.koplugin.zip","size":47896,"digest":"sha256:caea110328c71d8bd893f7af167cafa89e248bb5a97ecf459921a0c37b4e859b"}],"name":"Liter 1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"liter.koplugin.zip","url":"https://github.com/siklosi/liter.koplugin/releases/download/v1.0.0/liter.koplugin.zip","size":47446,"digest":"sha256:def4a308f86bbdd3c73a20c48129338eb67247d8fd924b3983576091fab9c293"}],"name":"Liter 1.0.0"}]
+source_type=release
+source_asset=liter.koplugin.zip
+size=47896

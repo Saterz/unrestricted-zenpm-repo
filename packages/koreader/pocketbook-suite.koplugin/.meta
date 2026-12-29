@@ -1,0 +1,29 @@
+# Pocketbook Suite plugin for KOReader
+# https://github.com/alefaraci/pocketbook-suite
+# zenpm:auto-scraped
+id=pocketbook-suite
+name=Pocketbook Suite
+version=1.0.0
+description=KOReader on PocketBook, made to look and behave like the PocketBook reader: plugin, patches and home servers
+author=alefaraci
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/alefaraci/pocketbook-suite
+stars=2
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-19T15:20:29Z
+readme_url=packages/koreader/pocketbook-suite.koplugin/README.md
+readme_hash=238fe74127957dcd084bca96ddb7f47c64363b77
+release_notes_url=packages/koreader/pocketbook-suite.koplugin/RELEASE_NOTES.md
+release_notes_hash=3e8929b0460b7d2461467112e87ea560034c8bec22cc8b983f260186b74b4b3f
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"pockobook-apps.zip","url":"https://github.com/alefaraci/pocketbook-suite/releases/download/v1.0.0/pockobook-apps.zip","size":2114,"digest":"sha256:b2e92a97f0ba9b61e064446b54e0a79cfcb389b92d5683fad38c9fd475db20fb"},{"name":"pockobook.koplugin.zip","url":"https://github.com/alefaraci/pocketbook-suite/releases/download/v1.0.0/pockobook.koplugin.zip","size":496367,"digest":"sha256:d2fcc6f36d6fc665581bf31244a7a92c50a5b0589b555fc8538a8117ef45d9a7"}],"name":"PocKoBook 1.0.0"}]
+source_type=release
+assets.0.arch=kobo
+assets.0.asset=pockobook-apps.zip
+assets.0.url=https://github.com/alefaraci/pocketbook-suite/releases/download/v1.0.0/pockobook-apps.zip
+assets.0.size=2114
+assets.1.arch=kobo
+assets.1.asset=pockobook.koplugin.zip
+assets.1.url=https://github.com/alefaraci/pocketbook-suite/releases/download/v1.0.0/pockobook.koplugin.zip
+assets.1.size=496367

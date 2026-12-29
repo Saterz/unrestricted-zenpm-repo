@@ -1,3 +1,41 @@
+# v0.9.10 · 2026-12-08
+
+**Bookbridge v0.9.10 -- a bug sweep.** Includes v0.9.9.
+
+**Hardcover**
+- Closing a book from the Bookshelf home screen counts as a close every time, not only the first time in a session.
+- A book Hardcover refuses to record ("no page count for this edition") is no longer retried on every close, wake and Wi-Fi connect; it is asked again every few hours and goes through by itself once Hardcover's record is fixed.
+- Nothing is sent while Wi-Fi is off, and a book closed while another is being sent keeps its progress.
+- Books of a series written "Series: Book" are told apart: "The Expanse: Caliban's War" is no longer matched silently to "The Expanse: Leviathan Wakes".
+- A book left asleep at 99% isn't marked Read.
+
+**Library sync**
+- The library is read whole whatever Calibre-Web's "books per page" is (at 25 a page, 35 of every 60 books were skipped).
+- A changed book whose re-download failed is tried again next sync, and stopping a sync can't cause a duplicate upload.
+
+**Updates**
+- GitHub's certificate is checked (its chain and its name) before an update or a companion plugin is downloaded. KOReader's HTTPS checks nothing by default. If the check fails the download is refused and says so; a wrong date on the reader is the usual cause.
+- An update that can't be put in place says so instead of reporting it installed.
+
+**Searching and downloads**
+- Turning a page of search results no longer waits for covers; they are painted in when they arrive.
+- Big books can finish downloading (15 minutes instead of 60 seconds in all).
+- One failed request to Shelfmark no longer slows every search until restart; "Also ask ..." asks only the sources not asked yet.
+- Getting a book again from Anna's Archive replaces the old copy.
+
+**Also**
+- Type on your phone: the link stops working once it has sent something (a dialog with several boxes keeps it for two minutes after each send).
+- An address typed without `http://` works, in every address box.
+- Set up another device: "any language" stays "any language".
+- Saved state is written to a new file and swapped in, so a full disk or power cut can't empty it.
+- The Reading Ledger is no longer offered (v0.9.9). One that's already installed keeps working and still updates itself.
+
+Existing server setups are unchanged.
+
+Already on v0.6.0 or later? Bookbridge updates itself. New install: unzip `bookbridge.koplugin.zip` (below) into KOReader's `plugins/` -- on a Kindle, `/mnt/us/koreader/plugins/` -- and restart. Full notes, including what was tested and what was only read, in the [changelog](https://github.com/TheFactor1/koreader-bookbridge-plugin/blob/master/CHANGELOG.md).
+
+Written 100% by an AI (Claude, by Anthropic), directed by Matt. Code from other projects stays theirs and is credited in the README. Read it before you trust it.
+
 # v0.9.8 · 2026-10-08
 
 **Bookbridge v0.9.8 -- series from your server, and quicker closing.** Includes v0.9.7.
@@ -60,19 +98,3 @@ Goes with [Reading Ledger v0.2.1](https://github.com/TheFactor1/koreader-reading
 Already on v0.6.0 or later? Bookbridge updates itself. New install: unzip `bookbridge.koplugin.zip` (below) into KOReader's `plugins/` -- on a Kindle, `/mnt/us/koreader/plugins/` -- and restart. Full notes in the [changelog](https://github.com/TheFactor1/koreader-bookbridge-plugin/blob/master/CHANGELOG.md).
 
 Written 100% by an AI (Claude, by Anthropic), directed by Matt. Code from other projects stays theirs and is credited in the README. Read it before you trust it.
-
-# v0.9.0 · 2026-10-06
-
-**Bookbridge v0.9.0 -- Readest first: your library and your reading, in step on every device.**
-
-### Readest is the heart of it now
-- **First everywhere**: the first line of *Start here*, the first row of Status & setup, the first step in the README. One tap does what's next: install the Readest plugin, restart, sign in (Readest's own box -- type it on your phone if you like; a free account at readest.com), and auto sync switches on by itself.
-- **Your devices in step.** Readest's plugin only synced around an open book, so a Kindle that sleeps with Wi-Fi off or sits on the home screen never caught up. Bookbridge now syncs on wake, when Wi-Fi comes back, when the Reading Ledger opens, and before sleep -- **reading statistics both ways**, your **place** in every book, and the **library**: every book in your library folder goes to Readest's cloud (a few per sync, never while you're reading), and a book you're partway through on another device comes down. **Readest sync > Sync now** any time; **Cloud library** shows everything.
-- Readest's free plan holds **500 MB** of books; when it's full, books stay on the device, Bookbridge says so once and tries again a day later.
-- **Set up another device** also copies your Reading Ledger choices.
-
-Goes with [Reading Ledger v0.2.0](https://github.com/TheFactor1/koreader-reading-ledger/releases/tag/v0.2.0), where the race is now the same on every device.
-
-Already on v0.6.0 or later? Bookbridge updates itself. New install: unzip `bookbridge.koplugin.zip` (below) into KOReader's `plugins/` -- on a Kindle, `/mnt/us/koreader/plugins/` -- and restart. Full notes in the [changelog](https://github.com/TheFactor1/koreader-bookbridge-plugin/blob/master/CHANGELOG.md).
-
-Written 100% by an AI (Claude, by Anthropic), directed and tested on real devices by Matt. Code from other projects stays theirs and is credited in the README. Read it before you trust it.

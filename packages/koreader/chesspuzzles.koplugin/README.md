@@ -1,5 +1,7 @@
 # chesspuzzles.koplugin
 
+[![Release](https://github.com/ko-toolbox/chesspuzzles.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/chesspuzzles.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/chesspuzzles.koplugin?label=version)](https://github.com/ko-toolbox/chesspuzzles.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Chess Puzzles** (FR « Problèmes d'échecs ») — rated chess tactics for
 [KOReader](https://github.com/koreader/koreader): find the winning move in
 positions taken from real games, and 58 guided lessons.

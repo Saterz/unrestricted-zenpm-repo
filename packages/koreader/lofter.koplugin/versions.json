@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"lofter.koplugin.zip","url":"https://github.com/ygud/lofter.koplugin/releases/download/v1.0.0/lofter.koplugin.zip","size":22675,"digest":"sha256:bb4d48a4cbe65e6dd9578a703414675a44d336220e61c27820919a41a9d3c41f"}],"name":"v1.0.0: Initial Release"}]
+}

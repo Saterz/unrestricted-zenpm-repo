@@ -1,0 +1,23 @@
+# Archive plugin for KOReader
+# https://github.com/Abdulrahman295/archive.koplugin
+# zenpm:auto-scraped
+id=archive
+name=Archive
+version=0.1.0
+description=KOReader plugin to search the Internet Archive and download openly available books, built for Arabic and every other language
+author=Abdulrahman295
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Abdulrahman295/archive.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-18T21:37:09Z
+readme_url=packages/koreader/archive.koplugin/README.md
+readme_hash=d214158977469f21495158e71fc66ea9eacc83e3
+release_notes_url=packages/koreader/archive.koplugin/RELEASE_NOTES.md
+release_notes_hash=74aa2b81cd74ceaf849c3a3802bbaab740de16ece91301dfc1c2b852070b1abf
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"archive.koplugin-0.1.0.zip","url":"https://github.com/Abdulrahman295/archive.koplugin/releases/download/v0.1.0/archive.koplugin-0.1.0.zip","size":33850,"digest":"sha256:c320557aa15ab6790df1dffea4d127453aba3d527f0fd0a75d9488452c1f0bc8"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=archive.koplugin-0.1.0.zip
+size=33850

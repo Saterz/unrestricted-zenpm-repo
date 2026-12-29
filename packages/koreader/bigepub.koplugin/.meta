@@ -1,0 +1,18 @@
+# Bigepub plugin for KOReader
+# https://github.com/jperon/bigepub.koplugin
+# zenpm:auto-scraped
+id=bigepub
+name=Bigepub
+version=source
+description=
+author=jperon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jperon/bigepub.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/bigepub.koplugin/README.md
+readme_hash=3cc5ab4819ad7a2fc1a117368e4d1d5469afee83
+source_type=source
+source_url=https://codeload.github.com/jperon/bigepub.koplugin/zip/refs/heads/master

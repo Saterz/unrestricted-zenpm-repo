@@ -1,0 +1,23 @@
+# Torah Portion Koplugin plugin for KOReader
+# https://github.com/cicdauto316/torah-portion-koplugin
+# zenpm:auto-scraped
+id=torah-portion-koplugin
+name=Torah Portion Koplugin
+version=3.0.2
+description=Weekly Torah portion reader for KOReader — this Shabbat's parashat hashavua, English verse references, Hebrew and Gregorian dates, a 12-week planner, and Israel/Diaspora cycles.
+author=cicdauto316
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/cicdauto316/torah-portion-koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-21T19:52:45Z
+readme_url=packages/koreader/torah-portion-koplugin.koplugin/README.md
+readme_hash=c6414ad9045436f96d06bb3ac02371b595c5c7ff
+release_notes_url=packages/koreader/torah-portion-koplugin.koplugin/RELEASE_NOTES.md
+release_notes_hash=65003715286d6c3e3cef05c853db50a9cbb53d144944f55a4fb0b42a8d17d836
+releases=[{"tag_name":"v3.0.2","assets":[{"name":"torah-portion.koplugin-v3.0.2.zip","url":"https://github.com/cicdauto316/torah-portion-koplugin/releases/download/v3.0.2/torah-portion.koplugin-v3.0.2.zip","size":41351,"digest":"sha256:ece4e54bdbbb9db86c8b4b177fd69f3c40968dbe6e967aaf782067695714c3cf"}],"name":"Torah Portion v3.0.2"}]
+source_type=release
+source_asset=torah-portion.koplugin-v3.0.2.zip
+size=41351

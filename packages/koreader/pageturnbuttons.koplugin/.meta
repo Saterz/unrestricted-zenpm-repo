@@ -1,0 +1,18 @@
+# Pageturnbuttons plugin for KOReader
+# https://github.com/midshipmanorg/pageturnbuttons.koplugin
+# zenpm:auto-scraped
+id=pageturnbuttons
+name=Pageturnbuttons
+version=source
+description=KOReader plugin: make extra hardware buttons turn pages (e.g. the left-hand buttons of the PocketBook Q)
+author=midshipmanorg
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/midshipmanorg/pageturnbuttons.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/pageturnbuttons.koplugin/README.md
+readme_hash=ed1ce263babd5f3060b59d6ee3b6db3f4fec89a6
+source_type=source
+source_url=https://codeload.github.com/midshipmanorg/pageturnbuttons.koplugin/zip/refs/heads/main

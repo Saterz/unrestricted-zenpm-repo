@@ -1,0 +1,23 @@
+# Termreplace plugin for KOReader
+# https://github.com/xros96905/termreplace.koplugin
+# zenpm:auto-scraped
+id=termreplace
+name=Termreplace
+version=0.3.0
+description=KOReader plugin: replace terms throughout an EPUB from the long-press menu
+author=xros96905
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/xros96905/termreplace.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T08:50:27Z
+readme_url=packages/koreader/termreplace.koplugin/README.md
+readme_hash=1f93e6ccb614c7283b648c8f7c37014587693252
+release_notes_url=packages/koreader/termreplace.koplugin/RELEASE_NOTES.md
+release_notes_hash=9b50ce8db3a6950d5eac07853aff1e8be256075f0e1732b3004defd7159aa86e
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"termreplace.koplugin.zip","url":"https://github.com/xros96905/termreplace.koplugin/releases/download/v0.3.0/termreplace.koplugin.zip","size":23019,"digest":"sha256:817ae607a92e07a2949ed2bc32d25358c5f3564a114ff64a8e4cf8d9a8bf41d3"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"termreplace.koplugin.zip","url":"https://github.com/xros96905/termreplace.koplugin/releases/download/v0.2.0/termreplace.koplugin.zip","size":17668,"digest":"sha256:3c57203b684fb43204ff83f462feaf68aaf7fdc16c6d4157819374e2767ed41b"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"termreplace.koplugin.zip","url":"https://github.com/xros96905/termreplace.koplugin/releases/download/v0.1.0/termreplace.koplugin.zip","size":8717,"digest":"sha256:1415a05b30d117fa4df889d7ec7ff1faa0628dc25fcf38ffde156ab96c46d664"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=termreplace.koplugin.zip
+size=23019

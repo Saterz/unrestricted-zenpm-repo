@@ -1,0 +1,18 @@
+# Grimmory Ink plugin for KOReader
+# https://github.com/joselfr/grimmory-ink.koplugin
+# zenpm:auto-scraped
+id=grimmory-ink
+name=Grimmory Ink
+version=source
+description=Grimmory Ink: a touch-friendly, e-ink-first KOReader front end for a Grimmory server
+author=joselfr
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/joselfr/grimmory-ink.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/grimmory-ink.koplugin/README.md
+readme_hash=33b8a177807972a02d85024aeb4abd44be3907c3
+source_type=source
+source_url=https://codeload.github.com/joselfr/grimmory-ink.koplugin/zip/refs/heads/main

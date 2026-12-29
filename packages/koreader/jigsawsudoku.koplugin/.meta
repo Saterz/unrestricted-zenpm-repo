@@ -1,0 +1,23 @@
+# Jigsawsudoku plugin for KOReader
+# https://github.com/ko-toolbox/jigsawsudoku.koplugin
+# zenpm:auto-scraped
+id=jigsawsudoku
+name=Jigsawsudoku
+version=1.0.4
+description=Sudoku with nine irregular regions instead of the 3×3 boxes; their shapes change every game. KOReader plugin.
+author=ko-toolbox
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/ko-toolbox/jigsawsudoku.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T10:56:38Z
+readme_url=packages/koreader/jigsawsudoku.koplugin/README.md
+readme_hash=3a4f06f89e9f0e64e8e59cb775b6fa814825de6f
+release_notes_url=packages/koreader/jigsawsudoku.koplugin/RELEASE_NOTES.md
+release_notes_hash=2c784a471b22fe4db303563b9cf4634dcbc0b3b58c9abbc310f25b555a7f292b
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"jigsawsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/jigsawsudoku.koplugin/releases/download/v1.0.4/jigsawsudoku.koplugin.zip","size":231584,"digest":"sha256:28c8c3018a4eee2782131dfeb80ce6d79f4c4e80f795f9d3107c3dc5cefbf2ac"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"jigsawsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/jigsawsudoku.koplugin/releases/download/v1.0.3/jigsawsudoku.koplugin.zip","size":186931,"digest":"sha256:2c80f8a867c1cb8d1715bb29737e4be452af15c55cca5e7580e23b3598f53484"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"jigsawsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/jigsawsudoku.koplugin/releases/download/v1.0.2/jigsawsudoku.koplugin.zip","size":186577,"digest":"sha256:cdb5006cde5713cc3d711222a866a6480db3941aa9c89cd63136e0d0f3ff9681"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"jigsawsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/jigsawsudoku.koplugin/releases/download/v1.0.1/jigsawsudoku.koplugin.zip","size":173786,"digest":"sha256:5a62841172f2f263be3776b98dc18280f794144b624d34fd0ba409d16cbee38f"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"jigsawsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/jigsawsudoku.koplugin/releases/download/v1.0.0/jigsawsudoku.koplugin.zip","size":157942,"digest":"sha256:bdd51aa17dd9d58856457c3de52d5a57ff1d05dcc663cd1603a61e7678cadef0"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=jigsawsudoku.koplugin.zip
+size=231584

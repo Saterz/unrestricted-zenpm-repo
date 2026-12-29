@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v2.0","assets":[{"name":"pinnedelements.koplugin.zip","url":"https://github.com/DHaizon/pinnedelements.koplugin/releases/download/v2.0/pinnedelements.koplugin.zip","size":15671,"digest":"sha256:40b008826a99041137694b4c4ab763b2d5be75b5c5d5bdab7402e4a15e0e2a88"}],"name":"PinnedElements v2.0"}]
+}

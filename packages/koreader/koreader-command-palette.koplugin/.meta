@@ -1,0 +1,23 @@
+# Koreader Command Palette plugin for KOReader
+# https://github.com/so1e1/koreader-command-palette
+# zenpm:auto-scraped
+id=koreader-command-palette
+name=Koreader Command Palette
+version=0.2.0
+description=Command palette plugin for KOReader: fuzzy-search and run any menu action from one dialog
+author=so1e1
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/so1e1/koreader-command-palette
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T08:04:02Z
+readme_url=packages/koreader/koreader-command-palette.koplugin/README.md
+readme_hash=bd635af1f20d6ee61ee41098eab34273fe4c54e2
+release_notes_url=packages/koreader/koreader-command-palette.koplugin/RELEASE_NOTES.md
+release_notes_hash=1d51666341c556e79716734c6d6bd4ffa8a7fd3f5d1057531a966a00c17f7fc0
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"cmdpalette.zip","url":"https://github.com/so1e1/koreader-command-palette/releases/download/v0.2.0/cmdpalette.zip","size":22254,"digest":"sha256:5887024ea1a8fc05c7bdea4e3ff77965efaa82026d7030fb6dbc5d0953f8340f"}],"name":"v0.2.0 — frecency, variant filtering, faster matching"}]
+source_type=release
+source_asset=cmdpalette.zip
+size=22254

@@ -1,0 +1,23 @@
+# Xvsudoku plugin for KOReader
+# https://github.com/ko-toolbox/xvsudoku.koplugin
+# zenpm:auto-scraped
+id=xvsudoku
+name=Xvsudoku
+version=1.0.4
+description=Sudoku with X and V between cells: X for two digits adding up to 10, V for 5. KOReader plugin.
+author=ko-toolbox
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/ko-toolbox/xvsudoku.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T10:56:59Z
+readme_url=packages/koreader/xvsudoku.koplugin/README.md
+readme_hash=d28cf3b3a7dbd23534e78c33b3632397c3fdab15
+release_notes_url=packages/koreader/xvsudoku.koplugin/RELEASE_NOTES.md
+release_notes_hash=175531a4bcdbcb1db0559dcc971c7ef00297f6c6f845dc4d28d94908eb66471a
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"xvsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/xvsudoku.koplugin/releases/download/v1.0.4/xvsudoku.koplugin.zip","size":226816,"digest":"sha256:9920dbc18e6f696285ed9d3f5526075950d72c77589db46c4cdb650e9f4ccc3d"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"xvsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/xvsudoku.koplugin/releases/download/v1.0.3/xvsudoku.koplugin.zip","size":180972,"digest":"sha256:b3f0e449f43c8919018007b441efbe99da63a5f05d82ddfdf0f489e55cb394e5"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"xvsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/xvsudoku.koplugin/releases/download/v1.0.2/xvsudoku.koplugin.zip","size":180617,"digest":"sha256:4b36c76199f331e2c6223263bf0a45c470db367fb109e9d8d68e080f554f6527"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"xvsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/xvsudoku.koplugin/releases/download/v1.0.1/xvsudoku.koplugin.zip","size":167848,"digest":"sha256:d600907be70dd04c9e1183f5194f6591dc78bf4c38572f78a7436b307bd721a0"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"xvsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/xvsudoku.koplugin/releases/download/v1.0.0/xvsudoku.koplugin.zip","size":152028,"digest":"sha256:94ccb89cd558f432b2cbbdb5d96bc0e653013bfeb95a1c605260d9130ed45672"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=xvsudoku.koplugin.zip
+size=226816

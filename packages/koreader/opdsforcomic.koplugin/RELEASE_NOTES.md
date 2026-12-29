@@ -1,3 +1,199 @@
+# 0.1.9 · 2026-12-29
+
+## 0.1.9 — 漫画单格长按放大、后台预解码极速翻页与超大彩页/巨型 PNG 秒开
+
+本版围绕 512 MB 黑白墨水屏的流畅阅读与极端大图抗压进行了全面升级：新增漫画单格长按放大（支持横长格自动横转）、独立低优先级后台子进程预解码与预缩放管线、512 Mpx 子进程隔离分带流式 PNG，以及针对 100–160 Mpx 超大渐进式彩页的 HTTP 流式提前截断 + 100% 无分支 ARMv7 JIT 秒解方案。
+
+### 更新内容
+
+- **漫画单格长按放大（Panel Zoom，新增 `opdsforcomic_panel.lua`）**：
+  - 长按漫画画面自动识别并弹窗放大所在漫画格，采用自适应亮度直方图（兼容加黑页面、深色出血页与裁边页）及同页缓存复用。
+  - 跨格出血或无框画面自动以长按点为中心裁出 2× 局部区域兜底，保证每次长按都有用。
+  - 横长条漫画格在竖屏下自动旋转 90° 撑满屏幕；「显示方式」面板新增「分格放大」与「分格横转」两个独立开关（均默认开启）。
+  - 弹窗内**单击任意处**或按**遥控翻页键**即刻关闭回到整页；全刷清残影继续由长按底栏「适屏」图标触发。
+- **后台子进程预解码与极速翻页（新增 `opdsforcomic_predecode.lua`）**：
+  - 大图在低优先级子进程（`nice +5`）中后台预解码，采用 2 槽 LRU `ready_list` 与匿名 `/tmp` 零拷贝传输；翻页恰好命中正在解码的页时自动升优至 `nice 0` 半路接力（`joined inflight`），零重复算力。
+  - 新增 3 槽空闲预缩放 LRU（横竖屏往返不清空）并与后台预解码错峰调度避免单核 CPU 争抢；实机连续 24 页测试实现 **100% ≤ 30 ms** 翻页准备（中位 `12 ms`，预缩放显示 `9 ms`）。
+  - 灰度 Gamma 加黑升级为 256 字节无分支 4 像素 `uint32_t` FFI LUT（与 MuPDF `fz_gamma_pixmap` 逐像素 0 误差），显著降低 UI 线程耗时。
+  - 前景缺页下载完成后、进入同步 PNG 解码前立刻异步拉起下一页预取（网络 I/O 与解码并行），拆页模式预取跑道放宽至前方 3 跨页，并支持 Wi-Fi 断网重连后自动恢复预取；`STASH_DEPTH` 放宽至 6 槽（仍受 20 MiB 总上限约束）并在内存充裕时免误清。
+- **超大彩页与巨型 PNG 全格式抗压（512 MB 黑白屏零卡死）**：
+  - **超大渐进式彩页 JPEG（`SOF2`）**：对全图 DCT 系数超过 `180 MiB` 且尺寸 `>= 5600×4000` 的超高清渐进彩页，在 HTTP `sink` 层通过增量状态机 `createEarlyDcWatcher()` 实时扫描并在 DC 扫描完成（`Al <= 2`）立刻断开连接（仅下载前 1–4 MB，节省 90%+ 流量），再交由 100% 无分支单 Trace ARMv7 JIT 解码器以 1/8 原生屏分辨快速出图——实机上 `6071×8598` YCCK 与 `14998×9743` YCbCr 等 100–160 Mpx 怪兽彩页从原数十秒/爆内存降至 **`~1–2 秒` 开图（预取命中后 `6–177 ms`）**，常规尺寸彩页与基线 `SOF0` JPEG 零误伤。
+  - **原生 CMYK / YCCK 灰度转换与动态内存上限**：`libturbojpeg` 按实时物理内存动态设定 `TJPARAM_MAXMEMORY`（32–240 MB 留足 ≥ 96 MB 物理余量），原生支持 CMYK / YCCK 与 RGB 转灰度。
+  - **巨型 PNG 分带流式解码（最高 512 Mpx / 65536）**：超过 64 MiB 工作预算的非交错 PNG 自动走子进程隔离的 `libpng` + Leptonica `pixScaleSmooth` 4 MiB 水平分带流式解码（实机 288 Mpx 测试峰值总内存仅 ~29 MB，损坏流绝不拖垮主进程）；大尺寸 RGBA 自动铺白转灰度；当「自动裁剪」与「分格放大」均关闭时自动切换 `exactFitTarget` 1:1 视口原生解码免除二次缩放。
+  - **实时物理内存护栏与防误触修复**：通过 `/proc/meminfo` 与 `VmRSS` 实时防 OOM 冻结；修复单页在拆页模式下被重复预解码的问题；修复右/左边缘点击时拇指轻微外滚被误判为反向滑屏翻回上一页的问题。
+- **文档**：同步更新中英文 README 与 [GitHub Wiki](https://github.com/hugo1120/opdsforcomic.koplugin/wiki) 全部页面。
+
+### 安装与验证
+
+1. 从本页 Assets 下载 **`opdsforcomic.koplugin.zip`**，解压出 `opdsforcomic.koplugin` 文件夹。
+2. **完全退出 KOReader**，将整个文件夹覆盖到设备 KOReader 安装目录的 `plugins/` 下（Kobo 通常为 `.adds/koreader/plugins/`，Kindle 通常为 `koreader/plugins/`）。
+3. 重新启动 KOReader。开启调试日志时应可见 `[perf-fixes 0.1.9]`。
+
+**本版新增 2 个模块，共包含 11 个 Lua 文件，请整体覆盖安装**，不要只替换单个文件。
+
+验证涵盖 11/11 Lua 文件的真实 LuaJIT 2.1 编译加载及 `streamPages = 60/60` upvalue 上限检查、全部 9 套自动化回归测试套件，以及 512 MB Kobo Aura One LE（KOReader v2026.07.2）多轮实机压测与 11/11 MD5 部署校验。
+
+---
+
+## 0.1.9 — Comic panel zoom, background pre-decoding, 512 Mpx streaming PNG & early-stop progressive JPEG DC
+
+This release upgrades both reading ergonomics and extreme-image resilience on 512 MB monochrome e-ink readers: adding long-press comic panel zoom with wide-panel auto-rotation, low-priority background subprocess pre-decoding & idle prescaling, isolated 512 Mpx banded streaming PNG, and HTTP early-stop DC streaming + branchless ARMv7 JIT decoding for 100–160 Mpx progressive colour JPEGs.
+
+### What changed
+
+- **Long-press comic panel zoom (`opdsforcomic_panel.lua`)**:
+  - Long press anywhere on a page to detect and pop up the comic panel under your finger, using adaptive histogram thresholding (handling darkened, dark-gutter, and auto-cropped pages) with per-page cached detection.
+  - Bleed or borderless pages automatically fall back to a centered 2× crop around the press point so long press always works.
+  - Wide horizontal panels auto-rotate 90° to fill portrait screens; independent `Panel zoom` and `Auto-rotate` toggles are available in the Display panel (both enabled by default).
+  - Dismiss immediately with a **single tap anywhere** or a **remote page turn**; instant full refresh stays bound to long pressing `Scale` on the toolbar.
+- **Background subprocess pre-decoding & ultra-fast paging (`opdsforcomic_predecode.lua`)**:
+  - Decodes oversized sheets in a low-priority (`nice +5`) child process with a 2-slot LRU `ready_list` and zero-copy anonymous `/tmp` transfer; turning onto a page mid-decode promotes the child to `nice 0` and joins it (`joined inflight`) with zero wasted work.
+  - Added a 3-slot idle prescaling LRU (preserved across rotate-and-back) staggered against pre-decoding to prevent single-core contention — measured on device at **100% ≤ 30 ms** turn prep (`12 ms` median, `9 ms` prescaled display) across 24 consecutive turns.
+  - Upgraded grayscale gamma darkening to a branchless 256-byte 4-pixel `uint32_t` FFI LUT matching MuPDF `fz_gamma_pixmap` bit-for-bit with lower UI latency.
+  - Overlaps next-page background prefetching during synchronous foreground decodes, keeps a 3-sheet forward prefetch runway in split mode, auto-resumes prefetch on `NetworkConnected`, raises `STASH_DEPTH` to 6 (within the 20 MiB total cap), and skips unnecessary stash drops when physical RAM is plentiful.
+- **Giant colour cover & oversized PNG resilience (512 MB monochrome screens)**:
+  - **Oversized progressive colour JPEGs (`SOF2`)**: progressive JPEGs whose full DCT coefficient buffer exceeds `180 MiB` (`>= 5600×4000`) trigger `createEarlyDcWatcher()` inside the HTTP `sink` to close the socket cleanly as soon as DC scans (`Al <= 2`) finish (downloading ~1–4 MB, saving 90%+ bandwidth), decoded via a 100% branchless single-trace ARMv7 JIT 1/8 DC decoder — turning 100–160 Mpx YCbCr/YCCK covers from 24–73 s / OOM stalls into **~1–2 s opens (`6–177 ms` when prefetched)** while leaving normal pages and baseline (`SOF0`) JPEGs untouched.
+  - **Native CMYK / YCCK grayscale conversion & dynamic memory bounds**: sets `TJPARAM_MAXMEMORY` (32–240 MB) from live available RAM (preserving >= 96 MB headroom) and converts CMYK/YCCK/RGB directly to grayscale.
+  - **Banded streaming PNG up to 512 Mpx / 65536**: non-interlaced PNGs exceeding the 64 MiB working budget stream in ~4 MiB horizontal bands inside an isolated child process using `libpng` + Leptonica `pixScaleSmooth` (measured at ~29 MB peak total RSS on a 288 Mpx PNG, crash-isolated against corrupt streams); flattens oversized alpha PNGs onto white; switches automatically to 1:1 `exactFitTarget` viewport sizing when both Auto-crop and Panel zoom are off.
+  - **Physical RAM guards & gesture/cache fixes**: live `/proc/meminfo` + `VmRSS` OOM protection; fixed duplicate pre-decoding of single-page sheets in split mode; fixed outward bezel thumb-rolls near the left/right edges being misread as reverse swipes.
+- **Docs**: updated bilingual README and all [GitHub Wiki](https://github.com/hugo1120/opdsforcomic.koplugin/wiki) guides.
+
+### Installation and validation
+
+1. Download **`opdsforcomic.koplugin.zip`** from Assets and extract the `opdsforcomic.koplugin` folder.
+2. **Quit KOReader completely**, then overwrite the plugin folder inside KOReader's `plugins/` directory (`.adds/koreader/plugins/` on Kobo, `koreader/plugins/` on Kindle).
+3. Restart KOReader. Debug logs should show `[perf-fixes 0.1.9]`.
+
+**This release ships 11 Lua files (2 new modules) — overwrite the whole folder.**
+
+Validated under LuaJIT 2.1 (all 11 files + `streamPages = 60/60` upvalue ceiling check), all 9 automated regression suites, and multi-session on-device Kobo Aura One LE (KOReader v2026.07.2) benchmarks & 11/11 MD5 deployment verification.
+
+# 0.1.8 · 2026-12-24
+
+## 0.1.8 — 全方向旋转、图标化交互升级、阅读后自动刷新与渠道快捷方式
+
+本版聚焦日常墨水屏阅读交互与多书库效率：补全 4 向全方向旋转并全面图标化显示/跳页/章节/菜单弹窗，加入退出阅读后自动刷新「阅读历史」等目录页，并推出设备端一键创建的渠道与子目录 `.opdscomic` 快捷方式。
+
+### 更新内容
+
+- **阅读后自动刷新目录与阅读历史**：退出章节后等待后台进度上报队列空闲，再以非阻塞子进程绕过 ETag/304 异步刷新当前 OPDS 目录（覆盖 Suwayomi `History`、Komga `Keep Reading` / `On Deck` 等），返回目录即见最新进度；章节内切换时自动跳过无谓刷新。
+- **全方向 4 向旋转与图标化显示面板**：
+  - 长按工具栏「旋转」打开极简图标化「显示方式」面板：顶部一排按 KOReader 标准顺序提供 **4 向全方向图标**（左转 90° CCW / 0° 正向 / 右转 90° CW / 180° 倒置），下接单页 / 双页 / 拆页、从右到左 / 从左到右、封面单页与反转翻页。
+  - 左右 90° 互切直接复用当前已解码缓冲，不重解图片也不拆双页；90° 方向采用插件独立设置，不污染 KOReader 全局旋转偏好。
+  - 全部图标状态指示升级为**图标下方短黑指示条**并去除冗余竖分隔线；跳页弹窗精简为单排 4 图标（首页 / 末页 / 取消 / 确认）；明暗调节去除多余说明并增加 `1.0` 一键重置；章节导航改用 `▶`/`◀`/`●` 与单排 3 图标底栏。
+- **手势与工具栏交互升级**：
+  - 适屏状态支持左右滑动翻页，屏蔽屏幕中部向下滑误关阅读器（保留两侧 1/8 区域缩放手势）；新增「反转翻页」可同步反转点按与横滑方向。
+  - 底部工具栏状态栏精简为 `当前 / 总页`；长按「适屏」手动全刷清残影，长按「关闭」直返章节列表。
+  - 书库目录右侧新增右对齐进度列（`5/20` / `✓`）；返回目录自动恢复上次停留页码；子目录菜单新增手动刷新与 Suwayomi 章节长按 4 图标菜单（系列章节表 / 从头阅读 / 选页阅读 / 详情）。
+- **渠道与子目录 `.opdscomic` 快捷方式（设备端一键创建）**：
+  - 根书库列表长按某书库新增「创建快捷方式」，进入任意子目录（如「阅读历史」/ `Keep Reading` / 某漫画）后点击左上菜单顶排 **`bookmark` 书签图标**，可直接在 KOReader 当前文件目录生成直达快捷方式（自动过滤非法字符、同名二次确认覆盖、保存后自动刷新书架）。
+  - `.opdscomic` 绝不保存明文密码；打开时按 `server` 书库名 → 精确 URL → 最长前缀 → 含端口同源（`scheme://host:port`）复用插件内已存账号，同域名多端口不串号、跨设备可直接复用。
+  - 100% 兼容原有空文件（未命中书库名的空文件继续打开总列表；与书库同名的空文件直达该书库）；打开阅读历史类快捷方式自动绕过缓存拉取最新记录。
+- **文档**：更新中英文 README，补充详细使用文档入口（[GitHub Wiki](https://github.com/hugo1120/opdsforcomic.koplugin/wiki)）。
+
+### 安装与验证
+
+1. 从本页 Assets 下载 **`opdsforcomic.koplugin.zip`**，解压出 `opdsforcomic.koplugin` 文件夹。
+2. **完全退出 KOReader**，将整个文件夹覆盖到设备 KOReader 安装目录的 `plugins/` 下（Kobo 通常为 `.adds/koreader/plugins/`，Kindle 通常为 `koreader/plugins/`）。
+3. 重新启动 KOReader。开启调试日志时应可见 `[perf-fixes 0.1.8]`。
+
+**本版包含 9 个 Lua 文件，请整体覆盖安装**，不要只替换单个文件。
+
+验证涵盖 9/9 Lua 文件的真实 LuaJIT 2.1 编译加载及 60 upvalue 上限检查、全部本地回归套件、4 向旋转全状态机测试与 10 项多端口快捷方式行为测试，以及 512 MB Kobo Aura One LE（KOReader v2026.07.2）实机部署校验（9/9 MD5 一致）。
+
+---
+
+## 0.1.8 — 4-way rotation, icon-first UI, post-reading auto refresh & catalog shortcuts
+
+This release focuses on daily e-ink ergonomics and multi-server workflows: full 4-way orientation support, a streamlined icon-first reader UI, automatic catalog/History refresh after reading, and one-tap per-catalog / subcatalog `.opdscomic` shortcuts.
+
+### What changed
+
+- **Automatic post-reading catalog & History refresh**: after closing the reader and letting the background progress-report queue drain, the current OPDS feed (including Suwayomi `History`, Komga `Keep Reading` / `On Deck`) refreshes asynchronously in a worker bypassing ETag/304 so updated progress appears right away; chapter-to-chapter switches skip redundant refreshes.
+- **Full 4-way rotation & icon-first Display panel**:
+  - Long pressing `Rotate` opens an icon-first Display panel with KOReader's standard **4-way orientation row** (90° CCW / 0° upright / 90° CW / 180° upside-down), followed by Single / Two-page / Split, RTL / LTR, Cover-first, and Flip-tap.
+  - Switching 90° CW ↔ 90° CCW reuses the current decoded buffer without re-decoding or leaving two-page mode, stored under a plugin-local setting so KOReader's global rotation preference stays untouched.
+  - Replaced heavy full-cell inversions with subtle bottom underline indicators and removed redundant vertical dividers; streamlined `Go to` into a 4-icon row, added one-tap `1.0` reset in Tone, and modernized the chapter navigator (`▶`/`◀`/`●` + 3-icon footer).
+- **Gestures & toolbar upgrades**:
+  - Added fit-to-screen horizontal swipe page turns and center south-swipe accidental-close protection (preserving side 1/8 zoom strips); added a "Flip tap" toggle that inverts both tap and swipe directions.
+  - Simplified the toolbar status line to `current / total`; long press `Scale` for an instant full refresh; long press `Close` to return straight to the chapter list.
+  - Added a right-aligned progress column (`5/20` / `✓`) in catalog lists, automatic page restoration on `Return`, manual catalog reload, and a 4-icon Suwayomi chapter hold menu (series list / start from page 1 / choose page / details).
+- **Per-catalog & subcatalog `.opdscomic` shortcuts (one-tap device creation)**:
+  - Long press any root server (`Create shortcut`) or tap the **`bookmark` icon** in any subcatalog menu (History, Keep Reading, a library, or a series) to create a `.opdscomic` shortcut directly in your current FileManager folder (with FAT32 filename sanitization, overwrite confirmation, and automatic folder refresh).
+  - Never writes plaintext passwords; resolves saved credentials by server name → exact URL → longest prefix → normalized `scheme://host:port` origin so multi-port hosts never mix accounts and shortcuts work cleanly across devices.
+  - Fully backwards-compatible with empty `.opdscomic` files; opening History / Keep Reading / On Deck shortcuts bypasses stale feed cache.
+- **Docs**: updated bilingual README and added links to the [GitHub Wiki](https://github.com/hugo1120/opdsforcomic.koplugin/wiki).
+
+### Installation and validation
+
+1. Download **`opdsforcomic.koplugin.zip`** from Assets and extract the `opdsforcomic.koplugin` folder.
+2. **Quit KOReader completely**, then overwrite the plugin folder inside KOReader's `plugins/` directory (`.adds/koreader/plugins/` on Kobo, `koreader/plugins/` on Kindle).
+3. Restart KOReader. Debug logs should show `[perf-fixes 0.1.8]`.
+
+**This release ships 9 Lua files — overwrite the whole folder.**
+
+Validated under LuaJIT 2.1 (all 9 files + 60-upvalue ceiling check), full regression suites, 4-way rotation transition checks, 10 multi-port shortcut scenarios, and on-device Kobo Aura One LE deployment (9/9 MD5 verified).
+
+# 0.1.7 · 2026-12-24
+
+## 0.1.7 — 面板级低内存 PNG 提速、双通道预取与全模块稳定性加固
+
+本版在 0.1.6 低内存阅读的基础上，按设备屏幕面板尺寸重新定尺超大 PNG 解码目标以缩短翻页等待，升级双通道并行预取与缓存配额，并完成了一次覆盖全部模块的内存、异步状态机与边界条件加固。
+
+### 更新内容
+
+- **按面板尺寸缩放超大 PNG（仅黑白屏）**：低内存 PNG 解码目标由固定 8 MiB 改为**屏幕面板 × 1.15**（拆页模式自动保留 2 倍预算以防半页发糊，无法读取屏幕尺寸时回退 8 MiB）；Leptonica 缩图改为缩小比例低于 `0.55` 才走面积平均、以上走双线性，减少无谓像素计算与显示前二次缩放耗时。JPEG 因 TurboJPEG 仅支持离散档位，刻意保留独立 8 MiB 预算以避免缩过头。
+- **双通道并行预取与缓存调优**：后台预取升级为双通道并行（带在飞去重，避免重复下载），进章后的首次翻页预取零延迟启动；解码缓存上限由 8 / 16 MiB 调整为单张 **10 MiB**、合计 **20 MiB**，压缩字节缓存目标提升至 **12 MiB**。支持按阅读方向优先准入、大图软回收保留最新一条缓存且不再中途打断后台预取，以及内容等价时的旋转缓存复用。
+- **撤销进章节自动横屏旋转**：无条件撤销 KOReader `ImageViewer` 在进入章节时对跨页图或双页合成图触发的自动旋转，同时省去一次多余重解码。
+- **内存安全与稳定性加固**：
+  - 为带透明通道的 PNG（color type 4/6）及 WebP 补齐解码像素倍率判定与预算护栏，防止大图绕过低内存保护导致 OOM；黑白屏 MuPDF 解码跳过无用的 BGR 转换。
+  - 补全 `Blitbuffer`、原生 pixmap、子进程 FD、待机锁与进度弹窗在异常分支、快速切模式和关闭阅读器时的释放逻辑。
+  - 隔离过期异步回调，采用单调时钟计算耗时与超时（不受系统校时跳变影响），修复子进程管道读边界与熔断清理，快速连翻或弱网下不再串页或卡死。
+  - 修复拆页/双页/旋转/跨章组合边界、OPDS XML 实体与异常字段解析；收紧 `.opdscomic` 快捷方式提供器注册条件，避免干扰 KOReader 全局菜单并确保与内置 `opds.koplugin` 互不冲突。
+- **文档更新**：README 补充 MangaAlpha 服务端地址、说明与友链。
+
+### 安装与验证
+
+1. 从本页 Assets 下载 **`opdsforcomic.koplugin.zip`**，解压出 `opdsforcomic.koplugin` 文件夹。
+2. **完全退出 KOReader**，把整个文件夹覆盖到设备实际 KOReader 安装目录的 `plugins/` 下（Kobo 通常为 `.adds/koreader/plugins/`，Kindle 通常为 `koreader/plugins/`）。
+3. 重新启动 KOReader。开启调试日志时应可见 `[perf-fixes 0.1.7]`。
+
+**本版包含 9 个 Lua 文件，请整体覆盖安装**，不要在旧目录上只替换部分文件。
+
+验证包括全模块静态审计与修复、9/9 Lua 文件的 LuaJIT 2.1 编译加载及 60 upvalue 上限检查、463 项本地自动化回归测试，以及 512 MB Kobo Aura One LE（KOReader v2026.07.2）实机部署验证。
+
+**已知边界**：低内存路线仍只作用于黑白屏的 PNG / JPEG；超大 PNG 缩至面板 × 1.15 后，正常适屏阅读清晰度不变，主动高倍率放大时的细节上限低于 0.1.6 的 8 MiB 副本；拆页进度仍按源图记录。
+
+---
+
+## 0.1.7 — Panel-sized low-memory PNG, dual-lane prefetch, and full-module hardening
+
+Building on 0.1.6's low-memory decoder, this release targets the screen panel size for oversized PNGs to cut page-turn wait times, upgrades background prefetching to two parallel lanes with tuned cache budgets, and hardens memory management, async state, and edge cases across all modules.
+
+### What changed
+
+- **Panel-sized low-memory PNG scaling (monochrome screens)**: the low-memory PNG target moves from a fixed 8 MiB to **screen panel × 1.15** (automatically doubled in split mode so halves stay sharp, falling back to 8 MiB if the screen size is unavailable). Leptonica scaling now uses area-map only below a `0.55` scale ratio and bilinear above it, cutting both decode-side scaling and display-time downscaling. JPEG deliberately keeps its own 8 MiB budget because TurboJPEG scales only in discrete steps and would otherwise drop below screen resolution.
+- **Dual-lane parallel prefetch and tuned caches**: background prefetching runs across two worker lanes with in-flight deduplication and zero delay on the first turn in a chapter. Decoded cache limits increase from 8 / 16 MiB to **10 MiB per entry / 20 MiB total**, and the compressed raw-byte target rises to **12 MiB**. Includes directional prefetch admission, keeping the newest decoded entry during soft reclaim without cancelling active workers, and reusing rotation caches when content is unchanged.
+- **No unexpected auto-rotation on chapter entry**: unconditionally undoes KOReader `ImageViewer`'s automatic rotation on spreads and two-page composites when entering a chapter, avoiding an unnecessary re-decode.
+- **Memory safety and stability hardening**:
+  - Added alpha-PNG (color types 4/6) and WebP pixel-budget guards so oversized images cannot bypass memory ceilings and trigger OOM; skipped redundant BGR conversion on monochrome MuPDF decodes.
+  - Closed `Blitbuffer`, native pixmap, worker FD, standby-lock, and progress-widget cleanup gaps across error paths, rapid mode switches, and reader close.
+  - Isolated stale async callbacks, switched elapsed/timeout tracking to a monotonic clock, and hardened subprocess pipe reads and circuit-breaker cleanup against rapid page turns and poor networks.
+  - Fixed split / dual-page / rotation / chapter-navigation edge cases, XML entity and malformed-feed handling, and scoped the `.opdscomic` shortcut provider cleanly so it coexists cleanly with stock `opds.koplugin`.
+- **Docs**: added MangaAlpha server address and link to the README.
+
+### Installation and validation
+
+1. Download **`opdsforcomic.koplugin.zip`** from this release's Assets and extract the `opdsforcomic.koplugin` folder.
+2. **Quit KOReader completely**, then overwrite the plugin folder under your KOReader `plugins/` directory (`.adds/koreader/plugins/` on Kobo, `koreader/plugins/` on Kindle).
+3. Restart KOReader. With debug logging enabled, logs should report `[perf-fixes 0.1.7]`.
+
+**This release ships 9 Lua files — overwrite the whole folder** rather than replacing individual files.
+
+Validated with a full static audit and fix pass, LuaJIT 2.1 compilation and 60-upvalue checks on all 9 Lua files, 463 local regression checks, and on-device verification on a 512 MB Kobo Aura One LE running KOReader v2026.07.2.
+
+**Known boundaries**: the low-memory path still applies to PNG / JPEG on monochrome screens only; panel-sized PNGs preserve fit-to-screen sharpness with a lower high-zoom ceiling than 0.1.6's 8 MiB copy; split mode continues to record progress by source image.
+
 # 0.1.6 · 2026-10-08
 
 ## 0.1.6 — 512 MB 设备低内存阅读，超大图不再失败
@@ -120,232 +316,3 @@ The split setting persists across chapters. Progress is saved by source image, s
 ---
 
 SHA-256 (`opdsforcomic.koplugin.zip`): `addaffe5b0925df4f77f1f4f0b1c518a98efa6088f9c23823a24c7292b1ff580`
-
-# 0.1.4 · 2026-10-07
-
-## 0.1.4 — 前光面板：长按「明暗」
-
-本版**只加一处操作**：长按工具栏的「明暗」打开设备前光面板。阅读、翻页、超时、缓存这些都没动，0.1.3 的卡顿整改原样保留。
-
-### 怎么用
-
-工具栏上「明暗」这个按钮现在是两种亮度：
-
-- **点** —— 调**画面**的明暗（gamma），和以前完全一样，扫描发白或太暗时用。
-- **长按** —— 打开**屏幕**的前光面板：亮度滑条、开关，以及设备支持时的暖光。
-
-之所以放在这里：这两件事用户心里的意图是同一条（「太暗了」），而工具栏上另外两个长按已经形成了规律——**长按 = 同一类里更细的那一层**（长按「旋转」→ 显示布局面板，长按「跳页」→ 章节列表，长按「明暗」→ 前光面板）。没有新增第 7 个按钮：图标库里没有灯泡或太阳的图样，而 6 个图标已经把工具栏铺满了。
-
-### 一个面板，按机型自己适配
-
-面板用的是 KOReader 自带的那个，不是插件自己画的。**这不是省事，而是为了适配**：面板自己会问设备「你有什么」，再决定显示什么，所以同一份代码能覆盖所有机型，也就不存在「按机型名写一堆分支」这种容易写错的做法。
-
-| 设备能力 | 长按「明暗」会看到 |
-|---|---|
-| 没有前光 | 长按**不生效**（不会弹出一个滑不动的空面板） |
-| 只有白光前光 | 亮度滑条 + 开关 |
-| 带暖光的机型 | 再加一段暖光调节 |
-| 可调色温的三色 LED（如 Kobo Aura One） | 再多一个 `Configure`，进去单独调白 / 红 / 绿三路 |
-
-没有暖光的设备装上不会多出用不了的选项，这也是本版特意确认过的部分。
-
-### 其它
-
-- 覆盖安装后请**完全退出 KOReader 再启动**（插件改动不会热加载）。阅读进度和配置都在服务器上，不受影响。
-
----
-
-## 0.1.4 — A frontlight panel on long press `Tone`
-
-**One new gesture in this release**: long press `Tone` in the toolbar to open the device's frontlight panel. Nothing in the reading path changed — page fetches, turn speed, timeouts and caching are exactly as 0.1.3 left them.
-
-### How it works
-
-The `Tone` button now does two kinds of brightness:
-
-- **Tap** — the **picture's** brightness (gamma), unchanged, for washed-out or too-dark scans.
-- **Long press** — the **screen's** frontlight: intensity slider, on/off, and warmth where the device has it.
-
-It sits there because both are the same intent in the reader's head ("this is too dark"), and because the toolbar's other long presses already follow a rule — **a long press is the finer layer of the same category** (long press `Rotate` for display layout, long press `Go to` for the chapter list, long press `Tone` for the light). No seventh button was added: the icon set has no lamp or sun, and six icons already fill the bar.
-
-### One panel, adapted by the device itself
-
-This uses **KOReader's own frontlight panel** rather than a hand-drawn one. That is not just less work — it is what makes it adapt: the panel asks the device what it has and builds only that, so a single code path covers every model instead of a pile of per-model branches that would be easy to get wrong.
-
-| Device capability | What long press `Tone` gives you |
-|---|---|
-| No frontlight | The long press **does nothing** (rather than opening a slider that moves nothing) |
-| Plain white frontlight | Intensity slider + on/off |
-| A board with warmth | Plus the warmth control |
-| Adjustable-temperature three-colour LEDs (e.g. Kobo Aura One) | Plus a `Configure` button for white / red / green separately |
-
-A reader without warmth never grows a control it cannot use — that was a specific thing this release set out to confirm.
-
-### Misc
-
-- After overwriting the plugin folder, **quit KOReader completely and start it again** — plugin changes are not hot-loaded. Reading progress and settings live on the server and are unaffected.
-
-# 0.1.3 · 2026-09-26
-
-## 0.1.3 — 卡顿整改：超时收紧、断链熔断、整幅页缓存
-
-**本版不加新功能**，只改卡顿和稳定性：界面、操作、配置都不变，变的是坏网络下屏幕死等的时间。
-
-### 症状
-
-服务器偶尔抖动时（不是每台设备、也不是每个网络都会遇到），点开一章会出现**十几秒完全没反应**——屏幕不动、翻页也不响应，过后又自己好了。查设备日志，一天里这类冻结累计 **504 秒**，来源很集中：
-
-| 卡在哪 | 次数 × 每次时长 |
-|---|---|
-| 后台预取下一页 | 38 次 × 6 秒 |
-| 翻页取图 | 13 次 × 15 秒 |
-| **打开目录 / 章节列表** | 8 次 × 10 秒，而且每次都**弹窗挡屏**，得点掉才能继续 |
-
-关键是**这不是网卡的问题**：日志里 `refused`、DNS 解析失败、HTTP 4xx/5xx **一次都没有**，51 次失败**全部**是 `timeout`；其中 49 次（96%）在 3 分钟内同一个链接就成功了（最快 1 秒，中位数 9 秒）。所以**触发**是服务器抖动，**放大成十几秒冻屏的是插件自己的超时值太宽**——服务器不回答时，我们就在原地干等满 15 秒。
-
-### 改了什么
-
-- **取图超时 15 秒 → 8 秒**。成功请求的最慢一次是 1874 ms、中位数 572 ms；15 秒对着 1.9 秒的最慢值，多出来的 13 秒纯粹白等。8 秒已经比正常慢一个数量级，误杀风险极低，真误杀了翻页也会重取。
-- **目录 / 章节列表超时 10 秒 → 5 秒**。这条路径原来不只慢，失败还会**弹一个要点掉的提示框**，连做章节导航时会一个接一个弹出来挡手。
-- **预取超时 6 秒 → 3 秒**。预取的是你**还没翻到的页**，卡在那里最不划算。
-- **断链熔断换了判据**：原来要「**连续** 3 次失败」才停止预取，可真实网络是「失败—失败—成功—失败」交替的，**永远攒不满连续 3 次**，熔断形同虚设。现在改成「**60 秒内累计 ≥3 次**」，攒够就停预取 45 秒，之后自动恢复。
-- **整幅页也有缓存了**（原先只有拆页模式切出来的半页有）。往回翻同一页不必再解一次码。
-
-### 实测
-
-在一条**明显变差的网络**上跑了一整段（一张 3 MB 的图要走 28.9 秒，比平时慢一个数量级），改动全部按要求生效：
-
-- 取图卡在 **8010 / 8002 / 8011 ms**（原来会等到 15000）
-- 目录失败每次 **5 秒**（原来 10 秒）
-- 预取卡在 **3008 / 3004 / 3068 ms**（原来 6000）
-- 熔断按新判据触发一次，**撤下后能自动恢复**（紧接着就又有了成功的预取）
-- 整幅缓存命中 **29 ms / 30 ms**，而同样两页第一次渲染是 **4620 ms / 3462 ms**
-
-网络正常时：「体验还行，很稳定，没有经历长时间的卡顿、白屏」。
-
-### 已知限制（本版有意没动）
-
-超时其实分两层：**「传输中途卡住」由上面这些值管**；**「服务器一直在慢慢滴数据」由总超时管**（取图 60 秒 / 预取 15 秒 / 目录 30 秒）；还有更极端的一种——**连接建好后一个字节都不来**，只有连接层的总超时管得住。
-
-本次实测最慢的一次成功取图是 **28.9 秒**，就在这些总超时之内。把总超时也调紧能再削掉这部分，但会让「慢慢滴、最终能出来」的页变成失败、需要手动重翻，属于体验取舍，**本版保守起见没有动**。如果你在特别慢的网络下仍觉得等待过长，欢迎反馈，再单独评估。
-
-### 其它
-
-- 顺带修了 6 处日志格式：`logger.info` 不是 printf，`%d`/`%s` 会原样打进日志、值跟在后面。现在正常了，反馈问题时日志更好读。
-- 覆盖安装后请**完全退出 KOReader 再启动**（插件改动不会热加载）。阅读进度和配置都在服务器上，不受影响。
-
----
-
-## 0.1.3 — Making the stalls shorter: tighter timeouts, a link-failure breaker, whole-page caching
-
-**No new features in this release** — only stalls and stability. Same UI, same gestures, same settings; what changes is how long the screen sits frozen on a flaky network.
-
-### The symptom
-
-When the server occasionally hiccups (not every device, not every network), opening a chapter could leave the reader **unresponsive for ten-odd seconds** — screen frozen, page turns ignored — and then recover on its own. The log put the total at **504 seconds** of freeze in one day, from three sources:
-
-| Where it blocked | How often × how long |
-|---|---|
-| Background prefetch of the next pages | 38 × 6 s |
-| Fetching a page you turned to | 13 × 15 s |
-| **Opening the catalog / chapter list** | 8 × 10 s, **each raising a modal that had to be dismissed** |
-
-The important part: **this was not the network card.** The log contains **zero** `refused`, zero name-resolution failures, zero HTTP 4xx/5xx — all 51 failures were `timeout`. And 49 of them (96%) succeeded on the same URL within three minutes (fastest 1 s, median 9 s). So the server hiccup was only the **trigger**; what turned it into a ten-second freeze was **our own timeouts being far too generous** — when the server went quiet, we stood there waiting out the full 15 seconds.
-
-### What changed
-
-- **Page fetch timeout 15 s → 8 s.** The slowest *successful* request was 1874 ms, the median 572 ms — 15 s against a 1.9 s worst case means 13 seconds of pure waiting. 8 s is already an order of magnitude above normal, so killing a good request is very unlikely (and a page turn retries it anyway).
-- **Catalog / chapter list timeout 10 s → 5 s.** On this path a failure did not just stall: it raised **a modal dialog you had to tap away**, so walking through chapters meant dismissing one after another.
-- **Prefetch timeout 6 s → 3 s.** A prefetch is for a page you have not turned to yet, so blocking on it is the least defensible wait of the three.
-- **A new rule for the prefetch circuit breaker.** It used to require **three failures in a row**, but real networks alternate — fail, fail, succeed, fail — so three *consecutive* failures essentially never accumulated and the breaker never fired. It is now **three failures inside a 60-second window**, after which prefetching stands down for 45 s and resumes by itself.
-- **Whole pages are cached too now** (previously only the halves produced by split mode were). Turning back to a page no longer decodes it again.
-
-### Measured
-
-On a **visibly degraded network** (a 3 MB page took 28.9 s — an order of magnitude slower than usual), every change behaved as designed:
-
-- Page fetches capped at **8010 / 8002 / 8011 ms** (previously they ran to 15000)
-- Catalog failures took **5 s each** (previously 10)
-- Prefetches capped at **3008 / 3004 / 3068 ms** (previously 6000)
-- The breaker tripped once on the new rule and **recovered on its own** — a successful prefetch followed right after
-- Whole-page cache hits at **29 ms / 30 ms**, against **4620 ms / 3462 ms** for those same pages' first render
-
-On a normal network it behaved the ordinary way: stable, with no long freezes or blank screens.
-
-### Known limitation (deliberately left alone)
-
-There are two layers here. **A transfer that stalls part-way is bounded by the values above.** A server that **dribbles data slowly but keeps going** is bounded instead by the total timeouts (fetch 60 s / prefetch 15 s / catalog 30 s). And in the most extreme case — connection established, then **not a single byte arrives** — only the connection layer's total bounds it.
-
-The slowest successful fetch measured was **28.9 s**, inside those totals. Tightening the totals as well would shave that too, but it would turn "slow but eventually delivers" pages into failures needing a manual re-turn — a real trade-off, so **this release leaves them alone**. If very slow networks still feel like too long a wait, tell us and we will look at it separately.
-
-### Misc
-
-- Six log calls were fixed along the way: `logger.info` is not printf, so `%d`/`%s` were landing in the log verbatim with the values trailing after them. Bug reports are readable now.
-- After overwriting the plugin folder, **quit KOReader completely and start it again** — plugin changes are not hot-loaded. Reading progress and settings live on the server and are unaffected.
-
-# 0.1.2 · 2026-09-21
-
-## 0.1.2 — 章节导航（章末跳下一章 / 长按看前后五章）+ 「返回章节列表」修复
-
-### 章末、章首都问一句
-
-读到一章的**最后一页再往后翻**，弹窗问你要不要继续；**第 1 页往回翻**也会问（同一章 3 秒内只弹一次，不会被误触烦到）。
-
-- 弹窗里**章节名一并列出**，并且「下一章 / 上一章」的标签标在名字前面，而不是按列表位置猜：
-  Suwayomi 的章节列表**新章在前**，你正在读的那一行上面那条其实是**更晚**的章节 —— 只写「上一章」
-  会在约一半的场合给你开错章节。
-- 列表里点哪一章就直接开哪一章；「更多章节…」展开前后各 5 章。
-
-### 长按「跳页」看前后各 5 章
-
-底部工具栏**长按「跳页」**（放大镜图标），列出当前章**前后各 5 章**，按章节列表本来的顺序排，
-当前这一章标成「正在阅读」（不可点，因为它已经开着了）。追连载时几页翻完一章的节奏很顺手。
-
-### 「返回章节列表」修复
-
-**症状**：从**历史记录**里点开一章 → 打开章节列表（长按跳页）→ 点「返回章节列表」，回到的是
-**历史记录**而不是这本书的章节列表。
-
-**原因**：这一章不是从这本书的列表里点开的，屏幕底下的列表停留的是历史记录 —— 那里也有这一章的
-条目，但它的邻居是**时间上**的邻居，甚至可能是别的漫画。按钮承诺的是「这本书的章节列表」，
-关掉阅读器露出来的却是历史记录。「点开的要么来自这本书的列表、要么来自历史记录」这个前提
-在 0.1.1 之前不成立，当时的按钮也只是「关掉阅读器」而已。
-
-**修复**：按钮现在会**先**在阅读器底下打开这本书的章节列表（这一步是阻塞抓取，而屏幕正被阅读器
-盖着，谁都看不见），**再**关阅读器 —— 落地时正确的那份列表已经在那里了。从这本书自己的列表点开的
-章节**零请求、零变化**，行为和以前逐字节相同。日志里也能区分这两条路：需要抓取时会打
-`Suwayomi series: fetched N chapter(s), P page(s) so far, from <url>`；信任屏上列表时什么都不打。
-
-### 其它
-
-- 章节列表的判定是「屏上的 feed 自己说它是这本书的章节列表」才信任，否则默认去服务器抓；宁可多
-  一次请求，也不给错标签。
-- 行为与 0.1.1 一致：章节直读、手机遥控、续读位置、自动裁剪、拆页、文件夹快捷方式、预取与两级缓存均不变。
-
----
-
-## 0.1.2 — Chapter navigation, and "back to the chapter list" fixed
-
-### Asks at the end of a chapter — and at its start
-
-Turning past a chapter's **last page** asks whether to carry on; turning back on its **first page** asks as well (once per chapter, every three seconds, so stray taps do not nag).
-
-- The offered chapters are **named**, and the "Next / Previous chapter" label sits in front of the name rather than being guessed from the row's position: a Suwayomi list runs **newest first**, so the row above the one you are reading is the *later* chapter — a label-only "previous chapter" button would open the wrong chapter about half the time.
-- Tapping a row opens that chapter directly; "More chapters…" widens the window to five chapters either way.
-
-### Long press `Go to` for five chapters either way
-
-Long pressing the **`Go to`** icon (the magnifier) lists the **five chapters on each side** of the current one, in the chapter list's own order, with the current one marked as what you are reading (not tappable — it is already open). Handy when a chapter lasts a few pages.
-
-### "Back to chapter list" fixed
-
-**Symptom**: open a chapter from **History**, open the chapter list (long press `Go to`), tap **"Back to chapter list"** — and land on *History*, not on this book's chapter list.
-
-**Cause**: that chapter was not tapped in this book's list, so the list under the reader is History — which does contain the row, but its neighbours are *temporal* ones, possibly of another book. The button promises "this book's chapter list", yet closing the reader revealed History. The premise "the chapter came from either this book's list or History" held before 0.1.1, and the button was only ever "close the reader".
-
-**Fix**: the button now opens this book's chapter list **underneath the reader first** — the fetch is blocking, but the reader covers the screen, so nobody sees it — and *then* closes the reader, so the correct list is already there when it lands. For a chapter tapped in this book's own list it stays **zero-request and byte-for-byte identical** to before. The logs tell the two paths apart: a fetch prints `Suwayomi series: fetched N chapter(s), P page(s) so far, from <url>`; trusting the list on screen prints nothing.
-
-### Misc
-
-- The chapter list is trusted only when the feed on screen identifies itself as this book's chapter list; otherwise it is fetched from the server by default — one extra request beats a wrong label.
-- Everything from 0.1.1 is unchanged: direct chapter reading, the phone remote, accurate resume, auto-crop, page splitting, the folder shortcut, prefetching and the two-level cache.

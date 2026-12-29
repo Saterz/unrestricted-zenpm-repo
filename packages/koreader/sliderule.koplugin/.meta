@@ -1,0 +1,18 @@
+# Sliderule plugin for KOReader
+# https://github.com/jperon/sliderule.koplugin
+# zenpm:auto-scraped
+id=sliderule
+name=Sliderule
+version=source
+description=Circular and linear slide rule plugin for KOReader
+author=jperon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jperon/sliderule.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/sliderule.koplugin/README.md
+readme_hash=75536d9f08ad7da63ffc39e013d259ea6a21df69
+source_type=source
+source_url=https://codeload.github.com/jperon/sliderule.koplugin/zip/refs/heads/master

@@ -1,3 +1,38 @@
+# v1.1.1 · 2026-12-25
+
+Quick to open with a big library, a reading goal that keeps deleted books, Cyrillic and Greek keyboards, and KOReader's text editor working again.
+
+### Added
+
+- **Russian, Ukrainian, Bulgarian, Serbian and Greek keyboards** in SolarUI's own text fields. It opens with the one KOReader uses, and a key switches between them.
+
+### Fixed
+
+- **SolarUI could be very slow to open, or look frozen, with many books:** home read the whole library before showing anything. It shows first and looks through the library afterwards, a little at a time.
+- **Finished books you delete still count** in the year's goal and the garden. Tap one on the Goal shelf to stop counting it.
+- **A damaged book cover cache** no longer stops SolarUI from opening, and if home cannot open, KOReader still starts.
+- **Searching the library** finds titles in any alphabet whatever their capitals.
+- **The keyboard did nothing in KOReader's text editor**, Hide included: the editor lay over it and took every tap.
+- **Save and Reset stayed grey in the text editor** after an edit, and the line number button was blank.
+- **Windows with check boxes ignored taps while the keyboard was open**, such as the search in a book or the editor's Find.
+- **Search results showed boxes** at the start of each line and around the found word. The found word is bold now.
+
+# v1.1.0 · 2026-12-15
+
+Arched covers for series and folders, Rakuyomi's covers, and fixes from your reports.
+
+### Fixed
+
+- **Folders and series in the library have arched covers** like the books; the front cover's square corners showed over the sheets behind it.
+- **The top menu in a book could stop opening** after changing some plugins' settings (Reading style, for one), and KOReader could crash when going home from there.
+- **The page turn keys did nothing in styled lists**, such as history or the table of contents, and a swipe down closes a styled list again, as it does in KOReader.
+- **KOReader opened to the plain file browser instead of SolarUI** after a KOReader update or on a fresh install.
+- **KOReader crashed on a tap in the top left corner** while another window was over home: the touch reached the file browser hidden underneath.
+- **KOReader crashed when going home** just as a picture opened over the book.
+- **Rakuyomi's library and search show their covers**, as rows or as a grid, following the view chosen in Rakuyomi.
+- **Rakuyomi's download bar moves** with the chapters downloaded.
+- **A long press in a text field** opens KOReader's clipboard window again, to paste, copy or select.
+
 # v1.0.3 · 2026-11-23
 
 
@@ -39,21 +74,3 @@ A quick fix for 1.0.0.
 ### Fixed
 
 - Home now shows the book progress style chosen in Settings (vine, blossoms or moons); it always showed the vine.
-
-# v1.0.0 · 2026-11-16
-
-
-The first release: an Art Nouveau garden of a home screen for KOReader.
-
-### Added
-
-- **Home:** your book in a halo of roses, a progress vine, your reading as flowers, a shelf of recent books and a dock of plants.
-- **The garden:** plants to water and animals to feed with the dew your pages earn, seeds from finished books, visitors earned by your reading, four seasons, weather and night animals.
-- **Companions:** 32 plants and animals, each with a voice of their own and nearly 10,000 lines between them, opening new lines as your bond grows.
-- **Outdoors:** three small outdoor tasks each week, with a log.
-- **The library, collections, reading log, goal tree and book details** in the garden's style, and Ink Away's notebooks on a shelf of their own.
-- **KOReader's menu and windows** in SolarUI's style, five colour schemes with light and dark modes, font sets and a layout editor.
-- **A twin:** one tap switches home to CyberUI and back.
-- **The opening card:** while a book opens, where you resume, the time left and a line you once marked in it.
-- **Book progress** as a vine, blossoms or moons.
-- Ten languages besides English.

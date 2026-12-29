@@ -1,0 +1,23 @@
+# Score plugin for KOReader
+# https://github.com/jperon/score.koplugin
+# zenpm:auto-scraped
+id=score
+name=Score
+version=source
+description=
+author=jperon
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jperon/score.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+prerelease_version=rolling
+prerelease_published_at=2026-12-06T23:11:18Z
+readme_url=packages/koreader/score.koplugin/README.md
+readme_hash=42a44df28d59214e4b61d51b4d3ba5e69863b970
+prerelease_notes_url=packages/koreader/score.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=91d64a53067271c988dec3c791af40cb05b95198d57874e53c253def75057d03
+releases=[{"tag_name":"rolling","assets":[{"name":"score.koplugin.zip","url":"https://github.com/jperon/score.koplugin/releases/download/rolling/score.koplugin.zip","size":22083302,"digest":"sha256:8bad639c452ae1f9420138b24d646faf95c11e1a44ce8a74f8d70fecb4210162"}],"name":"Score viewer rolling (0ec2734f47ae9da3bd7b99b1df888f44647f066c)","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/jperon/score.koplugin/zip/refs/heads/master

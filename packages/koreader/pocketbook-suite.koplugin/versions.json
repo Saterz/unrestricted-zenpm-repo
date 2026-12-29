@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"pockobook-apps.zip","url":"https://github.com/alefaraci/pocketbook-suite/releases/download/v1.0.0/pockobook-apps.zip","size":2114,"digest":"sha256:b2e92a97f0ba9b61e064446b54e0a79cfcb389b92d5683fad38c9fd475db20fb"},{"name":"pockobook.koplugin.zip","url":"https://github.com/alefaraci/pocketbook-suite/releases/download/v1.0.0/pockobook.koplugin.zip","size":496367,"digest":"sha256:d2fcc6f36d6fc665581bf31244a7a92c50a5b0589b555fc8538a8117ef45d9a7"}],"name":"PocKoBook 1.0.0"}]
+}

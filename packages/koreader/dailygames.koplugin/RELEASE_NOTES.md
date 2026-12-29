@@ -1,23 +1,19 @@
-# v1.22.0 · 2026-11-25
+# v1.29.0 · 2026-12-14
 
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.21.0...v1.22.0
+**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.28.1...v1.29.0
 
-# v1.21.0 · 2026-11-25
+# v1.28.1 · 2026-12-14
 
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.20.0...v1.21.0
+**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.28.0...v1.28.1
 
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.20.0...v1.21.0
+# v1.28.0 · 2026-12-01
 
-# v1.20.0 · 2026-11-25
+**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.27.1...v1.28.0
 
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.19.0...v1.20.0
+# v1.27.1 · 2026-12-01
 
-# v1.19.0 · 2026-11-25
+**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.27.0...v1.27.1
 
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.18.0...v1.19.0
+# v1.27.0 · 2026-12-01
 
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.18.0...v1.19.0
-
-# v1.18.0 · 2026-11-25
-
-**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.17.0...v1.18.0
+**Full Changelog**: https://github.com/helloparthshah/dailygames.koplugin/compare/v1.26.0...v1.27.0

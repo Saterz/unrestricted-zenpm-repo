@@ -1,0 +1,23 @@
+# Pokereader plugin for KOReader
+# https://github.com/danielnoliveira/pokereader.koplugin
+# zenpm:auto-scraped
+id=pokereader
+name=Pokereader
+version=stable-1.0.0
+description=
+author=danielnoliveira
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/danielnoliveira/pokereader.koplugin
+stars=2
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T15:56:20Z
+readme_url=packages/koreader/pokereader.koplugin/README.md
+readme_hash=16f014aae3c8d9b3178b6d11acea47608fdd949f
+release_notes_url=packages/koreader/pokereader.koplugin/RELEASE_NOTES.md
+release_notes_hash=508d1c506e2932ef94f214d0d301c542530d33aa2723b95146219510f3ef4b9e
+releases=[{"tag_name":"stable-1.0.0","assets":[{"name":"pokereader-v1.0.0.zip","url":"https://github.com/danielnoliveira/pokereader.koplugin/releases/download/stable-1.0.0/pokereader-v1.0.0.zip","size":63669642,"digest":"sha256:6574df4c38c9f32a0d3d82ba7a95a4d48f5d53d6190dc0478e48d8fa3a402458"}],"name":"Stable version"},{"tag_name":"Alpha-0.0.3","assets":[{"name":"pokereader-v0.0.3.zip","url":"https://github.com/danielnoliveira/pokereader.koplugin/releases/download/Alpha-0.0.3/pokereader-v0.0.3.zip","size":63632776,"digest":"sha256:5c38a4c52db0609e17fffc5b89db5ecdf965abdde81ef18a4505fef8b87873c1"}],"name":"PokéReader vX.X.X — UI, Localization & Documentation Update"},{"tag_name":"Alpha","assets":[{"name":"pokereader-v0.0.2.zip","url":"https://github.com/danielnoliveira/pokereader.koplugin/releases/download/Alpha/pokereader-v0.0.2.zip","size":63353896,"digest":"sha256:1fe36fbc52b78c7aceafd62178d5b23c8e37c52dd25e2c6d9f0964586ff057e3"}],"name":"Alpha Launch"}]
+source_type=release
+source_asset=pokereader-v1.0.0.zip
+size=63669642

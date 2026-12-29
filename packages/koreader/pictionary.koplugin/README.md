@@ -1,5 +1,7 @@
 # pictionary.koplugin
 
+[![Release](https://github.com/ko-toolbox/pictionary.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/pictionary.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/pictionary.koplugin?label=version)](https://github.com/ko-toolbox/pictionary.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A **Draw & Guess** (FR « Dessine et devine ») display plugin for [KOReader](https://github.com/koreader/koreader) — put your e-reader in the middle of the table and play draw-and-guess with pen and paper.
 
 ## Screenshot
@@ -89,7 +91,7 @@ game-common/          → alongside plugins/ (shared library)
 ## Development
 
 `pictionary.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo.
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo.
 The word bank (`words.lua`) is self-contained — no external dependencies beyond `game-common`.
 
 ## License

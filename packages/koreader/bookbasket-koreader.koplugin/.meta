@@ -1,0 +1,23 @@
+# Bookbasket Koreader plugin for KOReader
+# https://github.com/ericthebanana0612/bookbasket-koreader
+# zenpm:auto-scraped
+id=bookbasket-koreader
+name=Bookbasket Koreader
+version=source
+description=BookBasket for KOReader — IRC eBook search, EPUB transfers and library management. Kindle ARMv7; experimental Kobo beta.
+author=ericthebanana0612
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/ericthebanana0612/bookbasket-koreader
+stars=1
+updated_at=2026-12-29T14:50:41Z
+prerelease_version=0.7.0-beta.4
+prerelease_published_at=2026-12-28T14:58:58Z
+readme_url=packages/koreader/bookbasket-koreader.koplugin/README.md
+readme_hash=e33fc8c26101d8bee6d5007196719ea6f38a92c1
+prerelease_notes_url=packages/koreader/bookbasket-koreader.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=6668944ec69608e7a80a6dac1b26f103f91e8aaf7000ed2c49acc1590c285948
+releases=[{"tag_name":"v0.7.0-beta.4","assets":[{"name":"bookbasket.koplugin.zip","url":"https://github.com/ericthebanana0612/bookbasket-koreader/releases/download/v0.7.0-beta.4/bookbasket.koplugin.zip","size":3509661,"digest":"sha256:03ad8039ef407e45976bd935925f48b11c6739c748b4741143f49a8537a60839"}],"name":"BookBasket for KOReader v0.7.0-beta.4","prerelease":true},{"tag_name":"v0.7.0-beta.3","assets":[{"name":"bookbasket.koplugin.zip","url":"https://github.com/ericthebanana0612/bookbasket-koreader/releases/download/v0.7.0-beta.3/bookbasket.koplugin.zip","size":3502921,"digest":"sha256:29dd1a5074a0bc6a3672388ac01e3fa03f14605959fb582ab1d75c489a9ec728"}],"name":"BookBasket for KOReader v0.7.0-beta.3","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/ericthebanana0612/bookbasket-koreader/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"bookplate.koplugin.zip","url":"https://github.com/sabre-coder/bookplate.koplugin/releases/download/v1.0.0/bookplate.koplugin.zip","size":590865,"digest":"sha256:befb60d576ea90037e8f5c9f70ca953f17fa8a8f2638580e0b143e69122f6b4d"}],"name":"Bookplate 1.0.0 for KOReader"}]
+}

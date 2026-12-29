@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"ugnasreader.koplugin.zip","url":"https://github.com/liuchao0807/ugnas-koreader/releases/download/v0.1.0/ugnasreader.koplugin.zip","size":29292,"digest":"sha256:764349210d2a5780f2c57d0aed5066619c4c3cf6ac0418b6d9c21135c5197abd"}],"name":"v0.1.0"}]
+}

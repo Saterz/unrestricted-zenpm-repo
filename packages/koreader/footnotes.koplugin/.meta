@@ -1,0 +1,23 @@
+# Footnotes plugin for KOReader
+# https://github.com/peteti-avinash/footnotes.koplugin
+# zenpm:auto-scraped
+id=footnotes
+name=Footnotes
+version=1.0.0
+description=KOReader plugin: shows the notes of a book at the bottom of the page
+author=peteti-avinash
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/peteti-avinash/footnotes.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T06:03:01Z
+readme_url=packages/koreader/footnotes.koplugin/README.md
+readme_hash=5229aa7e924b0dc5939feeb40a5c7233f5185d78
+release_notes_url=packages/koreader/footnotes.koplugin/RELEASE_NOTES.md
+release_notes_hash=b19663d0c190b09e0bbda046b0ef674b075db3a0c6b8f0ece485397272ed4030
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"footnotes.koplugin.zip","url":"https://github.com/peteti-avinash/footnotes.koplugin/releases/download/v1.0.0/footnotes.koplugin.zip","size":11405,"digest":"sha256:46a3f549a24de3c1b826c5e6183adb1f9104f030dd8cbde9a32efddef32ba508"}],"name":"1.0.0"}]
+source_type=release
+source_asset=footnotes.koplugin.zip
+size=11405

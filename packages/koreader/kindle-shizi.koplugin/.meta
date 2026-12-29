@@ -1,0 +1,18 @@
+# Kindle Shizi plugin for KOReader
+# https://github.com/hitliang/kindle-shizi
+# zenpm:auto-scraped
+id=kindle-shizi
+name=Kindle Shizi
+version=source
+description=专为小学二年级设计的 Kindle (KOReader) 离线识字与写字练习应用 —— 460识字表 + 250写字表 + 艾宾浩斯记忆曲线 + 猫捉老鼠进度条 + 主页独立图标直启
+author=hitliang
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/hitliang/kindle-shizi
+stars=1
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/kindle-shizi.koplugin/README.md
+readme_hash=d30cbb3192bff353f345cac0bbf25dda5287dc01
+source_type=source
+source_url=https://codeload.github.com/hitliang/kindle-shizi/zip/refs/heads/main

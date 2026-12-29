@@ -1,5 +1,7 @@
 # bridges.koplugin
 
+[![Release](https://github.com/ko-toolbox/bridges.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/bridges.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/bridges.koplugin?label=version)](https://github.com/ko-toolbox/bridges.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Bridges (Hashi) puzzle plugin for [KOReader](https://github.com/koreader/koreader).
 
 ## Screenshot
@@ -13,6 +15,7 @@ Connect all islands with bridges. Each island's number indicates how many bridge
 ## Features
 
 - **Multiple grid sizes** — 7×7, 9×9, 11×11
+- **Hexagonal board** (option) — bridges along three axes, up to six per island
 - **Hint** — two taps, working on a bridge between two islands rather than a cell; a pair with too many bridges is fixed first
 - **Three difficulty levels** — Easy, Medium, Hard: more islands and harder
   deductions at each level; every puzzle has exactly one solution and never

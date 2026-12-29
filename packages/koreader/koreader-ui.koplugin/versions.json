@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"homescreen.koplugin.zip","url":"https://github.com/vrazo-2006/koreader-ui/releases/download/v0.1.0/homescreen.koplugin.zip","size":70656,"digest":"sha256:04e50d492adaef4d5c08247cd12c6e25b63e32f53b150bd0a59ae01d5ceb1922"}],"name":"v0.1.0"}]
+}

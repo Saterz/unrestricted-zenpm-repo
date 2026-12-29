@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.1","assets":[{"name":"moodlesync.koplugin-1.0.1.zip","url":"https://github.com/alocan2002/moodlesync.koplugin/releases/download/v1.0.1/moodlesync.koplugin-1.0.1.zip","size":27893,"digest":"sha256:f1d1504eae3570e8c6cef636a3d941568a4dc1a71982b94cc19f6730f936b986"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"moodlesync.koplugin-1.0.0.zip","url":"https://github.com/alocan2002/moodlesync.koplugin/releases/download/v1.0.0/moodlesync.koplugin-1.0.0.zip","size":27370,"digest":"sha256:2436bb770ba161496861d412ea45f67a8ce8229421d6e84ccbe8a16ec336ec12"}],"name":"v1.0.0"}]
+}

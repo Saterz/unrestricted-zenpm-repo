@@ -1,0 +1,29 @@
+# Kindle Wrapped plugin for KOReader
+# https://github.com/Noodle-dev08/kindle-wrapped
+# zenpm:auto-scraped
+id=kindle-wrapped
+name=Kindle Wrapped
+version=0.2
+description=A Spotify-Wrapped-style yearly reading recap for KOReader e-readers: nine e-ink screens on your Kindle, plus color story cards for your phone.
+author=Noodle-dev08
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Noodle-dev08/kindle-wrapped
+stars=4
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T07:21:08Z
+readme_url=packages/koreader/kindle-wrapped.koplugin/README.md
+readme_hash=1457537c751644cfaff88752c9dab48d7183d84e
+release_notes_url=packages/koreader/kindle-wrapped.koplugin/RELEASE_NOTES.md
+release_notes_hash=529462b394d21b2641b637342f389972682c86e0269a9b6c34b84b412d3d8695
+releases=[{"tag_name":"v0.2","assets":[{"name":"kindle-wrapped.zip","url":"https://github.com/Noodle-dev08/kindle-wrapped/releases/download/v0.2/kindle-wrapped.zip","size":1390644,"digest":"sha256:13aace0214d10d8db6f26bf0cb2ba4da40eeaa0a2885abf9a4410cb864ffc1ef"},{"name":"wrapped.koplugin-v0.2.zip","url":"https://github.com/Noodle-dev08/kindle-wrapped/releases/download/v0.2/wrapped.koplugin-v0.2.zip","size":1390644,"digest":"sha256:13aace0214d10d8db6f26bf0cb2ba4da40eeaa0a2885abf9a4410cb864ffc1ef"}],"name":"Kindle Wrapped v0.2"},{"tag_name":"v0.1","assets":[{"name":"kindle-wrapped.zip","url":"https://github.com/Noodle-dev08/kindle-wrapped/releases/download/v0.1/kindle-wrapped.zip","size":1391675,"digest":"sha256:f8865dad0b271f1988906d71a1e2ac3d311c775412114935ddbea8769a8f186f"},{"name":"wrapped.koplugin-v0.1.zip","url":"https://github.com/Noodle-dev08/kindle-wrapped/releases/download/v0.1/wrapped.koplugin-v0.1.zip","size":1391675,"digest":"sha256:f8865dad0b271f1988906d71a1e2ac3d311c775412114935ddbea8769a8f186f"}],"name":"Kindle Wrapped v0.1"}]
+source_type=release
+assets.0.arch=kindle
+assets.0.asset=kindle-wrapped.zip
+assets.0.url=https://github.com/Noodle-dev08/kindle-wrapped/releases/download/v0.2/kindle-wrapped.zip
+assets.0.size=1390644
+assets.1.arch=any
+assets.1.asset=wrapped.koplugin-v0.2.zip
+assets.1.url=https://github.com/Noodle-dev08/kindle-wrapped/releases/download/v0.2/wrapped.koplugin-v0.2.zip
+assets.1.size=1390644

@@ -1,0 +1,29 @@
+# Kindle Dash plugin for KOReader
+# https://github.com/nileshkant/kindle-dash
+# zenpm:auto-scraped
+id=kindle-dash
+name=Kindle Dash
+version=2.4.1
+description=Turn an old Kindle into a live e-ink desk display: clock, weather, calendar, to-dos, news, markets and photos
+author=nileshkant
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/nileshkant/kindle-dash
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-22T14:42:21Z
+readme_url=packages/koreader/kindle-dash.koplugin/README.md
+readme_hash=31900416369b15b99fd2b13d4c3d9d67ec262cad
+release_notes_url=packages/koreader/kindle-dash.koplugin/RELEASE_NOTES.md
+release_notes_hash=d5b3b3154865a5c024944c99184bd3a728eb1b97686f3966c84e053d459e18f5
+releases=[{"tag_name":"v2.4.1","assets":[{"name":"KindleDash-Kindle.zip","url":"https://github.com/nileshkant/kindle-dash/releases/download/v2.4.1/KindleDash-Kindle.zip","size":16361,"digest":"sha256:b892b1683a2a00a443942ae39647e230dbeba8d82ee96e7b4367c7fc950fa637"},{"name":"KindleDash-macOS-arm64.zip","url":"https://github.com/nileshkant/kindle-dash/releases/download/v2.4.1/KindleDash-macOS-arm64.zip","size":16978504,"digest":"sha256:8493085feffb5cd147c8cbd86c45ce11728dfb371e453bfcf7a2945a563c7554"}],"name":"Kindle Dash 2.4.1"},{"tag_name":"v2.4.0","assets":[{"name":"KindleDash-Kindle.zip","url":"https://github.com/nileshkant/kindle-dash/releases/download/v2.4.0/KindleDash-Kindle.zip","size":16040,"digest":"sha256:8913edb4f6f5fca3d882277fee7be1ffb5002a22c35afe499fc12ddbfd547d0b"},{"name":"KindleDash-macOS-arm64.zip","url":"https://github.com/nileshkant/kindle-dash/releases/download/v2.4.0/KindleDash-macOS-arm64.zip","size":16977895,"digest":"sha256:e9fee2e6e571f54485ba97b17f1259d8bea08616ec0607353ef71995fdc5770a"}],"name":"Kindle Dash 2.4.0"}]
+source_type=release
+assets.0.arch=kindle
+assets.0.asset=KindleDash-Kindle.zip
+assets.0.url=https://github.com/nileshkant/kindle-dash/releases/download/v2.4.1/KindleDash-Kindle.zip
+assets.0.size=16361
+assets.1.arch=arm64
+assets.1.asset=KindleDash-macOS-arm64.zip
+assets.1.url=https://github.com/nileshkant/kindle-dash/releases/download/v2.4.1/KindleDash-macOS-arm64.zip
+assets.1.size=16978504

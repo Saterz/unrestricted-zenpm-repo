@@ -1,0 +1,23 @@
+# Kandleos plugin for KOReader
+# https://github.com/khasbilegt/KandleOS
+# zenpm:auto-scraped
+id=kandleos
+name=Kandleos
+version=1.0.0
+description=An opinionated reading system for jailbroken Kindles in AI era, on KOReader's engine
+author=khasbilegt
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/khasbilegt/KandleOS
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T14:12:53Z
+readme_url=packages/koreader/kandleos.koplugin/README.md
+readme_hash=a617c2c7923caf7d4f34d2af560d21c2e7ff5521
+release_notes_url=packages/koreader/kandleos.koplugin/RELEASE_NOTES.md
+release_notes_hash=3eb93c3e55b2d52a553641afcbcf8b850b59e873c233fbdae1d9795888cbab6c
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"kandleos-1.0.0.zip","url":"https://github.com/khasbilegt/KandleOS/releases/download/v1.0.0/kandleos-1.0.0.zip","size":43536196,"digest":"sha256:55e20756925a20a93b900e9af9d125f515a7753f98e3d0a1c6f163b0aa9a38db"}],"name":"KandleOS 1.0.0"}]
+source_type=release
+source_asset=kandleos-1.0.0.zip
+size=43536196

@@ -1,0 +1,18 @@
+# Koreader Ghost Filter plugin for KOReader
+# https://github.com/muntachurl/koreader-ghost-filter
+# zenpm:auto-scraped
+id=koreader-ghost-filter
+name=Koreader Ghost Filter
+version=source
+description=KOReader plugin that fixes ghost touches (ghost touch / phantom taps) on jailbroken Kindles, with guided on-device setup
+author=muntachurl
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/muntachurl/koreader-ghost-filter
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-ghost-filter.koplugin/README.md
+readme_hash=18fca22715a903be8f851976a69bc57a43bd5a3f
+source_type=source
+source_url=https://codeload.github.com/muntachurl/koreader-ghost-filter/zip/refs/heads/main

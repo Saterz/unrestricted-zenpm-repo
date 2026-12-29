@@ -1,0 +1,23 @@
+# Mementomori plugin for KOReader
+# https://github.com/GuilhermeTeixo/mementomori.koplugin
+# zenpm:auto-scraped
+id=mementomori
+name=Mementomori
+version=1.0.1-language-fix
+description=Life-in-weeks calendar for KOReader: see your life in weeks on your e-reader and sleep screen. Light/dark themes, 11 languages, no network.
+author=GuilhermeTeixo
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/GuilhermeTeixo/mementomori.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-25T10:59:16Z
+readme_url=packages/koreader/mementomori.koplugin/README.md
+readme_hash=853a2e5782d6f0a4e97be3bb6c7499e87413d143
+release_notes_url=packages/koreader/mementomori.koplugin/RELEASE_NOTES.md
+release_notes_hash=5f5a44158babbf75ba17eb852314c0a75cf5e98a5bb0c5da67031f9d8b2bc497
+releases=[{"tag_name":"v1.0.1-language-fix","assets":[{"name":"mementomori.koplugin.zip","url":"https://github.com/GuilhermeTeixo/mementomori.koplugin/releases/download/v1.0.1-language-fix/mementomori.koplugin.zip","size":17831,"digest":"sha256:7ad86576f722bfe58617afdd0c824d9b97c5d95cca9528a10ae22fc03cedb6fb"}],"name":"v1.0.1 — Language fix"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/GuilhermeTeixo/mementomori.koplugin/zipball/v1.0.0"}],"name":"Memento Mori v1.0.0"}]
+source_type=release
+source_asset=mementomori.koplugin.zip
+size=17831

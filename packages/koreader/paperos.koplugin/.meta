@@ -1,0 +1,22 @@
+# Paperos plugin for KOReader
+# https://github.com/vyasvihaanv-cyber/Paperos
+# zenpm:auto-scraped
+id=paperos
+name=Paperos
+version=2.0.0
+description=AeraOS — Minimalist zero-scroll monochrome e-ink UI overhaul for KOReader
+author=vyasvihaanv-cyber
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/vyasvihaanv-cyber/Paperos
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-01T15:06:25Z
+readme_url=packages/koreader/paperos.koplugin/README.md
+readme_hash=d5d6c62bb1cb1229981f5e388da4a80328a7bfbd
+release_notes_url=packages/koreader/paperos.koplugin/RELEASE_NOTES.md
+release_notes_hash=c9e182e5d5cfa7777bc4904af84ef98d4cae00ba804d5eaa6d5202cfe39dc6a0
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v2.0.0"}],"name":"AeraOS v2.0.0 — Zen UI Base Restyled in AeraOS Style"},{"tag_name":"v1.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v1.2.5"}],"name":"AeraOS v1.2.5 — Full-Screen Refresh on Menu Open/Close/Change"},{"tag_name":"v1.2.4","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v1.2.4"}],"name":"AeraOS v1.2.4 — Landscape UI Polish"},{"tag_name":"v1.2.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v1.2.3"}],"name":"AeraOS v1.2.3"},{"tag_name":"v1.2.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v1.2.2"}],"name":"AeraOS v1.2.2"},{"tag_name":"v1.2.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v1.2.1"}],"name":"AeraOS v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/vyasvihaanv-cyber/Paperos/zipball/v1.2.0"}],"name":"AeraOS v1.2.0"}]
+source_type=source
+source_url=https://codeload.github.com/vyasvihaanv-cyber/Paperos/zip/refs/heads/main

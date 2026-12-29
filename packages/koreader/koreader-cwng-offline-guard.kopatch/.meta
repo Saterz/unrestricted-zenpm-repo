@@ -1,0 +1,25 @@
+# Koreader Cwng Offline Guard patch for KOReader
+# https://github.com/kaichn/koreader-cwng-offline-guard
+# zenpm:auto-scraped
+id=koreader-cwng-offline-guard
+name=Koreader Cwng Offline Guard
+version=1.0.0
+description=KOReader user patch: stops Calibre-Web NextGen sync from freezing the UI when the server is offline, and brings gestures back to the CWNG Library
+author=kaichn
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/kaichn/koreader-cwng-offline-guard
+stars=0
+updated_at=2026-12-29T15:17:29Z
+published_at=2026-11-21T12:31:14Z
+readme_url=packages/koreader/koreader-cwng-offline-guard.kopatch/README.md
+readme_hash=850d5a4a88d57c9c31be2e2eca40177a19ab6bbb
+release_notes_url=packages/koreader/koreader-cwng-offline-guard.kopatch/RELEASE_NOTES.md
+release_notes_hash=240a1b4a1223eb090ee37046c1f4b698e80635d2eeb96a420773b8ae31d0c039
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/kaichn/koreader-cwng-offline-guard/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-cwng-offline-guard.lua
+assets.0.url=https://raw.githubusercontent.com/kaichn/koreader-cwng-offline-guard/main/2-cwng-offline-guard.lua
+assets.0.size=9338

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.1","assets":[{"name":"localtranslator-koplugin-v1.1.1.zip","url":"https://github.com/michael-galaxy/localtranslator.koplugin/releases/download/v1.1.1/localtranslator-koplugin-v1.1.1.zip","size":18837,"digest":"sha256:c5430c75174d3d071ae7cd7c4ad7c815fa0909e5b90e0f458df7a49027028e2d"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"localtranslator-koplugin-v1.1.0.zip","url":"https://github.com/michael-galaxy/localtranslator.koplugin/releases/download/v1.1.0/localtranslator-koplugin-v1.1.0.zip","size":18775,"digest":"sha256:1fc111b9a3f63dcaa2c151f9d18cd3c57122d7f203a4cbcd6205c020aa5697c1"}],"name":"v1.1.0"}]
+}

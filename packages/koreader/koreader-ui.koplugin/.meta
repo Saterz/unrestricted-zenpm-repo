@@ -1,0 +1,23 @@
+# Koreader Ui plugin for KOReader
+# https://github.com/vrazo-2006/koreader-ui
+# zenpm:auto-scraped
+id=koreader-ui
+name=Koreader Ui
+version=0.1.0
+description=A cleaner home screen, settings page and reading controls for KOReader on e-ink readers. Touchscreens only.
+author=vrazo-2006
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/vrazo-2006/koreader-ui
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-08T09:46:33Z
+readme_url=packages/koreader/koreader-ui.koplugin/README.md
+readme_hash=45d0da7345f1b3fff328849619f6e28c94fc6854
+release_notes_url=packages/koreader/koreader-ui.koplugin/RELEASE_NOTES.md
+release_notes_hash=30b56b5c41bc6268a87323d0c77e8e89ee5b36c1e00eeca8c685ebedbe44ca83
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"homescreen.koplugin.zip","url":"https://github.com/vrazo-2006/koreader-ui/releases/download/v0.1.0/homescreen.koplugin.zip","size":70656,"digest":"sha256:04e50d492adaef4d5c08247cd12c6e25b63e32f53b150bd0a59ae01d5ceb1922"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=homescreen.koplugin.zip
+size=70656

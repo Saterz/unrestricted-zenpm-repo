@@ -1,0 +1,23 @@
+# Btmedia plugin for KOReader
+# https://github.com/helloparthshah/btmedia.koplugin
+# zenpm:auto-scraped
+id=btmedia
+name=Btmedia
+version=1.2.1
+description=KOReader plugin: control music on your phone or PC over Bluetooth
+author=helloparthshah
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/helloparthshah/btmedia.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-02T07:12:19Z
+readme_url=packages/koreader/btmedia.koplugin/README.md
+readme_hash=a7e301aa2234f05c1991f3bd8846260b9e852c11
+release_notes_url=packages/koreader/btmedia.koplugin/RELEASE_NOTES.md
+release_notes_hash=e636c3ecc58d5b5672063e930f7aed15b1f5926ca9dfc80d3c8ba8670a1c625e
+releases=[{"tag_name":"v1.2.1","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.2.1/btmedia.koplugin.zip","size":27606258,"digest":"sha256:8065cccd4edeae61811f357fc172b931c1b3c114424b00506be2abd0941298ee"}],"name":"v1.2.1"},{"tag_name":"v1.2.0","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.2.0/btmedia.koplugin.zip","size":27604952,"digest":"sha256:f0197472fb89e0cc93e883a45c1c4e5884225a3da2646ff41c12aebd69019c49"}],"name":"v1.2.0"},{"tag_name":"v1.1.1","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.1.1/btmedia.koplugin.zip","size":27603466,"digest":"sha256:aaf3b1f0ac161e5ed3ec1d38293df899bd70154af85e1647efef5e378aac17c2"}],"name":"v1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.1.0/btmedia.koplugin.zip","size":27604194,"digest":"sha256:929faa920df5c528a92599671ac6ce4f4b1f04dbc1c8c14b15ff013dc18ead23"}],"name":"v1.1.0"},{"tag_name":"v1.0.2","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.0.2/btmedia.koplugin.zip","size":27604099,"digest":"sha256:03bad36a784853e4f851d0fa7660ebc2af70792d0c09dfd12023e1bc5f951afc"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.0.1/btmedia.koplugin.zip","size":27602988,"digest":"sha256:d15329df672db5f8fc4bbd57e8533992421f1293ba25d15d94afb088b28da078"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"btmedia.koplugin.zip","url":"https://github.com/helloparthshah/btmedia.koplugin/releases/download/v1.0.0/btmedia.koplugin.zip","size":27602173,"digest":"sha256:dd0204aabb8b0dd49cb8bb4a81f51903e4c684315fcc5d3d04f0c4f209ca3628"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=btmedia.koplugin.zip
+size=27606258

@@ -1,0 +1,18 @@
+# Koreader Largest Files plugin for KOReader
+# https://github.com/Anamolia/koreader-largest-files
+# zenpm:auto-scraped
+id=koreader-largest-files
+name=Koreader Largest Files
+version=source
+description=Plugin do KOReader: lista os 100 maiores arquivos do aparelho e permite abrir, copiar, mover, renomear e apagar. Testado no Kindle Colorsoft.
+author=Anamolia
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Anamolia/koreader-largest-files
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koreader-largest-files.koplugin/README.md
+readme_hash=e7eea22568c98a4f788784046bb7600a3dc8c43b
+source_type=source
+source_url=https://codeload.github.com/Anamolia/koreader-largest-files/zip/refs/heads/main

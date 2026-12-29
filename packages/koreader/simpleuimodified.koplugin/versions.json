@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"3.2.1.1","assets":[{"name":"simpleui.koplugin.zip","url":"https://github.com/microwavegobrrrr/simpleuimodified.koplugin/releases/download/3.2.1.1/simpleui.koplugin.zip","size":3588699,"digest":"sha256:707b64fff9ee4df7a4f4d972b9b3f38b225ceca7882aa53bac9fe05f4d8aeb95"}],"name":"3.2.1.1"},{"tag_name":"3.2.0.1","assets":[{"name":"simpleui.koplugin.zip","url":"https://github.com/microwavegobrrrr/simpleuimodified.koplugin/releases/download/3.2.0.1/simpleui.koplugin.zip","size":3505218,"digest":"sha256:c78a2506f791d9f55c051f3cb58edcbbaee14c4176a6802e8b2a3d6a47fc3475"}],"name":"3.2.0.1"}]
+}

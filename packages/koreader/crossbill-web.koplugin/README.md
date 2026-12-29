@@ -10,7 +10,7 @@
 [![CI](https://github.com/Tumetsu/Crossbill/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Tumetsu/Crossbill/actions/workflows/ci.yml)
 [![Docker Image Version](https://img.shields.io/docker/v/tumetsu/crossbill?sort=semver)](https://hub.docker.com/r/tumetsu/crossbill)
 
-A self-hosted reading companion web app that helps you read more actively. Generate chapter summaries for skimming, organize your highlights, and make flashcards and notes from them. Inspired by the active reading method in [Mortimer J. Adler's How to Read a Book](https://www.goodreads.com/book/show/567610.How_to_Read_a_Book).
+A self-hosted reading companion web app that helps you read more actively. Generate chapter digests for skimming, organize your highlights, and make flashcards and notes from them. Inspired by the active reading method in [Mortimer J. Adler's How to Read a Book](https://www.goodreads.com/book/show/567610.How_to_Read_a_Book).
 
 Read EPUBs in the built-in web reader, or sync highlights from an e-reader with KOReader.
 
@@ -22,9 +22,10 @@ Read EPUBs in the built-in web reader, or sync highlights from an e-reader with 
 - Organize highlights
 - Jump from a highlight to its place in the book in the web reader, and make highlights that sync back to KOReader
 - Create flash cards from your highlights and sync them to Anki or get AI suggestions from highlights.
-- Create AI summaries from epub book chapters for review and skimming. Ollama, OpenAI, Anthropic and Gemini supported.
+- Review flash cards with spaced repetition (FSRS) in the web app or on KOReader at the start of a reading session.
+- Create AI digests from epub book chapters for review and skimming. Ollama, OpenAI, Anthropic and Gemini supported.
 - Create notes and link them to the highlights, chapters etc.
-- Semantic search over highlights, notes and chapter summaries. Finds them by meaning, across books and languages. Optional, requires an embedding provider (Ollama or OpenRouter).
+- Semantic search over highlights, notes and chapter digests. Finds them by meaning, across books and languages. Optional, requires an embedding provider (Ollama or OpenRouter).
 - Browse a book by its own chapter structure and track what you have read chapter by chapter
 - Reading statistics from your reading sessions in the web reader and KOReader: streaks, days read and total time read
 - Book reflections based on Adler's four analytical-reading questions
@@ -44,7 +45,7 @@ Read EPUBs in the built-in web reader, or sync highlights from an e-reader with 
     <td width="33%" valign="top">
       <a href="site/src/assets/screenshots/highlights-page.png"><img alt="A book's highlights page: highlights grouped under their chapter headings, each with a date, page number and tag, with tag groups in the left sidebar and a chapter list on the right." src="site/src/assets/screenshots/highlights-page.png" /></a>
       <br />
-      <em>Every highlight from a book, grouped by chapter and filterable by tag, date or highlight style.</em>
+      <em>Every highlight from a book, grouped by chapter and filterable by tag, date or highlight label.</em>
     </td>
     <td width="33%" valign="top">
       <a href="site/src/assets/screenshots/structure-page.png"><img alt="A book's structure page: the table of contents as a nested tree, each chapter marked read, reading or unread, with a one-line gist and counts of its highlights and notes." src="site/src/assets/screenshots/structure-page.png" /></a>
@@ -104,17 +105,9 @@ If you upload a book and later sync the same EPUB from KOReader, the plugin adds
 
 ### Background Worker
 
-The background worker runs long jobs, such as generating chapter digests for a whole book and writing semantic search embeddings. By default the app runs it in its own process, so you do not need to set anything up.
-
-To run the worker in a separate container instead, uncomment the `worker` service in `docker-compose.yml`, set `EMBEDDED_WORKER=false` in `.env`, and run `docker compose up -d`.
+The background worker runs long jobs, such as generating chapter digests for a whole book and writing semantic search embeddings. It runs inside the app, so you do not need to set anything up.
 
 For AI jobs, the worker needs an AI provider (`AI_PROVIDER` and its API key). Set the number of jobs it runs at the same time with `WORKER_CONCURRENCY` (default: 2).
-
-For development, run the worker separately:
-
-```bash
-make dev-worker
-```
 
 ### Semantic Search (Optional)
 
@@ -147,13 +140,13 @@ Postgres needs the `vector` extension, **version 0.8 or newer**. Search uses
 user's vectors are closer in the index. The bundled `pgvector/pgvector:pg18`
 image includes 0.8.6.
 
-Background jobs write the embeddings. To index existing content, call
+Background jobs write the embeddings. To embed existing content, call
 `POST /api/v1/semantic/backfill`. It also removes entries whose source was
 deleted. You can follow its progress in the job-batch views.
 
 ### S3-Compatible Storage (Optional)
 
-By default, Crossbill stores ebook files and covers on the local filesystem. If the app and worker containers cannot share a filesystem, for example on Railway, use S3-compatible storage so both containers can read the same files.
+By default, Crossbill stores ebook files and covers on the local filesystem. To keep them in object storage instead, for example on a host without a persistent disk, use S3-compatible storage.
 
 To use S3 storage, set these environment variables in `.env`:
 
@@ -192,3 +185,7 @@ Contributions are welcome. Few guide lines:
 - Check if there is an issue you would like to work on and comment on it to discuss
 - Add first issue about the feature etc. you'd like to see in the application (and work on if possible!)
 - AI-assisted coding is welcome as long as you review your contributions before submitting them to the review.
+
+## License
+
+Crossbill is licensed under the [GNU Affero General Public License v3](LICENSE). Code contributed before the project moved from MIT to AGPL stays available under the [MIT license](LICENSE-MIT).

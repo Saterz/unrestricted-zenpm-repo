@@ -16,7 +16,7 @@
 
 Meguru is a manga reader for KOReader. It's faster than the stock mupdf reader on large files and built for manga: auto-crop, manga mode, two-page view, night mode and panel zoom.
 
-It opens `.cbz` files on your device, and can also stream manga straight from your server (Kavita, Suwayomi, Komga) through OPDS, with no downloading. Streams open in the same reader, so everything works the same.
+It opens `.cbz` files on your device, and can also stream manga straight from your server (Kavita, Suwayomi, Komga, Maki) through OPDS, with no downloading. Streams open in the same reader, so everything works the same.
 
 **Contents:** [Installation](#installation) · [The reader](#the-reader) · [OPDS streaming](#opds-streaming)
 
@@ -41,12 +41,12 @@ Works the same for local `.cbz` files and `.meguru` streams.
 | Night mode | Natural colours instead of a harsh negative |
 | Derainbow[^1] | Removes the rainbow shimmer on colour e-ink screens |
 | Hidden status bar | Less clutter while reading |
-| Panel reading | Long-press for panel-by-panel reading (see below) |
+| Panel reading | Long-press (or two-finger tap) for panel-by-panel reading (see below) |
 
 > [!TIP]
 > Tap a setting to apply it to the current book. Long-press it to make it the default for every new book.
 
-**Panel reading** (long-press a page) has three views:
+**Panel reading** opens on a long-press by default — **Settings → Open panels with** moves it to a two-finger tap — and has three views:
 
 - **Panel Cut**: each panel is shown by itself
 - **Pan & Zoom**: the whole page stays, and a window moves over it panel by panel
@@ -57,6 +57,8 @@ The panel view can also be started from a gesture, a profile or a remote button:
 Tap the middle of the screen to switch views or change the zoom. With **Auto-rotate** on, the screen also rotates to fit each panel's proportions, in the direction set by **Rotate wide pages**.
 
 **Panels+:** Meguru works with [Panels+](https://github.com/KristanLaimon/PanelsPlus), which adds OCR and text selection (needs an OCR model installed). OCR is available only through Panels+.
+
+**Magnifier:** Meguru works with [Magnifier](https://github.com/Craftwork2720/magnifier.koplugin), a separately installed companion plugin that lets you hold to enlarge speech bubbles and small details, including on two-page spreads.
 
 ### Opening .cbz files
 
@@ -79,7 +81,7 @@ This also works for local `.cbz` folders, in natural order (`2.cbz` before `10.c
 
 An optional extra: read straight from your server in the same reader, with all the features above.
 
-Requires the built-in OPDS plugin (enabled by default), pointed at a Kavita, Suwayomi or Komga server.
+Requires the built-in OPDS plugin (enabled by default), pointed at a Kavita, Suwayomi, Komga or Maki server.
 
 Unlike KOReader's built-in page streamer, a Meguru stream is a real book: it appears in History, keeps your progress and can sync with the server. The `.meguru` file is only a pointer, so it takes up almost no space.
 

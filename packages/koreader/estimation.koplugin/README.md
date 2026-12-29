@@ -1,5 +1,7 @@
 # estimation.koplugin
 
+[![Release](https://github.com/ko-toolbox/estimation.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/estimation.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/estimation.koplugin?label=version)](https://github.com/ko-toolbox/estimation.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Estimation** is a numeric trivia party game for [KOReader](https://github.com/koreader/koreader), for 2 to 8 players sharing one reader.
 
 ## Screenshot

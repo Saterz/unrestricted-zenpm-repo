@@ -1,0 +1,18 @@
+# Newsdigest plugin for KOReader
+# https://github.com/indicreader/newsdigest.koplugin
+# zenpm:auto-scraped
+id=newsdigest
+name=Newsdigest
+version=source
+description=Pure-Lua streaming broadsheet EPUB compiler for KOReader turning clipped HTML, Markdown, and TXT articles in NewsInbox into E-Ink daily digests.
+author=indicreader
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/indicreader/newsdigest.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/newsdigest.koplugin/README.md
+readme_hash=4749c73b5d6a230a13e28ed47ae4137c1313c0ba
+source_type=source
+source_url=https://codeload.github.com/indicreader/newsdigest.koplugin/zip/refs/heads/main

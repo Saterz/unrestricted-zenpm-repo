@@ -1,0 +1,23 @@
+# Paperframe Dashboard plugin for KOReader
+# https://github.com/SmartAly/paperframe-dashboard.koplugin
+# zenpm:auto-scraped
+id=paperframe-dashboard
+name=Paperframe Dashboard
+version=0.2.9
+description=纸间画报 · KOReader 插件：从自建服务端拉取画报作墨水屏屏保，支持定时唤醒与双端出报节奏同步
+author=SmartAly
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/SmartAly/paperframe-dashboard.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T03:57:34Z
+readme_url=packages/koreader/paperframe-dashboard.koplugin/README.md
+readme_hash=f71b8f38bf2cf0b66cba43c0803f2c24c0aa0932
+release_notes_url=packages/koreader/paperframe-dashboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=d212a2265609e7827676f502a393c8ed00328b67ce0e11fa569d9a1c80c71b5a
+releases=[{"tag_name":"v0.2.9","assets":[{"name":"paperframe-dashboard.koplugin-v0.2.9.zip","url":"https://github.com/SmartAly/paperframe-dashboard.koplugin/releases/download/v0.2.9/paperframe-dashboard.koplugin-v0.2.9.zip","size":21088,"digest":"sha256:41711a9ec6a67e8ddbf06918b3a096afd44dcc4d76031935e17680b51835d047"}],"name":"纸间画报 v0.2.9"},{"tag_name":"v0.1.4","assets":[{"name":"paperframe-dashboard.koplugin-v0.1.4.zip","url":"https://github.com/SmartAly/paperframe-dashboard.koplugin/releases/download/v0.1.4/paperframe-dashboard.koplugin-v0.1.4.zip","size":10263,"digest":"sha256:6478bf811606a10fedc232da089ea400ce8df55b789ab928480b291f1dc16a53"}],"name":"纸间画报 v0.1.4"},{"tag_name":"v0.1.3","assets":[{"name":"paperframe-dashboard.koplugin-v0.1.3.zip","url":"https://github.com/SmartAly/paperframe-dashboard.koplugin/releases/download/v0.1.3/paperframe-dashboard.koplugin-v0.1.3.zip","size":10260,"digest":"sha256:605dcf996e7bf93e81b8ebff1eb9410be4dfdd76f4c03f8ad473c92ae9c2148d"}],"name":"纸间画报 v0.1.3"},{"tag_name":"v0.1.2","assets":[{"name":"paperframe-dashboard.koplugin-v0.1.2.zip","url":"https://github.com/SmartAly/paperframe-dashboard.koplugin/releases/download/v0.1.2/paperframe-dashboard.koplugin-v0.1.2.zip","size":9835,"digest":"sha256:777b9a92527396ec60aa54ae40abbc2713ed74ff0cf95b9fe53e655f2122a103"}],"name":"纸间画报 v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"paperframe-dashboard.koplugin-v0.1.1.zip","url":"https://github.com/SmartAly/paperframe-dashboard.koplugin/releases/download/v0.1.1/paperframe-dashboard.koplugin-v0.1.1.zip","size":9875,"digest":"sha256:223db6a40076c558484328334a32c5083cf11b54eba36a0775bd9948301f5d1e"}],"name":"纸间画报 v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"paperframe.koplugin-v0.1.0.zip","url":"https://github.com/SmartAly/paperframe-dashboard.koplugin/releases/download/v0.1.0/paperframe.koplugin-v0.1.0.zip","size":8803,"digest":"sha256:4d19ba23e5f9b3850a95337cba6484e74892a5c532f3a5e948bf4497bced934b"}],"name":"纸间画报 v0.1.0"}]
+source_type=release
+source_asset=paperframe-dashboard.koplugin-v0.2.9.zip
+size=21088

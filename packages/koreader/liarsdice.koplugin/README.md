@@ -1,5 +1,7 @@
 # liarsdice.koplugin
 
+[![Release](https://github.com/ko-toolbox/liarsdice.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/liarsdice.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/liarsdice.koplugin?label=version)](https://github.com/ko-toolbox/liarsdice.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Liar's Dice** (*Dés menteurs*) is a bluffing dice game for [KOReader](https://github.com/koreader/koreader), for 2 to 6 players: friends sharing one reader, computer opponents, or both.
 
 ## Screenshot

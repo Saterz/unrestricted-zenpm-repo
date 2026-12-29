@@ -1,5 +1,7 @@
 # threerounds.koplugin
 
+[![Release](https://github.com/ko-toolbox/threerounds.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/threerounds.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/threerounds.koplugin?label=version)](https://github.com/ko-toolbox/threerounds.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Three Rounds** (French: *Trois manches*) for [KOReader](https://github.com/koreader/koreader) — a team guessing party game played in three rounds with the same deck of famous names, on one e-reader passed between teams.
 
 ## Screenshot
@@ -39,7 +41,7 @@ New game · Language · Teams (2–4) · Team names · Cards (30/40/60) · Timer
 ## Development
 
 `threerounds.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo. Game logic is in `game.lua` (no UI);
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo. Game logic is in `game.lua` (no UI);
 the cards are plain Lua tables in `cards_fr.lua` / `cards_en.lua`. Specs:
 
 ```

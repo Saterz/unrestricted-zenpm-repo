@@ -1,68 +1,87 @@
-# v1.8.10 · 2026-11-27
+# v1.10.1 · 2026-12-21
+
+## Fixes
+
+- **ZenOS panel view crash:** opening panel view with ZenOS 4.4.2 could fail with a `switchToImageNum` nil error. The viewer is now created directly, so ZenOS's popup can't replace it.
+- **Two-finger tap:** the gesture zone is installed as soon as the book opens, instead of waiting for the reader-ready event.
+- **Panels+:** the *Panel view* setting (a Meguru view or `panels+`) now applies regardless of which plugin loads first.
+- **FloatDict conflict:** the zip reader isolates its zlib symbols, fixing the `inflateInit2_` error when both plugins are enabled.
+
+## Changes
+
+- **Meguru's own bottom menu:** the bottom gesture opens Meguru's menu (four tabs and info) instead of KOReader's config dialog. Under ZenOS, *Reader controls* no longer lists MuPDF-only options that Meguru can't use.
+
+Thanks to @joaoa-casagrande for the detailed report (#21).
+
+# v1.10.0 · 2026-12-20
+
+## Maki support
+
+Meguru now streams from [Maki](https://github.com/OrbitMPGH/Maki) over OPDS alongside Kavita, Suwayomi and Komga.
+
+- Books opened from a series feed keep their series: folder, cover and **Open next/previous in series** work.
+- `On deck` / `Recent` entries resolve their series when Maki's Komga-compatible API is enabled; otherwise they open standalone.
+- With **Track reading progress from OPDS** on, Maki records progress from the OPDS page fetches, so reading in Meguru shows up in Maki.
+
+Thanks to @264-bit for the request and details (#20).
+
+# v1.9.1 · 2026-12-18
+
+# v1.9.1
+
+Panel view is smoother, and panel detection is more reliable on difficult manga layouts.
+
+## Improved
+
+- **Panel detection:** pages with skewed panels, solid black gutters or speech bubbles crossing a gutter now split correctly. Dark splash pages stay whole.
+- **Reading order:** panels in slanted layouts are read in the right order.
+
+## Fixed
+
+- **No full screen refresh between pages in panel view:** moving to the next page no longer flashes the screen.
+- Speech bubbles and framed captions are no longer lost or merged with neighbouring panels.
+- Large framed panels are no longer cut by thick dark bars, screentone or artwork lines.
+- 
+## Note
+
+Tested mostly on high-quality scans without watermarks. Results can differ between manga, but both detection accuracy and detection rate are high on my collection.
+
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.9.0...v1.9.1
+
+# v1.9.0 · 2026-12-17
+
+# v1.9.0
+
+The Info button now shows your reading progress, and panel detection is more reliable on difficult pages.
 
 ## Added
 
-- Setting "Exclude from reading statistics" (Meguru → Settings, off by default). When enabled, everything read in Meguru is left out of KOReader's statistics: no reading time, page turns or sessions are recorded. Books opened outside Meguru are not affected.
+- **Progress ring on the Info button:** see how far you are in the book without opening the popup.
+- **Go to page from Info:** tap the page line or progress bar to open Go to page.
+- **Auto-crop removes the `« READ THIS WAY «` marker** above the panels. Titles and credits stay.
+
+## Improved
+
+- **Panel detection:** panels are now split correctly on pages with skewed gutters, drawn borders and dark backgrounds.
 
 ## Fixed
 
-- Fixed a crash when long-pressing a page that failed to load.
-- Fixed a page being stretched to fill the screen after a retry following a load error ([#18](https://github.com/Craftwork2720/meguru/issues/18)).
-- Fixed a two-page spread mixing one-page and two-page layouts after a retry following a load error.
+- Captions and text blocks are no longer detected as panels.
+- Panels on skewed pages are no longer read in the wrong order.
+- Page numbers below wide captions or artwork are now removed correctly.
 
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.9...v1.8.10
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.13...v1.9.0
 
-# v1.8.9 · 2026-11-18
+# v1.8.13 · 2026-12-10
+
+[Magnifier](https://github.com/Craftwork2720/magnifier.koplugin), my new plugin, uses the long-press, so Meguru's panel view can now open on a different gesture. You can pick a long-press or a two-finger tap, the same choice [Panels+](https://github.com/KristanLaimon/PanelsPlus) already offers.
 
 ## Added
 
-- Edge swipe gestures in panel views (off by default). Enable in Meguru → Settings → Edge swipe gestures in panel views. by @Charliechin in #15
-- "Meguru: toggle panel view" action, bindable to a gesture, quick menu or remote button. by @Charliechin in #17
+- **Open panels with:** long-press or two-finger tap (Meguru → Settings → Open panels with). With the two-finger tap selected, the long-press is free for another plugin, such as Magnifier.
 
-## Fixed
+## Changed
 
-- Panel Cut and Pan & Zoom now follow the Reading direction. by @Charliechin in #14
-- Bluetooth remote page buttons now work in Panel Cut and Pan & Zoom. by @Charliechin in #16
+- Panels+ now appears in the Panel view row whenever both plugins open on the same gesture, not only on long-press. If both are set to the two-finger tap, the row's current choice decides which one opens.
 
-## New contributors
-
-- @Charliechin made their first contribution in #14
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.7...v1.8.9
-
-# v1.8.8 · 2026-11-18
-
-## Added
-
-- Edge swipe gestures in panel views (off by default): brightness on the left edge and warmth on the right, as set in Gestures. Enable in Meguru → Settings → Edge swipe gestures in panel views. by @Charliechin in #15
-
-## Fixed
-
-- Panel Cut and Pan & Zoom now follow the Reading direction. by @Charliechin in #14
-- Bluetooth remote page buttons now work in Panel Cut and Pan & Zoom. by @Charliechin in #16
-
-## New contributors
-
-- @Charliechin made their first contribution in #14
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.7...v1.8.8
-
-# v1.8.7 · 2026-11-15
-
-## Fixed
-
-Fixes some `.cbz` files not opening.
-
-- A damaged or unusual ZIP/image header no longer stops a local `.cbz` from opening. The page now falls back to the older density-based size.
-- Page buffers on colour screens are now also capped by available memory (in bytes), not just by pixel count. Large high-DPI pages should be less likely to run out of RAM on smaller devices.
-- If a page can't be rendered at its full source size, it's retried at the lower density size instead of being left blank.
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.6...v1.8.7
-
-# v1.8.6 · 2026-11-13
-
-## Fixed
-
-- Blurry local `.cbz` pages on high-DPI images ([#13](https://github.com/Craftwork2720/meguru/issues/13)).
-
-**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.5...v1.8.6
+**Full Changelog**: https://github.com/Craftwork2720/meguru/compare/v1.8.11...v1.8.13

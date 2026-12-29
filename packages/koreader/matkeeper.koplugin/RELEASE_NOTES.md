@@ -1,3 +1,16 @@
+# v0.1.4 · 2026-12-22
+
+
+- On a Kindle, a table left without a touch for more than about 15 minutes no longer makes KOReader's auto suspend spin in a loop that could freeze the e-reader when it went to sleep. The loop is a bug in KOReader, already fixed for its next version. The e-reader now sleeps 15 minutes after the table lets it go, KOReader's own auto suspend time.
+- The block of the player who plays has a thick frame on the card's edge instead of a second line inside it, so the name and the "Pass the turn" button keep their margin from the border.
+
+# v0.1.3 · 2026-12-11
+
+
+- Whose turn it is in Magic: the player who plays has a double line around the block and a "Pass the turn" button in its corner, which hands the turn to the next player still in the game, clockwise, and counts a turn. The start roll gives the turn to the highest roll, and the table menu chooses who plays without counting a turn. Undo brings the turn back, and a player out during their turn hands it on.
+- In narrow blocks, the small table map goes under the player's name, so the name is no longer cut.
+- "Yesterday" in past matches follows the calendar, also on a day with a daylight saving change.
+
 # v0.1.2 · 2026-11-16
 
 

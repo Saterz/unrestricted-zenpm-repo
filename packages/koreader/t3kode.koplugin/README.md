@@ -8,22 +8,12 @@ A [KOReader](https://koreader.rocks) plugin (Lua) that talks to [T3 Code](https:
 through a small bridge (Python) on your computer. Read and reply to threads on a Kobo,
 Kindle, PocketBook, or anything else that runs KOReader.
 
-Replying is tap-first: answer the agent's questions and approvals with a tap, pick
-one of a few suggested replies, or tap Continue / Summarize / Stop. The on-screen
+Replying is tap-first: answer the agent's questions and approvals with a tap, send
+T3's suggested reply, or tap Continue / Summarize / Stop. The on-screen
 keyboard is there for everything else.
 
 <p>
-<img src="docs/screenshots/thread-list.png" width="48%" alt="Thread list grouped by project, with needs-you, working and done states">
-<img src="docs/screenshots/thread-view.png" width="48%" alt="A finished thread: the work folded into one row, and the reply with a table and code">
-</p>
-<p>
-<img src="docs/screenshots/reply.png" width="48%" alt="The Reply menu: Continue, Summarize, three suggested replies, and Type…">
-<img src="docs/screenshots/approval.png" width="48%" alt="A thread waiting for approval, with Allow, Allow for session and Decline buttons">
-</p>
-<p>
-<img src="docs/screenshots/preview-web.png" width="32%" alt="Preview showing a thread's browser tab: a draft blog post in grayscale, with Refresh, Rotate and Close">
-<img src="docs/screenshots/preview-ios.png" width="32%" alt="Preview showing a thread's iOS Simulator: an app's settings screen in grayscale">
-<img src="docs/screenshots/preview-android.png" width="32%" alt="Preview showing a thread's Android Emulator: the same settings screen in Android's style">
+<img src="docs/demo.gif" width="48%" alt="Opening a thread, sending a suggested reply with one tap, approving a file change, and previewing the thread's iOS Simulator">
 </p>
 
 Status: experimental, but in daily use on a Kobo Clara BW. Tested with T3 Code 0.1.11. The
@@ -42,13 +32,22 @@ break it until the bridge catches up ([notes](docs/t3-api.md)).
   into "Worked for 1m 12s" like T3's own apps, with the files a turn changed in one
   line under its reply ("3 files changed · +120 −30"; tap it for the list). Tap a fold to see its steps, or a
   subagent to open its thread. Text you quoted from a reply shows as a quote, with your
-  comment under it. Images in replies and attachments show inline (shrunk
+  comment under it. To quote a reply yourself, as the app's Cite does, hold on a word, drag to
+  select, and tap **Quote in reply** (or **Copy**). Say what you like about the quote (or
+  nothing), then Back to quote more, or Send. Leaving a reply box with Back keeps the reply,
+  quotes and all, until you send it or tap Clear; Reply brings it back. Images in replies and attachments show inline (shrunk
   and grayscale when ImageMagick is installed); tap one to view it full screen.
 - **Replies:** T3's pending approvals (Allow / Allow for session / Decline) and questions
   (single or multiple choice) are buttons, answered the same way the desktop app
-  answers them. After each turn, a small model suggests a few likely replies; the
-  Reply button offers them, with Type… below. Typed replies use a box that grows
-  with the text.
+  answers them. After each turn, the Reply button offers T3's guess at your next
+  message (the prompt suggestion Tab accepts in the desktop app), with Type… below.
+  Typed replies use a box that grows with the text. The keyboard is iPhone-style: four rows of bigger keys, 123 and #+= pages,
+  shift for one letter (tap twice or hold for caps lock), capitals at the start of a
+  sentence, two spaces for ". ", a swipe on the space bar to move the cursor, and
+  backspace that repeats while held (letters, then words).
+  Settings → Keyboard switches to an Android-style one (Gboard's layout: ?123 and =\<
+  pages, comma and period beside the space bar, top-row digits in the hold popup with the accents),
+  or back to KOReader's own.
 - **Plan mode:** the Plan toggle in the reply box (and when starting a thread) has the
   agent propose a plan first. When a plan is waiting, an Implement plan button starts the
   work, the same as the app's Implement. Typing a reply with Plan on revises the plan.
@@ -62,6 +61,10 @@ break it until the bridge catches up ([notes](docs/t3-api.md)).
   read, and what you say collects as a draft for the thread on screen. Press 1 or say
   "send it" to send it, then go on to the next thread. See
   [Voice replies](#voice-replies-optional).
+- **Pebble Index 01 (optional):** hold the ring's button and talk; the note goes where
+  the call's words go: into the open text box, or a draft under the thread on screen.
+  End with "send it", or use the ring's double-click and hold, to send it. See
+  [Pebble Index 01 ring](#pebble-index-01-ring-optional).
 - **Queued messages:** while the agent works, a typed reply can wait for the turn to end
   (Queue) or go into the running turn (Steer). Queued messages show at the end of the
   thread; tap one to send it now, steer with it, or remove it. After Stop, a paused
@@ -95,17 +98,45 @@ e-reader (KOReader + t3.koplugin)  ──HTTP/JSON──▶  bridge  ──T3's 
 
 - **The bridge** (`bridge/`, Python 3.12, standard library only) runs next to the T3
   server. It holds the T3 credential, talks to T3's HTTP and WebSocket API, and serves
-  a small, e-ink-friendly API to the device. It also generates suggested replies with
-  any OpenAI-compatible endpoint.
+  a small, e-ink-friendly API to the device.
 - **The plugin** (`plugin/t3.koplugin`) is a thin client built from KOReader's own
   widgets. All T3-specific work happens on the bridge.
 
 ## Setup
 
+You need T3 Code running on a computer (Linux or a Mac) with Python 3.12, and an
+e-reader with [KOReader](https://github.com/koreader/koreader/wiki)
+installed. Then, on the computer running T3:
+
+```sh
+git clone https://github.com/raywalz/t3kode && cd t3kode/bridge
+python3 -m t3bridge setup
+```
+
+It asks a couple of questions and does the rest:
+
+- signs the bridge in to T3 with a token that renews itself,
+- makes a token for the e-reader,
+- asks how the e-reader reaches the computer: Tailscale, home Wi-Fi, or a tunnel
+  (the options are explained [below](#2-let-the-e-reader-reach-the-bridge)),
+- writes `.env`, and installs the bridge as a service that starts with the computer
+  (systemd on Linux, launchd on a Mac),
+- checks the bridge answers, and installs the plugin onto the e-reader over USB,
+  set up with the bridge's address and token, so there's nothing to type on the e-reader.
+
+Run it again whenever you like (to switch from Wi-Fi to Tailscale, say). It keeps
+what still works. `--no-service` leaves the service alone, and `--no-plugin` skips
+the e-reader. Voice replies are an optional extra, added to `.env` afterwards: see
+`.env.example` and [Voice replies](#voice-replies-optional).
+
+The setup command is new, and so far it's been tested on Linux only.
+
+### Setup by hand
+
 Three parts: run the bridge next to T3, let the e-reader reach it, and install the
 plugin. You don't need SSH access to the e-reader; a USB cable is enough.
 
-### 1. Run the bridge
+#### 1. Run the bridge
 
 Needs Python 3.12 and a T3 Code server on the same machine. There are no dependencies.
 
@@ -125,7 +156,6 @@ cd bridge && python3 -m t3bridge
 - `BRIDGE_TOKEN`: a secret the e-reader sends. Make one with
   `python3 -c 'import secrets; print(secrets.token_urlsafe(24))'`.
 - `BRIDGE_HOST`: where the bridge listens. See step 2.
-- Optionally `SUGGEST_URL`, `SUGGEST_API_KEY`, `SUGGEST_MODEL` for suggested replies.
 
 Check it from the same machine:
 
@@ -136,7 +166,7 @@ curl -H "authorization: Bearer $BRIDGE_TOKEN" http://<bridge host>:8787/v1/threa
 To keep it running, install it as a systemd user service. The steps are at the top of
 [contrib/t3-bridge.service](contrib/t3-bridge.service).
 
-### 2. Let the e-reader reach the bridge
+#### 2. Let the e-reader reach the bridge
 
 Pick one.
 
@@ -173,7 +203,7 @@ public CA and a device clock that's about right.
 > on a token when it listens beyond loopback, and it can't tell that a tunnel is in front
 > of it. Prefer the first two options if they work for you.
 
-### 3. Install the plugin
+#### 3. Install the plugin
 
 Connect the e-reader over USB and run:
 
@@ -261,8 +291,11 @@ You need:
    `127.0.0.1:8791` (`VOICE_PORT`), only under `/voice/<VOICE_WEBHOOK_SECRET>/`, so
    publish just that port, not the device API. With Tailscale:
    `tailscale funnel --bg --https=443 http://127.0.0.1:8791`, then set
-   `VOICE_PUBLIC_URL=https://<machine>.<tailnet>.ts.net`. Any tunnel or reverse proxy
-   works too.
+   `VOICE_PUBLIC_URL=https://<machine>.<tailnet>.ts.net`. Better, set `VOICE_FUNNEL=1`
+   too (and skip that command): the bridge then turns the funnel on just before it places
+   a call and off 30 seconds after the call ends, so nothing is public between calls. Its
+   user has to be allowed to change Tailscale's settings (`sudo tailscale set
+   --operator=$USER`). Any tunnel or reverse proxy works too, left up all the time.
 4. `VOICE_WEBHOOK_SECRET`, a long random string:
    `python3 -c 'import secrets; print(secrets.token_urlsafe(24))'`. It's what keeps
    others from calling the webhooks, so keep it out of logs and screenshots.
@@ -276,6 +309,41 @@ call, and 2.5¢ for each stretch of speech recognized with the default model (as
 2026; see Twilio's voice pricing). A one-minute reply comes to roughly 10¢. Each tap of
 **Call me** places a real call. `VOICE_SPEECH_MODEL` picks the recognizer
 (default `deepgram_nova-3`) and `VOICE_LANGUAGE` its language (default `en-US`).
+
+## Pebble Index 01 ring (optional)
+
+A [Pebble Index 01](https://repebble.com/index) can stand in for the phone call: hold
+the ring's button, say a reply, let go. T3 KOde puts it where a call's words go:
+
+- with a text box open (a reply, or a new thread), into the box;
+- with a thread open, into a draft under it. The row under the thread shows
+  "Draft: 12 words" with **Send** and **Clear**; tap the draft to edit it in the reply box;
+- on the thread list, into the next thread or text box you open.
+
+To send, end the note with "**send it**" (while the agent works, it waits for the turn
+to end, like Queue), or use the ring's other gesture, **double-click and hold**, which
+sends what you say with it at once, steering the running turn (like Steer). "Scratch
+that" on its own clears the draft. Notes reach T3 KOde while it's open (it checks every
+few seconds); ones from the last ten minutes are waiting when you open it.
+
+The ring's notes come through
+**[index-ring](https://github.com/raywalz/index-ring)**, a small service on the same machine that
+takes the Pebble app's webhook (signed, from your phone over your tailnet; nothing is
+public), transcribes the recordings with OpenAI, and hands each note to the app that's
+open: T3 KOde, or another one that uses the ring, such as KO Beeper. Set it up as its
+README says, then point the bridge at its device API in `.env`:
+
+```sh
+RING_URL=http://127.0.0.1:8793
+```
+
+Restart the bridge; its log says "Index ring on". With T3 KOde open, the Pebble app's
+**Send test event** shows "Your Index 01 reached T3 KOde."
+
+**Settings → Ring transcription** picks whose words a note uses: **OpenAI** (it
+transcribes the recording) or **iPhone** (the Pebble app's own transcription, sent with
+each note when its **What to send** includes the transcription). The setting lives in
+index-ring, so KO Beeper shows and changes the same one.
 
 ## Updating
 
@@ -305,9 +373,9 @@ Updating from 0.1.0, which can't update itself yet, is by hand once.
 cd bridge && python3 -m t3bridge --demo
 ```
 
-This serves made-up projects and threads (the ones in the screenshots), with canned
-replies, so you can try the plugin before setting up T3. Point the plugin at it with
-an empty token, or set `BRIDGE_TOKEN`.
+This serves made-up projects and threads (the ones in the recording at the top), with
+canned replies, so you can try the plugin before setting up T3. Point the plugin at it
+with an empty token, or set `BRIDGE_TOKEN`.
 
 ## Development
 

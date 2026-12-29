@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"kindleino.koplugin.zip","url":"https://github.com/NightlyDegen/kindleino.koplugin/releases/download/v1.0.0/kindleino.koplugin.zip","size":58308,"digest":"sha256:10c926829bb6c0291344a1c6b7f30b1b1ea54ea259341b6e40db1e7efe065e34"}],"name":"Kindleino 1.0.0"}]
+}

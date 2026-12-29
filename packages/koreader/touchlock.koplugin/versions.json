@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"touchlock.koplugin.zip","url":"https://github.com/Craftwork2720/touchlock.koplugin/releases/download/v0.1.0/touchlock.koplugin.zip","size":17793,"digest":"sha256:2ef9ed1caf1f3155384d5b3b08552f1d98c4298e60f1077bd86450ea18ee4028"}],"name":"v0.1.0"}]
+}

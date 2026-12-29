@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0","assets":[{"name":"wallpaperScreensaver.koplugin.zip","url":"https://github.com/fisalazarm/wallpaperScreensaver.koplugin/releases/download/v1.0/wallpaperScreensaver.koplugin.zip","size":5351,"digest":"sha256:6d81f2fdbfc205a7558498ef1fb4a64f14f4ef787df8fec79c1f7222335eef8f"}],"name":"Release"}]
+}

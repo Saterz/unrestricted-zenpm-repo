@@ -1,0 +1,22 @@
+# Kindle Companion plugin for KOReader
+# https://github.com/k3shavgupta/kindle-companion
+# zenpm:auto-scraped
+id=kindle-companion
+name=Kindle Companion
+version=0.2.2
+description=Turn a jailbroken Kindle into a tappable e-ink dashboard and AI reading companion, run from your own computer
+author=k3shavgupta
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/k3shavgupta/kindle-companion
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T08:32:56Z
+readme_url=packages/koreader/kindle-companion.koplugin/README.md
+readme_hash=aa713b77e08f32f3bd1978598dcfdb646ed29ddd
+release_notes_url=packages/koreader/kindle-companion.koplugin/RELEASE_NOTES.md
+release_notes_hash=d721e344029f6aac2cc766f8c569fc05b805cd3371654489b5f0423a2640cd38
+releases=[{"tag_name":"v0.2.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/k3shavgupta/kindle-companion/zipball/v0.2.2"}],"name":"v0.2.2: fix the away-from-home link after a restart"},{"tag_name":"v0.2.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/k3shavgupta/kindle-companion/zipball/v0.2.1"}],"name":"v0.2.1: fix a freeze in the sleep patch"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/k3shavgupta/kindle-companion/zipball/v0.2.0"}],"name":"v0.2.0: sleep when idle"},{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/k3shavgupta/kindle-companion/zipball/v0.1.0"}],"name":"v0.1.0: first release"}]
+source_type=source
+source_url=https://codeload.github.com/k3shavgupta/kindle-companion/zip/refs/heads/main

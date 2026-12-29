@@ -1,0 +1,23 @@
+# Dotsudoku plugin for KOReader
+# https://github.com/ko-toolbox/dotsudoku.koplugin
+# zenpm:auto-scraped
+id=dotsudoku
+name=Dotsudoku
+version=1.0.4
+description=Sudoku with dots between cells: white for consecutive digits, black for a digit and its double. KOReader plugin.
+author=ko-toolbox
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/ko-toolbox/dotsudoku.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T10:56:58Z
+readme_url=packages/koreader/dotsudoku.koplugin/README.md
+readme_hash=58c6ee5715c0458d4930ce2237ecada9b937b51b
+release_notes_url=packages/koreader/dotsudoku.koplugin/RELEASE_NOTES.md
+release_notes_hash=1bc89793ca52fa561145e51c986f49748558ff81b0222ca543b04c92862d1511
+releases=[{"tag_name":"v1.0.4","assets":[{"name":"dotsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/dotsudoku.koplugin/releases/download/v1.0.4/dotsudoku.koplugin.zip","size":217680,"digest":"sha256:4a057724d6eb173d5235c60e857487024cddf5c4e093b0c44f8ff8b86cc76053"}],"name":"v1.0.4"},{"tag_name":"v1.0.3","assets":[{"name":"dotsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/dotsudoku.koplugin/releases/download/v1.0.3/dotsudoku.koplugin.zip","size":176474,"digest":"sha256:3df4e023a879bb0d6114560aa8a7b7d0edd55b5e2bd153ac655b3503715cce32"}],"name":"v1.0.3"},{"tag_name":"v1.0.2","assets":[{"name":"dotsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/dotsudoku.koplugin/releases/download/v1.0.2/dotsudoku.koplugin.zip","size":176120,"digest":"sha256:bfc718ee2fb50eb7a97266295bfc81e01bca5ae40b965f0469e6dd3667be343f"}],"name":"v1.0.2"},{"tag_name":"v1.0.1","assets":[{"name":"dotsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/dotsudoku.koplugin/releases/download/v1.0.1/dotsudoku.koplugin.zip","size":163346,"digest":"sha256:a5f4debcd983345185c28c2191fef2c55826b39ef4f5ad04216da4d7c67e624b"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"dotsudoku.koplugin.zip","url":"https://github.com/ko-toolbox/dotsudoku.koplugin/releases/download/v1.0.0/dotsudoku.koplugin.zip","size":147521,"digest":"sha256:f0ff1eb6bf64f827d339bb39daab581083ed0ba6ea47b6adc0328ecfa5ba9fc3"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=dotsudoku.koplugin.zip
+size=217680

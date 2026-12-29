@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.4.4","assets":[{"name":"statsqr.koplugin.v0.4.4.kobo-kindle.zip","url":"https://github.com/rmmr111/statsqr-koreader/releases/download/v0.4.4/statsqr.koplugin.v0.4.4.kobo-kindle.zip","size":11260,"digest":"sha256:4f157b86c623df06658e2b5ea24630383ab35fc23523492c749b18bc646ee304"}],"name":"statsqr-koreader"}]
+}

@@ -1,0 +1,23 @@
+# Grimmory Pair plugin for KOReader
+# https://github.com/bdurrow/grimmory-pair.koplugin
+# zenpm:auto-scraped
+id=grimmory-pair
+name=Grimmory Pair
+version=0.4.0
+description=KOReader plugin and pairing service: set up an e-reader for a Grimmory server by entering a code on your phone
+author=bdurrow
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/bdurrow/grimmory-pair.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-14T19:42:19Z
+readme_url=packages/koreader/grimmory-pair.koplugin/README.md
+readme_hash=05958baf62ee67c50273068f37c803534f09a2d0
+release_notes_url=packages/koreader/grimmory-pair.koplugin/RELEASE_NOTES.md
+release_notes_hash=ca0ff7ef08da76564e5843f7ba877a9699a83e44319f4993d9211cf21b857430
+releases=[{"tag_name":"v0.4.0","assets":[{"name":"grimmory-pair.koplugin.zip","url":"https://github.com/bdurrow/grimmory-pair.koplugin/releases/download/v0.4.0/grimmory-pair.koplugin.zip","size":58401,"digest":"sha256:ff68edeea70326c0cfb042f5ecc1d908666be2ba913ddaf9965537d6dde76531"}],"name":"Pair with Grimmory 0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"grimmory-pair.koplugin.zip","url":"https://github.com/bdurrow/grimmory-pair.koplugin/releases/download/v0.3.0/grimmory-pair.koplugin.zip","size":54645,"digest":"sha256:f6d3e64780cd4fd0c28e1e0afe6e6e01bcf03f927aa8a7189078ae71cd17de6b"}],"name":"Pair with Grimmory 0.3.0"}]
+source_type=release
+source_asset=grimmory-pair.koplugin.zip
+size=58401

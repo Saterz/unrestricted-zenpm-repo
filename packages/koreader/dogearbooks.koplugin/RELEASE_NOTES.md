@@ -1,5 +1,13 @@
 # v1.6.1 · 2026-11-22
 
+Version 1.6.1 adds stable marketplace identity and numeric version metadata that loads without plugin-specific dependencies. Decorative bookmark behavior and artwork remain inherited from the upstream project credited in the README.
+
+Choose the desired bookmark artwork in the plugin settings, then use KOReader's normal bookmark action. PageScribe is optional; use PageScribe 0.12.1 or later when both plugins are enabled so the floating handwriting toolbar relays the bookmark gesture.
+
+Update the existing **dogearbooks.koplugin** installation. Back up custom artwork before replacing plugin files. The metadata update does not add or change your saved book annotations.
+
+## Original release record
+
 Community marketplace support for dogearbooks 1.6.1.
 
 - Discover through KOReader App Store using the `koreader-plugin` GitHub topic, or install directly from `https://github.com/seshakiran/dogearbooks.koplugin`.
@@ -9,6 +17,9 @@ Community marketplace support for dogearbooks 1.6.1.
 Metadata now loads without plugin-specific modules, with stable identity and a numeric version. Artwork and runtime behavior remain inherited from Wolfazzo/KitanaCode; PageScribe 0.12.1 or newer is needed when used together. Back up custom artwork before updates.
 
 Validation: plugin regression/syntax and package checks passed in CI. Fresh-install and previous-release/source-archive upgrade checks passed using App Store archive detection/extraction, directory resolution and version comparison from upstream commit `2a9577b414fc9da63606784c71a7f9b6098df73d` with filesystem/archive adapters. These are automated compatibility checks; this release has not been installed through the marketplace UI on physical hardware.
+
+
+Documentation and usage clarification only; release assets are unchanged.
 
 # v1.6.0 · 2026-11-20
 

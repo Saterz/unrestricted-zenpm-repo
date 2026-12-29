@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.1","assets":[{"name":"hearth.koplugin-1.0.1.zip","url":"https://github.com/Daraul5/hearth/releases/download/v1.0.1/hearth.koplugin-1.0.1.zip","size":462636,"digest":"sha256:eac75a7becde7f21a6c94e894d7b131eb519ff1ce36004cbd4e4dbea574c57d6"}],"name":"Hearth 1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"hearth.koplugin-1.0.0.zip","url":"https://github.com/Daraul5/hearth/releases/download/v1.0.0/hearth.koplugin-1.0.0.zip","size":462256,"digest":"sha256:87cf52ea9141f1f07b3b28def641cdef893849af2fb71b6a33dd0e9380848b11"}],"name":"Hearth 1.0.0"}]
+}

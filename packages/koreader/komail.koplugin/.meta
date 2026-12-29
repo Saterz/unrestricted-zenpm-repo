@@ -1,0 +1,23 @@
+# Komail plugin for KOReader
+# https://github.com/Guaderxx/komail.koplugin
+# zenpm:auto-scraped
+id=komail
+name=Komail
+version=1.0.1
+description=Multi-account IMAP mailbox reader for KOReader with clean e-ink document rendering, archive/trash/folder actions and offline cache.
+author=Guaderxx
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Guaderxx/komail.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-06T05:34:54Z
+readme_url=packages/koreader/komail.koplugin/README.md
+readme_hash=65e2b14c3e4ca65c5507cfee64951428965d650b2dd0e40ff3721cc18e5f3cc5
+release_notes_url=packages/koreader/komail.koplugin/RELEASE_NOTES.md
+release_notes_hash=030a0546717bf41a30c2c95dd24bc171e45607ddb1c330e72feaece9d2d43e4d
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"komail.koplugin-v1.0.1.zip","url":"https://github.com/Guaderxx/komail.koplugin/releases/download/v1.0.1/komail.koplugin-v1.0.1.zip","size":520375,"digest":"sha256:31b0865b103874b5ff90d4351c35457d9db8f14be97f68434ed0a0a4b54e81f8"}],"name":"KOMail v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"komail.koplugin-v1.0.0.zip","url":"https://github.com/Guaderxx/komail.koplugin/releases/download/v1.0.0/komail.koplugin-v1.0.0.zip","size":507562,"digest":"sha256:0c824ded5cbe7a0ac11539f69a31d29d645950ca98f8ddae2316a9dda537dfd7"}],"name":"KOMail v1.0.0"}]
+source_type=release
+source_asset=komail.koplugin-v1.0.1.zip
+size=520375

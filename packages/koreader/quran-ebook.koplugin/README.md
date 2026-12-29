@@ -6,8 +6,11 @@
 
 </div>
 
+> **The new version is in beta: [v1.0.0-beta1](https://github.com/zeeyado/quran-ebook/releases/tag/v1.0.0-beta1).** Its 262 books and the word dictionary are on that page. The [`dev` branch](https://github.com/zeeyado/quran-ebook/tree/dev) has the new README and the table of every book. The new KOReader plugin is in testing: [quran.koplugin](https://github.com/zeeyado/quran.koplugin). Details can still change before v1.0.0. Everything below is the last finished release, v0.10.0, and it keeps working as it is.
+
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/zeeyado/quran-ebook" alt="Latest Release"></a>
+  <a href="../../releases/tag/v1.0.0-beta1"><img src="https://img.shields.io/github/v/release/zeeyado/quran-ebook?include_prereleases&filter=v*-*&label=pre-release" alt="Pre-release"></a>
 </p>
 
 <p align="center">

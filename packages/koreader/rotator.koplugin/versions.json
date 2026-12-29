@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1","assets":[{"name":"rotator.koplugin-v0.1.1.zip","url":"https://github.com/titandrive/rotator.koplugin/releases/download/v0.1.1/rotator.koplugin-v0.1.1.zip","size":4199,"digest":"sha256:a31749dfa6a7543d447e40aac077d7bad0bfdccab5ce06e57c18e1ac0042b495"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"rotator.koplugin-v0.1.0.zip","url":"https://github.com/titandrive/rotator.koplugin/releases/download/v0.1.0/rotator.koplugin-v0.1.0.zip","size":4458,"digest":"sha256:0116f6d4c6e3b7c8d6321b00b85208b612e3d36279c955e23bf499c6c21c7082"}],"name":"v0.1.0"}]
+}

@@ -1,5 +1,7 @@
 # wordle.koplugin
 
+[![Release](https://github.com/ko-toolbox/wordle.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/wordle.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/wordle.koplugin?label=version)](https://github.com/ko-toolbox/wordle.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Wordle plugin for [KOReader](https://github.com/koreader/koreader).
 
 

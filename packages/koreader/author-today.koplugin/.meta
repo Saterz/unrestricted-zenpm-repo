@@ -1,0 +1,18 @@
+# Author Today plugin for KOReader
+# https://github.com/lis1991/author_today.koplugin
+# zenpm:auto-scraped
+id=author-today
+name=Author Today
+version=source
+description=Плагин KOReader для библиотеки Author.Today, офлайн-кеширования книг и чтения FB2.
+author=lis1991
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lis1991/author_today.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/author-today.koplugin/README.md
+readme_hash=9037226e95ab285040afa30888219f05f2d78aaa
+source_type=source
+source_url=https://codeload.github.com/lis1991/author_today.koplugin/zip/refs/heads/main

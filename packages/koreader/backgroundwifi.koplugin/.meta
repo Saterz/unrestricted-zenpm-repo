@@ -1,0 +1,22 @@
+# Backgroundwifi plugin for KOReader
+# https://github.com/VeryRandomness/backgroundwifi.koplugin
+# zenpm:auto-scraped
+id=backgroundwifi
+name=Backgroundwifi
+version=1.0.0
+description=KOReader plugin: connect to Wi-Fi in the background on Kobo instead of freezing (needs ZenOS)
+author=VeryRandomness
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/VeryRandomness/backgroundwifi.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-12T00:18:45Z
+readme_url=packages/koreader/backgroundwifi.koplugin/README.md
+readme_hash=8ddac0eb52a5dc4584decd034aa9d60010518119
+release_notes_url=packages/koreader/backgroundwifi.koplugin/RELEASE_NOTES.md
+release_notes_hash=0a46769f9a978a8c05eabc0f4dcb125b3599c8a54b4a36fa611118ef6bd12a2e
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/VeryRandomness/backgroundwifi.koplugin/zipball/v1.0.0"}],"name":"v1.0.0"}]
+source_type=source
+source_url=https://codeload.github.com/VeryRandomness/backgroundwifi.koplugin/zip/refs/heads/main

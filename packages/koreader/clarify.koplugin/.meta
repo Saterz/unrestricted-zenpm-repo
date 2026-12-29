@@ -1,0 +1,23 @@
+# Clarify plugin for KOReader
+# https://github.com/luowng/clarify.koplugin
+# zenpm:auto-scraped
+id=clarify
+name=Clarify
+version=1.0.0
+description=Explain highlighted passages in KOReader with Gemini, without spoilers.
+author=luowng
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/luowng/clarify.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T17:57:55Z
+readme_url=packages/koreader/clarify.koplugin/README.md
+readme_hash=d180c1d1580073c3afef7651c1f7460a0c4773d1
+release_notes_url=packages/koreader/clarify.koplugin/RELEASE_NOTES.md
+release_notes_hash=24a8c664bc9e00be415296bfd5e3b70dc137de41441bfe9bb01d7bdfde93fecc
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"clarify.koplugin.zip","url":"https://github.com/luowng/clarify.koplugin/releases/download/v1.0.0/clarify.koplugin.zip","size":46389,"digest":"sha256:b995598fe54b9c55a5c6f8d675e1146618c51057ea71f1bd98811ff6648ead45"}],"name":"v1.0.0 — Clarify for KOReader"}]
+source_type=release
+source_asset=clarify.koplugin.zip
+size=46389

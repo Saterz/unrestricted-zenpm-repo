@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=arborr-kindle
 name=Arborr Kindle
-version=source
+version=0.6.0
 description=Arborr para Kindle — plugin do KOReader que sincroniza destaques, progresso e tempo de leitura com a trilha de estudos
 author=Kiker-Innovations
 category=utility
@@ -11,6 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/Kiker-Innovations/arborr-kindle
 stars=0
-updated_at=2026-11-29T10:54:23Z
-source_type=source
-source_url=https://codeload.github.com/Kiker-Innovations/arborr-kindle/zip/refs/heads/main
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-02T14:42:36Z
+readme_url=packages/koreader/arborr-kindle.koplugin/README.md
+readme_hash=79e80930a63871d75d26820b6b12679cb17e0f02
+release_notes_url=packages/koreader/arborr-kindle.koplugin/RELEASE_NOTES.md
+release_notes_hash=30f32dbfdbeb3b1222d8e1756a71fecfb282668f406cdb8b7af9cda9e0621505
+releases=[{"tag_name":"v0.6.0","assets":[{"name":"arborr.koplugin-0.6.0.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.6.0/arborr.koplugin-0.6.0.zip","size":41201,"digest":"sha256:cfbd5880c24ecb1ae6bb1c06ce0904064b996c49002945291dfbdfa23911804d"}],"name":"v0.6.0 — Só baixa o que você abre"},{"tag_name":"v0.5.0","assets":[{"name":"arborr.koplugin-0.5.0.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.5.0/arborr.koplugin-0.5.0.zip","size":39951,"digest":"sha256:851030dabcace0b12dff2ed8756aa90921b409f4a6bb4486644a5741f3791760"}],"name":"v0.5.0 — Grafo de conhecimento e trilhas mais completas"},{"tag_name":"v0.4.0","assets":[{"name":"arborr.koplugin-0.4.0.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.4.0/arborr.koplugin-0.4.0.zip","size":29353,"digest":"sha256:7fd935b5587e691e4be0fd67ca1b22ae40ba11be83cf6a3de5206f075d5a61b3"}],"name":"v0.4.0 — modo claro e escuro no Kindle"},{"tag_name":"v0.3.0","assets":[{"name":"arborr.koplugin-0.3.0.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.3.0/arborr.koplugin-0.3.0.zip","size":28966,"digest":"sha256:3e21dce3d75d9dbd175a78f7754b87f170b1159aeb6f8098d972bf02f68c0367"}],"name":"v0.3.0 — navegador de trilhas no Kindle"},{"tag_name":"v0.2.0","assets":[{"name":"arborr.koplugin-0.2.0.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.2.0/arborr.koplugin-0.2.0.zip","size":17583,"digest":"sha256:ffbc8046776e070afa23eaeb436c39223d422805d64cd88be0549364fd638099"}],"name":"v0.2.0 — Atualizar o plugin pelo próprio Kindle"},{"tag_name":"v0.1.1","assets":[{"name":"arborr.koplugin-0.1.1.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.1.1/arborr.koplugin-0.1.1.zip","size":14342,"digest":"sha256:561ab3c51634160e797dfa7ff7eefa27a74850a074de4839c2ae7103a56f25f5"}],"name":"v0.1.1 — QR legível e tutorial com prints"},{"tag_name":"v0.1.0","assets":[{"name":"arborr.koplugin-0.1.0.zip","url":"https://github.com/Kiker-Innovations/arborr-kindle/releases/download/v0.1.0/arborr.koplugin-0.1.0.zip","size":14155,"digest":"sha256:6b25230f9dadba388c214863da089be97444640eba1a9116764e62e68a14d36a"}],"name":"v0.1.0 — primeira versão do plugin"}]
+source_type=release
+source_asset=arborr.koplugin-0.6.0.zip
+size=41201

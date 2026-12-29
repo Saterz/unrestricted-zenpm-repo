@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"epub-xray.zip","url":"https://github.com/lambda3141/offlinexray.koplugin/releases/download/v1.0.0/epub-xray.zip","size":55037,"digest":"sha256:c8cbf0be3d71aadeaa17e16bb1977f1ab12934e6fbd7b540acdaca78421153ad"},{"name":"offlinexray.koplugin.zip","url":"https://github.com/lambda3141/offlinexray.koplugin/releases/download/v1.0.0/offlinexray.koplugin.zip","size":1219114,"digest":"sha256:e287d4f8cbbf3d271a64222478fb67ad32d188fe830f6b17602d9815b53417ca"}],"name":"v1.0.0"}]
+}

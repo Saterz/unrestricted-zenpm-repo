@@ -1,0 +1,23 @@
+# Humanbook plugin for KOReader
+# https://github.com/humanbookproject/humanbook.koplugin
+# zenpm:auto-scraped
+id=humanbook
+name=Humanbook
+version=0.9.13
+description=Read your Human Book library in KOReader, in step with your phone and the web.
+author=humanbookproject
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/humanbookproject/humanbook.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-29T09:27:06Z
+readme_url=packages/koreader/humanbook.koplugin/README.md
+readme_hash=df3e2a587db2b110673fa7d0e599687677ef57c6
+release_notes_url=packages/koreader/humanbook.koplugin/RELEASE_NOTES.md
+release_notes_hash=89022154c78b2ef23ec99133fe310bd2649688b38052c9db656699c7cafeeac5
+releases=[{"tag_name":"v0.9.13","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.13/humanbook.koplugin.zip","size":103982,"digest":"sha256:a006bdf980afa6eb2f6908761bed948db9d6dd71da4b18234e4670fc652d0dee"}],"name":"Human Book plugin 0.9.13"},{"tag_name":"v0.9.12","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.12/humanbook.koplugin.zip","size":103981,"digest":"sha256:9a447426e88b15fcbb8fb2dff3ea824e85e4fa0ea4628357ad00a524e4d07e01"}],"name":"Human Book plugin 0.9.12"},{"tag_name":"v0.9.11","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.11/humanbook.koplugin.zip","size":103981,"digest":"sha256:00e612d80713d775bff90809be4810e792a852a88d6968c9e341f56391b127d8"}],"name":"Human Book plugin 0.9.11"},{"tag_name":"v0.9.10","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.10/humanbook.koplugin.zip","size":100843,"digest":"sha256:2c789f063a6cca53b724d1571e74c8b9e1d1f104b41cbcd6998719fc1093ed48"}],"name":"Human Book plugin 0.9.10"},{"tag_name":"v0.9.9","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.9/humanbook.koplugin.zip","size":100842,"digest":"sha256:b99f06eb63b0392dad318fa3d43ed6f8ec5a2b2bb3ff712673b5cc7f772c70af"}],"name":"Human Book plugin 0.9.9"},{"tag_name":"v0.9.8","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.8/humanbook.koplugin.zip","size":100450,"digest":"sha256:0668bc5cc7635ae6afe7aef6a0473e5780e6b62735638b9eae40f6322b5a99b8"}],"name":"Human Book plugin 0.9.8"},{"tag_name":"v0.9.7","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.7/humanbook.koplugin.zip","size":99923,"digest":"sha256:dec7ea0bd750160e3d931bf9d9dc0ec4e27dab9dcd18d8d03a1f76fe5d179074"}],"name":"Human Book plugin 0.9.7"},{"tag_name":"v0.9.6","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.6/humanbook.koplugin.zip","size":98964,"digest":"sha256:778ff088479cee05f9a44db632d9a688d3c417a8aaa4f4b12b806fbc6bf56bd9"}],"name":"Human Book plugin 0.9.6"},{"tag_name":"v0.9.4","assets":[{"name":"humanbook.koplugin.zip","url":"https://github.com/humanbookproject/humanbook.koplugin/releases/download/v0.9.4/humanbook.koplugin.zip","size":98180,"digest":"sha256:596e7ad81662097266708961716471f7589f8c8755c8b0d7deae31fe9db912eb"}],"name":"Human Book plugin 0.9.4"}]
+source_type=release
+source_asset=humanbook.koplugin.zip
+size=103982

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"pinyinqiehuan.koplugin-v1.0.0.zip","url":"https://github.com/bailigebai/pinyinqiehuan.koplugin/releases/download/v1.0.0/pinyinqiehuan.koplugin-v1.0.0.zip","size":62888513,"digest":"sha256:41b2a9114882742f46eeb3f026709fa08a4a0bad68a61b623073053ceb0d70b4"}],"name":"v1.0.0 · 拼音切换（中/英）"}]
+}

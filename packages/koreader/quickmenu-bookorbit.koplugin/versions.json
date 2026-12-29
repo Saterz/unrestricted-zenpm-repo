@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"quickmenu_bookorbit.koplugin.zip","url":"https://github.com/Dukko/quickmenu_bookorbit.koplugin/releases/download/v1.0.0/quickmenu_bookorbit.koplugin.zip","size":2710,"digest":"sha256:4a37d4e3fe7e1ed87cf5ae542b344f6d8c8bb4cec5fbf6c41f1d88151744b9bc"}],"name":"v1.0.0"}]
+}

@@ -1,16 +1,44 @@
+<div align="center">
+
+<img src="docs/icon.svg" width="112" alt="">
+
 # Comic Panel Zoom for KOReader
 
-*Deutsch: [README.de.md](README.de.md)*
+**Read comics and manga panel by panel.**<br>
+With automatic panel detection.
 
-<!-- lang-note -->
-*Works in **English and German**: menus and texts follow KOReader's language. A German description is at the bottom of this page.*
+![KOReader plugin](https://img.shields.io/badge/KOReader-plugin-2f6f4f) ![Version](https://img.shields.io/github/v/release/Akrota/koreader-comic-panel-zoom?label=version&color=1f6feb) ![Downloads](https://img.shields.io/github/downloads/Akrota/koreader-comic-panel-zoom/total?label=downloads&color=2ea043) ![License](https://img.shields.io/badge/license-MIT-8b949e)
+
+<a href="https://github.com/Akrota/koreader-comic-panel-zoom/releases/latest/download/comicpanelzoom.koplugin.zip"><img src="docs/download.svg" height="46" alt="Download the ZIP"></a>
+
+[**Install**](#install) · [**Report a problem**](../../issues) · [**Deutsch**](README.de.md)
+
+</div>
+
+---
 
 > **Based on [Dynamic Panel Zoom](https://github.com/JorgeTheFox/koreader-dynamic-panelzoom) by [JorgeTheFox](https://github.com/JorgeTheFox)** (MIT license).
 > The panel detection, the panel viewer and the basic idea all come from the original. This is an unofficial, renamed and extended version. All credit for the original plugin goes to its authors. If you like it, please star the original too.
 
-A panel-by-panel view for comics and manga with automatic panel detection. All settings are in KOReader's normal panel zoom menu.
+## What it does
 
-## What's different from the original
+- **Panel by panel.** Long-press a panel and tap your way through the comic.
+- **Page overview.** Swipe up to see the whole page with a frame around the current panel.
+- **Comics and manga.** Reading direction per comic, with a default for new ones.
+- **Less ghosting.** A refresh on every panel change, if you like.
+- **All in one menu.** The settings are in KOReader's own panel zoom menu.
+- **English and German:** the plugin follows KOReader's language.
+
+<div align="center">
+
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Panel zoom menu: reading direction, gestures, refresh on panel change, free zoom"><br><sub>Panel zoom menu: reading direction, gestures, refresh on panel change, free zoom</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/how-it-works.png" width="260" alt="Help text explaining the panel view and its taps"><br><sub>Help text explaining the panel view and its taps</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/panel-view.png" width="260" alt="Panel view settings: surroundings, background, full page, small panels, padding"><br><sub>Panel view settings: surroundings, background, full page, small panels, padding</sub></td></tr>
+</table>
+
+</div>
+
+<details>
+<summary><b>What's different from the original</b></summary>
 
 - It works with KOReader 2026.07.1 and later. The fix comes from the original project's code but was never released.
 - It is renamed (folder, plugin name and internal module `cpz_panel_viewer.lua`), so it never collides with updates of the original.
@@ -28,18 +56,32 @@ A panel-by-panel view for comics and manga with automatic panel detection. All s
   - German menu texts.
 - Bug fixes: an emergency exit (tapping the centre always closes the viewer), and panels are no longer skipped during preloading.
 
-## Screenshots
+</details>
 
-*The screenshots show the English interface; in a German KOReader the texts are German.*
+<details>
+<summary><b>Settings (panel zoom menu)</b></summary>
+
+- **Reading direction:** "This comic" is saved in the book, plus a "default for new comics".
+- **Gestures:** overview, frame and mask swipe can each be switched off.
+- **Refresh on panel change** (same layout as Comic Display): always KOReader's normal page-turn refresh, KOReader's dithering switch applies too. On top: *Clean* (second refresh: every panel, every 2nd/3rd/5th, first panel of each page) or *Fast* (automatic dithering), with automatic mode (only colourful panels, optionally dark black-and-white panels, experimental).
+- **Panel view:** show surroundings, full page before and/or after the panels, minimum panel size (1/8 to 1/16 of the page), background (white, black, automatic), border.
+
+The settings are stored in `koreader/settings/comicpanelzoom.json`, so updates of the plugin folder don't delete them.
+
+</details>
+
+<details>
+<summary><b>More screenshots</b></summary>
 
 <table>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Panel zoom menu: reading direction, gestures, refresh on panel change, free zoom"><br><sub>Panel zoom menu: reading direction, gestures, refresh on panel change, free zoom</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/how-it-works.png" width="260" alt="Help text explaining the panel view and its taps"><br><sub>Help text explaining the panel view and its taps</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh-menu.png" width="260" alt="Refresh on panel change: clean, fast, automatic, how often"><br><sub>Refresh on panel change: clean, fast, automatic, how often</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh-help.png" width="260" alt="Help text on the two refresh modes"><br><sub>Help text on the two refresh modes</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/panel-view.png" width="260" alt="Panel view settings: surroundings, background, full page, small panels, padding"><br><sub>Panel view settings: surroundings, background, full page, small panels, padding</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh-menu.png" width="260" alt="Refresh on panel change: clean, fast, automatic, how often"><br><sub>Refresh on panel change: clean, fast, automatic, how often</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/refresh-help.png" width="260" alt="Help text on the two refresh modes"><br><sub>Help text on the two refresh modes</sub></td></tr>
 </table>
 
-## Installation
+</details>
 
-1. Download the ZIP from [Releases](../../releases) and unpack it, or download this repository.
+## Install
+
+1. [**Download the ZIP**](https://github.com/Akrota/koreader-comic-panel-zoom/releases/latest/download/comicpanelzoom.koplugin.zip) and unpack it. Older versions are under [Releases](../../releases).
 2. The following must **not** be in KOReader's `plugins` folder: the original `dynamic_panelzoom.koplugin` and PanelsPlus. All three replace KOReader's panel zoom and would overwrite each other.
 3. Copy the folder **`comicpanelzoom.koplugin`** to KOReader's `plugins` folder. On a Kobo, that is `.adds/koreader/plugins/`.
 4. Restart KOReader.
@@ -62,19 +104,28 @@ In the panel view:
 | Tap top centre / bottom centre | KOReader's main menu / settings menu |
 | Drag along the left or right edge | Brightness or warmth, as in normal reading |
 
-## Settings (panel zoom menu)
-
-- **Reading direction:** "This comic" is saved in the book, plus a "default for new comics".
-- **Gestures:** overview, frame and mask swipe can each be switched off.
-- **Refresh on panel change** (same layout as Comic Display): always KOReader's normal page-turn refresh, KOReader's dithering switch applies too. On top: *Clean* (second refresh: every panel, every 2nd/3rd/5th, first panel of each page) or *Fast* (automatic dithering), with automatic mode (only colourful panels, optionally dark black-and-white panels, experimental).
-- **Panel view:** show surroundings, full page before and/or after the panels, minimum panel size (1/8 to 1/16 of the page), background (white, black, automatic), border.
-
-The settings are stored in `koreader/settings/comicpanelzoom.json`, so updates of the plugin folder don't delete them.
-
-## Works well with
+<details>
+<summary><b>Works well with</b></summary>
 
 - [Comic Display](https://github.com/Akrota/koreader-comic-display): refresh against ghosting and dark borders beside the page.
 - [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): two pages side by side in landscape.
+
+</details>
+
+## More KOReader plugins
+
+<table>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-display"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-display/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-display"><b>Comic Display</b></a><br>Refresh against ghosting, dark borders and a clock for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-levels"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-levels/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-levels"><b>Levels / Tonwerte</b></a><br>Tone curve for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-dual-page/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><b>Comic Dual Page</b></a><br>Double pages with detection (fork of KORComic)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-cbz-converter"><img src="https://raw.githubusercontent.com/Akrota/koreader-cbz-converter/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-cbz-converter"><b>CBZ Converter</b></a><br>Convert comics, PDF and EPUB to CBZ on the device</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-folder-to-series"><img src="https://raw.githubusercontent.com/Akrota/koreader-folder-to-series/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-folder-to-series"><b>Folder to series</b></a><br>Comic folders to series with volume numbers</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-drive-library"><img src="https://raw.githubusercontent.com/Akrota/koreader-drive-library/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-drive-library"><b>Drive Library</b></a><br>Google Drive as a cloud library</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-story-recall"><img src="https://raw.githubusercontent.com/Akrota/koreader-story-recall/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-story-recall"><b>Story Recall</b></a><br>Spoiler-free AI recap for books</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><img src="https://raw.githubusercontent.com/Akrota/koreader-guitar-tab-reader/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><b>Guitar Tab Reader</b></a><br>Guitar tabs and chords for e-ink</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><img src="https://raw.githubusercontent.com/Akrota/koreader-wifi-while-charging/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><b>Wi-Fi while charging</b></a><br>Keep Wi-Fi on while charging</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><img src="https://raw.githubusercontent.com/Akrota/koreader-zen-page-browser-gesture/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><b>Zen page browser gesture</b></a><br>Gesture for the ZenOS page browser</td></tr>
+</table>
 
 ## Tested on
 
@@ -87,32 +138,19 @@ Kobo Libra Colour with KOReader 2026.07.1 (also with ZenOS).
 
 Please report problems with this version [here](../../issues), not to the original project. There is no warranty and no guaranteed support.
 
-## More plugins
-
-- [Comic Display](https://github.com/Akrota/koreader-comic-display): Refresh against ghosting, dark borders and a clock for comics
-- [Levels / Tonwerte](https://github.com/Akrota/koreader-comic-levels): Tone curve for comics
-- [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): Double pages with detection (fork of KORComic)
-- [CBZ Converter](https://github.com/Akrota/koreader-cbz-converter): Convert comics, PDF and EPUB to CBZ on the device
-- [Folder to series](https://github.com/Akrota/koreader-folder-to-series): Comic folders to series with volume numbers
-- [Drive Library](https://github.com/Akrota/koreader-drive-library): Google Drive as a cloud library
-- [Story Recall](https://github.com/Akrota/koreader-story-recall): Spoiler-free AI recap for books
-- [Guitar Tab Reader](https://github.com/Akrota/koreader-guitar-tab-reader): Guitar tabs and chords for e-ink
-- [Wi-Fi while charging](https://github.com/Akrota/koreader-wifi-while-charging): Keep Wi-Fi on while charging
-- [Zen page browser gesture](https://github.com/Akrota/koreader-zen-page-browser-gesture): Gesture for the ZenOS page browser
-
 ## License
 
 [MIT](LICENSE). The original copyright notice is kept unchanged.
 
 ---
 
-## Deutsch (Kurzbeschreibung)
+<details>
+<summary><b>Deutsche Beschreibung</b></summary>
 
 > **Basiert auf [Dynamic Panel Zoom](https://github.com/JorgeTheFox/koreader-dynamic-panelzoom) von [JorgeTheFox](https://github.com/JorgeTheFox)** (MIT-Lizenz).
 > Die Panel-Erkennung, die Panel-Ansicht und die Grundidee stammen vom Original. Dies ist eine inoffizielle, umbenannte und erweiterte Fassung. Alle Credits für das Original-Plugin gehören seinen Autoren. Wenn es dir gefällt, gib bitte auch dem Original einen Stern.
 
 Eine Panel-für-Panel-Ansicht für Comics und Manga mit automatischer Panel-Erkennung. Alle Einstellungen stehen im normalen Panel-Zoom-Menü von KOReader.
-
 
 ### Was anders ist als im Original
 
@@ -133,3 +171,5 @@ Eine Panel-für-Panel-Ansicht für Comics und Manga mit automatischer Panel-Erke
 - Fehlerbehebungen: ein Notausgang (Tipp in die Mitte schließt immer) und keine übersprungenen Panels mehr beim Vorladen.
 
 Die ausführliche deutsche Anleitung steht in der [README.de.md](README.de.md).
+
+</details>

@@ -1,0 +1,23 @@
+# Ruledlines plugin for KOReader
+# https://github.com/k4ttitude/ruledlines.koplugin
+# zenpm:auto-scraped
+id=ruledlines
+name=Ruledlines
+version=1.0.0
+description=KOReader plugin: draws a rule under every text line, like CrossInk's Ruled line
+author=k4ttitude
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/k4ttitude/ruledlines.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-03T11:39:36Z
+readme_url=packages/koreader/ruledlines.koplugin/README.md
+readme_hash=f6415c6e29d586d2dbebb87efe95c64b1e47f595
+release_notes_url=packages/koreader/ruledlines.koplugin/RELEASE_NOTES.md
+release_notes_hash=8949f1f448d12a4dbd2252ef583b059b82bf8d449f080ba2df1cb65331f944c6
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"ruledlines.koplugin-v1.0.0.zip","url":"https://github.com/k4ttitude/ruledlines.koplugin/releases/download/v1.0.0/ruledlines.koplugin-v1.0.0.zip","size":6975,"digest":"sha256:079b27bb336d3f2d785264cd8923686030c9377906799f03c757ad1a07c29dc9"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=ruledlines.koplugin-v1.0.0.zip
+size=6975

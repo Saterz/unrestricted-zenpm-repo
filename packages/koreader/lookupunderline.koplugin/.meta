@@ -1,0 +1,18 @@
+# Lookupunderline plugin for KOReader
+# https://github.com/akshaychavan10/lookupunderline.koplugin
+# zenpm:auto-scraped
+id=lookupunderline
+name=Lookupunderline
+version=source
+description=
+author=akshaychavan10
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/akshaychavan10/lookupunderline.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/lookupunderline.koplugin/README.md
+readme_hash=102357f64ebfdf5102a0eca32f3f4079f5faffb2
+source_type=source
+source_url=https://codeload.github.com/akshaychavan10/lookupunderline.koplugin/zip/refs/heads/main

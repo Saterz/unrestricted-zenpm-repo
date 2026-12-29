@@ -1,5 +1,7 @@
 # numletters.koplugin
 
+[![Release](https://github.com/ko-toolbox/numletters.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/numletters.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/numletters.koplugin?label=version)](https://github.com/ko-toolbox/numletters.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A **Chiffres et Lettres** display plugin for [KOReader](https://github.com/koreader/koreader) — the classic French TV word-and-numbers game for table play.
 
 ## Screenshot
@@ -111,7 +113,7 @@ game-common/          → alongside plugins/ (shared library)
 ## Development
 
 `numletters.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo.
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo.
 `words_en.lua` and `words_fr.lua` are copies of `boggle.koplugin/`'s, committed
 as real files: after changing Boggle's lists (French: `tools/lexicon_fr.py`
 there), copy them over. `board.lua` is this plugin's own.

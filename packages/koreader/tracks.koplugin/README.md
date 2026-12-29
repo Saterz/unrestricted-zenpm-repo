@@ -1,5 +1,7 @@
 # tracks.koplugin
 
+[![Release](https://github.com/ko-toolbox/tracks.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/tracks.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/tracks.koplugin?label=version)](https://github.com/ko-toolbox/tracks.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Train Tracks puzzle for [KOReader](https://github.com/koreader/koreader),
 after Simon Tatham's "Tracks".
 

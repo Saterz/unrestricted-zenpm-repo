@@ -1,0 +1,23 @@
+# Storysofar plugin for KOReader
+# https://github.com/heavybool/storysofar.koplugin
+# zenpm:auto-scraped
+id=storysofar
+name=Storysofar
+version=0.1.0
+description=A small, simple recap and X-Ray plugin for KOReader
+author=heavybool
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/heavybool/storysofar.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-27T00:48:56Z
+readme_url=packages/koreader/storysofar.koplugin/README.md
+readme_hash=58747dedf5e7c67081f64cee501fca08bbe2bbf2
+release_notes_url=packages/koreader/storysofar.koplugin/RELEASE_NOTES.md
+release_notes_hash=fd71e79ada66030c2ffa2f03a8c7929b7cb289895b642b5f6cbfa7696ce84f95
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"storysofar.koplugin.zip","url":"https://github.com/heavybool/storysofar.koplugin/releases/download/v0.1.0/storysofar.koplugin.zip","size":18238,"digest":"sha256:062de3ca9f555744ffa836d8588549158878efb137ebd49846fcbcd2b7686442"}],"name":"First public release"},{"tag_name":"main","assets":[{"name":"story-so-far-for-duet.zip","url":"https://github.com/heavybool/storysofar.koplugin/releases/download/main/story-so-far-for-duet.zip","size":1100313,"digest":"sha256:9f82a5605aa8dd02e5d41e9c33a2c371d0e5bca8e8c79e81db8abe8ca8fbf4e0"}],"name":"V1"}]
+source_type=release
+source_asset=storysofar.koplugin.zip
+size=18238

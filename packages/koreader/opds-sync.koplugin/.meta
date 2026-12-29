@@ -1,0 +1,23 @@
+# Opds Sync plugin for KOReader
+# https://github.com/t4rra/opds_sync.koplugin
+# zenpm:auto-scraped
+id=opds-sync
+name=Opds Sync
+version=2.0.0
+description=fork of OPDS plus KOReader plugin with mirror sync
+author=t4rra
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/t4rra/opds_sync.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-20T23:01:04Z
+readme_url=packages/koreader/opds-sync.koplugin/README.md
+readme_hash=bc4ad2619358f7200d0b408499611c0cc9ec5b90
+release_notes_url=packages/koreader/opds-sync.koplugin/RELEASE_NOTES.md
+release_notes_hash=326851c88c30795cd6ec0573bae349068bbac35c6e0df0979564215fa0522d49
+releases=[{"tag_name":"v2.0.0","assets":[{"name":"opds_sync.koplugin.zip","url":"https://github.com/t4rra/opds_sync.koplugin/releases/download/v2.0.0/opds_sync.koplugin.zip","size":74893,"digest":"sha256:664554fea94719cb1af75ef00d2ea33d2120368261c972562a7d0e0b41f1d1c3"}],"name":"v2.0.0"},{"tag_name":"v1.7.0-t4rra.1","assets":[{"name":"opds_plus.koplugin.zip","url":"https://github.com/t4rra/opds_sync.koplugin/releases/download/v1.7.0-t4rra.1/opds_plus.koplugin.zip","size":195341,"digest":"sha256:bc7c50c0eaf60d0f6ac1154e0ccd47eeb645172521f75bd7de51c941df80d72e"}],"name":"v1.7.0-t4rra.1"},{"tag_name":"v1.2.1","assets":[{"name":"opds_plus.koplugin.zip","url":"https://github.com/t4rra/opds_sync.koplugin/releases/download/v1.2.1/opds_plus.koplugin.zip","size":100981,"digest":"sha256:a8441e322766e4c1e99656b07e569fe458cc68a1a0d8582e3c15df16312871a5"}],"name":"v1.2.1"}]
+source_type=release
+source_asset=opds_sync.koplugin.zip
+size=74893

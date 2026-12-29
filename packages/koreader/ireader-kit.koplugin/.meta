@@ -1,0 +1,23 @@
+# Ireader Kit plugin for KOReader
+# https://github.com/dro-sauce/ireader-kit.koplugin
+# zenpm:auto-scraped
+id=ireader-kit
+name=Ireader Kit
+version=0.1.0
+description=KOReader plugin toolkit for iReader e-ink devices
+author=dro-sauce
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/dro-sauce/ireader-kit.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-24T04:17:24Z
+readme_url=packages/koreader/ireader-kit.koplugin/README.md
+readme_hash=c572fb1292c2ff1e7c1952603eeaa5fdbb6caf53
+release_notes_url=packages/koreader/ireader-kit.koplugin/RELEASE_NOTES.md
+release_notes_hash=5be6f2dc8439f1ff59525166de12bac46eb867cc7be438244a0fac335e92d4bc
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"ireader-kit.koplugin-v0.1.0.zip","url":"https://github.com/dro-sauce/ireader-kit.koplugin/releases/download/v0.1.0/ireader-kit.koplugin-v0.1.0.zip","size":19117,"digest":"sha256:6c748fc81c9ba34aa38da6b2797ee772e3b20108929d4abcf9306d37e8b24d9e"}],"name":"iReader Kit v0.1.0"}]
+source_type=release
+source_asset=ireader-kit.koplugin-v0.1.0.zip
+size=19117

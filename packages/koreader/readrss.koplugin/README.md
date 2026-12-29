@@ -1,0 +1,97 @@
+# ReadRSS
+
+An independent, e-ink-friendly RSS reader for KOReader, based on [QuickRSS](https://github.com/qewer33/quickrss.koplugin). Designed for reading news on devices such as BOOX.
+
+[Full Chinese documentation](https://github.com/maxivia/ReadRSS/blob/main/README.zh-CN.md)
+
+## Downloads
+
+- [Stable v1.0.6](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.6)
+- [Stable ZIP](https://github.com/maxivia/ReadRSS/releases/download/v1.0.6/readrss.koplugin-v1.0.6.zip)
+- [Previous stable v1.0.5](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.5)
+
+## Features
+
+- Today and all-news views, per-source filters, and pull-to-refresh.
+- Clean card layout and article typography optimized for e-ink.
+- Page-turn volume keys, customizable title and body fonts, lazy-loaded images, reading history and favorites.
+- Chinese UI, SimpleUI shortcuts, and independent settings and subscription storage.
+
+## New in v1.0.6 (stable)
+
+This release packages the v1.0.5 subscription consistency fixes under a new version so update managers can detect the upgrade. No reset or migration from QuickRSS is required; existing ReadRSS data is preserved.
+
+- One authoritative subscription list: filters, refresh scopes, imports, catalog additions, and failed-source unsubscribe use the original subscription URL.
+- Unsubscribed sources and their news disappear immediately from active filters and ordinary news, even when old cache exists. Favorites, read state and refresh history are retained.
+- Distinct subscriptions with the same name stay separate, and an article shared across feeds retains its memberships without duplicate copies.
+- Recognized public RSSHub aliases are deduplicated on new imports/additions; private or authenticated URLs and previously saved subscriptions are not silently rewritten.
+- Legacy cache entries are mapped only when a unique current name matches. Ambiguous entries remain cached and are restored to active views after a matching refresh.
+- 72 Lua files syntax-checked; 32 unit and 51 simulated integration checks passed. Physical BOOX testing is pending.
+
+## v1.0.5 original release
+
+- Fixed full-screen ReadRSS main menu with five actions; no moveable popup. Child pages return to the existing parent.
+- Refresh Results → Unsubscribe failed feeds: choose one feed and confirm. Removes only the selected subscription URL, with downloaded articles, favorites and refresh history retained.
+- Includes all v1.0.5 pre-release improvements: simplified settings, live refresh results, RSSHub instance selection and local reachability, per-feed diagnostics and local parameter history.
+- 70 Lua files checked; 31 unit and 50 simulated integration checks passed. The new UI still needs physical BOOX verification.
+
+## New in v1.0.5-test.5 (pre-release)
+
+- Keep the original ReadRSS popup underneath Refresh Results, Subscription Management, Settings, and nested screens.
+- Closing a child reveals its existing parent, even if a device does not call the close callback. Tap outside the parent to dismiss it. Starting a refresh or retry closes it.
+- No subscription, network, cache, or reading layout changes. 70 Lua files checked; 31 unit and 49 simulated integration checks passed. Physical BOOX testing is pending.
+
+## New in v1.0.5-test.4 (pre-release)
+
+- Parameter configuration is visible on parameterized routes from the start; save supported IDs or keywords locally before subscribing, or select recent values to prefill.
+- Restore official required/optional server configuration details and browser dependencies, including an offline fallback for existing cached catalogs. Credentials still belong in the RSSHub server configuration.
+- Closing subscription management, settings, or refresh results returns to the dismissible ReadRSS menu; About stays above the parent menu.
+- 70 Lua files checked; 31 unit and 49 simulated integration checks passed. Physical BOOX testing is pending.
+
+## New in v1.0.5-test.3 (pre-release)
+
+- Feed requests have longer bounded socket, transfer, and worker timeouts, without public-instance scans or timeout retry storms.
+- One optional local-instance availability check replaces Wi-Fi-name bindings. The saved default is used if the local instance is unavailable. Existing addresses are preserved; old name-only rules are not automatically enabled.
+- Refresh results show actual planned endpoints, returned/readable/new article counts, cache status when available, and local selection reasons. Share a bounded diagnostic report explicitly through the device, or copy/save it locally.
+- Frequently used non-secret RSSHub route parameters are remembered on the KOReader device after a confirmed subscription addition. Matching routes offer editable recent values, with clear controls. No account sync, saved credentials, or automatic external reporting.
+- 69 Lua files checked; 31 unit and 46 simulated integration checks passed. Physical-device verification is still required.
+
+## New in v1.0.5-test.2 (pre-release)
+
+- Live refresh results share the home progress calculation and show actual success/failure counts and endpoints; update only while visible and transition automatically to final or stopped results.
+- Retry and pruning are limited to successfully updated source scopes, including deferred retention when reading. Failed or unrelated sources keep cached news. Disk or redraw errors cannot strand an active refresh.
+- Keep last completed public-instance latency measurements in the session, clearly labelled as previous measurements. No automatic public scans during news refresh; cancelled catalog checks do not consume the daily refresh.
+- Prevent duplicate ReadRSS windows and stale thumbnail repaints/asset callbacks. Pinned reading bodies are protected, and reader-construction failures return to the feed list.
+- Apply the same custom DNS preference inside workers for feed, catalog, health and test requests. No additional settings or data migration.
+
+## New in v1.0.5-test.1 (pre-release)
+
+- Five main-menu actions; four settings categories; shared persistent reading and display preferences.
+- Unified subscription management with manual RSS, searchable RSSHub catalog and local OPML import/export. Imports merge without replacing existing subscriptions.
+- Latest refresh result opens directly and records the actual RSSHub endpoint(s), including a configured local HTTP instance.
+- Choose an exact instance and retry only eligible failed RSSHub subscriptions, without changing saved defaults or original source URLs. Generic and protected/private fixed sources are not rerouted.
+- Normal refreshes never scan public instances. An explicit latency check is next to the public list. Original-address mode and local overrides are mutually exclusive at runtime.
+- Restore standard per-feed timeouts and prevent two slow routes from disabling every later route. Explicit HTTP 429 backoff remains.
+
+## New in v1.0.4
+
+- Unified refresh progress: progress comes first (for example, 0/41 to 41/41), with rounded progress across network preparation, feed retrieval and final saving. No public-instance scan or internal counts in the refresh header.
+
+- RSSHub public-instance catalog updated in the settings screen. Normal refreshes use the selected instance directly, with no public-instance preflight. Ordinary RSS and existing private or protected URLs stay unchanged.
+- A grouped RSSHub center with a public-instance picker, latency and availability indicators, fixed default selection, custom HTTP/HTTPS instances, and optional network-based local override.
+- Wi-Fi name bindings on supported devices, or an opt-in short check of a single local instance when the SSID is unavailable (including stock Android). Choose a public default for use away from home.
+- Ten recent refresh records are retained locally. Retry failed subscriptions directly from a record, or check alternate RSSHub paths.
+- Subscription type labels. Original subscriptions, reading records and favorites are preserved.
+
+## Installation
+
+1. Exit KOReader and back up the old plugin folder.
+2. Unzip the release into the KOReader plugins directory as `readrss.koplugin`.
+3. Keep your existing `koreader/readrss/` data directory. Do not reimport existing subscriptions.
+4. Restart KOReader and open ReadRSS from the plugin menu or a SimpleUI shortcut.
+
+Test releases are optional. Automated syntax, unit and simulated regression tests are run before release; physical e-ink testing is still needed.
+
+## License and credits
+
+MIT license. Original QuickRSS by qewer33. RSSHub route metadata and the public instance list come from [RSSHub documentation](https://github.com/RSSNext/rsshub-docs); bundled attribution is retained. This is not an official KOReader or RSSHub product.

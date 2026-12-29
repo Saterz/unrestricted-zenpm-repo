@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.3.0","assets":[{"name":"reading.koplugin.zip","url":"https://github.com/hesan1232/reading.koplugin/releases/download/v0.3.0/reading.koplugin.zip","size":182257,"digest":"sha256:fe9f91609fd8d9321b575b8d8ccb54d3ffe21c568d3bc585b02a94003e24a2ca"}],"name":"开源阅读插件"}]
+}

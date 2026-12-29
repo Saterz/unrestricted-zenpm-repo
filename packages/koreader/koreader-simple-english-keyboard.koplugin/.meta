@@ -1,0 +1,23 @@
+# Koreader Simple English Keyboard plugin for KOReader
+# https://github.com/ThatOneSam/koreader-simple-english-keyboard
+# zenpm:auto-scraped
+id=koreader-simple-english-keyboard
+name=Koreader Simple English Keyboard
+version=1.1.0
+description=A simple English keyboard layout for KOReader: apostrophe on the main page, punctuation where you expect it.
+author=ThatOneSam
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ThatOneSam/koreader-simple-english-keyboard
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-19T20:25:29Z
+readme_url=packages/koreader/koreader-simple-english-keyboard.koplugin/README.md
+readme_hash=c1320ddefe88f1e9057b30d74f6b82a40a203fab
+release_notes_url=packages/koreader/koreader-simple-english-keyboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=621069048927ccf17a4eb9f0a50c260206cea0b40390004de0c54ef36fdaf8c8
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"simplekeyboard.koplugin.zip","url":"https://github.com/ThatOneSam/koreader-simple-english-keyboard/releases/download/v1.1.0/simplekeyboard.koplugin.zip","size":3668,"digest":"sha256:f395ef197331777ea6fc19779694f479a80d26fcfdf9f4ceb72827755cf6cd14"}],"name":"Simple English Keyboard 1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"plainkeyboard.koplugin.zip","url":"https://github.com/ThatOneSam/koreader-simple-english-keyboard/releases/download/v1.0.0/plainkeyboard.koplugin.zip","size":3652,"digest":"sha256:dcaced5fea8b57fc3c76548384b2cf881d53c7ea58f05e505c9973421bc7ad20"}],"name":"Plain Keyboard 1.0.0 (old name)"}]
+source_type=release
+source_asset=simplekeyboard.koplugin.zip
+size=3668

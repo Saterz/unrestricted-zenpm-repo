@@ -1,0 +1,18 @@
+# Koplugin Template plugin for KOReader
+# https://github.com/ko-toolbox/koplugin-template
+# zenpm:auto-scraped
+id=koplugin-template
+name=Koplugin Template
+version=source
+description=Template for a new KOReader plugin in the ko-toolbox style: structure, specs and shared CI
+author=ko-toolbox
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/ko-toolbox/koplugin-template
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/koplugin-template.koplugin/README.md
+readme_hash=3631cfac6cf280cb25b0aadf00f835c32a8138f1
+source_type=source
+source_url=https://codeload.github.com/ko-toolbox/koplugin-template/zip/refs/heads/main

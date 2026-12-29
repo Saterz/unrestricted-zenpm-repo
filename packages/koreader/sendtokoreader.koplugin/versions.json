@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"sendtokoreader.koplugin-v0.1.0.zip","url":"https://github.com/finlater/sendtokoreader.koplugin/releases/download/v0.1.0/sendtokoreader.koplugin-v0.1.0.zip","size":34240,"digest":"sha256:8bababf105334a81da3225e17d632a164a41c546359fa02f94d0e2bdf1031ac2"}],"name":"v0.1.0","prerelease":true}]
+}

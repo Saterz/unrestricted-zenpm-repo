@@ -40,9 +40,11 @@
   </tr>
 </table>
 
-> No nightly builds at the moment.
+<!-- > Development packages are published in the [Nightly prerelease](https://github.com/KristanLaimon/PanelsPlus/releases/tag/nightly). In KOReader, open **Panels+ → Releases** to check the latest nightly or return to stable.  (This wil be uncommented in next release)-->
 
-> Panels+ has an official website!. Here: https://www.panelsplus.site/ | Warning: This is the only official page, any other page aren't from official Panels+ devs and could be malicious.
+> Panels+ has an official website!. Here: https://www.panelsplus.site/ | Any other website claiming to be from Panels+, is neither created or endorsed by Panels+.
+
+> Due to holiday season coming, I'll be taking a break from Panels+ development. I'll continue next major update by January 2027 (Manhwa & 4Koma format support). Despite that, in case you create a PR or report any issues I'll review it without any problems tough. Happy holidays! - Atte: KL (a.k.a KristanLaimon 🦊)
 
 <a id="what-this-plugin-does"></a>
 
@@ -83,6 +85,7 @@ Panels+ is a KOReader plugin that improves manga and comic reading by replacing 
 
 - Zoom-friendly screenshot support while reading panels.
 - Open panels with a long press or, if you prefer, a two-finger tap.
+- Magnify a region inside an open panel by placing two fingers at opposite corners and moving them to adjust the selection. Release to show the bubble; double-tap to show or dismiss it. Two-finger gestures inside the panel are reserved for the magnifier while it is enabled.
 - Panels finding on dark-background pages.
 - Animated panel transitions (or even page transitions, optional).
 - Configurable reading order, progress, OCR language, navigation, and crop, transitions & more.
@@ -180,6 +183,10 @@ Panels+ is structured for installation via KOReader package and plugin managers:
 
 ### 🛠️ Manual Installation
 
+> Do you speak spanish? You can follow [this tutorial](https://www.youtube.com/watch?v=BPFUIC3gU6Q) thanks to the KOReader community!
+
+> Hablas español? Puedes seguir [este tutorial](https://www.youtube.com/watch?v=BPFUIC3gU6Q) gracias a la comunidad de KOReader!
+
 1. Open the [latest release](https://github.com/KristanLaimon/PanelsPlus/releases/latest) and download **one** ZIP file:
 
    | If you chose… | Download | Extracted folder |
@@ -215,6 +222,15 @@ The final path should look like this:
 ## ⚙️ Configuration & Usage
 
 Configuration is as easy as just using the plugin itself!
+
+In an open panel, tap the center to show controls, then select **More config… →
+Zoom settings → Zooming mode → Magnifier**. Magnifier is off by default. Once
+selected, its button appears with the panel controls: tap it to toggle the
+magnifier, or hold it to change its position, size and zoom levels. The button
+settings are also available in **Zoom settings**. Select a provider under
+**More config… → Meguru/Magnifier Config**. **Smart** uses the Magnifier plugin
+when both it and Meguru are available; otherwise Panels+ draws the bubble.
+**Meguru** also falls back to Panels+ if either plugin is unavailable.
 
 <table>
   <tr>

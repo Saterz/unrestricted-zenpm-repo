@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1","assets":[{"name":"shelfmark.koplugin-v0.1.1.zip","url":"https://github.com/SyntaxSorcerer7/shelfmark.koplugin/releases/download/v0.1.1/shelfmark.koplugin-v0.1.1.zip","size":28004,"digest":"sha256:ff3400bdbdfd3eef51b81b26c532f42abdb6a72a94d9b53edd28a4b9c3a63e5c"}],"name":"Shelfmark for KOReader v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"shelfmark.koplugin-v0.1.0.zip","url":"https://github.com/SyntaxSorcerer7/shelfmark.koplugin/releases/download/v0.1.0/shelfmark.koplugin-v0.1.0.zip","size":27668,"digest":"sha256:e77b1f2d7e9b40cd0ef8f3c08816accc6c3bf4102d51a825169403601cd4ab9f"}],"name":"Shelfmark for KOReader v0.1.0"}]
+}

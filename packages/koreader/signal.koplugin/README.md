@@ -17,6 +17,9 @@ under *Linked devices*.
 4. Open **Tools (wrench) → Signal → Open Signal**. You can also put it on a
    gesture: *Gesture manager → General → Open Signal*.
 
+To update later, use **Tools → Signal → Check for updates** (in versions after
+v0.2).
+
 ## Link
 
 1. On your phone open Signal → tap your profile picture → **Linked devices** →
@@ -39,12 +42,19 @@ The device name shown on the phone is "Kindle (KOReader)"; change it in
   folder (books and documents can be opened straight away). Hold any message
   for **Reply**, **React**, **Copy text**, **Edit** (your own, within 24 h),
   **Delete** (on the Kindle, or for everyone) and **Details**.
-- **Writing**: *Write* opens the keyboard. Kindle fonts can't draw emoji, so
-  they appear as names like `:thumbsup:`; typing `:name:` sends the real emoji
-  (the ☺ button inserts common ones).
+- **Emoji** are shown as pictures (as names, like `:thumbsup:`, if you turn that
+  off in the settings). To write one, type its `:name:` or use the ☺ button; it's
+  sent as the real emoji.
 - **Delivery ticks**: ◷ sending, ✓ sent, ✓✓ delivered, ✓✓ read, ⚠ not sent
   (tap to retry).
 - **Notifications** appear briefly while you read. Muted chats stay quiet.
+- **Typing**: "… is typing" appears under the chat's name, and others see when
+  you type (unless typing indicators are off in Signal's privacy settings).
+- **Color**: on color devices, photos and stickers are in color and the messages
+  you send are blue, unless you turn
+  off KOReader's own color rendering setting. The Kindle Colorsoft needs a
+  KOReader nightly from 18 October 2026 or later (or a stable release after
+  v2026.07.2); older versions can't use its color refresh modes.
 - **Disappearing messages** are honoured: they are deleted from the Kindle when
   their timer runs out.
 - **New chat** lists your contacts, or finds someone by phone number or Signal
@@ -56,8 +66,11 @@ The device name shown on the phone is "Kindle (KOReader)"; change it in
 |---|---|
 | Stay connected while reading | On by default. Keeps the helper running so messages and notifications arrive while you read. Turn it off to save battery; Signal then only connects while it's open. |
 | Notifications / message text | Pop‑ups, and whether they show the message text. |
-| Show photos in chats | Downloads photos (up to 8 MB) and shows them inline. |
+| Show photos in chats | Downloads photos (up to 8 MB) and shows them inline, in color on color screens. |
 | Text size | Message text size. |
+| Show emoji as pictures | On by default. |
+| Quick reactions | The reactions offered first when you react to a message (up to 12, by emoji name). |
+| Check for updates | Installs the latest release from GitHub and restarts KOReader. Your link and messages are kept. |
 | Advanced | Helper log, restart, reconnect, device name, helper on another computer. |
 | Unlink this Kindle | Removes the Kindle from your account and deletes its data. |
 
@@ -97,6 +110,10 @@ The Kindle then only needs Wi‑Fi while Signal is open.
 ## License
 
 AGPL-3.0, like KOReader, signalmeow (mautrix-signal) and libsignal.
+
+The emoji pictures are Google's [Noto Emoji](https://github.com/googlefonts/noto-emoji),
+under the SIL Open Font License (in `emoji/LICENSE`); its flags are in the public
+domain.
 
 ## Building and releasing
 

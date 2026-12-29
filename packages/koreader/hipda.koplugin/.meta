@@ -1,0 +1,23 @@
+# Hipda plugin for KOReader
+# https://github.com/asuplive/hipda.koplugin
+# zenpm:auto-scraped
+id=hipda
+name=Hipda
+version=1.0.15
+description=KOReader plugin for HiPDA (4D4Y) forum: login, browse boards, download threads to EPUB
+author=asuplive
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/asuplive/hipda.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-11-30T08:48:03Z
+readme_url=packages/koreader/hipda.koplugin/README.md
+readme_hash=9c0523df0434a051f91fe4ecac0eeeadc4cc2b6a
+release_notes_url=packages/koreader/hipda.koplugin/RELEASE_NOTES.md
+release_notes_hash=14593f20160e5e17d599eb15e6a837787072df4c093b6865c103b0d6c1111875
+releases=[{"tag_name":"v1.0.15","assets":[{"name":"hipda.koplugin_v1.0.15.zip","url":"https://github.com/asuplive/hipda.koplugin/releases/download/v1.0.15/hipda.koplugin_v1.0.15.zip","size":164549,"digest":"sha256:d4e7ebe84ff8bfd81644509b95ad5e4241026a567c47414f60a4c93b71396f6a"}],"name":"hipda.koplugin v1.0.15"},{"tag_name":"v1.0.14","assets":[{"name":"hipda.koplugin_v1.0.14.zip","url":"https://github.com/asuplive/hipda.koplugin/releases/download/v1.0.14/hipda.koplugin_v1.0.14.zip","size":160130,"digest":"sha256:995719bf4056e98144e94fb63234c67e53992e3283278720d5d6e9cac885200c"}],"name":"hipda.koplugin v1.0.14"}]
+source_type=release
+source_asset=hipda.koplugin_v1.0.15.zip
+size=164549

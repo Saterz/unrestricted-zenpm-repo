@@ -1,0 +1,23 @@
+# Tictactoe plugin for KOReader
+# https://github.com/ko-toolbox/tictactoe.koplugin
+# zenpm:auto-scraped
+id=tictactoe
+name=Tictactoe
+version=0.1.0
+description=KOReader plugin: tictactoe
+author=ko-toolbox
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/ko-toolbox/tictactoe.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T09:45:13Z
+readme_url=packages/koreader/tictactoe.koplugin/README.md
+readme_hash=4aa24d1f2bac013b6cdec9765093441678978ad7
+release_notes_url=packages/koreader/tictactoe.koplugin/RELEASE_NOTES.md
+release_notes_hash=8b4db544194c57fd3a37c1f237072724c9d191a611144af4e3b1a5a71dc6f5f0
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"tictactoe.koplugin.zip","url":"https://github.com/ko-toolbox/tictactoe.koplugin/releases/download/v0.1.0/tictactoe.koplugin.zip","size":209266,"digest":"sha256:0a3ba7e0a1af2146579838fd74ee44e086051450c062c7e01f06943af5547228"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=tictactoe.koplugin.zip
+size=209266

@@ -1,3 +1,41 @@
+# v0.3.2 · 2026-12-24
+
+## Smart Webtoon Scroll v0.3.2
+
+### New
+- **Crop empty sides of single panels** (on by default): when one whole panel is on screen, it is enlarged by up to 18%.
+- Visual debug shows the crop box and zoom, or why no crop was applied.
+- New setting menu 
+- Added preset menu 
+
+### Notes
+- Works on white or black backgrounds. No crop when Fit-to-Height is in use or another panel is visible.
+
+### Install
+Extract the zip into KOReader's `plugins` folder, replace the old `smartwebtoonscroll.koplugin`, then restart KOReader.
+
+# v0.3.1 · 2026-12-24
+
+Smart Webtoon Scroll v0.3.1
+Fixed
+Panels no longer lose a thin strip at the top (balloon tips, hair and other fine details were treated as blank space).
+Improved
+Previous returns to the exact screen you came from, including Fit-to-Height.
+New
+Visual debug (off by default): shows the separators found, where the next jump lands and whether Fit was applied.
+Top margin (px) setting, default 3.
+Notes
+Blank-area analysis now checks every column, so it may be slightly slower.
+Pages with noisy or speckled backgrounds may yield fewer separators.
+Install
+
+Extract the zip into KOReader's plugins folder, replace the old smartwebtoonscroll.koplugin, then restart KOReader.
+
+# v0.3 · 2026-12-23
+
+Improved the search for interruptions and added a jump-to option.
+Enhanced the "back" page functionality by remembering previous positions.
+
 # v0.2.7.24 · 2026-09-30
 
 Smart Webtoon Scroll v0.2.7.24
@@ -54,7 +92,3 @@ Reading flow
 Previous chapter ← Smart Webtoon Scroll → Next chapter
 Chapter navigation now behaves much more like one continuous webtoon, even when the content is split across multiple CBZ files.
 Recommended upgrade from v0.2.7.10.
-
-# v0.2.7.10 · 2026-09-25
-
-Release v0.2.7.10

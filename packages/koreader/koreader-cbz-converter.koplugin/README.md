@@ -1,26 +1,50 @@
+<div align="center">
+
+<img src="docs/icon.svg" width="112" alt="">
+
 # CBZ converter for KOReader
 
-*Deutsch: [README.de.md](README.de.md)*
+**Turn your comics and PDFs into CBZ, right on your e-reader.**<br>
+No computer needed.
 
-<!-- lang-note -->
-*Works in **English and German**: menus and texts follow KOReader's language. A German description is at the bottom of this page.*
+![KOReader plugin](https://img.shields.io/badge/KOReader-plugin-2f6f4f) ![Version](https://img.shields.io/github/v/release/Akrota/koreader-cbz-converter?label=version&color=1f6feb) ![Downloads](https://img.shields.io/github/downloads/Akrota/koreader-cbz-converter/total?label=downloads&color=2ea043) ![License](https://img.shields.io/badge/license-MIT-8b949e)
 
-A KOReader plugin that converts **CBR, CB7, CBT, PDF, EPUB (also KEPUB), MOBI, AZW and AZW3** to **CBZ** directly on your e-reader. No computer is needed. The CBZ is saved next to the original, and the original is kept.
+<a href="https://github.com/Akrota/koreader-cbz-converter/releases/latest/download/cbzconverter.koplugin.zip"><img src="docs/download.svg" height="46" alt="Download the ZIP"></a>
 
-**Bonus:** the same converter is also available for [Windows and Mac](#bonus-windows-and-mac), for converting whole collections on a computer.
+[**Install**](#install) · [**Report a problem**](../../issues) · [**Deutsch**](README.de.md)
 
-## Screenshots
+</div>
 
-*The screenshots show the English interface; in a German KOReader the texts are German.*
+---
+
+## What it does
+
+- **Many formats.** CBR, CB7, CBT, PDF, EPUB (also KEPUB), MOBI, AZW and AZW3, without copy protection.
+- **One file or a whole folder.** Long-press a file, or convert everything in a folder including subfolders.
+- **Your originals are safe.** The CBZ is saved next to the original. Nothing is deleted unless you say so.
+- **Also for Windows and Mac.** The [bonus converter](#bonus-windows-and-mac) handles whole collections on a computer.
+- **English and German:** the plugin follows KOReader's language.
+
+<div align="center">
 
 <table>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Tools menu: CBZ converter"><br><sub>Tools menu: CBZ converter</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/file-dialog.png" width="260" alt="Long-press on a file: Convert to CBZ"><br><sub>Long-press on a file: Convert to CBZ</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/confirm-folder.png" width="260" alt="Confirmation for several files"><br><sub>Confirmation for several files</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/progress.png" width="260" alt="Status line while converting"><br><sub>Status line while converting</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/summary.png" width="260" alt="Summary and the question about the original files"><br><sub>Summary and the question about the original files</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/how-it-works.png" width="260" alt="Help text"><br><sub>Help text</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/file-dialog.png" width="260" alt="Long-press on a file: Convert to CBZ"><br><sub>Long-press on a file: Convert to CBZ</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/progress.png" width="260" alt="Status line while converting"><br><sub>Status line while converting</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/summary.png" width="260" alt="Summary and the question about the original files"><br><sub>Summary and the question about the original files</sub></td></tr>
 </table>
 
-## Installation
+</div>
 
-1. Download the ZIP from [Releases](../../releases) and unpack it, or download this repository.
+<details>
+<summary><b>More screenshots</b></summary>
+
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Tools menu: CBZ converter"><br><sub>Tools menu: CBZ converter</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/confirm-folder.png" width="260" alt="Confirmation for several files"><br><sub>Confirmation for several files</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/how-it-works.png" width="260" alt="Help text"><br><sub>Help text</sub></td></tr>
+</table>
+
+</details>
+
+## Install
+
+1. [**Download the ZIP**](https://github.com/Akrota/koreader-cbz-converter/releases/latest/download/cbzconverter.koplugin.zip) and unpack it. Older versions are under [Releases](../../releases).
 2. Copy the folder **`cbzconverter.koplugin`** to KOReader's `plugins` folder. On a Kobo, that is `.adds/koreader/plugins/`. The `.adds` folder is hidden: on a Mac press `Cmd + Shift + .` in Finder, on Windows turn on "Hidden items".
 3. Restart KOReader.
 
@@ -35,19 +59,6 @@ When updating, replace the whole `cbzconverter.koplugin` folder, not single file
 - If the CBZ already exists, the file is skipped. A summary (converted / skipped / failed) is shown at the end.
 - **Language:** German or English, depending on KOReader's language. Any other language falls back to English.
 
-## How it works
-
-- **CBR, CB7, CBT:** the images are unpacked, sorted naturally (1, 2, 10 instead of 1, 10, 2) and packed unchanged into a CBZ. KOReader ships with libarchive, so no extra program is needed.
-- **EPUB:** the reading order comes from the EPUB itself. If the plugin can't find it, it sorts by file name and tells you.
-- **MOBI, AZW, AZW3** (only without copy protection): the page images are taken in reading order and packed unchanged. The mixed MOBI+KF8 format isn't supported yet.
-- **PDF:** each page is rendered by KOReader as a **JPG at 1680 px height** (the screen height of the Kobo Libra Colour) with quality 90. The plugin uses the height so that single pages and double-page spreads are equally sharp. Low-resolution PDFs are **not upscaled**: the plugin reads the size of the full-page images in the PDF and renders at most at that height. Rendering takes a few seconds per page. `PDF_HEIGHT` and `PDF_QUALITY` at the top of `cbz_converter.lua` can be lowered if memory runs short.
-
-## Limits
-
-- It only works with DRM-free files.
-- Very large PDFs (100+ pages) take a long time, so keep an eye on the battery.
-- Very large single images can run out of memory. You then get an error instead of a CBZ.
-
 ## Bonus: Windows and Mac
 
 [`extras/`](extras) contains the same converter for computers, with the same rules (1680 px, no upscaling, CBR/EPUB repacked unchanged):
@@ -59,9 +70,46 @@ When updating, replace the whole `cbzconverter.koplugin` folder, not single file
 
 Optional helper programs: [7-Zip](https://www.7-zip.org/) and [Poppler](https://github.com/oschwartz10612/poppler-windows/releases) on Windows, and `brew install poppler sevenzip` on a Mac. They aren't part of this repository.
 
-## Test files
+<details>
+<summary><b>How it works</b></summary>
+
+- **CBR, CB7, CBT:** the images are unpacked, sorted naturally (1, 2, 10 instead of 1, 10, 2) and packed unchanged into a CBZ. KOReader ships with libarchive, so no extra program is needed.
+- **EPUB:** the reading order comes from the EPUB itself. If the plugin can't find it, it sorts by file name and tells you.
+- **MOBI, AZW, AZW3** (only without copy protection): the page images are taken in reading order and packed unchanged. The mixed MOBI+KF8 format isn't supported yet.
+- **PDF:** each page is rendered by KOReader as a **JPG at 1680 px height** (the screen height of the Kobo Libra Colour) with quality 90. The plugin uses the height so that single pages and double-page spreads are equally sharp. Low-resolution PDFs are **not upscaled**: the plugin reads the size of the full-page images in the PDF and renders at most at that height. Rendering takes a few seconds per page. `PDF_HEIGHT` and `PDF_QUALITY` at the top of `cbz_converter.lua` can be lowered if memory runs short.
+
+</details>
+
+<details>
+<summary><b>Limits</b></summary>
+
+- It only works with DRM-free files.
+- Very large PDFs (100+ pages) take a long time, so keep an eye on the battery.
+- Very large single images can run out of memory. You then get an error instead of a CBZ.
+
+</details>
+
+<details>
+<summary><b>Test files</b></summary>
 
 [`testfiles/`](testfiles) contains a self-made 12-page test comic in every supported format, with no third-party content.
+
+</details>
+
+## More KOReader plugins
+
+<table>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-display"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-display/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-display"><b>Comic Display</b></a><br>Refresh against ghosting, dark borders and a clock for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-levels"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-levels/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-levels"><b>Levels / Tonwerte</b></a><br>Tone curve for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-panel-zoom/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><b>Comic Panel Zoom</b></a><br>Panel-by-panel view (fork of JorgeTheFox's plugin)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-dual-page/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><b>Comic Dual Page</b></a><br>Double pages with detection (fork of KORComic)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-folder-to-series"><img src="https://raw.githubusercontent.com/Akrota/koreader-folder-to-series/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-folder-to-series"><b>Folder to series</b></a><br>Comic folders to series with volume numbers</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-drive-library"><img src="https://raw.githubusercontent.com/Akrota/koreader-drive-library/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-drive-library"><b>Drive Library</b></a><br>Google Drive as a cloud library</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-story-recall"><img src="https://raw.githubusercontent.com/Akrota/koreader-story-recall/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-story-recall"><b>Story Recall</b></a><br>Spoiler-free AI recap for books</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><img src="https://raw.githubusercontent.com/Akrota/koreader-guitar-tab-reader/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><b>Guitar Tab Reader</b></a><br>Guitar tabs and chords for e-ink</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><img src="https://raw.githubusercontent.com/Akrota/koreader-wifi-while-charging/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><b>Wi-Fi while charging</b></a><br>Keep Wi-Fi on while charging</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><img src="https://raw.githubusercontent.com/Akrota/koreader-zen-page-browser-gesture/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><b>Zen page browser gesture</b></a><br>Gesture for the ZenOS page browser</td></tr>
+</table>
 
 ## Tested on
 
@@ -75,31 +123,18 @@ The code was written entirely by **Claude**, an AI by Anthropic: the plugin and 
 
 There is no warranty and no guaranteed support. Bug reports are welcome as [issues](../../issues). Please attach `crash.log` from the KOReader folder.
 
-## More plugins
-
-- [Comic Display](https://github.com/Akrota/koreader-comic-display): Refresh against ghosting, dark borders and a clock for comics
-- [Levels / Tonwerte](https://github.com/Akrota/koreader-comic-levels): Tone curve for comics
-- [Comic Panel Zoom](https://github.com/Akrota/koreader-comic-panel-zoom): Panel-by-panel view (fork of JorgeTheFox's plugin)
-- [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): Double pages with detection (fork of KORComic)
-- [Folder to series](https://github.com/Akrota/koreader-folder-to-series): Comic folders to series with volume numbers
-- [Drive Library](https://github.com/Akrota/koreader-drive-library): Google Drive as a cloud library
-- [Story Recall](https://github.com/Akrota/koreader-story-recall): Spoiler-free AI recap for books
-- [Guitar Tab Reader](https://github.com/Akrota/koreader-guitar-tab-reader): Guitar tabs and chords for e-ink
-- [Wi-Fi while charging](https://github.com/Akrota/koreader-wifi-while-charging): Keep Wi-Fi on while charging
-- [Zen page browser gesture](https://github.com/Akrota/koreader-zen-page-browser-gesture): Gesture for the ZenOS page browser
-
 ## License
 
 [MIT](LICENSE). 7-Zip and Poppler are separate programs with their own licenses.
 
 ---
 
-## Deutsch (Kurzbeschreibung)
+<details>
+<summary><b>Deutsche Beschreibung</b></summary>
 
 Ein KOReader-Plugin, das **CBR, CB7, CBT, PDF, EPUB (auch KEPUB), MOBI, AZW und AZW3** direkt auf dem E-Reader in **CBZ** umwandelt. Ein Computer ist nicht nötig. Die CBZ landet neben dem Original, das Original bleibt erhalten.
 
-**Bonus:** Denselben Konverter gibt es auch für [Windows und Mac](#bonus-windows-und-mac), um ganze Sammlungen am Rechner umzuwandeln.
-
+**Bonus:** Denselben Konverter gibt es auch für [Windows und Mac](README.de.md#bonus-windows-und-mac), um ganze Sammlungen am Rechner umzuwandeln.
 
 ### Benutzen
 
@@ -111,3 +146,5 @@ Ein KOReader-Plugin, das **CBR, CB7, CBT, PDF, EPUB (auch KEPUB), MOBI, AZW und 
 - **Sprache:** Deutsch oder Englisch, je nach KOReader-Sprache. Bei allen anderen Sprachen erscheint Englisch.
 
 Die ausführliche deutsche Anleitung steht in der [README.de.md](README.de.md).
+
+</details>

@@ -1,3 +1,18 @@
+# v0.5.2 · 2026-12-22
+
+
+### Fixed
+- **`/review/edit/`:** parse shelf, rating, and reading sessions from the RSC stream (`goodreads_review_page.lua`.
+  **Date finished** uses the page’s `Next-Action` submit when the old Rails form is gone; no more “session count unknown” / skipped dates on Read.
+- CSRF fetch tries **`/review/list`** before other pages; WAF on one URL does not abort until all candidates are tried.
+- Cache CSRF from **`/review/edit/{id}`** when refreshing remote shelf state.
+
+# v0.5.1 · 2026-12-20
+
+## Version 0.5.1
+
+See [CHANGELOG.md](CHANGELOG.md) for details.
+
 # v0.5.0 · 2026-11-01
 
 
@@ -47,32 +62,3 @@
 - AWS WAF **HTTP 202** (`x-amzn-waf-action: challenge`) is no longer shown as
   “Network error: 202”. The plugin asks to refresh cookies, including
   `aws-waf-token`, the same way as an expired session.
-
-# v0.3.0 · 2026-09-01
-
-
-### Fixed
-- Stale CSRF: cookie rotation now drops the cached token, and a POST that
-  returns **404** (Goodreads’ usual response for a dead authenticity_token)
-  retries once after `GET /`. Failed progress posts are throttled so they
-  do not fire on every page turn.
-
-# v0.2.0 · 2026-08-28
-
-
-### Added
-- Menu item **Update progress: N%** (and a gesture) to post the current percent
-  to Goodreads on demand. Independent of auto-tracking and of **Sync reading
-  progress**. Want to read is switched to Currently reading; Finished / DNF /
-  ~100% still go through Change status.
-
-### Fixed
-- Switching to a custom exclusive shelf (e.g. Paused) no longer leaves a
-  leftover Finished/DNF/`-2` in sidecar `status`. Lua omits `status = nil`;
-  the write now UNSETs it. Update progress trusts `shelf` when it is set.
-- Auto-track sets **Currently reading** as soon as the book is linked (and on
-  the first pages). It no longer waits for 1% progress, so a
-  new book is not left unshelved after autolink.
-- After Kobo resume, do not show a blocking “no network” dialog while Wi-Fi
-  is up but DHCP has not finished. Background sync waits for a real
-  connection and retries once; a leftover network error is a 3s toast.

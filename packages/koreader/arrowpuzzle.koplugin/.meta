@@ -1,0 +1,23 @@
+# Arrowpuzzle plugin for KOReader
+# https://github.com/mtalhaqadir779/arrowpuzzle.koplugin
+# zenpm:auto-scraped
+id=arrowpuzzle
+name=Arrowpuzzle
+version=1.0.0
+description=Arrow puzzle for KOReader: a tap-only, animation-free puzzle game for e-ink readers
+author=mtalhaqadir779
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/mtalhaqadir779/arrowpuzzle.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-25T18:15:18Z
+readme_url=packages/koreader/arrowpuzzle.koplugin/README.md
+readme_hash=f47b3011cc8994207819341ef3bba3b5fcb04b4a
+release_notes_url=packages/koreader/arrowpuzzle.koplugin/RELEASE_NOTES.md
+release_notes_hash=26932d052e1aac0fd705f31fdb36c40d480720450bb698a99773975f067f0991
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"arrowpuzzle.koplugin.zip","url":"https://github.com/mtalhaqadir779/arrowpuzzle.koplugin/releases/download/v1.0.0/arrowpuzzle.koplugin.zip","size":19778,"digest":"sha256:a316d87eaea572705d790dfb521382e49c5c375998b084af0edc5f99b7189832"}],"name":"Arrow puzzle 1.0.0"}]
+source_type=release
+source_asset=arrowpuzzle.koplugin.zip
+size=19778

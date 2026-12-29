@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.1","assets":[{"name":"tomatodo.koplugin.zip","url":"https://github.com/Estela-Zelin84/tomatodo.koplugin/releases/download/v1.1.1/tomatodo.koplugin.zip","size":24882,"digest":"sha256:fbb62303548870341ce2978aec1656e16bb9937b7e57e72c59d62a1ddc2dc59c"}],"name":"v1.1.1 bug修复"},{"tag_name":"v1.0","assets":[{"name":"tomatodo.koplugin.zip","url":"https://github.com/Estela-Zelin84/tomatodo.koplugin/releases/download/v1.0/tomatodo.koplugin.zip","size":16941,"digest":"sha256:57e0e0b30e731f4b5d555fc55c6ec761c7cdabb901239b1679f70f66ce2bc37f"}],"name":"v1.0 首个正式版","prerelease":true}]
+}

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"rolling","assets":[{"name":"score.koplugin.zip","url":"https://github.com/jperon/score.koplugin/releases/download/rolling/score.koplugin.zip","size":22083302,"digest":"sha256:8bad639c452ae1f9420138b24d646faf95c11e1a44ce8a74f8d70fecb4210162"}],"name":"Score viewer rolling (0ec2734f47ae9da3bd7b99b1df888f44647f066c)","prerelease":true}]
+}

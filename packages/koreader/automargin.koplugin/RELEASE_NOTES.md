@@ -1,3 +1,15 @@
+# v1.1.0 · 2026-12-10
+
+**New: Fit margins to current page**
+
+A new menu button that will let you manually fit margins relative to a specific page in a book to handle edge cases when auto-fit selects the wrong margins. It works best on a page full of regular text.
+
+**Changed: top/bottom alignment uses KOReader's side margins**
+
+Top/bottom alignment now follows KOReader's own side margin settings instead of AutoMargin working that out separately. This also slightly improves the performance of the plugin.
+
+**Full changelog**: https://github.com/vishnumad/automargin.koplugin/compare/v1.0.0...v1.1.0
+
 # v1.0.0 · 2026-11-27
 
 - Release v1.0.0

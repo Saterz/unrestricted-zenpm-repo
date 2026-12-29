@@ -1,0 +1,27 @@
+# Kobo Libra 2 Charge Limit plugin for KOReader
+# https://github.com/JorisOvermeer/kobo-libra-2-charge-limit
+# zenpm:auto-scraped
+id=kobo-libra-2-charge-limit
+name=Kobo Libra 2 Charge Limit
+version=2.4.0
+description=Vibe coded charge limiter for the Kobo Libra 2 with KOReader plugin
+author=JorisOvermeer
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/JorisOvermeer/kobo-libra-2-charge-limit
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-27T13:17:08Z
+prerelease_version=2.2.0
+prerelease_published_at=2026-12-25T08:20:14Z
+readme_url=packages/koreader/kobo-libra-2-charge-limit.koplugin/README.md
+readme_hash=5181c219366087748d8e18665f0d58732022557f
+release_notes_url=packages/koreader/kobo-libra-2-charge-limit.koplugin/RELEASE_NOTES.md
+release_notes_hash=adfb4252d000d5a62ff880b0fc25103a3fdb0797666ebef9780ebb525d9a7a62
+prerelease_notes_url=packages/koreader/kobo-libra-2-charge-limit.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=35d9694c01fdcac516f190270a45c7af43e6cff32bc077cf677035438410cfa1
+releases=[{"tag_name":"v2.4.0","assets":[{"name":"libracharge.koplugin.zip","url":"https://github.com/JorisOvermeer/kobo-libra-2-charge-limit/releases/download/v2.4.0/libracharge.koplugin.zip","size":3024,"digest":"sha256:1f87cd4d16ab91702d7f6e942dfc14dd85e4a6ac1d74ac6f30c5e2d172147fce"}],"name":"Kobo Libra 2 Charge Limit v2.4.0"},{"tag_name":"v2.3.1","assets":[{"name":"libracharge.koplugin.zip","url":"https://github.com/JorisOvermeer/kobo-libra-2-charge-limit/releases/download/v2.3.1/libracharge.koplugin.zip","size":3024,"digest":"sha256:1f87cd4d16ab91702d7f6e942dfc14dd85e4a6ac1d74ac6f30c5e2d172147fce"}],"name":"Kobo Libra 2 Charge Limit v2.3.1"},{"tag_name":"v2.2.0","assets":[{"name":"libracharge.koplugin.zip","url":"https://github.com/JorisOvermeer/kobo-libra-2-charge-limit/releases/download/v2.2.0/libracharge.koplugin.zip","size":2044,"digest":"sha256:b140b22677c91bb9da11a4db7832fd9eba3d0868a4df7a532718864506f82ad3"}],"name":"Kobo Libra 2 Charge Limit v2.2.0","prerelease":true}]
+source_type=release
+source_asset=libracharge.koplugin.zip
+size=3024

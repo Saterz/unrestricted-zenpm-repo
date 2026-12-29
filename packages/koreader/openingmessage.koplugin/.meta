@@ -1,0 +1,23 @@
+# Openingmessage plugin for KOReader
+# https://github.com/cschlicht/openingmessage.koplugin
+# zenpm:auto-scraped
+id=openingmessage
+name=Openingmessage
+version=1.0.0
+description=Customize or hide KOReader's 'Opening file…' popup.
+author=cschlicht
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/cschlicht/openingmessage.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-09T03:28:39Z
+readme_url=packages/koreader/openingmessage.koplugin/README.md
+readme_hash=201005b06c607ffc5669cb96f45f58dd21ee4152
+release_notes_url=packages/koreader/openingmessage.koplugin/RELEASE_NOTES.md
+release_notes_hash=a79e10c459d4d49e411a22259274c728b9f9a3d1d1be6556e55fd8fda8b3e4ef
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"openingmessage.koplugin.zip","url":"https://github.com/cschlicht/openingmessage.koplugin/releases/download/v1.0.0/openingmessage.koplugin.zip","size":7890,"digest":"sha256:2fe126d8d561e7204555a553bb6defd4ab244b781d17886147fc95e89432f99e"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=openingmessage.koplugin.zip
+size=7890

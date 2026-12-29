@@ -1,0 +1,23 @@
+# Wallabag Highlights plugin for KOReader
+# https://github.com/agentoprimus/wallabag-highlights.koplugin
+# zenpm:auto-scraped
+id=wallabag-highlights
+name=Wallabag Highlights
+version=0.1.1
+description=KOReader plugin: send the highlights and notes you make in Wallabag articles back to Wallabag
+author=agentoprimus
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/agentoprimus/wallabag-highlights.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-22T15:02:31Z
+readme_url=packages/koreader/wallabag-highlights.koplugin/README.md
+readme_hash=cd94df404f7207b5c42a2be597b4be0c8f14bb62
+release_notes_url=packages/koreader/wallabag-highlights.koplugin/RELEASE_NOTES.md
+release_notes_hash=3f9048a76bdf029be94611784aefc5c3d7565e4a524c99b074a0a6449cec31c1
+releases=[{"tag_name":"0.1.1","assets":[{"name":"provider-wallabaghighlights.koplugin.zip","url":"https://github.com/agentoprimus/wallabag-highlights.koplugin/releases/download/0.1.1/provider-wallabaghighlights.koplugin.zip","size":9464,"digest":"sha256:3a0da0d4c7e80f075e6c10bcdd107197f883b2d3796f12c4fd5ba4dad87644cc"}],"name":"0.1.1"},{"tag_name":"0.1.0","assets":[{"name":"provider-wallabaghighlights.koplugin.zip","url":"https://github.com/agentoprimus/wallabag-highlights.koplugin/releases/download/0.1.0/provider-wallabaghighlights.koplugin.zip","size":9348,"digest":"sha256:31de32a065d082ac916104ae376bc1e61b2f8e0ccc0149847156008f25179a43"}],"name":"0.1.0"}]
+source_type=release
+source_asset=provider-wallabaghighlights.koplugin.zip
+size=9464

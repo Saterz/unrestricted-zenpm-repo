@@ -1,24 +1,43 @@
+<div align="center">
+
+<img src="docs/icon.svg" width="112" alt="">
+
 # Folder to Series for KOReader
 
-*Deutsch: [README.de.md](README.de.md)*
+**Turn comic folders into series with volume numbers.**<br>
+One stack per series instead of a pile of folders.
 
-<!-- lang-note -->
-*Works in **English and German**: menus and texts follow KOReader's language. A German description is at the bottom of this page.*
+![KOReader plugin](https://img.shields.io/badge/KOReader-plugin-2f6f4f) ![Version](https://img.shields.io/github/v/release/Akrota/koreader-folder-to-series?label=version&color=1f6feb) ![Downloads](https://img.shields.io/github/downloads/Akrota/koreader-folder-to-series/total?label=downloads&color=2ea043) ![License](https://img.shields.io/badge/license-MIT-8b949e)
 
-A KOReader plugin that turns comic folders into **series with volume numbers**. If your comics lie in folders like `Akira/Akira 01.cbz`, this sets series and number for each comic, moves the comics one level up and removes the empty folder. Libraries that show series as stacks (like ZenOS) then show one stack per series instead of a folder.
+<a href="https://github.com/Akrota/koreader-folder-to-series/releases/latest/download/ordnerzureihe.koplugin.zip"><img src="docs/download.svg" height="46" alt="Download the ZIP"></a>
 
-**Status: prototype / beta.** It moves and deletes files. Read "Important" first and try it on a small folder.
+[**Install**](#install) · [**Report a problem**](../../issues) · [**Deutsch**](README.de.md)
 
-## Screenshots
+</div>
 
-*The screenshots show the English interface; in a German KOReader the texts are German.*
+---
+
+> **Status: prototype / beta.** It moves and deletes files. Read "Important" first and try it on a small folder.
+
+## What it does
+
+- **Sorts itself.** The folder name becomes the series, the volume number comes from the file name.
+- **Tidies up.** Comics move one level up and the empty folder is removed.
+- **Also for loose comics.** Finds the series in mixed folders.
+- **Preview first.** You see what will happen, and nothing happens without your tap.
+- **Keeps your place.** Reading position and notes move along.
+- **English and German:** the plugin follows KOReader's language.
+
+<div align="center">
 
 <table>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Tools menu entries for the open folder"><br><sub>Tools menu entries for the open folder</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/folder-dialog.png" width="260" alt="Long-press dialog on a folder with the added buttons"><br><sub>Long-press dialog on a folder with the added buttons</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/preview.png" width="260" alt="Preview before combining a folder as a series"><br><sub>Preview before combining a folder as a series</sub></td></tr>
-<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/preview-subfolders.png" width="260" alt="Preview for combining several subfolders"><br><sub>Preview for combining several subfolders</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/preview-loose.png" width="260" alt="Series found among loose comics"><br><sub>Series found among loose comics</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/how-it-works.png" width="260" alt="Help text"><br><sub>Help text</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/folder-dialog.png" width="260" alt="Long-press dialog on a folder with the added buttons"><br><sub>Long-press dialog on a folder with the added buttons</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/preview.png" width="260" alt="Preview before combining a folder as a series"><br><sub>Preview before combining a folder as a series</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/menu.png" width="260" alt="Tools menu entries for the open folder"><br><sub>Tools menu entries for the open folder</sub></td></tr>
 </table>
 
-## Features
+</div>
+
+<details>
+<summary><b>All features in detail</b></summary>
 
 - **Combine as series:** the folder name becomes the series, the volume number comes from the file name (`#22`, `Vol. 105`, `Band 7`, `v01`, `Volume 2` and so on). Brackets such as years are skipped.
 - **Combine subfolders as series:** for a parent folder like `comics`: every subfolder becomes its own series. Folders whose file names look like different titles (not one series) are skipped as collections.
@@ -28,6 +47,17 @@ A KOReader plugin that turns comic folders into **series with volume numbers**. 
 - **Existing series are respected:** comics that already have a series are skipped. If a series already exists (for example "Batman"), it is extended with the same spelling.
 - Reading position, notes and the library entry move along with each comic.
 - Menus and texts are in German or English, following KOReader's language.
+
+</details>
+
+<details>
+<summary><b>More screenshots</b></summary>
+
+<table>
+<tr><td align="center" valign="top" width="33%"><img src="docs/screenshots/preview-subfolders.png" width="260" alt="Preview for combining several subfolders"><br><sub>Preview for combining several subfolders</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/preview-loose.png" width="260" alt="Series found among loose comics"><br><sub>Series found among loose comics</sub></td><td align="center" valign="top" width="33%"><img src="docs/screenshots/how-it-works.png" width="260" alt="Help text"><br><sub>Help text</sub></td></tr>
+</table>
+
+</details>
 
 ## Important
 
@@ -39,9 +69,9 @@ A KOReader plugin that turns comic folders into **series with volume numbers**. 
 - The series is stored like KOReader's "Book information" edit (custom metadata). The original comic files are not changed.
 - Try it on a copy or a small folder first. There is no undo.
 
-## Installation
+## Install
 
-1. Download the ZIP from [Releases](../../releases) and unpack it, or download this repository.
+1. [**Download the ZIP**](https://github.com/Akrota/koreader-folder-to-series/releases/latest/download/ordnerzureihe.koplugin.zip) and unpack it. Older versions are under [Releases](../../releases).
 2. Copy the folder **`ordnerzureihe.koplugin`** to KOReader's `plugins` folder. On a Kobo, that is `.adds/koreader/plugins/`.
 3. Restart KOReader.
 
@@ -60,12 +90,30 @@ A KOReader plugin that turns comic folders into **series with volume numbers**. 
 
 In the preview, "Change name" lets you type another series name. In multi-series previews, "Choose …" lets you tick or untick each series.
 
-## ZenOS
+<details>
+<summary><b>ZenOS</b></summary>
 
 - The plugin reads series from the library database, which ZenOS uses for its series view, and refreshes ZenOS' saved folder view after changes.
 - ZenOS shows buttons from plugins in the long-press menu only if **ZenOS settings → Library → Context menu → "Plugin actions"** is switched on (off by default). The menu entry **Folder to series** in the tools menu works without it.
 - ZenOS does not stack a folder that contains only one series and no loose books. That is ZenOS' own behaviour, not a plugin error.
 - After moving many comics, the library may take a moment to read the covers and stack the series.
+
+</details>
+
+## More KOReader plugins
+
+<table>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-display"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-display/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-display"><b>Comic Display</b></a><br>Refresh against ghosting, dark borders and a clock for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-levels"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-levels/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-levels"><b>Levels / Tonwerte</b></a><br>Tone curve for comics</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-panel-zoom/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-panel-zoom"><b>Comic Panel Zoom</b></a><br>Panel-by-panel view (fork of JorgeTheFox's plugin)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><img src="https://raw.githubusercontent.com/Akrota/koreader-comic-dual-page/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-comic-dual-page"><b>Comic Dual Page</b></a><br>Double pages with detection (fork of KORComic)</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-cbz-converter"><img src="https://raw.githubusercontent.com/Akrota/koreader-cbz-converter/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-cbz-converter"><b>CBZ Converter</b></a><br>Convert comics, PDF and EPUB to CBZ on the device</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-drive-library"><img src="https://raw.githubusercontent.com/Akrota/koreader-drive-library/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-drive-library"><b>Drive Library</b></a><br>Google Drive as a cloud library</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-story-recall"><img src="https://raw.githubusercontent.com/Akrota/koreader-story-recall/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-story-recall"><b>Story Recall</b></a><br>Spoiler-free AI recap for books</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><img src="https://raw.githubusercontent.com/Akrota/koreader-guitar-tab-reader/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-guitar-tab-reader"><b>Guitar Tab Reader</b></a><br>Guitar tabs and chords for e-ink</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><img src="https://raw.githubusercontent.com/Akrota/koreader-wifi-while-charging/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-wifi-while-charging"><b>Wi-Fi while charging</b></a><br>Keep Wi-Fi on while charging</td></tr>
+<tr><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><img src="https://raw.githubusercontent.com/Akrota/koreader-zen-page-browser-gesture/main/docs/icon.svg" width="40" alt=""></a></td><td><a href="https://github.com/Akrota/koreader-zen-page-browser-gesture"><b>Zen page browser gesture</b></a><br>Gesture for the ZenOS page browser</td></tr>
+</table>
 
 ## Tested on
 
@@ -79,29 +127,19 @@ The code was written entirely by **Claude**, an AI by Anthropic (in Claude Code)
 
 There is no warranty and no guaranteed support. Bug reports are welcome as [issues](../../issues). Please attach `crash.log` from the KOReader folder.
 
-## More plugins
-
-- [Comic Display](https://github.com/Akrota/koreader-comic-display): Refresh against ghosting, dark borders and a clock for comics
-- [Levels / Tonwerte](https://github.com/Akrota/koreader-comic-levels): Tone curve for comics
-- [Comic Panel Zoom](https://github.com/Akrota/koreader-comic-panel-zoom): Panel-by-panel view (fork of JorgeTheFox's plugin)
-- [Comic Dual Page](https://github.com/Akrota/koreader-comic-dual-page): Double pages with detection (fork of KORComic)
-- [CBZ Converter](https://github.com/Akrota/koreader-cbz-converter): Convert comics, PDF and EPUB to CBZ on the device
-- [Drive Library](https://github.com/Akrota/koreader-drive-library): Google Drive as a cloud library
-- [Story Recall](https://github.com/Akrota/koreader-story-recall): Spoiler-free AI recap for books
-- [Guitar Tab Reader](https://github.com/Akrota/koreader-guitar-tab-reader): Guitar tabs and chords for e-ink
-- [Wi-Fi while charging](https://github.com/Akrota/koreader-wifi-while-charging): Keep Wi-Fi on while charging
-- [Zen page browser gesture](https://github.com/Akrota/koreader-zen-page-browser-gesture): Gesture for the ZenOS page browser
-
 ## License
 
 [MIT](LICENSE)
 
 ---
 
-## Deutsch (Kurzbeschreibung)
+<details>
+<summary><b>Deutsche Beschreibung</b></summary>
 
 Ein KOReader-Plugin, das Comic-Ordner zu **Reihen mit Bandnummern** macht. Liegen deine Comics in Ordnern wie `Akira/Akira 01.cbz`, trägt das Plugin für jeden Comic Reihe und Nummer ein, schiebt die Comics eine Ebene höher und löscht den leeren Ordner. Bibliotheken, die Reihen als Stapel zeigen (zum Beispiel ZenOS), zeigen dann einen Stapel pro Reihe statt eines Ordners.
 
 **Status: Prototyp / Beta.** Das Plugin verschiebt und löscht Dateien. Lies zuerst „Wichtig“ und probiere es an einem kleinen Ordner aus.
 
 Die ausführliche deutsche Anleitung steht in der [README.de.md](README.de.md).
+
+</details>

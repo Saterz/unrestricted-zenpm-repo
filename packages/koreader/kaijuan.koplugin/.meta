@@ -1,0 +1,23 @@
+# Kaijuan plugin for KOReader
+# https://github.com/aminztw/kaijuan.koplugin
+# zenpm:auto-scraped
+id=kaijuan
+name=Kaijuan
+version=1.4.2
+description=KOReader 開卷文獻庫：免費合法中文電子書外掛，整合臺灣政府書庫、全國法規、維基文庫、CBETA 佛典、古騰堡與自訂 OPDS，支援離線瀏覽與繁簡雙向搜尋。
+author=aminztw
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/aminztw/kaijuan.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-28T15:53:40Z
+readme_url=packages/koreader/kaijuan.koplugin/README.md
+readme_hash=f291515799227cf7cdf94b781c2a6dab65397572
+release_notes_url=packages/koreader/kaijuan.koplugin/RELEASE_NOTES.md
+release_notes_hash=6a69fabe699eadc44411c51e80f20c58f26abbf9528e3c5ac2612295a8fd678a
+releases=[{"tag_name":"v1.4.2","assets":[{"name":"kaijuan.koplugin.zip","url":"https://github.com/aminztw/kaijuan.koplugin/releases/download/v1.4.2/kaijuan.koplugin.zip","size":224052,"digest":"sha256:c8b1aef874d41ed3b3f9a0ac2ada9b50322245f248d4894dd49fba6c2667e772"}],"name":"v1.4.2"}]
+source_type=release
+source_asset=kaijuan.koplugin.zip
+size=224052

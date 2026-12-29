@@ -1,0 +1,29 @@
+# Offlinexray plugin for KOReader
+# https://github.com/lambda3141/offlinexray.koplugin
+# zenpm:auto-scraped
+id=offlinexray
+name=Offlinexray
+version=1.0.0
+description=Offline-only KOReader X-Ray plugin fork with a zero-API EPUB X-Ray cache generator
+author=lambda3141
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/lambda3141/offlinexray.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-02T10:50:46Z
+readme_url=packages/koreader/offlinexray.koplugin/README.md
+readme_hash=c7dfabe9db35d42827215959b8cbd7bdabe691f5
+release_notes_url=packages/koreader/offlinexray.koplugin/RELEASE_NOTES.md
+release_notes_hash=0e27574b3ca852b31f14d5e063b3d148d31c99bd99264381891ccf0a7c64ff97
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"epub-xray.zip","url":"https://github.com/lambda3141/offlinexray.koplugin/releases/download/v1.0.0/epub-xray.zip","size":55037,"digest":"sha256:c8cbf0be3d71aadeaa17e16bb1977f1ab12934e6fbd7b540acdaca78421153ad"},{"name":"offlinexray.koplugin.zip","url":"https://github.com/lambda3141/offlinexray.koplugin/releases/download/v1.0.0/offlinexray.koplugin.zip","size":1219114,"digest":"sha256:e287d4f8cbbf3d271a64222478fb67ad32d188fe830f6b17602d9815b53417ca"}],"name":"v1.0.0"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=epub-xray.zip
+assets.0.url=https://github.com/lambda3141/offlinexray.koplugin/releases/download/v1.0.0/epub-xray.zip
+assets.0.size=55037
+assets.1.arch=any
+assets.1.asset=offlinexray.koplugin.zip
+assets.1.url=https://github.com/lambda3141/offlinexray.koplugin/releases/download/v1.0.0/offlinexray.koplugin.zip
+assets.1.size=1219114

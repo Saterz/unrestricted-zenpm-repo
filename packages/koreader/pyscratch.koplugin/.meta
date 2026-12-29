@@ -1,0 +1,18 @@
+# Pyscratch plugin for KOReader
+# https://github.com/first-uninteresting-username/pyscratch.koplugin
+# zenpm:auto-scraped
+id=pyscratch
+name=Pyscratch
+version=source
+description=Python scratchpad for KOReader: write and run Python on your e-reader, with a code-friendly keyboard
+author=first-uninteresting-username
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/first-uninteresting-username/pyscratch.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/pyscratch.koplugin/README.md
+readme_hash=dea5e3d211ef9f1ff14161941539ce27ca0cc5b2
+source_type=source
+source_url=https://codeload.github.com/first-uninteresting-username/pyscratch.koplugin/zip/refs/heads/main

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"paragraph-spacing.koplugin-v0.1.0.zip","url":"https://github.com/eikopf/paragraph-spacing.koplugin/releases/download/v0.1.0/paragraph-spacing.koplugin-v0.1.0.zip","size":7362,"digest":"sha256:e99cf4b7439b81ab1c8e2e82f8226ef59bbce885d4902fcde3229285d626d770"}],"name":"v0.1.0"}]
+}

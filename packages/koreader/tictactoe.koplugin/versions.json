@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"tictactoe.koplugin.zip","url":"https://github.com/ko-toolbox/tictactoe.koplugin/releases/download/v0.1.0/tictactoe.koplugin.zip","size":209266,"digest":"sha256:0a3ba7e0a1af2146579838fd74ee44e086051450c062c7e01f06943af5547228"}],"name":"v0.1.0"}]
+}

@@ -1,5 +1,7 @@
 # quiz.koplugin
 
+[![Release](https://github.com/ko-toolbox/quiz.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/quiz.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/quiz.koplugin?label=version)](https://github.com/ko-toolbox/quiz.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A **Quiz** display plugin for [KOReader](https://github.com/koreader/koreader) — general knowledge quiz for a crowd, no app required.
 
 ## Screenshot
@@ -131,7 +133,7 @@ game-common/    → alongside plugins/ (shared library)
 ## Development
 
 `quiz.koplugin/` lives inside the
-[koreader-plugins](https://github.com/t2ym5u/koreader-plugins) monorepo.
+[koreader-plugins](https://github.com/ko-toolbox/koreader-plugins) monorepo.
 
 `quiz_questions_fr.lua` and `quiz_questions_en.lua` are the bundled question
 banks. They are generated — do not edit them by hand, the next build would

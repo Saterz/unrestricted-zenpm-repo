@@ -1,0 +1,23 @@
+# Hidefolders plugin for KOReader
+# https://github.com/ngcsontrh/hidefolders.koplugin
+# zenpm:auto-scraped
+id=hidefolders
+name=Hidefolders
+version=1.4.0
+description=KOReader plugin to hide and restore folders in an encrypted local vault, with optional PIN protection.
+author=ngcsontrh
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/ngcsontrh/hidefolders.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-26T20:24:35Z
+readme_url=packages/koreader/hidefolders.koplugin/README.md
+readme_hash=9334fe4a2e7e22277401abef1094839e72e5f383
+release_notes_url=packages/koreader/hidefolders.koplugin/RELEASE_NOTES.md
+release_notes_hash=458b8b3e3179eb9dfd7bdeb3a0aa3c99513abdb10ffd2c8b6bacc2da1a1ec39e
+releases=[{"tag_name":"v1.4.0","assets":[{"name":"hidefolders.koplugin.zip","url":"https://github.com/ngcsontrh/hidefolders.koplugin/releases/download/v1.4.0/hidefolders.koplugin.zip","size":27520,"digest":"sha256:6add17d38293dd48b4a1fc465dc794511c7b3ac6a39ba8828815ed5ae0a9b9cc"}],"name":"Hide Folders v1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"hidefolders.koplugin.zip","url":"https://github.com/ngcsontrh/hidefolders.koplugin/releases/download/v1.3.0/hidefolders.koplugin.zip","size":26141,"digest":"sha256:9585fe19f5eb40dbb92869c265900f074489c6967289dbecead04bf7aa419b3d"}],"name":"Hide Folders v1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"hidefolders.koplugin.zip","url":"https://github.com/ngcsontrh/hidefolders.koplugin/releases/download/v1.2.0/hidefolders.koplugin.zip","size":22493,"digest":"sha256:57bf51dfaa164be6a0faf036ed8f23a1ce4667562607fca62e0f9c033955a8db"}],"name":"Hide Folders v1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"hidefolders.koplugin.zip","url":"https://github.com/ngcsontrh/hidefolders.koplugin/releases/download/v1.1.0/hidefolders.koplugin.zip","size":13532,"digest":"sha256:bc6d9dfb55ab1ebc649a9d8c342b8f455472e1a91ad438dd62dd08843d0aac0d"}],"name":"Hide Folders v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"hidefolders.koplugin.zip","url":"https://github.com/ngcsontrh/hidefolders.koplugin/releases/download/v1.0.0/hidefolders.koplugin.zip","size":11018,"digest":"sha256:da651312126003ae592ff4e27b09402774e742019f4a1f69064f161a1444ce09"}],"name":"Hide Folders v1.0.0"}]
+source_type=release
+source_asset=hidefolders.koplugin.zip
+size=27520

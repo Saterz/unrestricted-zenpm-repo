@@ -1,5 +1,7 @@
 # klotski.koplugin
 
+[![Release](https://github.com/ko-toolbox/klotski.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/klotski.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/klotski.koplugin?label=version)](https://github.com/ko-toolbox/klotski.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Klotski** (FR « L'Âne rouge ») — the classic sliding-block puzzle for
 [KOReader](https://github.com/koreader/koreader): free the big square from a
 crowded tray.

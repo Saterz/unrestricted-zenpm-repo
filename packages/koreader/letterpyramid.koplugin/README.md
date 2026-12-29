@@ -1,5 +1,7 @@
 # letterpyramid.koplugin
 
+[![Release](https://github.com/ko-toolbox/letterpyramid.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/letterpyramid.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/letterpyramid.koplugin?label=version)](https://github.com/ko-toolbox/letterpyramid.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 A Letter Pyramid word puzzle for [KOReader](https://github.com/koreader/koreader):
 every row is a word one letter longer than the row above it.
 
@@ -53,7 +55,7 @@ puzzle was built with, so no row ever asks you to guess which word was meant.
 ## Word lists
 
 Built by `tools/build_words.py` from the dictionaries of
-[boggle.koplugin](https://github.com/t2ym5u/boggle.koplugin) (ENABLE, Public
+[boggle.koplugin](https://github.com/ko-toolbox/boggle.koplugin) (ENABLE, Public
 Domain; a CC0 Scrabble-valid French list and an-array-of-french-words, MIT).
 The pyramids use only common words (the top 30,000 of the OpenSubtitles
 frequency lists, hermitdave/FrequencyWords, CC-BY-SA 4.0; top 15,000 for Easy

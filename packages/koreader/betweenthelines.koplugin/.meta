@@ -1,0 +1,23 @@
+# Betweenthelines plugin for KOReader
+# https://github.com/lambda3141/betweenthelines.koplugin
+# zenpm:auto-scraped
+id=betweenthelines
+name=Betweenthelines
+version=0.2.0
+description=Dynamic horizontal ruled lines plugin for KOReader reflowable books
+author=lambda3141
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lambda3141/betweenthelines.koplugin
+stars=2
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-20T19:37:52Z
+readme_url=packages/koreader/betweenthelines.koplugin/README.md
+readme_hash=9ff8e3b45afc42dce4005bdeff767ecec61c6be6
+release_notes_url=packages/koreader/betweenthelines.koplugin/RELEASE_NOTES.md
+release_notes_hash=1c416ca889514f84164625e12e7e0d3b71b3dc42154fdd4ca57fda4fd20891fd
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"betweenthelines.koplugin.zip","url":"https://github.com/lambda3141/betweenthelines.koplugin/releases/download/v0.2.0/betweenthelines.koplugin.zip","size":38464,"digest":"sha256:6555e69e9571318b090f1d7378cfaa75c6f96c4912c3c488a7ec7852f3d7a882"}],"name":"v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"betweenthelines.koplugin.zip","url":"https://github.com/lambda3141/betweenthelines.koplugin/releases/download/v0.1.0/betweenthelines.koplugin.zip","size":18836,"digest":"sha256:6adb38f7edc6cb4c835983f3f965ffd2893d12eb81a6c8df9ca599844dd9d096"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=betweenthelines.koplugin.zip
+size=38464

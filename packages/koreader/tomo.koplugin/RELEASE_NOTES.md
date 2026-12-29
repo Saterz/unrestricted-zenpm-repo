@@ -1,27 +1,20 @@
-# v2.7.4 · 2026-10-25
+# v2.9.3 · 2026-12-07
 
-<!-- © 2026 James Edward Honiball. All Rights Reserved. -->
-<!-- Tomo™ (友) — Social Reading Companion for Kobo -->
+Tomo v2.9.3
 
-Tomo v2.7.4
+**Linking now works.** In Settings, tap *Link a phone or Mac*. Your e-reader shows a code; type it into the Tomo app and both are the same reader, with the same rooms, letters and seeds.
 
-A quieter release. There is nothing new to learn; Tomo simply stays steadier.
+**Tomo is on the App Store for iPhone, iPad and Mac.** Search for *Tomo: Reading Companion*, or go to https://apps.apple.com/app/tomo-reading-companion/id6841104433. When the app asks, choose *I already use Tomo on my e-reader* and type the code from your e-reader.
 
-**Steadier after sleep.** When your reader wakes, Tomo renews its session on its own before it talks to the server, so your rooms and profile load the first time instead of waiting for a relaunch. If Wi-Fi is slow to come back, Tomo tries again a little later by itself.
+What was wrong: some e-readers had lost their place on the Tomo server and never got it back. Linking then failed every time with "Connect to Wi-Fi", even with Wi-Fi on. Messages could not be sent either, and your current book and profile changes were quietly not saved. Your e-reader now notices and mends this by itself. It does so as a new reader with a new name, which you can change in Profile.
 
-**A full storage no longer interrupts a sync.** When the device runs out of space, Tomo notes it quietly and carries on. Nothing is interrupted mid-sync.
+Linking is also sturdier. It turns Wi-Fi on first if it is off, signs in if Tomo opened without Wi-Fi, and tries again if the connection is slow to wake. If a code still cannot be made, it tells you what actually went wrong.
 
-**Letters are checked before they are sealed.** If a letter could not be saved, for example when storage is full, Tomo tells you and keeps your drawing on the page.
-
-**Fewer surprises.** Many small fixes so that an unexpected reply from the server, a missing detail in a message, or a damaged cache file can no longer close a screen. A damaged cache rebuilds itself on the next launch.
-
-**Updates install more carefully.** Every file in an update is checked before it replaces the old version, and if anything goes wrong the previous version is put back.
-
-Also in this release: Tomo is tested against KOReader 2026.07, and crash reports now contain only Tomo's own error, never lines from other plugins.
+Everything from v2.9.0 to v2.9.2 is included: seeds in the Conservatory, *Plant in Tomo* in KOReader's highlight menu, report and block on the e-reader, and one current book across all your devices.
 
 ---
 
-**To install for the first time:** download `tomo.koplugin-v2.7.4.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+**To install for the first time:** download `tomo.koplugin-v2.9.3.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
 
 **Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
 
@@ -31,42 +24,110 @@ Requires KOReader 2024.07 or later.
 
 Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
 
-# v2.7.3 · 2026-07-03
+# v2.9.2 · 2026-12-01
 
-<!-- © 2026 James Edward Honiball. All Rights Reserved. -->
-<!-- Tomo™ (友) — Social Reading Companion for Kobo -->
-<!-- Paste the text below (from "Tomo v2.7.3" down) as the GitHub Release body. -->
+Tomo v2.9.2
 
-Tomo v2.7.3
+One fix.
 
-Writing letters works the way it should now, and the app fits your screen — whatever screen that is.
+**The right author for the book on your e-reader.** When your e-reader told Tomo which book you had open, it sent the title without the author. If you also use the Tomo app, the book then appeared there under the previous book's author, and the seeds you had left seemed to disappear. They were never lost. Your e-reader now sends the author every time.
 
-**Letter writing fixed.** The Seal and close buttons now respond reliably to finger taps on every device. Slow, deliberate presses work too. If your pen drifts while tapping, Tomo still understands. And sealing an empty page now tells you the page is empty instead of doing nothing.
-
-**The home page always fits on one screen.** No scrolling, no cut-off corners — on any Kobo or Kindle, portrait or landscape. When book rooms bloom, the ones that fit appear on home and the Conservatory holds them all.
-
-**True colours while you draw.** On colour devices, ink now appears in its real colour as you draw — blue is blue, not orange — including the fine pens and the colour swatch.
-
-**Better on Kindle.** Your current book is recognised the moment you open it, book rooms can now bloom from Kindle readers, and updates install reliably on more firmware versions.
-
-**Comfortable to touch everywhere.** Buttons, toggles, room rows, and links across the app are properly sized for fingers on every screen, from the smallest Kobo to the Kindle Scribe.
-
-Also in this release: messages no longer duplicate in rooms, pen pal letters keep their delivery time, long reading sessions stay signed in, and the settings screen no longer clips its controls on large devices.
+Everything from v2.9.0 and v2.9.1 is included: seeds in the Conservatory, *Plant in Tomo* in KOReader's highlight menu, report and block on the e-reader, and one current book across all your devices.
 
 ---
 
-**To install for the first time:** download `tomo.koplugin-v2.7.3.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+**To install for the first time:** download `tomo.koplugin-v2.9.2.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
 
 **Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
 
 Requires KOReader 2024.07 or later.
 
-# v2.7.0 · 2026-04-16
+---
 
-# v2.6.6 · 2026-04-06
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
 
-Crash report dedup and upload fix, Kindle device ID fallback, crash log parser, crash-loop detection, full crash field population, atomic OTA with rollback, last_seen tracking, postcrossing debounce, penpal matching fix, reading presence reporting.
+# v2.9.1 · 2026-12-01
 
-# v2.6.5 · 2026-03-31
+Tomo v2.9.1
 
-Fixed OTA updater failing silently. Update now retries on failure and always re-prompts until successful. OTA failures now report to crash telemetry.
+A small follow-up to the seeds release.
+
+**One current book, wherever you set it.** If you also use the Tomo app on a phone, tablet or computer, the book you chose most recently is now the one Tomo keeps. Until now your e-reader repeated its own book every time it woke, and quietly took the place back. It now speaks only when you open a different book on it, or read further in the same one.
+
+**Your place in the book stays up to date.** Tomo now reads how far you are each time it syncs, so the seeds you are shown keep pace with your reading.
+
+Everything from v2.9.0 is included: seeds in the Conservatory, *Plant in Tomo* in KOReader's highlight menu, and report and block on the e-reader.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.9.1.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
+
+# v2.9.0 · 2026-12-01
+
+Tomo v2.9.0
+
+The Conservatory has seeds.
+
+Until now the Conservatory waited for two readers to be in the same book in the same weeks, and for most books that never happened. So it was quiet. Now there is something to do there alone, and something to find.
+
+**A seed is one thought left in a book.** Open the Conservatory while you are reading something and choose *Plant a seed*. Write a thought, and it stays in that book for whoever reads it next. Their seeds are waiting there for you.
+
+**Nothing is given away.** A seed remembers how far into the book you were when you planted it, and other readers see it only once they have read that far. You can also plant one about the whole book, for every reader of it.
+
+**Plant a line without typing.** While reading in KOReader, select a line you love and choose *Plant in Tomo*. Add a thought if you like, or plant the line as it is.
+
+**Answer a seed, and the room blooms.** If a seed speaks to you, answer it. The book's room opens with the seed as its first line and your answer after it, and the reader who planted it finds the room waiting the next time they open Tomo, even if they planted the seed months ago.
+
+**It works without Wi-Fi.** Most reading happens offline. A seed planted then is kept, and planted the next time Tomo is online.
+
+A seed is words only. It is dated by the season it was planted in, and it fades after a year.
+
+Also in this version:
+
+- When you finish a book, Tomo asks once whether you would like to leave a seed for the next reader.
+- You can now report something that should not be here, or block a reader, from the e-reader itself: on a seed's page, or by holding your finger on a message in a room.
+- A book room now stays open while anyone has spoken in it within thirty days.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.9.0.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe
+
+# v2.8.1 · 2026-11-30
+
+Tomo v2.8.1
+
+A small, honest fix.
+
+**Leave Tomo now truly leaves.** Until now, choosing *Leave Tomo* in Settings cleared Tomo from your e-reader but did not remove your name and profile from the server, and opening Tomo again brought you back. That was a mistake, and it is put right: leaving now deletes your name, profile, shelf, rooms, pen pal bond and sign-in from the server at once. Words you wrote in shared rooms stay for the readers you were talking with, without your name. If Tomo cannot reach the server it now says so plainly, and nothing is forgotten until it can.
+
+If you chose *Leave Tomo* in the past and would like everything removed, open Tomo once more and choose it again, or write to admin@lightwards.com.
+
+Everything from v2.8.0 is included: *Link a phone* in Settings, ready for the Tomo app for iPhone, iPad and Mac that is on its way.
+
+---
+
+**To install for the first time:** download `tomo.koplugin-v2.8.1.zip` below, unzip it, and copy the `tomo.koplugin` folder into KOReader's `plugins` folder. Full step-by-step instructions are in the README.
+
+**Already have Tomo?** It updates itself over Wi-Fi the next time you open it.
+
+Requires KOReader 2024.07 or later.
+
+---
+
+Tomo is free and made by one person. If it has given you something, you can buy me a coffee at https://buymeacoffee.com/Tokeloshe

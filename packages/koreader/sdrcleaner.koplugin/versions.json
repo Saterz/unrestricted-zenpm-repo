@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"sdrcleaner-koplugin-v1.1.0.zip","url":"https://github.com/michael-galaxy/sdrcleaner.koplugin/releases/download/v1.1.0/sdrcleaner-koplugin-v1.1.0.zip","size":20307,"digest":"sha256:5daddb79cec901ac7fdf66b2897fbc0fb4c44121aa7ab6fc93dad4df889993d2"}],"name":"v1.1.0"}]
+}

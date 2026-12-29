@@ -1,0 +1,23 @@
+# Orbitloop plugin for KOReader
+# https://github.com/miraclebanks/orbitloop.koplugin
+# zenpm:auto-scraped
+id=orbitloop
+name=Orbitloop
+version=1.6.1
+description=Loop your books between your KOReader library and BookOrbit, both ways.
+author=miraclebanks
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/miraclebanks/orbitloop.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-05T19:00:04Z
+readme_url=packages/koreader/orbitloop.koplugin/README.md
+readme_hash=d476d537abf8fe42111348c0c8584ca54d995fa5
+release_notes_url=packages/koreader/orbitloop.koplugin/RELEASE_NOTES.md
+release_notes_hash=b3356d7666076adea555977101fe39d2341460075678eddab99ade3b6033cd7f
+releases=[{"tag_name":"v1.6.1","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.6.1/orbitloop.koplugin.zip","size":33787,"digest":"sha256:acea406663186ff662b0d6f0426427f299a95892b99ea54be23f1197d8b8a2cc"}],"name":"OrbitLoop 1.6.1"},{"tag_name":"v1.5.1","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.5.1/orbitloop.koplugin.zip","size":25243,"digest":"sha256:ba00a0acfa7ecdb624b95893799ef6a70a4d0de58e850febbf77496839ada109"}],"name":"OrbitLoop 1.5.1"},{"tag_name":"v1.4.2","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.4.2/orbitloop.koplugin.zip","size":23642,"digest":"sha256:df3bb03e2812ff20a1e7243879a5e24f1bf738e9c51840f40700f7d60143ecb9"}],"name":"OrbitLoop 1.4.2"},{"tag_name":"v1.4.0","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.4.0/orbitloop.koplugin.zip","size":22021,"digest":"sha256:a423a64cb91f3308ae6f638a10ae654b3fdb12274fea33e9085d1367a59b70ef"}],"name":"OrbitLoop 1.4.0"},{"tag_name":"v1.3.0","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.3.0/orbitloop.koplugin.zip","size":20424,"digest":"sha256:b93a3406606a2ccce8504731d43fdc532992d934b5ea2d861118cc6153a2a853"}],"name":"OrbitLoop 1.3.0"},{"tag_name":"v1.2.0","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.2.0/orbitloop.koplugin.zip","size":17499,"digest":"sha256:17863c20170cc279ea517d606418c9cdf074c4c714381c55395c345269aaa23d"}],"name":"OrbitLoop 1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.1.0/orbitloop.koplugin.zip","size":14126,"digest":"sha256:819dde6b7e4a1afd824348656993ba15e70967ee7c58592e4ab4288b4ff46b96"}],"name":"OrbitLoop 1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"orbitloop.koplugin.zip","url":"https://github.com/miraclebanks/orbitloop.koplugin/releases/download/v1.0.0/orbitloop.koplugin.zip","size":12196,"digest":"sha256:8853db015bde4a6b154c253750a38888f5c0f50abdb2ec296083ac8457ccc0d2"}],"name":"OrbitLoop 1.0.0"}]
+source_type=release
+source_asset=orbitloop.koplugin.zip
+size=33787

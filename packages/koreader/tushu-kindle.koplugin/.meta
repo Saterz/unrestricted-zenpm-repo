@@ -1,0 +1,18 @@
+# Tushu Kindle plugin for KOReader
+# https://github.com/XSY-28/tushu-kindle
+# zenpm:auto-scraped
+id=tushu-kindle
+name=Tushu Kindle
+version=source
+description=极简 Kindle（越狱 + KOReader）阅读插件「图书」与 macOS「摘抄同步」应用 | Minimalist KOReader reading UI & macOS excerpt sync
+author=XSY-28
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/XSY-28/tushu-kindle
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/tushu-kindle.koplugin/README.md
+readme_hash=cf3f2f024b3d0a33a6b0b97535073484535d8fcf
+source_type=source
+source_url=https://codeload.github.com/XSY-28/tushu-kindle/zip/refs/heads/main

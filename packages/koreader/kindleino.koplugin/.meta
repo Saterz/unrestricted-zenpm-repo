@@ -1,0 +1,23 @@
+# Kindleino plugin for KOReader
+# https://github.com/NightlyDegen/kindleino.koplugin
+# zenpm:auto-scraped
+id=kindleino
+name=Kindleino
+version=1.0.0
+description=Chatterino-style Twitch chat client for KOReader.
+author=NightlyDegen
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/NightlyDegen/kindleino.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-24T11:06:22Z
+readme_url=packages/koreader/kindleino.koplugin/README.md
+readme_hash=7e1954e970fce60cfa0a93ee7393474664159f02
+release_notes_url=packages/koreader/kindleino.koplugin/RELEASE_NOTES.md
+release_notes_hash=841f17e0447a89dcbb8b0b09108ba9ae1093f8c309a7aec8bdab82b08a564bf1
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"kindleino.koplugin.zip","url":"https://github.com/NightlyDegen/kindleino.koplugin/releases/download/v1.0.0/kindleino.koplugin.zip","size":58308,"digest":"sha256:10c926829bb6c0291344a1c6b7f30b1b1ea54ea259341b6e40db1e7efe065e34"}],"name":"Kindleino 1.0.0"}]
+source_type=release
+source_asset=kindleino.koplugin.zip
+size=58308

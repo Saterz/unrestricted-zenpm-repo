@@ -12,8 +12,12 @@ should work the same way; reports are welcome.
 - **Reconnects the remote automatically.** The PocketBook firmware keeps the pairing but does not
   reconnect a remote after power-off or standby – you would have to reconnect it by hand every
   time. The plugin asks BlueZ (via D-Bus) to connect paired input devices: after start and wake-up
-  every 10 s for 3 minutes, then every 2 minutes; once connected it only checks every minute.
+  every 10 s for 3 minutes, then every 2 minutes; once connected it only checks every 20 s.
   If the remote is asleep, press a button.
+- **Reconnects quickly after a drop.** Many remotes cut the connection after a few minutes without
+  a button press to save power. When that happens the plugin keeps a connection attempt pending for
+  10 minutes, so the next button press reconnects the remote within a few seconds (that first press
+  itself is usually lost).
 - **Turns pages.** The firmware forwards the remote's keys to KOReader, but KOReader ignores them
   on PocketBook. The plugin maps them: common page-turner codes are preset (Page down, Right, Down,
   Volume down, Next track, Space → next page; Page up, Left, Up, Volume up, Previous track →
@@ -80,13 +84,18 @@ virtual device (matched by name) during the test.
 
 Eine KOReader-Erweiterung für Bluetooth-Blätterfernbedienungen auf PocketBook-Readern, entwickelt
 auf der PocketBook Era. Sie **verbindet die gekoppelte Fernbedienung nach dem Einschalten und
-Aufwachen selbst** (die Firmware tut es nicht), **blättert mit ihren Tasten** (übliche Codes sind
+Aufwachen selbst** (die Firmware tut es nicht) und nach einem Verbindungsabbruch beim Lesen
+innerhalb weniger Sekunden nach dem nächsten Tastendruck wieder, **blättert mit ihren Tasten** (übliche Codes sind
 vorbelegt) und erlaubt je Taste beliebige KOReader-Aktionen für kurzes und langes Drücken,
 Anlernen unbekannter Tasten und ein Tastenprotokoll. Menü und Meldungen gibt es auf Deutsch.
 
 Installation: Fernbedienung in den PocketBook-Einstellungen unter Bluetooth koppeln, diesen Ordner
 als `applications/koreader/plugins/btremote.koplugin` auf das Gerät kopieren, KOReader neu starten.
 Einstellungen unter ⚙ → Gerät → **Bluetooth-Fernbedienung**.
+
+## Release history
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

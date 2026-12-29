@@ -1,0 +1,23 @@
+# Koreader Wordwatch plugin for KOReader
+# https://github.com/odmrs/koreader-wordwatch
+# zenpm:auto-scraped
+id=koreader-wordwatch
+name=Koreader Wordwatch
+version=source
+description=KOReader plugin: watch unfamiliar words and count how often they appear in the pages you read next
+author=odmrs
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/odmrs/koreader-wordwatch
+stars=0
+updated_at=2026-12-29T14:50:41Z
+prerelease_version=0.2.1
+prerelease_published_at=2026-12-08T15:14:33Z
+readme_url=packages/koreader/koreader-wordwatch.koplugin/README.md
+readme_hash=47d2c6fdaf314e76f69114713ef5b3000b69d624
+prerelease_notes_url=packages/koreader/koreader-wordwatch.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=fa2c646c58bc1cc7f257baf563979efd100428169bc9fb0578e96e051132ebd9
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"wordwatch.koplugin.zip","url":"https://github.com/odmrs/koreader-wordwatch/releases/download/v0.2.1/wordwatch.koplugin.zip","size":17174,"digest":"sha256:71760beeb73c7555e09b2a1417c03e5ff266f800ea2906caf2285f2765ab7ce4"}],"name":"Word Watch 0.2.1","prerelease":true},{"tag_name":"v0.2.0","assets":[{"name":"wordwatch.koplugin.zip","url":"https://github.com/odmrs/koreader-wordwatch/releases/download/v0.2.0/wordwatch.koplugin.zip","size":16916,"digest":"sha256:2140b88c5e7cf98001b3173cca5719234ddf825be797758d52cc6db12af8433a"}],"name":"Word Watch 0.2.0","prerelease":true},{"tag_name":"v0.1.0","assets":[{"name":"wordwatch.koplugin.zip","url":"https://github.com/odmrs/koreader-wordwatch/releases/download/v0.1.0/wordwatch.koplugin.zip","size":14591,"digest":"sha256:2339ff858a6855727d1153298a7dfcd69ea86a643e74b91d6090b2634542d846"}],"name":"v0.1.0","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/odmrs/koreader-wordwatch/zip/refs/heads/main

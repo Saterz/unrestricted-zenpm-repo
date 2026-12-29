@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"ponte.koplugin.zip","url":"https://github.com/morningstarbenedict/ponte.koplugin/releases/download/v1.0.0/ponte.koplugin.zip","size":26113,"digest":"sha256:2cf1c429eacdbfd62fe974c253e1fc6bd6f8e9ffec71d4432ffe53b272e432c1"}],"name":"Ponte for KOReader 1.0.0"}]
+}

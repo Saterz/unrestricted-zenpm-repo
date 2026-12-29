@@ -1,0 +1,23 @@
+# Kindle Pw2 Messageboard Todo plugin for KOReader
+# https://github.com/hanzhongyuan/Kindle-PW2-MessageBoard-Todo
+# zenpm:auto-scraped
+id=kindle-pw2-messageboard-todo
+name=Kindle Pw2 Messageboard Todo
+version=1.0.1
+description=Kindle Paperwhite 2 Wi-Fi/USB sleep-screen message board & KOReader offline clickable todo list
+author=hanzhongyuan
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/hanzhongyuan/Kindle-PW2-MessageBoard-Todo
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-08T15:24:01Z
+readme_url=packages/koreader/kindle-pw2-messageboard-todo.koplugin/README.md
+readme_hash=e7a1f4f7b05f935bdf47dd5361c19efa56eac231
+release_notes_url=packages/koreader/kindle-pw2-messageboard-todo.koplugin/RELEASE_NOTES.md
+release_notes_hash=a69c5a938dbf96943cc80585740f1817c6300e4758f6dd9bf18deea62f1bfdd9
+releases=[{"tag_name":"v1.0.1","assets":[{"name":"KindlePaperwhite2Todo.zip","url":"https://github.com/hanzhongyuan/Kindle-PW2-MessageBoard-Todo/releases/download/v1.0.1/KindlePaperwhite2Todo.zip","size":45981,"digest":"sha256:b780908265ac1fd895b43e2cf93b72e9fb38571fb8f166398903aefb71358097"}],"name":"v1.0.1 — Kindle Paperwhite 2 Wi-Fi Message Board & KOReader Offline Todo"}]
+source_type=release
+source_asset=KindlePaperwhite2Todo.zip
+size=45981

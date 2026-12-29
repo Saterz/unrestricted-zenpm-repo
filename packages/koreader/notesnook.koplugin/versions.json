@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"notesnook.koplugin-v1.0.0.zip","url":"https://github.com/echoriiku/notesnook.koplugin/releases/download/v1.0.0/notesnook.koplugin-v1.0.0.zip","size":28007,"digest":"sha256:028b0d354bd68b75466c23df550511e020b200e94fc9154a21257984ad2e7a1c"}],"name":"v1.0.0"}]
+}

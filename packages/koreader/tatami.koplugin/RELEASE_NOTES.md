@@ -1,24 +1,28 @@
-# v2.0.6 · 2026-11-24
+# v2.1.4 · 2026-12-16
+
+### Changed
+- Picks up game-common 1.27.0: the game opens from SimpleUI's custom Quick
+  Actions (PluginBase:launch).
+
+
+Install: unzip into KOReader's `plugins/` folder, or use the Plugin Manager: https://ko-toolbox.github.io
+
+# v2.1.3 · 2026-12-15
 
 Extract `tatami.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.
 
-# v2.0.5 · 2026-11-24
+# v2.1.2 · 2026-12-09
 
 Extract `tatami.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.
 
-# v2.0.4 · 2026-11-24
+# v2.1.1 · 2026-12-09
 
 Extract `tatami.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.
 
-# v2.0.3 · 2026-11-18
-
-Extract `tatami.koplugin.zip` into your KOReader `plugins/` folder.
-The `common/` subdirectory is bundled in the archive.
-
-# v2.0.2 · 2026-11-18
+# v2.1.0 · 2026-12-09
 
 Extract `tatami.koplugin.zip` into your KOReader `plugins/` folder.
 The `common/` subdirectory is bundled in the archive.

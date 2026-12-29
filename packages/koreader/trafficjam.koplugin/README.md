@@ -1,5 +1,7 @@
 # trafficjam.koplugin
 
+[![Release](https://github.com/ko-toolbox/trafficjam.koplugin/actions/workflows/release.yml/badge.svg)](https://github.com/ko-toolbox/trafficjam.koplugin/actions/workflows/release.yml) [![Latest release](https://img.shields.io/github/v/release/ko-toolbox/trafficjam.koplugin?label=version)](https://github.com/ko-toolbox/trafficjam.koplugin/releases/latest) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+
 **Traffic Jam** (FR « Embouteillage ») — a sliding-block car puzzle for
 [KOReader](https://github.com/koreader/koreader), in the style of the
 classic: get the black car out of a jammed car park.

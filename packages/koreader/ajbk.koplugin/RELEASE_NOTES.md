@@ -1,3 +1,17 @@
+# v0.3.0 · 2026-12-05
+
+## 安装
+
+1. 下载 `AJBK.koplugin-v0.3.0.zip` 并解压
+2. 把整个 `AJBK.koplugin` 目录放进 `koreader/plugins/`
+3. 重启 KOReader
+
+配置在 `koreader/settings/ajbk_config.lua`，升级不会覆盖它。
+
+## 本次改动
+
+- AJBK（AI 基百科）v0.3.0：默认低档思考与思考内容全形态过滤
+
 # v0.2.2 · 2026-10-24
 
 ## 安装

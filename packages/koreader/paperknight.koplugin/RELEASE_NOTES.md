@@ -1,3 +1,57 @@
+# v0.10.0 · 2026-12-22
+
+### New
+
+- **Puzzles**: Download the puzzles from the app when they are missing
+
+[All changes since v0.9.0](https://github.com/corentingi/paperknight/compare/v0.9.0...v0.10.0)
+
+### Install
+Install or update on the Kindle (kterm or SSH):
+
+    curl -fkL https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
+
+Or, from Paperknight v0.3.0 on, in the app: *Settings… → Check for updates…*.
+
+Without a terminal: unzip `paperknight-v0.10.0-usb.zip` and copy its `koreader` folder onto the Kindle over USB. Stockfish (GPLv3) comes from [stockfish-sf_18](https://github.com/corentingi/paperknight/releases/tag/stockfish-sf_18), with its source; the puzzle pack from [puzzles-2026-11-03](https://github.com/corentingi/paperknight/releases/tag/puzzles-2026-11-03).
+
+# v0.9.0 · 2026-12-21
+
+### New
+
+- **Install and updates**: A short install command, corentingi.github.io/paperknight/install.sh
+- **Play**: Zen mode, the board alone; a tap above or below it leaves
+- **Play**: Larger clocks face to face, set in from the side
+- **Play**: The clocks show the turn; each at its player's right face to face
+
+[All changes since v0.8.1](https://github.com/corentingi/paperknight/compare/v0.8.1...v0.9.0)
+
+### Install
+Install or update on the Kindle (kterm or SSH):
+
+    curl -fkL https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
+
+Or, from Paperknight v0.3.0 on, in the app: *Settings… → Check for updates…*.
+
+Without a terminal: unzip `paperknight-v0.9.0-usb.zip` and copy its `koreader` folder onto the Kindle over USB. Stockfish (GPLv3) comes from [stockfish-sf_18](https://github.com/corentingi/paperknight/releases/tag/stockfish-sf_18), with its source; the puzzle pack from [puzzles-2026-11-03](https://github.com/corentingi/paperknight/releases/tag/puzzles-2026-11-03).
+
+# v0.8.1 · 2026-12-21
+
+### Fixed
+
+- **Board**: Pieces are drawn correctly after a move on the Kindle Scribe and newer Kindles
+
+[All changes since v0.8.0](https://github.com/corentingi/paperknight/compare/v0.8.0...v0.8.1)
+
+### Install
+Install or update on the Kindle (kterm or SSH):
+
+    curl -fkL https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
+
+Or, from Paperknight v0.3.0 on, in the app: *Settings… → Check for updates…*.
+
+Without a terminal: unzip `paperknight-v0.8.1-usb.zip` and copy its `koreader` folder onto the Kindle over USB. Stockfish (GPLv3) comes from [stockfish-sf_18](https://github.com/corentingi/paperknight/releases/tag/stockfish-sf_18), with its source; the puzzle pack from [puzzles-2026-11-03](https://github.com/corentingi/paperknight/releases/tag/puzzles-2026-11-03).
+
 # v0.8.0 · 2026-11-12
 
 ### New
@@ -50,49 +104,3 @@ Install or update on the Kindle (kterm or SSH):
 Or, from Paperknight v0.3.0 on, in the app: *Settings… → Check for updates…*.
 
 Without a terminal: unzip `paperknight-v0.7.0-usb.zip` and copy its `koreader` folder onto the Kindle over USB. Stockfish (GPLv3) comes from [stockfish-sf_18](https://github.com/corentingi/paperknight/releases/tag/stockfish-sf_18), with its source; the puzzle pack from [puzzles-2026-11-03](https://github.com/corentingi/paperknight/releases/tag/puzzles-2026-11-03).
-
-# v0.6.2 · 2026-11-11
-
-### Fixed
-
-- **Puzzles**: Missed and liked puzzles are kept when a new puzzle pack no longer has them
-
-### Faster
-
-- **Master games**: Guessing stays fast in long games (the game so far is kept, not replayed at each move)
-
-[All changes since v0.6.1](https://github.com/corentingi/paperknight/compare/v0.6.1...v0.6.2)
-
-### Install
-Install or update on the Kindle (kterm or SSH):
-
-    curl -fkL https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
-
-Or, from Paperknight v0.3.0 on, in the app: *Settings… → Check for updates…*.
-
-Without a terminal: unzip `paperknight-v0.6.2-usb.zip` and copy its `koreader` folder onto the Kindle over USB. Stockfish (GPLv3) comes from [stockfish-sf_18](https://github.com/corentingi/paperknight/releases/tag/stockfish-sf_18), with its source; the puzzle pack from [puzzles-2026-11-03](https://github.com/corentingi/paperknight/releases/tag/puzzles-2026-11-03).
-
-# puzzles-2026-11-03 · 2026-11-11
-
-The Paperknight puzzle pack: 60776 puzzles from the Lichess puzzle database (CC0).
-
-Source: https://database.lichess.org/lichess_db_puzzle.csv.zst (downloaded 2026-11-03)
-
-This is the pack Paperknight v0.6.1 published, as a release of its own: plugin releases now offer the pack they name instead of building a new one each time. The Paperknight installer downloads it; puzzles under review and liked puzzles are kept on the device when the pack changes.
-
-# v0.6.1 · 2026-11-03
-
-### Fixed
-
-- **Board**: Move badges and the mate disc invert in night mode, readable on the dark squares
-
-[All changes since v0.6.0](https://github.com/corentingi/paperknight/compare/v0.6.0...v0.6.1)
-
-### Install
-Install or update on the Kindle (kterm or SSH):
-
-    curl -fkL https://github.com/corentingi/paperknight/releases/latest/download/install.sh | sh
-
-Or, from Paperknight v0.3.0 on, in the app: *Settings… → Check for updates…*.
-
-Without a terminal: unzip `paperknight-v0.6.1-usb.zip` and copy its `koreader` folder onto the Kindle over USB. Stockfish (GPLv3) comes from [stockfish-sf_18](https://github.com/corentingi/paperknight/releases/tag/stockfish-sf_18), with its source.

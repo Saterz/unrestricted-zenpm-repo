@@ -1,0 +1,23 @@
+# Ugnas Koreader plugin for KOReader
+# https://github.com/liuchao0807/ugnas-koreader
+# zenpm:auto-scraped
+id=ugnas-koreader
+name=Ugnas Koreader
+version=0.1.0
+description=在 Kindle 的 KOReader 中浏览绿联 NAS 书库、离线阅读 PDF 和 EPUB，并同步阅读进度。
+author=liuchao0807
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/liuchao0807/ugnas-koreader
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-06T12:48:33Z
+readme_url=packages/koreader/ugnas-koreader.koplugin/README.md
+readme_hash=555bf6420da700a5d6ead525627a73da322be7ff
+release_notes_url=packages/koreader/ugnas-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=b3f0ea08e61a81d2a37b9004ceef301fe49ba2b8aaf4518f0aea2858714ad4e2
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"ugnasreader.koplugin.zip","url":"https://github.com/liuchao0807/ugnas-koreader/releases/download/v0.1.0/ugnasreader.koplugin.zip","size":29292,"digest":"sha256:764349210d2a5780f2c57d0aed5066619c4c3cf6ac0418b6d9c21135c5197abd"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=ugnasreader.koplugin.zip
+size=29292

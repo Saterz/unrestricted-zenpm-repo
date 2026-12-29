@@ -20,18 +20,21 @@ stopped.
 
 ## Features
 
-- **Marks one sentence or one word at a time**, and follows you through the
-  book.
+- **Marks one sentence, one clause (a sentence up to the next comma), or one
+  word at a time**, and follows you through the book.
 - **17 styles**, from plain and understated to decorative: Box, Border,
   Pinned, a plain Underline, four underline variants (dashed, dotted,
   double, wavy), seven ornamental underlines (diamonds, flourish, leaves,
-  scroll, flower, bow, quill), Strikethrough and Invert.
+  scroll, flower, bow, quill), Strikethrough and Invert. Every style but
+  Invert (which draws no line) can be set to **Thin, Medium or Bold**
+  weight.
 - **Seven soft colors, plus a custom color** you pick yourself with a
   visual hue/shade picker: Muted Rose, Sage, Soft Apricot, Dusty Blue, Muted
   Gold, Lavender, Powder Cyan and Custom color.
 - **A small picture beside the line** if you like: two cats, a cat head, a
   chick, two fish, two stars, an onigiri, an autumn leaf, a flower, a star,
-  a leaf, an arrow, or a picture of your own.
+  a leaf, an arrow, or a picture of your own. Put it beside every line, or
+  only the first or last one, on the left, the right or both sides.
 - **Works with your page-turn buttons**, including Bluetooth page turners.
 - **Remembers your place.** Close the book, open it tomorrow, and the marker
   is on the same sentence.
@@ -40,11 +43,13 @@ stopped.
   it only moves when you tell it to.
 - **Can move on its own**, either at a steady interval you set, or
   automatically timed to how long each sentence takes to read.
-- **Tap the marker** to change its color or style, or to write a note on it.
+- **Tap the marker** to change its color or style, or to add a note: typed
+  text, or a freehand drawing with its own color, size and eraser.
 - **Lock the marker in place** to turn its current spot into its own
   independent highlight, with its own note and style, while the live marker
   carries on moving. Keep as many as you like.
 - **Works in day mode and night mode.**
+- **Updates itself** from its own menu, when you ask it to.
 
 ## Screenshots
 
@@ -55,6 +60,8 @@ stopped.
 | <img src="images/popup.png" alt="The popup with the color swatches" width="340"> | <img src="images/edge-image.png" alt="A star beside the marked line" width="340"> |
 | **Night mode** | **PDF files** |
 | <img src="images/night-mode.png" alt="The marker in night mode" width="340"> | <img src="images/pdf.png" alt="The marker in a PDF file" width="340"> |
+| **Drawing a note** | |
+| <img src="images/drawing-canvas.png" alt="The drawing canvas, with a small sketch and its color, size, eraser, undo/redo and clear controls" width="340"> | |
 
 The 17 styles, from the plain to the decorative:
 
@@ -90,8 +97,11 @@ When it is in the right place, the `plugins` folder contains a folder named
 `focusline.koplugin`, and inside that you see `main.lua`. If you see another
 `focusline.koplugin` folder inside it instead, move the inner one up a level.
 
-To update later, download the new file and replace the old folder the same
-way. Your settings are kept.
+To update later, open the Focusline menu, tap **About** (the last entry) and
+then **Check for updates**. If there is a newer version, tap **Update** and
+restart KOReader. You can also download the new file and replace the old
+folder the same way as above. Your settings are kept either way, but pictures
+you imported yourself are only kept by **Check for updates**.
 
 ## How to use
 
@@ -157,9 +167,17 @@ Tap the marker itself. A small window opens:
 - **Colors**: tap one and the marker changes straight away. The last swatch
   is **Custom color**: tap it to pick any shade with a visual hue/saturation
   picker, applied as soon as you tap Apply.
-- **Note**: write a note on the marked sentence.
-- **Style**: choose **Style** (one of the 17 styles) or **Edge Image** (the
-  small picture, or turn it off with its **None** row).
+- **Note**: add a note to the marked sentence, either typed **Text** or a
+  freehand **Drawing** (sketch with a finger, a stylus or the mouse). The
+  canvas has its own small toolbar: **Color** (a few pen colors, plus a
+  **Custom color** picker), **Size** (Thin, Medium or Bold), and an
+  **Eraser** toggle, plus **Undo**, **Redo** and **Clear** below the sheet.
+  A sentence can have both: **Swap Drawing** and **Swap Text** switch
+  between them without deleting either.
+- **Style**: choose **Style** (one of the 17 styles), **Weight** (how thick
+  the lines are: Thin, Medium or Bold), **Edge Image** (the small picture, or
+  turn it off with its **None** row), or **Edge Position** (which lines and
+  which side the picture goes on).
 - **Lock**: freezes the marker's current spot into a brand new, independent
   persistent highlight, with its own note, style and color. The live marker
   keeps moving as usual; the persistent highlight stays right where it was
@@ -176,14 +194,18 @@ Everything else is in the Focusline menu:
 | <img src="images/menu.png" alt="The Focusline menu" width="340"> | <img src="images/color-picker.png" alt="Choosing a color" width="340"> |
 | **Styles** | **Picture beside the line** |
 | <img src="images/style-picker.png" alt="Choosing a style" width="340"> | <img src="images/edge-image-picker.png" alt="Choosing a picture" width="340"> |
+| **Where the picture goes** | **About and updates** |
+| <img src="images/edge-position.png" alt="Choosing which lines and which side the picture goes on" width="340"> | <img src="images/about.png" alt="The installed version, with a button to check for updates" width="340"> |
 
 | Menu entry | What it does |
 | --- | --- |
 | Enable for this book | Turns the marker on or off for the book you are reading. |
-| Granularity | Mark a whole sentence or a single word. |
+| Granularity | Mark a whole sentence, a sentence up to the next comma, or a single word. |
 | Style | How the marker is drawn. |
+| Weight | How thick the marker's lines are: Thin, Medium or Bold. |
 | Edge image (decorative icon) | Shows or hides the small picture beside the marked line. |
 | Edge image | Which picture to show. **Import PNG/SVG…** lets you use your own. |
+| Edge position | Where the picture goes: beside every line, or only the first or last line of the marked text, on the left, the right or both sides. |
 | Color | The color of the marker. |
 | Quick-style cycle includes | Which styles the "cycle marker style" gesture goes through. |
 | Persistent marker | Keeps the marker on its page and sentence while you turn pages yourself. On by default. |
@@ -192,6 +214,11 @@ Everything else is in the Focusline menu:
 | Auto-advance | Moves the marker by itself, on a manual interval or a reading-speed-based timer. |
 | Keyboard / page-turn button bindings | Lets the page-turn buttons move the marker. On by default. Untick it to make the buttons turn pages again. |
 | Notify on auto-advance pause | Shows a short message when auto-advance pauses. |
+| About | Shows which version you have, and checks for updates. |
+
+**To use your own picture**, open **Edge image**, tap **Import PNG/SVG…**, tap
+the file and give it a name. A small picture with a transparent background
+works best. To rename or delete it later, press and hold it in the list.
 
 ### Good to know
 
@@ -202,6 +229,9 @@ Everything else is in the Focusline menu:
 - Persistent highlights (made with **Lock**) are separate, ordinary
   highlights too: as many as you like, each with its own note, shown in the
   bookmark list, and unaffected by the marker or by turning Focusline off.
+- Drawing notes are saved as pictures in a `focusline_drawings` folder next
+  to the book's other KOReader data. They are not shown in the bookmark list
+  or in exports, and are left behind if KOReader moves or copies the book.
 - On a black-and-white screen the colors show as shades of gray. The names
   on the color buttons tell you which is which.
 

@@ -17,9 +17,10 @@ reader, so a voice you set up once sounds the same on your phone and your Kindle
   KOReader on a Kindle needs a jailbroken device.
 - **Bluetooth headphones or a speaker.** Kindles have no headphone socket, and USB-C
   headphones are not recognised.
-- **Readhouse with Kindle support**, running on a computer on the same network, with
-  **ffmpeg** installed on that computer: the Kindle cannot decode audio itself, so Readhouse
-  hands it raw sound. Kindle support is newer than Readhouse 1.0.0.
+- **[Readhouse from the current main branch](https://github.com/mm0x1/readhouse/tree/main)**
+  on a computer on the same network. The original 1.0.0 release predates the Kindle endpoints.
+- **ffmpeg** installed on that computer and available to the Readhouse process. Run
+  `ffmpeg -version` there to check. Readhouse uses it to decode audio for the Kindle.
 
 ## Install
 
@@ -27,7 +28,8 @@ reader, so a voice you set up once sounds the same on your phone and your Kindle
 refresh its list, search for **Readhouse**, and install it.
 
 **By hand:** download this repository, copy the `readhouse.koplugin` folder into
-`koreader/plugins/` on the Kindle (connect it by USB), and restart KOReader.
+`koreader/plugins/` on the Kindle (connect it by USB), and restart KOReader. When updating,
+copy the entire folder so all the Lua files match.
 
 ## Set up
 
@@ -39,7 +41,8 @@ refresh its list, search for **Readhouse**, and install it.
    offers it.
 3. **Open a book in KOReader**, tap the top of the screen to show the menu, open the
    **Tools** tab (the wrench), then **Readhouse**.
-4. Tap **Readhouse: not set** and enter the address from step 1.
+4. Tap **Readhouse: not set** and enter the address from step 1. Use `http://` and the host
+   and port only. Leave off paths such as `/api`.
 
 ## Listen
 
@@ -56,19 +59,22 @@ refresh its list, search for **Readhouse**, and install it.
 
 - Kindle only: other e-readers play audio differently.
 - Reflowable books (EPUB, FB2, MOBI, HTML, TXT and the like), not PDFs or comics.
-- Plain `http` on your home network. A Readhouse protected with a passcode, or reached over
-  `https` (Tailscale), does not work with the plugin yet.
-- Changing the font size while it reads confuses the page turns: stop, change it, start again.
+- The plugin sends page text over plain HTTP. Use it only on a trusted private network.
+  HTTPS and Readhouse passcodes are unsupported.
+- If a change to the font or screen layout repaginates the book, reading stops to avoid
+  jumping to the wrong page. Start again from the page you want.
 - The page turns a second or two before the reading reaches it.
-- Nothing is saved on the Kindle: audio streams from Readhouse straight to the headphones.
+- The plugin saves the server address on the Kindle. It streams audio and removes the
+  temporary playback queue when reading stops.
 
 ## When there is no sound
 
 - **Are the headphones connected?** Check the Kindle's Bluetooth menu, then start again.
 - **Can the Kindle reach Readhouse?** The address must be the computer's network address, not
   `localhost`, and both devices must be on the same network.
-- **"Stopped reading: ..."** shows what went wrong. "Playing on a Kindle needs ffmpeg" means
-  ffmpeg is missing on the Readhouse computer.
+- **"Could not stream audio"** means the Kindle could not download a passage. Check Wi-Fi,
+  check that ffmpeg is on the Readhouse computer, and restart Readhouse if you just installed it.
+- **A passcode message** means the server requires a sign-in this plugin cannot perform.
 - KOReader's log (`koreader/crash.log`) has lines starting with `Readhouse:`.
 
 ## How it works
@@ -81,6 +87,16 @@ the Kindle's audio manager, which sends it to the headphones.
 
 The Kindle audio path follows [audiobook.koplugin](https://github.com/stradichenko/audiobook.koplugin),
 which worked out how to play sound through a Kindle's Bluetooth from KOReader.
+
+## Development checks
+
+From the repository root, run `luajit tests/run.lua` or `lua5.1 tests/run.lua`. These offline
+checks cover page boundaries, completion, interrupted downloads, request cancellation and
+server addresses. They use test doubles for the reader and player.
+
+For a device check, start near the end of a reflowable book, listen across a page break
+and through the last sentence, then start again and stop while audio is being prepared.
+Check that the menu returns to **Read aloud from this page** and playback stays stopped.
 
 ## License
 

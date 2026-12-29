@@ -1,0 +1,23 @@
+# Ponte plugin for KOReader
+# https://github.com/morningstarbenedict/ponte.koplugin
+# zenpm:auto-scraped
+id=ponte
+name=Ponte
+version=1.0.0
+description=Ponte for KOReader: world classics in clear English, with your place, highlights and notes in step with pontereader.com
+author=morningstarbenedict
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/morningstarbenedict/ponte.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-29T06:11:47Z
+readme_url=packages/koreader/ponte.koplugin/README.md
+readme_hash=cb89a2d008e0afc9261ec81fdb59ca71b62b0b3c
+release_notes_url=packages/koreader/ponte.koplugin/RELEASE_NOTES.md
+release_notes_hash=da95cffd7f8f037abcd5e6ede001ac10e8191aad92506e99cba53b191ba78f2d
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"ponte.koplugin.zip","url":"https://github.com/morningstarbenedict/ponte.koplugin/releases/download/v1.0.0/ponte.koplugin.zip","size":26113,"digest":"sha256:2cf1c429eacdbfd62fe974c253e1fc6bd6f8e9ffec71d4432ffe53b272e432c1"}],"name":"Ponte for KOReader 1.0.0"}]
+source_type=release
+source_asset=ponte.koplugin.zip
+size=26113

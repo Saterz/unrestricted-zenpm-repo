@@ -1,0 +1,23 @@
+# Zhuyin plugin for KOReader
+# https://github.com/lithalpy1010/zhuyin.koplugin
+# zenpm:auto-scraped
+id=zhuyin
+name=Zhuyin
+version=1.1.0
+description=繁簡體注音輸入插件
+author=lithalpy1010
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/lithalpy1010/zhuyin.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T07:19:02Z
+readme_url=packages/koreader/zhuyin.koplugin/README.md
+readme_hash=4c273d051473cacfe7a06592e0cea991ad2668dc
+release_notes_url=packages/koreader/zhuyin.koplugin/RELEASE_NOTES.md
+release_notes_hash=e4d14025311ee7d6b6679d956b1c22677efada475e2f201b254f12936f9a3dd5
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"zhuyin.koplugin.zip","url":"https://github.com/lithalpy1010/zhuyin.koplugin/releases/download/v1.1.0/zhuyin.koplugin.zip","size":182171,"digest":"sha256:5a5fd43b2de909022ca4eb6afbc2941737e29554f08998f8f425ee870b87405f"}],"name":"v1.1.0"}]
+source_type=release
+source_asset=zhuyin.koplugin.zip
+size=182171

@@ -1,0 +1,33 @@
+# Koreader Apps plugin for KOReader
+# https://github.com/kindle-kapps/koreader-apps
+# zenpm:auto-scraped
+id=koreader-apps
+name=Koreader Apps
+version=2.2.0
+description=K-Apps: a phone-style app launcher and app store for KOReader on Kindle, with 27 apps you install from the device.
+author=kindle-kapps
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/kindle-kapps/koreader-apps
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-16T20:24:33Z
+readme_url=packages/koreader/koreader-apps.koplugin/README.md
+readme_hash=3bcba5bc03ad804fef9b24f4e6593ea9678af92d
+release_notes_url=packages/koreader/koreader-apps.koplugin/RELEASE_NOTES.md
+release_notes_hash=79ba742c6fff87ad2619f47c3ab812d64cc825bb304eecc31f60b04f11fd0f8d
+releases=[{"tag_name":"v2.2.0","assets":[{"name":"KApps-2.2.0-Full.zip","url":"https://github.com/kindle-kapps/koreader-apps/releases/download/v2.2.0/KApps-2.2.0-Full.zip","size":548547,"digest":"sha256:6e84cb63ee31bf89972de54d9a1aff8b4548399b3180b914b4d29e8f51393aaa"},{"name":"KApps-2.2.0-Launcher.zip","url":"https://github.com/kindle-kapps/koreader-apps/releases/download/v2.2.0/KApps-2.2.0-Launcher.zip","size":389564,"digest":"sha256:5d33e6df1957f8fe77ac9d4e9595df0470aa73dd84fb2a29bd078e489d44c3bd"},{"name":"KApps-2.2.0-PC.zip","url":"https://github.com/kindle-kapps/koreader-apps/releases/download/v2.2.0/KApps-2.2.0-PC.zip","size":19338,"digest":"sha256:66fe03dcafdfa71036f7ae1bce066bfaf68241fd83d2fd26ed8537ff20d4fd8c"}],"name":"KApps 2.2.0 · Linux and Windows PC tools"}]
+source_type=release
+assets.0.arch=any
+assets.0.asset=KApps-2.2.0-Full.zip
+assets.0.url=https://github.com/kindle-kapps/koreader-apps/releases/download/v2.2.0/KApps-2.2.0-Full.zip
+assets.0.size=548547
+assets.1.arch=any
+assets.1.asset=KApps-2.2.0-Launcher.zip
+assets.1.url=https://github.com/kindle-kapps/koreader-apps/releases/download/v2.2.0/KApps-2.2.0-Launcher.zip
+assets.1.size=389564
+assets.2.arch=any
+assets.2.asset=KApps-2.2.0-PC.zip
+assets.2.url=https://github.com/kindle-kapps/koreader-apps/releases/download/v2.2.0/KApps-2.2.0-PC.zip
+assets.2.size=19338

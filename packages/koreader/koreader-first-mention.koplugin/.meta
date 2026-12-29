@@ -1,0 +1,22 @@
+# Koreader First Mention plugin for KOReader
+# https://github.com/AA-2109/koreader-first-mention
+# zenpm:auto-scraped
+id=koreader-first-mention
+name=Koreader First Mention
+version=1.0
+description=Select a character's name and instantly reread the paragraph where that name first appears in the book.
+author=AA-2109
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/AA-2109/koreader-first-mention
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-14T13:00:48Z
+readme_url=packages/koreader/koreader-first-mention.koplugin/README.md
+readme_hash=d8a9f9de50a5c9ebc13ed82e30a5661bcc54164b
+release_notes_url=packages/koreader/koreader-first-mention.koplugin/RELEASE_NOTES.md
+release_notes_hash=f556cba5a0c702da28a39f8467c6c97aa63fe7c2bb1bc400a0bbe660897f77a3
+releases=[{"tag_name":"v1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/AA-2109/koreader-first-mention/zipball/v1.0"}],"name":"v1.0"}]
+source_type=source
+source_url=https://codeload.github.com/AA-2109/koreader-first-mention/zip/refs/heads/main

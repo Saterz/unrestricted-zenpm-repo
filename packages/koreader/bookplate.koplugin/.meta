@@ -1,0 +1,23 @@
+# Bookplate plugin for KOReader
+# https://github.com/sabre-coder/bookplate.koplugin
+# zenpm:auto-scraped
+id=bookplate
+name=Bookplate
+version=1.0.0
+description=Free KOReader screensaver picker. Try three illustrated sleep screens or a custom PNG wallpaper, then switch back. Preview your name for free in the separate Bookplate editor. Saving personalised p...
+author=sabre-coder
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/sabre-coder/bookplate.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T11:28:35Z
+readme_url=packages/koreader/bookplate.koplugin/README.md
+readme_hash=f41bc89094ebbf0468930704904ff1e18312b886
+release_notes_url=packages/koreader/bookplate.koplugin/RELEASE_NOTES.md
+release_notes_hash=77f5f6c9eee37c79a5a5eee5caae52454144ab27023ea57ea664130da0dadd0a
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"bookplate.koplugin.zip","url":"https://github.com/sabre-coder/bookplate.koplugin/releases/download/v1.0.0/bookplate.koplugin.zip","size":590865,"digest":"sha256:befb60d576ea90037e8f5c9f70ca953f17fa8a8f2638580e0b143e69122f6b4d"}],"name":"Bookplate 1.0.0 for KOReader"}]
+source_type=release
+source_asset=bookplate.koplugin.zip
+size=590865

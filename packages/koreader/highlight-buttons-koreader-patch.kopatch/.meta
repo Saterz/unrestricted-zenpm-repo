@@ -1,0 +1,25 @@
+# Highlight Buttons.Koreader Patch patch for KOReader
+# https://github.com/kar1walsh/highlight-buttons.koreader-patch
+# zenpm:auto-scraped
+id=highlight-buttons-koreader-patch
+name=Highlight Buttons.Koreader Patch
+version=1.0.0
+description=KOReader userpatch: choose which buttons show in the highlight popup
+author=kar1walsh
+category=patches
+platforms=koreader
+dependencies=
+source=https://github.com/kar1walsh/highlight-buttons.koreader-patch
+stars=0
+updated_at=2026-12-29T15:17:29Z
+published_at=2026-12-15T09:23:03Z
+readme_url=packages/koreader/highlight-buttons-koreader-patch.kopatch/README.md
+readme_hash=1016c6f94be7602441e3a1e912d62a036a6ef7ba
+release_notes_url=packages/koreader/highlight-buttons-koreader-patch.kopatch/RELEASE_NOTES.md
+release_notes_hash=1cff379fb5f0beb7ae3f8b54cb8406665756b477bd09eb79e43f0da78b66cf46
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/kar1walsh/highlight-buttons.koreader-patch/zipball/v1.0.0"}],"name":"Highlight Buttons v1.0.0"}]
+source_type=source
+assets.0.arch=any
+assets.0.asset=2-choose-highlight-buttons.lua
+assets.0.url=https://raw.githubusercontent.com/kar1walsh/highlight-buttons.koreader-patch/main/2-choose-highlight-buttons.lua
+assets.0.size=2821

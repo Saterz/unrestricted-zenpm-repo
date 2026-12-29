@@ -1,0 +1,23 @@
+# Offlinemap plugin for KOReader
+# https://github.com/Ivans-11/offlinemap.koplugin
+# zenpm:auto-scraped
+id=offlinemap
+name=Offlinemap
+version=0.4.0
+description=A KOReader plugin for browsing offline MBTiles maps
+author=Ivans-11
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Ivans-11/offlinemap.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-10T21:44:10Z
+readme_url=packages/koreader/offlinemap.koplugin/README.md
+readme_hash=e2a2ec0d645676c00295250cb67b44729d075901
+release_notes_url=packages/koreader/offlinemap.koplugin/RELEASE_NOTES.md
+release_notes_hash=6baac939b78b87298f5300563f9688f5c2cd558a99f14b233d5a39ca2b7fdac0
+releases=[{"tag_name":"v0.4.0","assets":[{"name":"offlinemap.koplugin-v0.4.0.zip","url":"https://github.com/Ivans-11/offlinemap.koplugin/releases/download/v0.4.0/offlinemap.koplugin-v0.4.0.zip","size":66466,"digest":"sha256:cd9e7f3fcc8239d6d976466fb5a356f6ccb01d5a1ac40fcc9a62717cbe64e0f8"}],"name":"KOReader Offline Maps v0.4.0"},{"tag_name":"v0.3.0","assets":[{"name":"offlinemap.koplugin-v0.3.0.zip","url":"https://github.com/Ivans-11/offlinemap.koplugin/releases/download/v0.3.0/offlinemap.koplugin-v0.3.0.zip","size":57232,"digest":"sha256:831608c1a683d14f11275eee90240b47bec98cad5b7df8e74dbe75ae3e1cb3cb"}],"name":"KOReader Offline Maps v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"offlinemap.koplugin-v0.2.0.zip","url":"https://github.com/Ivans-11/offlinemap.koplugin/releases/download/v0.2.0/offlinemap.koplugin-v0.2.0.zip","size":26494,"digest":"sha256:ef0369c1a52cadcafd79e5ae3d423b912e289d10f5a94488ae444282f2f6f6b3"}],"name":"KOReader Offline Maps v0.2.0"},{"tag_name":"v0.1.0","assets":[{"name":"offlinemap.koplugin-v0.1.0.zip","url":"https://github.com/Ivans-11/offlinemap.koplugin/releases/download/v0.1.0/offlinemap.koplugin-v0.1.0.zip","size":11444,"digest":"sha256:41060d2dcea47ad0e4a274e2cc7515cc1677bdce3a8b63a6796a88cd6ef37554"}],"name":"KOReader Offline Maps v0.1.0"}]
+source_type=release
+source_asset=offlinemap.koplugin-v0.4.0.zip
+size=66466

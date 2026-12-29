@@ -1,3 +1,23 @@
+# v0.1.6 · 2026-11-30
+
+**Quote a reply, or copy from it.** Hold on a word in a thread and drag to select. **Copy** puts it on KOReader's clipboard (hold in any text box to paste). **Quote in reply** quotes it the way the app's Cite does: say something about the quote if you like, then Back to quote more, or Send. The app shows these as citations, and the agent gets them as quotes with your comments. Only the agent's replies can be quoted.
+
+**Reply drafts are kept.** Back in the reply box now keeps what you typed, quotes and all, and Reply brings it back. Clear throws it away.
+
+**New keyboards.** Text boxes get an iPhone-style keyboard: taller keys, 123 and #+= pages, one-letter shift (tap twice or hold for caps lock), sentence capitals and ". " on double space, a swipe on the space bar to move the cursor, and backspace that repeats while held. Settings → Keyboard switches to an Android style (Gboard's layout) or KOReader's own. The rest of KOReader keeps its keyboard.
+
+**Also new**
+
+- **One-command setup.** On the computer running T3, `python3 -m t3bridge setup` signs the bridge in to T3, makes the e-reader's token, asks how the e-reader reaches the computer, writes `.env`, installs the bridge as a service, and installs the plugin over USB. See [Setup](https://github.com/raywalz/t3kode#setup). Tested on Linux only so far.
+- **"No project" first** in the New thread project list, found by the server's scratch folder as T3 does.
+- **Nested bullets** are solid dots like their parent, not large hollow circles.
+
+**Updating**
+
+From 0.1.1 or later, tap the update line in the thread list. From 0.1.0, see the 0.1.1 notes.
+
+Tested against T3 Code 0.1.13.
+
 # v0.1.5 · 2026-11-28
 
 **Call me: stay on the call.** Call me now keeps the call up while you read, so the phone works as the e-reader's microphone. What you say collects as a draft for the thread on screen ("Draft: 12 words", with Send and Hang up under it) without covering the page, and long pauses are fine. Tap the draft to see it (Back keeps it, Clear empties it). Press 1, say "send it", or tap Send, then go on to the next thread on the same call. With a text box open, the words go straight into it. This is the default now; Settings can switch back to one call per reply.
@@ -61,24 +81,5 @@ Tested against T3 Code 0.1.11.
 **Updating**
 
 From 0.1.1, tap the update line in the thread list. From 0.1.0, see the 0.1.1 notes.
-
-Tested against T3 Code 0.1.11.
-
-# v0.1.1 · 2026-11-23
-
-**Update from the e-reader.** When there's a new release, the thread list says so. Tap it and T3 KOde updates both halves: the bridge fetches the release, runs its tests in a separate checkout, updates only if they pass, and restarts; then T3 KOde on the e-reader updates from the bridge, checking every file before swapping it in. If anything fails, nothing changes.
-
-- The bridge looks for releases about once a day by asking its git remote for tags. `UPDATE_CHECK=0` in `.env` turns it off.
-- It updates itself only from a clean git clone, by fast-forwarding to a release tag. Otherwise the list says what's in the way and how to update by hand.
-- `python3 -m t3bridge rollback` returns to the version before the last update.
-
-**Also new since 0.1.0**
-
-- Works on a fresh T3 Code install with no default model set: new threads use the first ready agent's default model, as T3's app does.
-- On-screen text says T3 KOde throughout (Reload T3 KOde, Update T3 KOde on this e-reader).
-
-**Updating from 0.1.0**
-
-0.1.0 can't update itself, so this once: on the computer, `git pull` in your clone and restart the bridge. Then copy `plugin/t3.koplugin` to the e-reader, by running `python3 -m t3bridge install-plugin <drive>` again or unzipping `t3.koplugin.zip` into KOReader's `plugins` folder, and restart KOReader. Later updates are a tap.
 
 Tested against T3 Code 0.1.11.

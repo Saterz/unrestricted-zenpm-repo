@@ -1,0 +1,23 @@
+# Absclient plugin for KOReader
+# https://github.com/josiahdunn97/absclient.koplugin
+# zenpm:auto-scraped
+id=absclient
+name=Absclient
+version=1.0.0
+description=ABS Client is a native KOReader Audiobookshelf client for browsing, streaming, and downloading audiobooks and podcasts. Features include offline playback, a full-screen audio player, playback-speed...
+author=josiahdunn97
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/josiahdunn97/absclient.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-21T23:34:00Z
+readme_url=packages/koreader/absclient.koplugin/README.md
+readme_hash=43cac97934648eac7c77dc000ff02b2faeb88abc
+release_notes_url=packages/koreader/absclient.koplugin/RELEASE_NOTES.md
+release_notes_hash=8491da0a4d3266add136bcf97229fccf64b0df104e95512a507c9cd88c0a3364
+releases=[{"tag_name":"V1.0.0.kindle","assets":[{"name":"absclient.koplugin.zip","url":"https://github.com/josiahdunn97/absclient.koplugin/releases/download/V1.0.0.kindle/absclient.koplugin.zip","size":59010,"digest":"sha256:c34794077b720f7993170cf746d80b03c1f9bc40436879362a5e3757bdf7ddc8"}],"name":"V1.0.0"},{"tag_name":"V1.0.0","assets":[{"name":"absclient.koplugin.zip","url":"https://github.com/josiahdunn97/absclient.koplugin/releases/download/V1.0.0/absclient.koplugin.zip","size":61279,"digest":"sha256:22bbc71ecaa1465b3c243ede593b25fbeeac6c8edc2e56915a6c1ef7d510221b"}],"name":"V1.0.0 - Multi-Device"}]
+source_type=release
+source_asset=absclient.koplugin.zip
+size=61279

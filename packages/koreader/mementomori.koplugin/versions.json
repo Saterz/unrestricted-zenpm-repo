@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.1-language-fix","assets":[{"name":"mementomori.koplugin.zip","url":"https://github.com/GuilhermeTeixo/mementomori.koplugin/releases/download/v1.0.1-language-fix/mementomori.koplugin.zip","size":17831,"digest":"sha256:7ad86576f722bfe58617afdd0c824d9b97c5d95cca9528a10ae22fc03cedb6fb"}],"name":"v1.0.1 — Language fix"},{"tag_name":"v1.0.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/GuilhermeTeixo/mementomori.koplugin/zipball/v1.0.0"}],"name":"Memento Mori v1.0.0"}]
+}

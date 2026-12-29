@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=settingsync
 name=Settingsync
-version=source
+version=0.2.1
 description=
 author=Cusanity
 category=utility
@@ -11,8 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/Cusanity/settingsync.koplugin
 stars=0
-updated_at=2026-11-29T10:54:23Z
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-20T16:01:13Z
 readme_url=packages/koreader/settingsync.koplugin/README.md
-readme_hash=2ce0b4ac5fb86ca0202c8b215ae9c473e7bd6b32
-source_type=source
-source_url=https://codeload.github.com/Cusanity/settingsync.koplugin/zip/refs/heads/master
+readme_hash=fbe928c26e8518f7ce995ccd9a9b6b7e3830ed0f
+release_notes_url=packages/koreader/settingsync.koplugin/RELEASE_NOTES.md
+release_notes_hash=b2994376bfbe63c61a92e6ce3c7fcbdde8d64cd83bf3eb36d8abad20c28767cb
+releases=[{"tag_name":"v0.2.1","assets":[{"name":"settingsync.koplugin-0.2.1.zip","url":"https://github.com/Cusanity/settingsync.koplugin/releases/download/v0.2.1/settingsync.koplugin-0.2.1.zip","size":210516,"digest":"sha256:ac68b832568d3cfade03b2624e0078555a295a92e21f486dd3bcac7762ebf81a"}],"name":"SettingSync 0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"settingsync.koplugin-0.2.0.zip","url":"https://github.com/Cusanity/settingsync.koplugin/releases/download/v0.2.0/settingsync.koplugin-0.2.0.zip","size":207113,"digest":"sha256:c9da82064f01f7d110a884c728d1e6b5ac5775a531c37021cb818d35a33cac13"}],"name":"SettingSync 0.2.0"}]
+source_type=release
+source_asset=settingsync.koplugin-0.2.1.zip
+size=210516

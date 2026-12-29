@@ -1,3 +1,73 @@
+# v1.6.14 · 2026-12-24
+
+### 中文
+
+- 加快漫画列表的封面加载，翻页后优先显示当前屏的封面。
+- 打开在线漫画时，可以在获取图片列表期间取消。配合哔咔源 1.1.10，图片较多的章节能更快开始阅读。
+- 跨源搜索时可先查看已有结果，再继续搜索剩余来源。
+- 哔哩轻小说要求浏览器验证时，可点“原站二维码”用手机打开原站，也可换源搜索。手机上的验证不会同步到阅读器。
+- 改善小屏设备上的章节选择，修复部分下载失败后无法直接重试的问题。
+
+### English
+
+- Comic covers load faster, with priority given to the visible list after you turn the page.
+- You can cancel while a comic's image list loads. With the Pica source 1.1.10, long chapters can open faster.
+- View early results from a multi-source search and continue searching the remaining sources.
+- When Bilinovel requests browser verification, tap the QR code button to open the site on your phone or search other sources. Phone verification does not carry over to the reader.
+- Improved chapter selection on small screens and fixed cases where failed downloads could not be retried directly.
+
+# v1.6.13 · 2026-12-19
+
+### 中文
+
+- 漫画列表新增“开始阅读”，未读漫画可直接从第一话第一页打开，读过的漫画点“继续阅读”恢复进度。
+- 修复短时间内连续阅读多本漫画时，最近阅读的作品偶尔排在后面的问题。
+- 阅读时遇到短暂连接中断会自动重连，减少重复弹窗，并优先加载当前页。
+- 改善唤醒后网络尚未就绪时的加载体验，封面请求过于频繁时会暂缓加载。
+- 减少内存紧张时重复处理大图造成的翻页等待。
+
+### English
+
+- Tap “Start reading” on a comic in a list to open its first page, or “Continue reading” to resume where you left off.
+- Fixed recent comics appearing out of order when reading several titles in quick succession.
+- Reading now retries brief connection interruptions with fewer pop-ups and prioritizes the current page.
+- Improved loading while the network reconnects after wake and paused cover requests when a server limits their rate.
+- Reduced delays on page turns by avoiding repeated processing of large images when memory is tight.
+
+# v1.6.12 · 2026-12-13
+
+### 中文
+
+- 翻到下一页时，如果后台已经在准备该页画面，会直接衔接结果，减少重复等待。
+- 黑白阅读时，部分大型渐进式 JPEG 漫画页占用更少内存，可在后台提前准备并减少翻页卡顿。
+- 关闭画面增强时，大型漫画页也会在后台提前准备下一页。
+- 网络短暂异常恢复后，会自动补齐后续预加载页。
+
+### English
+
+- Turning to the next page now reuses an in-progress background render instead of discarding it and starting over.
+- Large progressive JPEG comic pages use less memory during grayscale reading, allowing background preparation and fewer stalls on page turns.
+- Large comic pages also prepare the next page in the background when spatial display enhancement is turned off.
+- After recovering from a brief network error, background preloading now refills the full configured page window.
+
+# v1.6.11 · 2026-11-29
+
+### 中文
+
+- 打开在线漫画时，自动判断版式可以同时加载第一页或续读页。图片就绪后，缓存容量检查分批在后台执行。
+- 更新禁漫天堂源至 1.1.6 后，较早章节的漫画页会按原顺序显示。
+- 源保存了账号时，首页会显示「账号」。打开账号页可自动恢复登录，同时打开多个页面会共用一次恢复。
+- 修复提交图片验证码后，等待搜索结果时 KOReader 可能闪退的问题。
+- 主程序回退时会保留兼容源版本。再次升级主程序后，可以更新源，也可以在源详情中重试以前加载失败的版本。
+
+### English
+
+- When opening an online comic, the reader can load your first or resumed page while it determines the layout. Cache size checks now run in the background in small batches.
+- Updating the JM source to 1.1.6 restores the original row order on pages from older chapters.
+- The home screen shows Account when a saved login is available. Opening it restores the session, and concurrent pages share one sign-in.
+- Fixed a crash while waiting for search results after submitting an image verification code.
+- Rolling back the plugin keeps a compatible source available. After upgrading the plugin again, you can update the source or retry a previously failed version from its settings.
+
 # v1.6.10 · 2026-11-29
 
 ### 中文
@@ -9,65 +79,3 @@
 
 - Bilinovel source 1.0.7 supports guest image verification in the reader. Refreshing the image keeps the keyboard and entered text in place. Failed refreshes can be retried, and searches across sources retain results from other sources.
 - Adding or removing a favorite keeps your place in the chapter list. Refreshing or leaving the detail page releases images and cover requests sooner, and foreground requests can show a timeout promptly.
-
-# v1.6.9 · 2026-11-28
-
-### 中文
-
-- 开启 KOReader 边缘返回后，在文件浏览器从屏幕边缘向内滑动即可返回上级目录。
-- 修复源状态发生变化后，反复手动更新仍然失败的问题。
-- 当前源搜索要求浏览器验证时，可沿用关键词改搜全部源。
-- 更新失败、源被跳过和需要处理的问题会持续显示，点击后关闭。
-- 切换内容源时完整刷新主页，减少底部按钮栏缺失的情况。
-- 提高漫画锐化强度，让细线和文字边缘更清楚。
-
-### English
-
-- Swipe inward from the screen edge to open the parent folder when KOReader edge gestures are enabled.
-- Fixed repeated manual update failures after another operation changed the source settings.
-- When a source requires browser verification for search, you can retry the same query across all sources.
-- Failed updates, skipped sources, and messages that need your attention stay visible until dismissed.
-- Switching sources refreshes the entire home screen to keep the bottom controls visible.
-- Increased manga sharpening strength for clearer fine lines and text edges.
-
-# v1.6.8 · 2026-11-25
-
-### 中文
-
-- 修复源状态发生冲突后，关闭更新失败提示仍反复弹出、无法退出首页的问题。
-
-### English
-
-- Fixed an update error that repeatedly reopened after dismissal and prevented leaving the home screen when source settings conflicted.
-
-# v1.6.7 · 2026-11-22
-
-### 中文
-
-- 漫画慢页会先显示加载提示，回翻时可复用上一页；打开漫画时点击加载提示即可取消。
-- 小说切章时显示下载和缓存进度，进度未知时显示滚动条，章节就绪后再提示打开阅读器。
-- 打开已缓存的小说章节时减少重复读取，保留原来的阅读位置。
-- 成功提示显示一秒；失败提示显示原因并标明“点击关闭”，方便读完再关闭。
-- 恢复后，新版界面会将恢复按钮置灰。恢复到 1.6.6 时，旧版仍可再次点击恢复按钮，切回刚才使用的版本。
-
-### English
-
-- Slow manga pages show a loading indicator, and turning back can reuse the previous page. Tap the opening notice to cancel.
-- Chapter changes show download and cache progress, with an animated bar when progress is unknown. The reader opening notice appears once the chapter is ready.
-- Cached novel chapters open with fewer repeated reads while preserving your reading position.
-- Success notices appear for one second. Error notices explain the problem and show a tap-to-close hint so you can dismiss them when ready.
-- The new interface disables the restore button after a rollback. If you restore 1.6.6, its older interface still lets you use the button to switch back.
-
-# v1.6.6 · 2026-11-22
-
-### 中文
-
-- 漫画单页加载较慢时仍会提前下载下一页。连续下载失败后会尝试恢复预取，翻过大图后也会重新判断下一页可用的内存。
-- 点列表封面可放大查看，再点屏幕任意位置关闭。点标题仍可进入详情。
-- 返回、关闭和更新失败等提示改为短暂显示，操作提前完成时立即收起返回提示。
-
-### English
-
-- Manga preloading continues after a slow page. The reader can resume preloading after consecutive download failures and reassesses available memory after you turn past a large image.
-- Tap a list cover to enlarge it, then tap anywhere to close it. Tap the title to open details.
-- Return, close, and update error notices now appear briefly. The return notice closes as soon as navigation finishes.

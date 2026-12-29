@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=piclo
 name=Piclo
-version=source
+version=1.0.0
 description=
 author=jipsierksma
 category=utility
@@ -11,8 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/jipsierksma/piclo.koplugin
 stars=0
-updated_at=2026-11-29T10:54:23Z
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-03T17:04:48Z
 readme_url=packages/koreader/piclo.koplugin/README.md
-readme_hash=8d5a893789227203daff934e05307745fc0e127e
-source_type=source
-source_url=https://codeload.github.com/jipsierksma/piclo.koplugin/zip/refs/heads/main
+readme_hash=a97422b6889c73b62e80aa955627655c4838fa9d
+release_notes_url=packages/koreader/piclo.koplugin/RELEASE_NOTES.md
+release_notes_hash=0c3ba4d82fd6d6e7dbe3e0a7e0714e129a66251342de0bfb3c2ddf343a8b38ea
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"piclo.koplugin.zip","url":"https://github.com/jipsierksma/piclo.koplugin/releases/download/v1.0.0/piclo.koplugin.zip","size":150158,"digest":"sha256:eb250db5cecd1dd21a8a97f6c3856ef665fe96703d761679436d5c725f041c11"}],"name":"Piclo 1.0.0"}]
+source_type=release
+source_asset=piclo.koplugin.zip
+size=150158

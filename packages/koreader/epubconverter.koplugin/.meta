@@ -1,0 +1,23 @@
+# Epubconverter plugin for KOReader
+# https://github.com/radeonchik/epubconverter.koplugin
+# zenpm:auto-scraped
+id=epubconverter
+name=Epubconverter
+version=2.3
+description=KOReader plugin: convert TXT, FB2, DOC, DOCX, ODT, RTF and HTML to proper EPUB on your e-reader
+author=radeonchik
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/radeonchik/epubconverter.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-21T14:30:19Z
+readme_url=packages/koreader/epubconverter.koplugin/README.md
+readme_hash=3137bcea2c97c520ca574800dfda2b1f9fbf2010
+release_notes_url=packages/koreader/epubconverter.koplugin/RELEASE_NOTES.md
+release_notes_hash=a7f13c09d5c2ef7edd0f5b65ff133f64ef33caffb53c8f11b481174ddf44c124
+releases=[{"tag_name":"v2.3","assets":[{"name":"epubconverter.koplugin.zip","url":"https://github.com/radeonchik/epubconverter.koplugin/releases/download/v2.3/epubconverter.koplugin.zip","size":91641,"digest":"sha256:8bc211945ac268c4d591c00accf572f0f1e95b17a09d712c07067e1bc9442360"}],"name":"v2.3"},{"tag_name":"v2.2","assets":[{"name":"epubconverter.koplugin.zip","url":"https://github.com/radeonchik/epubconverter.koplugin/releases/download/v2.2/epubconverter.koplugin.zip","size":70672,"digest":"sha256:9c8f3f2a1d53b5b154713e8c95a11147fcab66b73abd3998612279da56b6fd93"}],"name":"v2.2"},{"tag_name":"v2.1","assets":[{"name":"epubconverter.koplugin.zip","url":"https://github.com/radeonchik/epubconverter.koplugin/releases/download/v2.1/epubconverter.koplugin.zip","size":59479,"digest":"sha256:a50377ebf5808abc99c36f4b8d7379cd17972f72565f704a4e1f8d3b6362df83"}],"name":"v2.1"}]
+source_type=release
+source_asset=epubconverter.koplugin.zip
+size=91641

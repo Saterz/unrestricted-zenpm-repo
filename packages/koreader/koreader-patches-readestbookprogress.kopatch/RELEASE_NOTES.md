@@ -1,3 +1,3 @@
-# 0.1.0 · 2026-11-04
+# patches · 2026-12-17
 
-Initial release
+Automatically updated versions of all available KOReader user patches.

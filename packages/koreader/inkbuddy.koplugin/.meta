@@ -1,0 +1,23 @@
+# Inkbuddy plugin for KOReader
+# https://github.com/THE-XSX/inkbuddy.koplugin
+# zenpm:auto-scraped
+id=inkbuddy
+name=Inkbuddy
+version=0.1.2
+description=一个专为 Kobo/KOReader 墨水屏阅读器 打造的纯 Rust 桌面天气看板与桌面时钟伴侣应用。
+author=THE-XSX
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/THE-XSX/inkbuddy.koplugin
+stars=1
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-17T12:34:09Z
+readme_url=packages/koreader/inkbuddy.koplugin/README.md
+readme_hash=ed435be2f38e3ce7517e3bbbfbc87ee5eab044fc
+release_notes_url=packages/koreader/inkbuddy.koplugin/RELEASE_NOTES.md
+release_notes_hash=ce2bb9b0c9e75ccd1e1585763f1c66c9604d2d601c7c6e9c492c710ba130605d
+releases=[{"tag_name":"v0.1.2","assets":[{"name":"inkbuddy.koplugin.zip","url":"https://github.com/THE-XSX/inkbuddy.koplugin/releases/download/v0.1.2/inkbuddy.koplugin.zip","size":1330233,"digest":"sha256:0a883142298e1c0001ea9498690440d23f54bc6299d0f274e692426a35a6318b"}],"name":"v0.1.2"},{"tag_name":"v0.1.1","assets":[{"name":"inkbuddy.koplugin.zip","url":"https://github.com/THE-XSX/inkbuddy.koplugin/releases/download/v0.1.1/inkbuddy.koplugin.zip","size":1316700,"digest":"sha256:ef8a0cb8dde49e888627b7b095872d69b747d8809239917a5151c3d41ac41def"}],"name":"v0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"inkbuddy.koplugin.zip","url":"https://github.com/THE-XSX/inkbuddy.koplugin/releases/download/v0.1.0/inkbuddy.koplugin.zip","size":1262015,"digest":"sha256:0d423a4eb713214dd3ec292bb420a3b87c7f10ae2c15992419bd3378f73169ca"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=inkbuddy.koplugin.zip
+size=1330233

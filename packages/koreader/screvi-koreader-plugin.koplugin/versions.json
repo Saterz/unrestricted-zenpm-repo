@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.2.0","assets":[{"name":"screvi-koreader.zip","url":"https://github.com/screvi/screvi-koreader-plugin/releases/download/v1.2.0/screvi-koreader.zip","size":10322,"digest":"sha256:825bcdc324f3714e0725af9c6c37495abffc8a3308d3d046a8e9e923d3153a9c"}],"name":"Screvi for KOReader 1.2.0"},{"tag_name":"v1.1.0","assets":[{"name":"screvi-koreader.zip","url":"https://github.com/screvi/screvi-koreader-plugin/releases/download/v1.1.0/screvi-koreader.zip","size":8250,"digest":"sha256:9fbe09248e4bfd26b62eb4679397ac339cd9ee38f98fd06ce6175b3376d84c23"}],"name":"Screvi for KOReader 1.1.0"}]
+}

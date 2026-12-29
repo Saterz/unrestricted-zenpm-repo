@@ -1,0 +1,23 @@
+# Lexi Kindle plugin for KOReader
+# https://github.com/daniil-shumko/lexi-kindle
+# zenpm:auto-scraped
+id=lexi-kindle
+name=Lexi Kindle
+version=1.0.0
+description=Long-press a word on your Kindle: its meaning in this sentence and translations, from Claude or GPT. Works in KOReader and the Kindle's own reader.
+author=daniil-shumko
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/daniil-shumko/lexi-kindle
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-10-14T23:22:05Z
+readme_url=packages/koreader/lexi-kindle.koplugin/README.md
+readme_hash=b8af6d0366090e167f9b1e022045e47c9a920f74
+release_notes_url=packages/koreader/lexi-kindle.koplugin/RELEASE_NOTES.md
+release_notes_hash=75dce23718a1e7ed5ad68c3818fb2faa6fc83bcd270dc0aafa57b55711de1972
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"lexi-1.0.0.zip","url":"https://github.com/daniil-shumko/lexi-kindle/releases/download/v1.0.0/lexi-1.0.0.zip","size":81943,"digest":"sha256:fac2ffe9c0eb132777e1eb553d3455634d7504c3d57688c858537a3539c4f929"}],"name":"Lexi 1.0.0"}]
+source_type=release
+source_asset=lexi-1.0.0.zip
+size=81943

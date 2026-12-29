@@ -1,0 +1,18 @@
+# Inkpane plugin for KOReader
+# https://github.com/Faedyl/inkpane
+# zenpm:auto-scraped
+id=inkpane
+name=Inkpane
+version=source
+description=Turn your Kindle into a cursor-following e-ink sidecar for Neovim LSP docs, live Markdown preview, and git diffs
+author=Faedyl
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/Faedyl/inkpane
+stars=0
+updated_at=2026-12-29T14:50:41Z
+readme_url=packages/koreader/inkpane.koplugin/README.md
+readme_hash=2d139e7e33710d39b793dfea29b90e9f926bd977
+source_type=source
+source_url=https://codeload.github.com/Faedyl/inkpane/zip/refs/heads/main

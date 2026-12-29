@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"bluetoothremote.koplugin.zip","url":"https://github.com/MuazT/koreader-bluetooth-remote/releases/download/v1.1.0/bluetoothremote.koplugin.zip","size":28373,"digest":"sha256:4ca747fc938b0b4e1a4585e67fcd70ffd11db8c22c9d0b8779c368872e4f7d32"}],"name":"v1.1.0"},{"tag_name":"v1.0.0-beta","assets":[{"name":"bluetoothremote.koplugin.zip","url":"https://github.com/MuazT/koreader-bluetooth-remote/releases/download/v1.0.0-beta/bluetoothremote.koplugin.zip","size":24875,"digest":"sha256:d7d55ccf58c2314bfdf2ea68cba21bad9ec64cb26a89380bca633c4e6181395a"}],"name":"v1.0.0"}]
+}

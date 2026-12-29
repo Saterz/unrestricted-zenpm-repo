@@ -1,0 +1,23 @@
+# Floatingtranslate plugin for KOReader
+# https://github.com/Darking404/floatingtranslate.koplugin
+# zenpm:auto-scraped
+id=floatingtranslate
+name=Floatingtranslate
+version=1.0.0
+description=A lightweight, highly customizable floating translator for KOReader (Google Translate, DeepL & Gemini). Instead of opening KOReader's full translation popup every time, Floating Translate displays...
+author=Darking404
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Darking404/floatingtranslate.koplugin
+stars=0
+updated_at=2026-12-29T14:50:41Z
+published_at=2026-12-08T09:48:01Z
+readme_url=packages/koreader/floatingtranslate.koplugin/README.md
+readme_hash=fb3d7839413f3692229d7cec09433a1beddcaae4
+release_notes_url=packages/koreader/floatingtranslate.koplugin/RELEASE_NOTES.md
+release_notes_hash=56fa9b81769cd893f2893cfa4ec23e9b7ea3f5589fd1ca327d8bec236beb8296
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"FloatingTranslate.koplugin.zip","url":"https://github.com/Darking404/floatingtranslate.koplugin/releases/download/v1.0.0/FloatingTranslate.koplugin.zip","size":19783,"digest":"sha256:740dfa961d061a8960ef03d0bc703d105eb5e735428a5686a43a95109d21b498"}],"name":"Floating Translate v1.0.0"}]
+source_type=release
+source_asset=FloatingTranslate.koplugin.zip
+size=19783
