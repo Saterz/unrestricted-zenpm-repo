@@ -1,0 +1,23 @@
+# Zensudoku plugin for KOReader
+# https://github.com/DeadlySunset/zensudoku.koplugin
+# zenpm:auto-scraped
+id=zensudoku
+name=Zensudoku
+version=1.1.0
+description=Zen Sudoku: a calm, e-ink friendly sudoku plugin for KOReader
+author=DeadlySunset
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/DeadlySunset/zensudoku.koplugin
+stars=0
+updated_at=2026-12-29T18:33:28Z
+published_at=2026-12-24T08:13:40Z
+readme_url=packages/koreader/zensudoku.koplugin/README.md
+readme_hash=0169b72365dc0a72654db421bb3ee6597e66b736
+release_notes_url=packages/koreader/zensudoku.koplugin/RELEASE_NOTES.md
+release_notes_hash=2b36127da05e92521098ef2d5f8f2abe0c009b0c556828d831c8a320c5762642
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"zensudoku.koplugin.zip","url":"https://github.com/DeadlySunset/zensudoku.koplugin/releases/download/v1.1.0/zensudoku.koplugin.zip","size":23729,"digest":"sha256:e4a4d17e314e0c14da891f0197a61dfc6030b8ad1f88a7ea9912f2542b093ba6"}],"name":"Zen Sudoku v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"sudoku.koplugin.zip","url":"https://github.com/DeadlySunset/zensudoku.koplugin/releases/download/v1.0.0/sudoku.koplugin.zip","size":23623,"digest":"sha256:2c8fa4159e400af276c1f9edada787c4156cb1a58fbdb0834bbc8aade39f2d9c"}],"name":"Sudoku v1.0.0"}]
+source_type=release
+source_asset=zensudoku.koplugin.zip
+size=23729

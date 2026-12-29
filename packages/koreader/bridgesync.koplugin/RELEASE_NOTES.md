@@ -1,3 +1,7 @@
+# v0.9.33 · 2026-12-29
+
+BridgeSync 0.9.33 for KOReader. Needs a [BookBridge](https://github.com/cporcellijr/bookbridge) server; see the BookBridge release notes for what changed.
+
 # v0.9.32 · 2026-12-22
 
 BridgeSync 0.9.32 for KOReader. Needs a [BookBridge](https://github.com/cporcellijr/bookbridge) server; see the BookBridge release notes for what changed.
@@ -13,7 +17,3 @@ BridgeSync 0.9.28 for KOReader. Needs a [BookBridge](https://github.com/cporcell
 # v0.9.26 · 2026-12-01
 
 BridgeSync 0.9.26 for KOReader. Needs a [BookBridge](https://github.com/cporcellijr/bookbridge) server; see the BookBridge release notes for what changed.
-
-# v0.9.12 · 2026-11-24
-
-BridgeSync 0.9.12 for KOReader. Needs a [BookBridge](https://github.com/cporcellijr/bookbridge) server; see the BookBridge release notes for what changed.

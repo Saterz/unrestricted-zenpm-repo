@@ -1,0 +1,16 @@
+# Bookgauge plugin for KOReader
+# https://github.com/adityats2020/bookgauge.koplugin
+# zenpm:auto-scraped
+id=bookgauge
+name=Bookgauge
+version=source
+description=A KOReader plugin for viewing and managing your library
+author=adityats2020
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/adityats2020/bookgauge.koplugin
+stars=0
+updated_at=2026-12-29T18:33:28Z
+source_type=source
+source_url=https://codeload.github.com/adityats2020/bookgauge.koplugin/zip/refs/heads/main

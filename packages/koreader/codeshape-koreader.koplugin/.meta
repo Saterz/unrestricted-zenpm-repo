@@ -1,0 +1,23 @@
+# Codeshape Koreader plugin for KOReader
+# https://github.com/Tech0001/codeshape-koreader
+# zenpm:auto-scraped
+id=codeshape-koreader
+name=Codeshape Koreader
+version=0.1.0
+description=KOReader plugin to read EPUBs and passages like code on Kindle, Kobo, and color or B&W e-ink devices — inspired by codeshape.vercel.app
+author=Tech0001
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Tech0001/codeshape-koreader
+stars=0
+updated_at=2026-12-29T18:33:28Z
+published_at=2026-12-03T19:03:39Z
+readme_url=packages/koreader/codeshape-koreader.koplugin/README.md
+readme_hash=5ffed50f3488daa4460cebde67fb1aaba663d48c
+release_notes_url=packages/koreader/codeshape-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=a3fbb0050f88fa1e38ff1081f1e8e2615e9b063eee5cbd919ff1d65e58138e43
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"codeshape.koplugin.zip","url":"https://github.com/Tech0001/codeshape-koreader/releases/download/v0.1.0/codeshape.koplugin.zip","size":24983,"digest":"sha256:1ba4f95e426353c5b36820680d6c27d0b847554d1bf3a9d821aa2b05ae5fd6e0"}],"name":"v0.1.0 — Initial Release"}]
+source_type=release
+source_asset=codeshape.koplugin.zip
+size=24983

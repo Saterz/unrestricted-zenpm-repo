@@ -1,4 +1,4 @@
-# v2.5 · 2026-12-29
+# v2.5.1 · 2026-12-29
 
 If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated! 
 
@@ -11,6 +11,7 @@ If you enjoy my work, please consider supporting the project by donating, sharin
 • Fast Browse toggle: previewing changes only the frame, and the text is laid out on Apply.
 • Left and right together option when adjusting status bar margins.
 • ‹ Back button inside frame folders.
+•Night mode for chapter art
 
 ##Changed:
 
@@ -28,6 +29,7 @@ If you enjoy my work, please consider supporting the project by donating, sharin
 • The thumbnail grid's Back button now returns to the folder list it came from.
 • The favorite star in the preview dialog updates when you star a frame from Browse Frames.
 • Rotating frames now update status bar placement even with clearance turned off.
+• Night mode in some frames
 
 # v2.4.1 · 2026-12-29
 
