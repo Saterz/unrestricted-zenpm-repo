@@ -674,6 +674,7 @@
       "category": "theme",
       "platforms": ["koreader"],
       "dependencies": [],
+      "conflicts": ["zen-os"],
       "source": "https://github.com/lara-2-ko/aleph.koplugin",
       "source_type": "release",
       "stars": "94",
