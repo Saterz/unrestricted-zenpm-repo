@@ -1,8 +1,8 @@
 # Zen Os plugin for KOReader
 # https://github.com/xZenLabs/zen-os
 # zenpm:auto-scraped
-id=zen-os
-name=Zen Os
+id=zen-ui
+name=ZenOS
 version=4.4.2
 description=A clean, minimal E-Reader experience
 author=ZenLabs
