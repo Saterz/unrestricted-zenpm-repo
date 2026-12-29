@@ -2,7 +2,7 @@
 
 An unofficial package repository for [Zen Package Manager (ZenPM)](https://github.com/xZenLabs/zen-pm) on jailbroken Kindle and Kobo devices.
 
-[Add to ZenPM](zenpm://add-repo?name=Unrestricted%20ZenPM%20Repo&url=https://xzenlabs.github.io/repo/)
+[Add to ZenPM](zenpm://add-repo?name=Unrestricted%20ZenPM%20Repo&url=https://unrestricted-zenpm-repo.saterz.dev/)
 
 ## Requirements for automatic inclusion
 
@@ -143,11 +143,11 @@ openssl pkeyutl -sign -inkey zenpm-key -in manifest.json -rawin -out manifest.js
 Add this repo to your ZenPM instance:
 
 ```sh
-zenpm repo add unrestricted-zenpm-repo https://xzenlabs.github.io/repo/
+zenpm repo add unrestricted-zenpm-repo https://unrestricted-zenpm-repo.saterz.dev/
 zenpm repo refresh
 ```
 
-Or via the ZenPM Sources page: enter the URL `https://xzenlabs.github.io/repo/`.
+Or via the ZenPM Sources page: enter the URL `https://unrestricted-zenpm-repo.saterz.dev/`.
 
 ## Local development
 
@@ -244,7 +244,7 @@ archive is available.
 This repository is hosted via **GitHub Pages** at:
 
 ```
-https://xzenlabs.github.io/repo/
+https://unrestricted-zenpm-repo.saterz.dev/
 ```
 
 All files are served as static content — no server-side logic required. ZenPM clients fetch `manifest.json` and resolve package scripts relative to this base URL.
