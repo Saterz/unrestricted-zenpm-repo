@@ -127,9 +127,9 @@ PDF, yours included, turn on **Settings → Import comments with each download**
 **Main LaTeX file** chooses which `.tex` file is compiled for this reader, for
 example a single-column version for a small screen. It changes nothing on Overleaf.
 
-**Tip:** papers are full of links that are easy to tap while selecting text. Turn
-off *Tap to follow links* in KOReader under **Settings (gear icon) → Taps and
-gestures → Links**. This applies to all books.
+Papers are full of links that are easy to tap by accident, so a tap does not follow
+them in Overleaf PDFs. To follow them, turn on **Settings → Follow links in Overleaf
+PDFs**.
 
 ## Commenting and suggesting edits
 
@@ -154,11 +154,10 @@ Send notes** decides when notes are sent:
 The question on closing only comes right after closing, not another day, and you
 are never asked while another book is open.
 
-**After sending:** tap your comment to open its thread. Tap anything you wrote
-there to change it on Overleaf too, or choose **Resolve** when the comment is no
-longer needed. In a thread with several pages, tap the line with your name, as a
-tap on the text turns the page. A suggested edit can be changed
-until it is sent.
+**After sending:** tap your comment to open its thread. Tap the line with your name
+above anything you wrote there to change it on Overleaf too, or choose **Resolve**
+when the comment is no longer needed. A suggested edit can be changed until it is
+sent.
 
 Suggested edits become tracked changes when the project has track changes (a paid
 Overleaf feature), you may edit it, and the passage was matched exactly. Otherwise

@@ -1,0 +1,16 @@
+# Quickrss Modified plugin for KOReader
+# https://github.com/benchiiiiii/quickrss-modified.koplugin
+# zenpm:auto-scraped
+id=quickrss-modified
+name=Quickrss Modified
+version=source
+description=QuickRSS, but modified
+author=benchiiiiii
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/benchiiiiii/quickrss-modified.koplugin
+stars=0
+updated_at=2026-12-30T00:02:40Z
+source_type=source
+source_url=https://codeload.github.com/benchiiiiii/quickrss-modified.koplugin/zip/refs/heads/main

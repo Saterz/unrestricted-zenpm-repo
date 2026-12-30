@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.0","assets":[{"name":"opdspull.koplugin-v0.1.0.zip","url":"https://github.com/GitBluub/koreader-opds-pull/releases/download/v0.1.0/opdspull.koplugin-v0.1.0.zip","size":3357,"digest":"sha256:046cf0c6c9c0b9d5a8c6fa4576e194e40ec82719e5e163b819afd5bcfe7c682b"}],"name":"v0.1.0"}]
+}

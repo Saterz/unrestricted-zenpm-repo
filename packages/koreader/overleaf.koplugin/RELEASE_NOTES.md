@@ -1,3 +1,24 @@
+# v0.2.8 · 2026-12-29
+
+Updating is recommended: this version fixes a case where a suggested edit could change the wrong word.
+
+**Sending notes**
+
+- Selecting a word in a figure or the reference list could edit the same word elsewhere in the text. When nothing around the word fits, it is now sent as a comment instead.
+
+**Comments from Overleaf**
+
+- A comment on a figure or table is highlighted at its caption, no longer over the text around it.
+- Comments on formulas and commands are no longer highlighted on unrelated text.
+- For a very long comment, or one on text and a figure, only the beginning is highlighted. Long ones are found much faster.
+
+Comments already on your PDF move to the right place with Comments → Import comments.
+
+**Changed**
+
+- Tapping a link in an Overleaf PDF no longer follows it. To follow links, turn on Settings → Follow links in Overleaf PDFs.
+- To edit a message in a thread, tap the line with your name.
+
 # v0.2.7 · 2026-12-28
 
 Mostly a clean-up of the code.
@@ -63,12 +84,3 @@ This version makes sending notes safer. Updating is recommended.
 - "Main LaTeX file" lists Overleaf's own choice once, and choosing the file you already use no longer downloads the PDF again.
 - The project list says when it is offline.
 - Sending an empty reply closes the window.
-
-# v0.2.3 · 2026-12-26
-
-- Importing comments is faster: placing them in the PDF used to spend most of its time redrawing the progress message.
-- Comments whose text was deleted on Overleaf are marked as such, at the end of the comment list. They no longer mark a neighbouring word in the PDF.
-- Line numbers in the margin of review copies are no longer highlighted along with a comment.
-- "Suggest edit" is right above "Add comment" in the highlight menu, and both are in the dictionary window too.
-- Tap your own comment to edit its text, also from the comment list. The list shows who wrote each comment.
-- Clearer messages: when Wi-Fi is off, when Overleaf does not answer, and why a suggested edit was sent as a comment. Fewer messages that you have to tap away.

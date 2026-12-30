@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=overleaf
 name=Overleaf
-version=0.2.7
+version=0.2.8
 description=KOReader plugin: read Overleaf projects as PDFs and send notes back as comments or suggested edits
 author=MortenHannemose
 category=productivity
@@ -11,12 +11,12 @@ platforms=koreader
 dependencies=
 source=https://github.com/MortenHannemose/overleaf.koplugin
 stars=0
-updated_at=2026-12-29T14:50:41Z
-published_at=2026-12-28T23:42:10Z
+updated_at=2026-12-30T00:02:40Z
+published_at=2026-12-29T22:15:51Z
 readme_url=packages/koreader/overleaf.koplugin/README.md
-readme_hash=b35f9f52d82bae984011846ed54311a7f1204267
+readme_hash=d030b21ad218cce19dffc73bc5f85b259588747f
 release_notes_url=packages/koreader/overleaf.koplugin/RELEASE_NOTES.md
-release_notes_hash=b1cbfbd288cf74da311046caa63ee803961e873865dc846c9e759360b6b625e0
-releases=[{"tag_name":"v0.2.7","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.7"}],"name":"0.2.7"},{"tag_name":"v0.2.6","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.6"}],"name":"0.2.6"},{"tag_name":"v0.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.5"}],"name":"0.2.5"},{"tag_name":"v0.2.4","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.4"}],"name":"0.2.4"},{"tag_name":"v0.2.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.3"}],"name":"0.2.3"},{"tag_name":"v0.2.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.2"}],"name":"0.2.2"},{"tag_name":"v0.2.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.1"}],"name":"0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.0"}],"name":"0.2.0"},{"tag_name":"v0.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.1.1"}],"name":"0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.1.0"}],"name":"0.1.0"}]
+release_notes_hash=7d25a2a38d63b7fa4e072b715a2ccf5a44eb5b317804196b3dce03dabd61fbed
+releases=[{"tag_name":"v0.2.8","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.8"}],"name":"0.2.8"},{"tag_name":"v0.2.7","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.7"}],"name":"0.2.7"},{"tag_name":"v0.2.6","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.6"}],"name":"0.2.6"},{"tag_name":"v0.2.5","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.5"}],"name":"0.2.5"},{"tag_name":"v0.2.4","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.4"}],"name":"0.2.4"},{"tag_name":"v0.2.3","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.3"}],"name":"0.2.3"},{"tag_name":"v0.2.2","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.2"}],"name":"0.2.2"},{"tag_name":"v0.2.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.1"}],"name":"0.2.1"},{"tag_name":"v0.2.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.2.0"}],"name":"0.2.0"},{"tag_name":"v0.1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.1.1"}],"name":"0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/MortenHannemose/overleaf.koplugin/zipball/v0.1.0"}],"name":"0.1.0"}]
 source_type=source
 source_url=https://codeload.github.com/MortenHannemose/overleaf.koplugin/zip/refs/heads/main

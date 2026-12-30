@@ -1,3 +1,32 @@
+# v1.14.0 · 2026-12-29
+
+**Add web links to Reader while you read.**
+
+Tap a web link in an article or book, and KOReader's link menu now also has:
+- **Add to Reader**: saves the page to your default location in Reader.
+- **Add to Reader Shortlist**: saves it and moves it to your Shortlist, also when it was already in Reader.
+
+Offline, links are kept on the device and sent at the next sync. The buttons appear once your Readwise token is set.
+
+A link that's already in Reader isn't added twice, but Reader moves it to your default location again. Shortlisted articles that this device knows about stay in the Shortlist.
+
+To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
+
+# v1.13.0 · 2026-12-29
+
+**Custom collections: combine tags and locations, like everything tagged both "tech" and "news" in your Shortlist.**
+
+Under **Settings › Articles › KOReader collections › Custom collections** (just **Settings › KOReader collections** if you only have the Reader plugin):
+- **New: choose tags and location**: tick the tags, choose a location, and tap **Create collection**.
+- **New: type a query**: uses the syntax of Readwise's filtered views, such as `(tag:tech OR tag:ai) AND location:shortlist`.
+- Or put one `name = query` per line in a text file named `readwise_collections.txt` and copy it to the device, handy for more than one device.
+
+Collections show up as "Readwise · " and your name, and are updated after every sync and every archive or move. They hold only documents downloaded to the device, and appear once there's at least one.
+
+Supported terms: `tag`, `location`, `type`, `title`, `author`, `domain`, `words`, `progress` and `has:tags`, with `AND`, `OR` and parentheses. Others, such as dates, are refused with a message. Your saved views in Readwise can't be copied automatically, because the API doesn't show them. See the README for details.
+
+To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
+
 # v1.12.0 · 2026-12-29
 
 **Get the EPUBs you haven't finished from your Readwise account, wherever they are.**
@@ -40,27 +69,5 @@ To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or
 - An upload that breaks off (say, because the device went to sleep) is tried again later, and no longer counts as one of the two tries.
 
 It doesn't turn Wi-Fi on, and on a new device it starts after your first **Sync now** in Readwise Books.
-
-To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or copy both `.koplugin` folders from the zip into `koreader/plugins/`.
-
-# v1.9.3 · 2026-12-24
-
-**Sync now makes sure your place in uploaded books sticks.** A Readwise app that was already running could keep a book's old place, or put it back.
-
-- **Sync now** in Readwise Books checks the position of each matched EPUB you've opened in the last 30 days, and sets it again if needed. If you've read further in Readwise Reader, that position is left alone.
-- The summary names the books whose position was updated.
-- The syncs around sleep can now update a book's position without a full sync first, if the book was uploaded or already had a file in Readwise.
-
-If an app still opens a book at the old place, close the app completely and reopen it.
-
-To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or copy both `.koplugin` folders from the zip into `koreader/plugins/`.
-
-# v1.9.2 · 2026-12-24
-
-**Uploaded books open where you are in KOReader.** Readwise Books showed the right progress for a book, but opening it in the app started at the beginning. The position of the book's file in your Readwise account is now updated too.
-
-- Books you've already synced are caught up at the first **Sync now**.
-- If you've read further in the Readwise apps, that position is left alone.
-- The file is found by its title; if two files have the same title, neither is changed.
 
 To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or copy both `.koplugin` folders from the zip into `koreader/plugins/`.

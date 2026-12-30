@@ -109,8 +109,8 @@ A lógica de negócio fica em módulos Lua puros, com relógio, sistema de arqui
 
 ## Publicando uma versão
 
-1. Atualize `VERSION` em `mecbook.koplugin/main.lua`.
-2. `git tag vX.Y.Z && git push --tags`. Uma tag com `-` (por exemplo `v1.1.0-rc1`) é publicada como pré-lançamento.
+1. Atualize `version` em `mecbook.koplugin/_meta.lua` e escreva as mudanças em `.github/release-notes.md`, nas duas línguas, nas seções que se aplicarem: ✨ novidades, ⚙️ mudanças, 🚀 melhorias, 🧩 correções, 🧹 remoções e 🔧 por baixo do capô. Numa versão de correção (`vX.Y.Z` com `Z` maior que 0), repita abaixo as notas das anteriores até a `vX.Y.0`, cada uma sob "E na vX.Y.Z".
+2. `git tag vX.Y.Z && git push --tags`. Não há versões `-rc` ou `-beta`: para testar, instale no Kindle com `scripts/deploy.sh`.
 3. O workflow de Release roda luacheck e busted, monta o zip com `scripts/package.py` e o anexa a uma release do GitHub. As notas da release são bilíngues (pt-BR e inglês), a partir de `.github/release-notes.md`.
 
 ## Licença

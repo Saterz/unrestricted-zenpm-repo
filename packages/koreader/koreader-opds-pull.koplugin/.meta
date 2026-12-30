@@ -1,0 +1,23 @@
+# Koreader Opds Pull plugin for KOReader
+# https://github.com/GitBluub/koreader-opds-pull
+# zenpm:auto-scraped
+id=koreader-opds-pull
+name=Koreader Opds Pull
+version=0.1.0
+description=KOReader plugin that pulls newly-added books from an OPDS feed into your library — manual button + auto-pull on startup.
+author=GitBluub
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/GitBluub/koreader-opds-pull
+stars=0
+updated_at=2026-12-30T00:02:40Z
+published_at=2026-08-04T12:41:15Z
+readme_url=packages/koreader/koreader-opds-pull.koplugin/README.md
+readme_hash=9e0da187e91e25859e23ae05534b00e815d0bf09
+release_notes_url=packages/koreader/koreader-opds-pull.koplugin/RELEASE_NOTES.md
+release_notes_hash=66a8161b44339a8e085837bf67de8398a7ff98311a6f260133d662c758da0922
+releases=[{"tag_name":"v0.1.0","assets":[{"name":"opdspull.koplugin-v0.1.0.zip","url":"https://github.com/GitBluub/koreader-opds-pull/releases/download/v0.1.0/opdspull.koplugin-v0.1.0.zip","size":3357,"digest":"sha256:046cf0c6c9c0b9d5a8c6fa4576e194e40ec82719e5e163b819afd5bcfe7c682b"}],"name":"v0.1.0"}]
+source_type=release
+source_asset=opdspull.koplugin-v0.1.0.zip
+size=3357

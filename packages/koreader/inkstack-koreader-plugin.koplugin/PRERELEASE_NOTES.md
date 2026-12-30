@@ -1,6 +1,6 @@
 # nightly · 2026-12-18
 
-墨栈 InkStack KOReader Nightly（0.1.6-nightly.20261229）
+墨栈 InkStack KOReader Nightly（0.1.6-nightly.20261230）
 
 本次更新内容：
 - 更新说明可读性优化：应用内更新弹窗改为分行短要点，不再混入版本号递增、README 同步等内部记账条目。

@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=tcfontman
 name=Tcfontman
-version=1.0.1
+version=1.1.0
 description=Traditional Chinese, S2T & Bopomofo font manager for KOReader (Kindle/Kobo/Android) | 繁體中文開源字型管理：Wi-Fi 下載 15 款繁體、簡轉繁與注音字體
 author=aminztw
 category=theme
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/aminztw/tcfontman.koplugin
 stars=0
-updated_at=2026-12-29T14:50:41Z
-published_at=2026-12-27T02:06:20Z
+updated_at=2026-12-30T00:02:40Z
+published_at=2026-12-29T22:36:17Z
 readme_url=packages/koreader/tcfontman.koplugin/README.md
 readme_hash=16f2f451a471895388240df3d09c45e76679ecaf
 release_notes_url=packages/koreader/tcfontman.koplugin/RELEASE_NOTES.md
-release_notes_hash=4e416f647c808781cd539a816bdc4a2c0d6e20a36704d8b38cc7246a65ec666c
-releases=[{"tag_name":"v1.0.1","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v1.0.1/tcfontman.koplugin.zip","size":66689,"digest":"sha256:ff3b944a7fdb5b294f3c1b5c9e9519c0213e86091d71619e5b6ec401fefa2510"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v1.0.0/tcfontman.koplugin.zip","size":65323,"digest":"sha256:a377641fd291c86c1a93f04137bb7389ad69ee8528e6338ba271a3104e969f6e"}],"name":"v1.0.0"},{"tag_name":"v0.1.0","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v0.1.0/tcfontman.koplugin.zip","size":66310,"digest":"sha256:980a220659c3cdeec0b0d131d9841413fa5165df9ac4ed5634bedd9108202d8a"}],"name":"v0.1.0 — 繁中字型管理初版"}]
+release_notes_hash=2d8102f09b3db3baa7f83f104e797f86e80fa849ac17289a4d4d8af49394220c
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v1.1.0/tcfontman.koplugin.zip","size":71505,"digest":"sha256:eb6055c40436d6d46c0e70c844a0cc8958aa5da47245f08764a64b2c70c640da"}],"name":"v1.1.0"},{"tag_name":"v1.0.1","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v1.0.1/tcfontman.koplugin.zip","size":66689,"digest":"sha256:ff3b944a7fdb5b294f3c1b5c9e9519c0213e86091d71619e5b6ec401fefa2510"}],"name":"v1.0.1"},{"tag_name":"v1.0.0","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v1.0.0/tcfontman.koplugin.zip","size":65323,"digest":"sha256:a377641fd291c86c1a93f04137bb7389ad69ee8528e6338ba271a3104e969f6e"}],"name":"v1.0.0"},{"tag_name":"v0.1.0","assets":[{"name":"tcfontman.koplugin.zip","url":"https://github.com/aminztw/tcfontman.koplugin/releases/download/v0.1.0/tcfontman.koplugin.zip","size":66310,"digest":"sha256:980a220659c3cdeec0b0d131d9841413fa5165df9ac4ed5634bedd9108202d8a"}],"name":"v0.1.0 — 繁中字型管理初版"}]
 source_type=release
 source_asset=tcfontman.koplugin.zip
-size=66689
+size=71505

@@ -1,0 +1,18 @@
+# Floating Command Palette plugin for KOReader
+# https://github.com/oplaith-gif/Floating-command-palette
+# zenpm:auto-scraped
+id=floating-command-palette
+name=Floating Command Palette
+version=source
+description=Command palette plugin for KOReader: fuzzy-search and run any menu action from one dialog. This fork asks for confirmation on plugin toggles, shows menu paths for options, and runs in a floating wi...
+author=oplaith-gif
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/oplaith-gif/Floating-command-palette
+stars=1
+updated_at=2026-12-30T00:02:40Z
+readme_url=packages/koreader/floating-command-palette.koplugin/README.md
+readme_hash=4c77ca1268b65f995997c2c4dc53e2a5819ebe58
+source_type=source
+source_url=https://codeload.github.com/oplaith-gif/Floating-command-palette/zip/refs/heads/master
