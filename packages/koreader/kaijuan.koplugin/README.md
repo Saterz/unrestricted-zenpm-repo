@@ -1,32 +1,63 @@
 <div align="center">
 
-# kaijuan.koplugin — 開卷文獻庫
+# 開卷文獻庫（kaijuan.koplugin）
 
-在 Kindle、Kobo 或 Android 上連 Wi-Fi 直接搜尋、逛書架與下載免費合法中文電子書。
+**連上 Wi-Fi，把台灣多座免費書庫搬進閱讀器。**
+
+不用開電腦、不用接線、不碰盜版網站。<br />
+故宮特展、中研院開放博物館、全國法規、考選部歷屆試題、古籍佛典與自家 Calibre 書庫——<br />
+**點一下，就排成一本乾淨好讀的離線電子書。**
 
 [![Release](https://img.shields.io/github/v/release/aminztw/kaijuan.koplugin?label=Release&style=flat-square&color=2f363d)](https://github.com/aminztw/kaijuan.koplugin/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Kindle%20%7C%20Kobo%20%7C%20Android-586069?style=flat-square)](#快速安裝)
 [![License](https://img.shields.io/badge/License-MIT-586069?style=flat-square)](LICENSE)
 
-[⬇️ 下載最新版](https://github.com/aminztw/kaijuan.koplugin/releases/latest/download/kaijuan.koplugin.zip) · [🚀 快速安裝](#快速安裝) · [⭐ 核心特色](#核心特色) · [📚 支援書源](#支援書源) · [❓ 常見問題](#常見問題) · [📝 更新紀錄](CHANGELOG.md) · [🛠️ 開發說明](DEVELOPMENT.md) · [🌐 English](README.en.md)
+[⬇️ 下載最新版](https://github.com/aminztw/kaijuan.koplugin/releases/latest/download/kaijuan.koplugin.zip) · [🚀 快速安裝](#快速安裝) · [📚 支援書源](#支援書源) · [❓ 常見問題](#常見問題) · [📝 更新紀錄](CHANGELOG.md) · [🛠️ 開發說明](DEVELOPMENT.md) · [🌐 English](README.en.md)
+
+<br />
+
+<img src="docs/screenshots/hero.png" width="880" alt="開卷文獻庫實機畫面：逛書架、開放博物館主題展示與純 CSS 直排離線書封" />
 
 </div>
 
 ---
 
-| <img src="docs/screenshots/home.png" width="240" alt="開卷文獻庫找書首頁實機截圖" /> | <img src="docs/screenshots/browse.png" width="240" alt="開卷文獻庫逛書架實機截圖" /> | <img src="docs/screenshots/search.png" width="240" alt="開卷文獻庫跨書源搜尋結果實機截圖" /> |
+在閱讀器上想找下一本書，不該每次都先開電腦下載、再找傳輸線。**開卷文獻庫**專為電子紙打造，把台灣公開文化資產與世界公領域經典收進同一個書架，飛航模式也能隨時翻目錄。
+
+## 一、免打字隨手逛：台灣專屬書庫 × 世界公領域館藏
+
+在電子紙上打字麻煩，所以我們把**免打字逛書架**放在最前面。政府出版品、開放博物館、考選部近五年試題、六法與各機關法規命令、古典詩詞與 CBETA 佛典都有本地輕量索引，離線就能瀏覽；進入任何分類點右上角 **`☆ 常逛`** 可釘選最多 8 個捷徑，逛書架頂端還會記住 **`↺ 上次瀏覽`**。
+
+| <img src="docs/screenshots/browse.png" width="220" alt="開卷文獻庫逛書架實機截圖" /> | <img src="docs/screenshots/datagov.png" width="220" alt="臺灣政府書庫分類實機截圖" /> | <img src="docs/screenshots/openmuseum.png" width="220" alt="開放博物館主題展示書架實機截圖" /> |
 | :---: | :---: | :---: |
-| **找書首頁**<br />開卷文獻庫與一鍵試搜 | **逛書架**<br />臺灣政府書庫與全國法規置頂 | **跨書源搜尋**<br />書源篩選與古蹟文資導覽 |
-| <img src="docs/screenshots/datagov.png" width="240" alt="臺灣政府書庫分類實機截圖" /> | <img src="docs/screenshots/wikisource.png" width="240" alt="維基文庫書架實機截圖" /> | <img src="docs/screenshots/gutenberg.png" width="240" alt="古騰堡中文書庫實機截圖" /> |
-| **臺灣政府書庫**<br />五大精選與探索全臺官方書刊 | **維基文庫書架**<br />古典名著、儒道與中醫典籍 | **古騰堡中文書庫**<br />公領域經典中文書即點下載 |
+| **逛書架**<br />多座免費合法中文書源持續擴充 | **臺灣政府書庫**<br />故宮展覽、古蹟與地方書刊 | **開放博物館**<br />中研院特展與免打字分類快篩 |
+| <img src="docs/screenshots/moex.png" width="220" alt="考選部歷屆試題年度快篩實機截圖" /> | <img src="docs/screenshots/wikisource.png" width="220" alt="維基開放書庫實機截圖" /> | <img src="docs/screenshots/gutenberg.png" width="220" alt="古騰堡中文書庫實機截圖" /> |
+| **考選部歷屆試題**<br />免打字年度快篩、簡潔好讀 | **維基開放書庫**<br />古籍、導遊、教材與專題長文 | **古騰堡中文書庫**<br />公領域經典中文書即點下載 |
 
-<a id="核心特色"></a>
-## ⭐ 核心特色
+## 二、只記得書名？繁簡雙向，一次搜遍全館
 
-- **多款免費合法中文書源＋私人書庫**：內建 **臺灣政府書庫（`data.gov.tw`／`data.boch.gov.tw`）**、**全國法規資料庫（`law.moj.gov.tw`）**、**CBETA 中華電子佛典（`DILA-edu/CBETA-txt`）**、寶島書庫、維基文庫、古騰堡中文書庫與公開數位圖書館，也能連接自家 **Calibre／Calibre-Web／Kavita／Komga** OPDS 書庫。
-- **繁簡雙向搜尋＋書架本地過濾**：查 `紅樓夢` 或 `红楼梦` 都會同時搜尋並去重；逛書架與搜尋結果可按右上「過濾」即時篩選標題、機關與古蹟建築類型，古蹟／歷史建築、法規大分類與政府書庫五大探索主題另提供電子紙**免打字快篩列**；已下載書目自動標記 `✓ 已下載`。
-- **離線優先、按需喚醒 Wi-Fi**：飛航模式下仍可直接逛本地索引書架（政府書庫、法規、佛典、維基精選）與開啟已下載書籍；實際下載、更新索引或瀏覽純線上書源時才檢查網路。支援空間檢查、取消下載、一鍵「**立即閱讀**」與依書源自動分類子資料夾；原生相容 **Kobo 無 `curl` 環境**。
-- **電子紙友善大字卡片與一鍵關閉**：白底黑字高對比排版，支援左右滑動與實體翻頁鍵；首頁右上角單一選單圖示（`☰`）整合使用說明、文獻庫設定、最近下載、檢查外掛更新與關閉文獻庫，任一子頁右上「**關閉**」可一鍵退出整個文獻庫。
+查 `紅樓夢` 或 `红楼梦`，都會自動繁簡雙向比對並去除重複；結果頁上方提供**來源數量篩選膠囊**，還能按右上「過濾」即時篩選標題、機關與古蹟類型。已抓過的書自動標記 `✓ 已下載`，點一下改為「立即閱讀」，不怕抓兩份。
+
+| <img src="docs/screenshots/home.png" width="240" alt="開卷文獻庫找書首頁實機截圖" /> | <img src="docs/screenshots/search.png" width="240" alt="開卷文獻庫跨書源搜尋結果實機截圖" /> |
+| :---: | :---: |
+| **找書首頁**<br />一鍵試搜、最近下載與右上 `☰` 選單 | **跨書源搜尋**<br />繁簡雙向去重與即時來源篩選 |
+
+## 三、沒有廣告網頁，只有純 CSS 書封與潔淨直排內文
+
+下載展覽、法規或佛典時，開卷不會把一整坨雜亂網頁塞進你的閱讀器。外掛會即時清除腳本與側邊欄，將互動區塊轉成好讀條列，排成**直橫排通用的純 CSS 書封**與潔淨 HTML——進書頁就能自由調字級、切直排，並在頁尾清楚保留提供機關與授權來源。
+
+| <img src="docs/screenshots/detail.png" width="220" alt="書籍詳情與授權標示實機截圖" /> | <img src="docs/screenshots/reader_cover.png" width="220" alt="直橫排通用純 CSS 離線書封實機截圖" /> | <img src="docs/screenshots/reader_body.png" width="220" alt="潔淨離線直排內文閱讀實機截圖" /> |
+| :---: | :---: | :---: |
+| **詳情與授權清楚標示**<br />來源機關、`OGDL-TW-1.0`／CC 一目了然 | **純 CSS 離線書封**<br />直橫排皆宜，像一本真正的書 | **潔淨直排內文**<br />無廣告、無雜訊、離線順暢閱讀 |
+
+## 四、不只免費書庫，也能直連家裡的 Calibre／OPDS 書房
+
+- **自訂私人 OPDS 書庫**：切到 **我的書庫** 填入網址即可（必要時自動補 `/opds`），支援多層資料夾與選填帳號密碼。
+- **Kobo 免 `curl` 原生相容**：偵測缺少 `curl` 或失敗時，自動改用 KOReader 內建 LuaSec／HTTP 堆疊，並處理同源認證保護與串流寫入。
+- **電子紙雙模式介面**：黑白機維持高對比純黑白；Kaleido 3 彩色電子紙自動啟用書源專屬色條與柔和狀態膠囊。
+- **安心下載設計**：下載前檢查剩餘空間、點一下即可取消並清除暫存檔，支援依書源自動分類子資料夾；首頁右上角 `☰` 可隨時「更新本地索引」與「檢查外掛更新」。
+
+---
 
 <a id="快速安裝"></a>
 ## 🚀 快速安裝
@@ -46,9 +77,10 @@
 3. 重新啟動 KOReader，從 **搜尋 → 開卷文獻庫** 開啟（也可綁定手勢或 QuickMenu）。
 
 <a id="支援書源"></a>
-## 📚 支援書源
+## 📚 支援書源一覽
 
-以下依「逛書架」預設順序排列：
+<details open>
+<summary><b>展開／收合完整書源、授權與格式對照表（依「逛書架」預設順序排列，持續擴充中）</b></summary>
 
 | 書源名稱 | 內容特色 | 逛書架分類 | 支援格式 |
 | --- | --- | --- | --- |
@@ -62,12 +94,10 @@
 | **考選部歷屆試題**（[`moex.gov.tw`](https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx)） | 考選部考畢試題查詢平臺（依《著作權法》第 9 條公有領域自由利用） | **3 大類**：高普初考與地特、公務人員特考、專技人員考試（支援免打字年度快篩、共同科目置頂、依 `u` 值比對自動快取更新） | PDF（試題／標準答案／更正答案，FAT32 安全檔名分夾儲存） |
 | **CBETA 中華電子佛典**（[`DILA-edu/CBETA-txt`](https://github.com/DILA-edu/CBETA-txt)） | CBETA 非商業免費流通授權 | **精選常用經典**置頂＋般若、法華、淨土、禪宗、華嚴／寶積／涅槃、唯識／中觀與論、經集、阿含等部類（長經按卷下載） | 離線潔淨 HTML（逐行串流排版、支援卷／品目錄跳轉、直橫排通用純 CSS 書封） |
 
-- **自訂私人 OPDS 書庫**：到 **我的書庫** 填入網址即可（必要時自動補 `/opds`），支援多層資料夾與選填帳號密碼。
-- **三分頁與選單介面**：**找書**（搜尋／試搜／最近下載）、**逛書架**（免打字依分類找書；進入任意分類點右上「**☆ 常逛**」可收藏最多 8 個捷徑，並於逛書架頂端提供 **「★ 常逛分類」** 與 **「↺ 上次瀏覽」** 快速入口）、**我的書庫**（管理 OPDS）。首頁右上角點選單圖示（`☰`）可開啟 **使用說明**、**文獻庫設定**（含依書源自動分類子資料夾）、**最近下載**、**更新本地索引**、**檢查外掛更新** 與 **關閉開卷文獻庫**。
-- **臺灣政府書庫進階自訂**：點進書架後可於右上「**自訂**」探索全臺官方書刊、一鍵「**★ 收藏**」或手動輸入 `data.gov.tw` 資料集編號新增至「**我的收藏與自訂**」。
+</details>
 
 > [!TIP]
-> 臺灣政府書庫、全國法規與 CBETA 佛典索引支援離線瀏覽；若要取得最新書目，可點首頁右上角選單 **「更新本地索引」**。
+> 進入 **臺灣政府書庫** 後，點右上「**自訂**」可探索全臺官方書刊、一鍵「**★ 收藏**」或手動輸入 `data.gov.tw` 資料集編號。
 
 <a id="常見問題"></a>
 ## ❓ 常見問題
@@ -81,7 +111,7 @@
 <details>
 <summary>臺灣政府書庫的授權與 A4 PDF 閱讀體驗？</summary>
 
-所有內建與探索項目皆採「**政府資料開放授權條款－第1版（OGDL-TW-1.0）**」，外掛會自動於書目與文章頁尾標示提供機關與授權來源。閱讀 A4 排版的政府 PDF 時，建議搭配 KOReader 內建的「**自動裁邊**」或「**頁面重排（Reflow）**」功能，閱讀會更舒適；文字型 HTML 文章（如故宮展覽、科博館故事、古蹟與歷史建築導覽）則可直接自由調整字級與行距。
+所有內建與探索項目皆採「**政府資料開放授權條款－第1版（OGDL-TW-1.0）**」或相容開放授權，外掛會自動於書目與文章頁尾標示提供機關與授權來源。閱讀 A4 排版的政府 PDF 時，建議搭配 KOReader 內建的「**自動裁邊**」或「**頁面重排（Reflow）**」功能；文字型 HTML 文章則可直接自由調整字級與行距。
 </details>
 
 <details>
@@ -120,9 +150,15 @@
 不會。所有內部模組皆隔離在 `kaijuan.*` 命名空間下，不會覆寫其他外掛的同名模組。
 </details>
 
+---
+
+<p align="center">
+  <em>好的書架不該需要教學——點開、挑一本、安靜地讀下去。</em>
+</p>
+
 ## 🙏 致謝與授權
 
-- 本外掛僅為 KOReader 中立客戶端，**不託管、不重製、不散布任何電子書本體**；僅於 GitHub 託管輕量開放資料索引（`data/datagov_index.json`、`data/cbeta_index.json`、`data/moj_law/`、`data/taipei_pub/`、`data/moex/`）與依 OGDL-TW-1.0 授權精簡拆分之文化資產導覽資料（`data/boch/`）。內容授權歸各原站台、提供機關與上傳者所有，請依所在地法規合理使用。
-- 感謝 **政府資料開放平臺（data.gov.tw）**、**臺北市資料大平臺（data.taipei）**、**文化部文化資產局（data.boch.gov.tw）**、**法務部全國法規資料庫（law.moj.gov.tw）**、**考選部考畢試題查詢平臺（moex.gov.tw）**、**CBETA 中華電子佛典協會（DILA-edu/CBETA-txt）**、**寶島書庫（epub.tw）**、**維基文庫（Wikimedia）**、**Project Gutenberg**、**Internet Archive** 與 KOReader 社群。
-- 技術架構、測試指令與發佈流程見 [`DEVELOPMENT.md`](DEVELOPMENT.md)，變更紀錄見 [`CHANGELOG.md`](CHANGELOG.md)，授權採 [`MIT License`](LICENSE)。
-- <sub>命名小記：`kaijuan` 取自「開卷有益」，介面以「開卷文獻庫」呈現。</sub>
+- 中立 KOReader 客戶端——**不託管、重製或散布任何電子書本體**。GitHub 僅存放輕量開放資料索引（`data/datagov_index.json`、`data/openmuseum_index.json`、`data/cbeta_index.json`、`data/moj_law/`、`data/taipei_pub/`、`data/moex/`）與精簡文資分片（`data/boch/`）。各作品著作權皆屬原平臺、機關與上傳者。
+- 感謝 **data.gov.tw**、**臺北市資料大平臺（`data.taipei`）**、**文化部文資局（`data.boch.gov.tw`）**、**中研院開放博物館（`openmuseum.tw`）**、**全國法規資料庫（`law.moj.gov.tw`）**、**考選部考畢試題查詢平臺（`moex.gov.tw`）**、**CBETA（`DILA-edu/CBETA-txt`）**、**epub.tw**、**Wikimedia**、**Project Gutenberg**、**Internet Archive** 與 KOReader 社群。
+- 架構、測試與打包見 [`DEVELOPMENT.md`](DEVELOPMENT.md) · 更新紀錄見 [`CHANGELOG.md`](CHANGELOG.md) · 授權：[`MIT License`](LICENSE)。
+- <sub>命名小記：`kaijuan` 取自「開卷有益」，外掛介面顯示「開卷文獻庫」。</sub>

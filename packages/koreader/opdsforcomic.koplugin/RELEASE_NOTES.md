@@ -1,3 +1,51 @@
+# 0.1.10 · 2026-12-30
+
+## 0.1.10 (2026-12-30)
+
+### 中文
+
+面向全分辨率漫画阅读的系统性零卡顿优化与可视化状态透视版本（在 Kobo Aura One LE 512 MB 单核 ARMv7 实机完成 8 档分辨率压测验证）：
+
+- **全档位中大图后台预解码 + 后台 LUT 加黑**：
+  - 将后台低优先级子进程预解码扩展至所有中大图（PNG/WebP ≥ 1 Mpx、JPEG ≥ 1.5 Mpx），消除 `1600×2400` 等常见单页在主线程 `320–450 ms` 的预热卡顿；
+  - 关闭自动裁剪时，Gamma LUT 加黑直接在后台子进程完成，主线程 `prewarm: warmed` 中位数从 `364 ms` 降至 **`1 ms`**；
+  - 超大黑白 WebP 自动按预算降采样，避免超过 10 MiB 准入上限而跳过预解码和缓存。
+- **全比例流式 `k×k` 盒滤 + 两趟 FFI 双线性协作式分片预缩放**：
+  - 新增 `k = 1 / 2 / 4` 流式行缓冲抗锯齿降采样 + 定点双线性缩放（覆盖 `0.125×–0.99×` 全比例），无需整张中间图，比 MuPDF 快 `1.7–3.2×`；
+  - 空闲预缩放按每帧 ~40 万像素分片执行，Kobo 实测 `1600×2400` 至 `6000×4000` 全档位**单帧主线程峰值稳控在 `16–23 ms`**，片间及时响应触控与遥控翻页；若提前翻到该页自动接力算完剩余行。
+- **6 槽 / 16 MiB 预缩放 LRU & 修复 `learnSlots` 误清缓存**：
+  - 预缩放 LRU 从 3 槽 / 8 MiB 扩容至 **6 槽 / 16 MiB**（对齐 `STASH_DEPTH = 6`）；
+  - 修复拆页模式下学到单页（`learnSlots(page, 1)`）时清空整个预缩放缓存的问题，改为保留前页并仅偏移后续槽位，往返翻 1–5 页及开关底栏稳稳命中 **`~8 ms`**。
+- **前景快速翻页半路接力正在下载的预取页（`Worker:join`）**：
+  - 快速连翻恰好追上正在下载的页时，不再强杀重下，而是仅取消无关通道并直接接力收完，减少弱网/连翻重复等待。
+- **长按底栏页码弹出单页状态卡**：
+  - 平时底栏保持极简 `当前 / 总页`；**长按页码**按需弹出清晰状态卡，直观展示分辨率、加载来源与耗时（已解码缓存 / 预取接力 / 磁盘 / 网络 / 内存）、渲染方式与耗时、预缩放与原图缓存槽位及实时内存占用，无需开调试日志即可一键定位慢点。
+
+**安装**：下载下方 `opdsforcomic.koplugin.zip`，解压出 `opdsforcomic.koplugin` 文件夹（共 11 个 `.lua` 文件）整体覆盖到 KOReader 的 `plugins/` 目录，完全退出再重启 KOReader。
+
+---
+
+### English
+
+All-resolution zero-stutter paging, streaming cooperative downscaling, in-flight prefetch handoff, and on-demand page telemetry (stress-tested across an 8-tier resolution matrix on a 512 MB single-core ARMv7 Kobo Aura One LE):
+
+- **Format-aware background pre-decoding & off-UI-thread Gamma LUT**:
+  - Extends low-priority background subprocess pre-decoding to medium-to-large pages (PNG/WebP ≥ 1 Mpx, JPEG ≥ 1.5 Mpx), removing `320–450 ms` UI-thread decode stalls on common `1600×2400` chapters;
+  - Applies FFI LUT gamma darkening inside the background child process whenever Auto-crop is off, cutting UI-thread `prewarm: warmed` median from `364 ms` to **`1 ms`**;
+  - Downscales oversized monochrome WebP images to fit decode/stash budgets (≤ 10 MiB) so they benefit from Predecode and caching just like PNG/JPEG.
+- **Streaming `k×k` box (`k=1/2/4`) + 2-pass FFI bilinear cooperative chunked scaling**:
+  - Covers all reduction factors from `0.125×` to `0.99×` using only a ~2 KB scratch row (no full intermediate allocation, `1.7–3.2×` faster than MuPDF);
+  - Yields to touch/remote events every ~400k output pixels (**`16–23 ms` max UI tick** measured across `1600×2400` through `6000×4000` on Kobo), resuming remaining rows seamlessly if the user turns early.
+- **6-slot / 16 MiB prescaled LRU & non-destructive `learnSlots` shift**:
+  - Expands `prescaled_cache` from 3 slots / 8 MiB to **6 slots / 16 MiB** (matching `STASH_DEPTH = 6`);
+  - Preserves all earlier cached pages (and shifts later slots) when `learnSlots` learns a single-page sheet in Split mode instead of wiping the cache on every new page, keeping 1–5 page back-turns and toolbar redraws at **`~8 ms`**.
+- **In-flight prefetch lane join (`Worker:join`)**:
+  - Rapid flips catching up to an active download now join the matching prefetch lane (cancelling only the unrelated lane) instead of killing and restarting the HTTP request from byte 0.
+- **Long-press toolbar page counter for on-demand page stats**:
+  - Keeps the toolbar counter minimal (`current / total`); **long pressing the page counter** opens an on-demand card displaying image resolution, load source & timing, render/scale timing, prescaled/raw cache usage, and live RAM (RSS / available).
+
+**Installation**: Download `opdsforcomic.koplugin.zip` below, extract the `opdsforcomic.koplugin` folder (11 `.lua` files), overwrite it in KOReader's `plugins/` directory, and fully restart KOReader.
+
 # 0.1.9 · 2026-12-29
 
 ## 0.1.9 — 漫画单格长按放大、后台预解码极速翻页与超大彩页/巨型 PNG 秒开
@@ -261,58 +309,3 @@ This release routes oversized spread scans on monochrome screens through a low-m
 Validation includes independent code review, a LuaJIT load check on all 9 Lua files, and 10,699 local checks (5,938 reverse-navigation checks, 3,211 native low-memory decode pixel assertions, and real ARM image-library measurements). Image processing time and whole-device memory still depend on the device and the source images.
 
 **Known boundaries**: the low-memory path applies to PNG / JPEG on monochrome screens only; colour screens and other image formats keep the old behaviour, and this is not a uniform memory ceiling for every format. Progress is saved by source image, so reopening may return to a different half of that image.
-
-# 0.1.5 · 2026-10-08
-
-## 0.1.5 — 修复拆页回翻重复，完善续读、缓存和下载
-
-本版修复开启“拆开双页扫描”后，阅读单页漫画时回翻可能需要点两次的问题，并包含续读、双页末尾、缓存与目录下载方面的修正。
-
-### 更新内容
-
-- **修复回翻重复**：从中间续读或跳页后，反向进入尚未识别的单页源图时，立即校正页数和当前位置。原先可能出现 `5 → 4 → 4 → 3 → 3`，现在每次点击正确退一页；真正双页扫描的两个半页仍各占一屏。
-- **续读直接加载目标页**：打开章节时先加载记录的源页，减少先取首页再跳转的重复工作；同步校正自动旋转后的页码与初始进度条。
-- **双页末尾与进度修正**：“首页单独显示”开启时，偶数源页章节不再漏掉末页；关闭阅读器时按最后成功显示的源页补报进度，双页画面取后一张源页。
-- **缓存与首次调色更稳**：整页、半页解码缓存合计保留量限制为 64 MiB；远跳加载按目标源页淘汰压缩数据缓存；修复重启后首次调色的颜色空间初始化。
-- **目录和邻章读取优化**：目录改用 GET，并在服务器支持时利用 ETag / Last-Modified 条件请求；需要相邻章节时补取后续目录分页，减少已加载列表边界导致的邻章缺失。
-- **下载失败和取消处理**：先写临时文件，检查响应长度（服务器提供时）后再替换目标文件；失败保留原文件，取消后未确认完成的任务保留。下载保留单次网络等待时限，不限制总传输时长。
-
-### 安装与验证
-
-1. 下载本页 Assets 中的 **`opdsforcomic.koplugin.zip`**，解压出 `opdsforcomic.koplugin` 文件夹。
-2. **完全退出 KOReader**，覆盖安装到设备实际 KOReader 安装目录的 `plugins/` 下。Kindle 通常为 `koreader/plugins/`，Kobo 通常为 `.adds/koreader/plugins/`。
-3. 重新启动 KOReader。可保持“拆开双页扫描”开启，打开单页漫画，从中间续读后连续回翻，检查每次点击是否只退一页。
-
-本版通过独立代码 Review、15 个本地验证脚本（含 5938 项拆页回翻检查）及 LuaJIT 加载检查；相关 dev 版本已在 Kindle Scribe 上试用并反馈正常。具体图像处理速度和内存峰值仍取决于设备与源图。
-
-拆页开关会保留到其他章节。阅读进度按服务器源图保存，重新开章不保证恢复到同一半页；64 MiB 是解码缓存保留量上限，不是进程内存峰值。
-
----
-
-## 0.1.5 — Fix repeated pages on reverse turns and improve streaming reliability
-
-This release fixes backward turns that could require two taps when reading single-page images with “Split two-page scans” enabled. It also improves resume loading, two-page boundaries, caching, catalog navigation and downloads.
-
-### Changes
-
-- **Fix repeated pages when turning back**: after resuming or jumping, entering an unknown single-page image in reverse now corrects the screen count and current position immediately. Sequences such as `5 → 4 → 4 → 3 → 3` become one page per turn. Each half of a genuine spread still gets its own screen.
-- **Load the resume page directly**: open the recorded source page first, avoiding the extra first-page load. Correct the initial page position and progress bar after automatic rotation.
-- **Fix the last page and progress in two-page mode**: chapters with an even number of source pages retain their last page when “First page is cover” is enabled. Closing reports the last successfully displayed source page, using the latter source page of a two-page view.
-- **Improve caching and the first tone adjustment**: decoded whole pages and halves share a 64 MiB retention budget; foreground jumps evict compressed data relative to the target page. Initialize the color space before the first tone adjustment after restarting.
-- **Improve catalogs and chapter navigation**: use GET with ETag / Last-Modified conditional requests when supported. Fetch additional catalog pages when needed to find neighboring chapters beyond the loaded list.
-- **Handle interrupted downloads safely**: write a temporary file, check the response length when supplied, then replace the destination. Failures retain the original file and cancellation retains unconfirmed tasks. Downloads keep a timeout for individual network waits without limiting total transfer duration.
-
-### Installation and validation
-
-1. Download **`opdsforcomic.koplugin.zip`** from this release's Assets and extract the `opdsforcomic.koplugin` folder.
-2. **Quit KOReader completely**, then overwrite the plugin folder under the actual KOReader installation's `plugins/` directory. Common locations are `koreader/plugins/` on Kindle and `.adds/koreader/plugins/` on Kobo.
-3. Restart KOReader. To check the fix, leave “Split two-page scans” enabled, resume a single-page comic in the middle and turn backwards: each tap should move back one page.
-
-Validation includes independent code review, 15 local verification scripts with 5,938 reverse-navigation checks, and LuaJIT loading checks. The corresponding dev build was tried on a Kindle Scribe with a successful user report. Image processing time and peak memory usage still depend on the device and source images.
-
-The split setting persists across chapters. Progress is saved by source image, so reopening may return to a different half of that image. The 64 MiB limit applies to retained decoded cache entries, not peak process memory.
-
-
----
-
-SHA-256 (`opdsforcomic.koplugin.zip`): `addaffe5b0925df4f77f1f4f0b1c518a98efa6088f9c23823a24c7292b1ff580`

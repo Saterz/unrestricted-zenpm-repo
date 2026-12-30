@@ -1,5 +1,7 @@
 # Page turn like paper, for KOReader
 
+[![Downloads](https://img.shields.io/github/downloads/athrvk/pageturn.koplugin/pageturn.koplugin.zip?displayAssetName=false&label=downloads&color=black)](https://github.com/athrvk/pageturn.koplugin/releases)
+
 **Turn the page with your finger, like in a real book.**
 
 ![A page of Alice's Adventures in Wonderland being turned: the corner lifts, the page rolls over, and a quick swipe carries it across](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/hero.png)
@@ -10,7 +12,7 @@
 
 **Install it right on your e-reader** with [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) or the [App Store plugin](https://github.com/omer-faruq/appstore.koplugin): search for "pageturn". Or [download it](https://github.com/athrvk/pageturn.koplugin/releases/latest), unzip it, and copy the folder to `koreader/plugins/`. Then restart KOReader.
 
-> **This plugin is new,** and so far it has been tried on six devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft and a Kobo Aura Edition 2. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
+> **This plugin is new,** and so far it has been tried on seven devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft, a Kobo Aura Edition 2 and a Kobo Libra Colour. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
 
 ## See it move
 
@@ -48,9 +50,13 @@ The less black there is on the moving page, the less grey it can leave behind on
 ## Where it works
 
 - **Books with flowing text,** such as EPUB, one page at a time.
+- **Two columns, like an open book.** The right page lifts, folds over the middle and lands on the left; going back, the left one lifts. On **High**, the back of the page already shows the text you are turning to.
+
+  ![Two columns, forward and back: the page folds over the middle, with the next text on its back](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/columns.png)
+
 - **E-readers that can tell when their screen is done.** KOReader knows how to ask that on most Kindles and on many Kobo, PocketBook and other e-ink devices. If yours can't, the menu says so.
 
-Everywhere else pages turn the way they did before: in PDFs and comics, in continuous view, with two pages side by side, in right-to-left books, and with page-turn buttons. The same goes if you switched off swiping in KOReader, or gave swipes another job, such as going back.
+Everywhere else pages turn the way they did before: in PDFs and comics, in continuous view, in right-to-left books, and with page-turn buttons. The same goes if you switched off swiping in KOReader, or gave swipes another job, such as going back.
 
 If something goes wrong, or your device is too slow for it, the plugin steps aside until you open the book again, and pages turn the normal way.
 
@@ -58,7 +64,12 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
 
 - **After a long, slow drag the screen blinks once.** That wipes away the faint traces the moving page leaves. Quick swipes don't need it. If you set KOReader to never do a full refresh, it doesn't blink.
 - **On many Kobos, the Kindle Paperwhite (1st gen) and some other devices the screen may blink after every turn.** Their normal refresh skips parts of the page, which would stay pale or grey. If you'd rather have no blink, set **Full refresh rate** to **Never** in KOReader, or switch on **Avoid mandatory black flashes in UI**.
-- **On the Kindle Paperwhite (1st gen)** the moving page can leave faint traces. What works best there, says a reader who tried it all: **Page turn detail** on **Low**, and **Full refresh rate** on **Every 6 pages**. Quick swipes also leave less than slow drags.
+- **On the Kindle Paperwhite (1st gen)** the moving page can leave faint traces. What works best there, says a reader who tried it all: **Page turn detail** on **Zero**, and **Full refresh rate** on **Every 6 pages**. For all the detail and clean text, use **High** with **Every page**. Quick swipes also leave less than slow drags.
+
+  ![Right edge of the page on a Paperwhite 1: clean with Zero, a grey line down the side with Low](https://raw.githubusercontent.com/athrvk/pageturn.koplugin/main/docs/screenshots/paperwhite1.png)
+
+  *Kindle Paperwhite (1st gen) after 10 pages without a full refresh: Zero on the left, Low on the right. Photos by redwilier on Reddit.*
+- **On the Kobo Libra Colour** a reader saw more traces than usual, and needed **Full refresh rate** on **Every page** for a clean look.
 - **Traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**. The switch only shows while a book is open.

@@ -1,0 +1,23 @@
+# Ailookup plugin for KOReader
+# https://github.com/chandujr/ailookup.koplugin
+# zenpm:auto-scraped
+id=ailookup
+name=Ailookup
+version=1.0.0
+description=A KOReader plugin to look up selected text using AI models from OpenRouter, OpenCode, llama.cpp or Ollama
+author=chandujr
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/chandujr/ailookup.koplugin
+stars=0
+updated_at=2026-12-30T16:08:31Z
+published_at=2026-12-30T14:17:18Z
+readme_url=packages/koreader/ailookup.koplugin/README.md
+readme_hash=27606490167090247663945fa007e5e43224a289
+release_notes_url=packages/koreader/ailookup.koplugin/RELEASE_NOTES.md
+release_notes_hash=4532360f6c819e97065c8722f4fabe834bfcb330d4297b8b8710c2e37556a671
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"ailookup.koplugin.zip","url":"https://github.com/chandujr/ailookup.koplugin/releases/download/v1.0.0/ailookup.koplugin.zip","size":22117,"digest":"sha256:354565b913a7066ad1c2268c5a04b14f5b8ebd4bbf859d65d681cbfa90ea480f"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=ailookup.koplugin.zip
+size=22117

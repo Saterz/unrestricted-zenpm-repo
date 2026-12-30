@@ -4,7 +4,7 @@ Read your Substack feed on a jailbroken Kindle with **standard KOReader**. Scrol
 
 **Already use KOReader?** Copy one plugin folder and restart KOReader. Keep your usual launcher, library and settings. ZenOS is optional.
 
-**[Download the plugin ZIP · v0.3.0-alpha.4](https://github.com/amanattar/substack-kindle/releases/download/v0.3.0-alpha.4/substack-app-v0.3.0-alpha.4.zip)** · [Compatibility](#will-it-work-on-my-kindle) · [Install](#install-or-update) · [Try it offline](#try-it-offline) · [Sign in](#connect-an-account) · [Offline reading](#save-for-offline-reading) · [Troubleshooting](#troubleshooting)
+**[Download the plugin ZIP · v0.3.0-alpha.5](https://github.com/amanattar/substack-kindle/releases/download/v0.3.0-alpha.5/substack-app-v0.3.0-alpha.5.zip)** · [Compatibility](#will-it-work-on-my-kindle) · [Install](#install-or-update) · [Try it offline](#try-it-offline) · [Sign in](#connect-an-account) · [Offline reading](#save-for-offline-reading) · [Troubleshooting](#troubleshooting)
 
 | Home | Reading | Saved |
 | :---: | :---: | :---: |
@@ -22,13 +22,14 @@ Read your Substack feed on a jailbroken Kindle with **standard KOReader**. Scrol
 | The older **Substack Reader** plugin | Both plugins can stay installed. They share a sign-in file and keep separate downloads. Choose **Substack App** in Tools. |
 | A Kindle with only Amazon’s reading interface | This plugin runs inside [KOReader](https://github.com/koreader/koreader#installation). It cannot run directly from the Kindle home screen. |
 
-The [published ZIP](https://github.com/amanattar/substack-kindle/releases/tag/v0.3.0-alpha.4) passed offline tests in standard KOReader **2026.03** and **2026.07.1**. The minimum supported version has yet to be established. Touch input is needed for the feed. Button-only devices and older releases are unverified.
+The [photo gallery update](https://github.com/amanattar/substack-kindle/releases/tag/v0.3.0-alpha.5) passed offline tests in standard KOReader **2026.03** and **2026.07.1**. The minimum supported version has yet to be established. Touch input is needed for the feed. Button-only devices and older releases are unverified.
 
 <details>
 <summary>What the compatibility checks covered</summary>
 
 | Check | Result |
 | --- | --- |
+| Photo gallery in v0.3.0-alpha.5 | Tested a seven-image Note on both versions using local images. Checked both thumbnail entry points, swipes, edge taps, zoom, missing images and closing during a download. |
 | [KOReader 2026.03](https://github.com/koreader/koreader/releases/tag/v2026.03) and [2026.07.1](https://github.com/koreader/koreader/releases/tag/v2026.07.1) on Linux ARM64 | Installed the release ZIP in clean copies of both builds. Opened it through Tools, saved a demo article, opened its EPUB, tapped ×, returned to Saved and checked that the temporary EPUB was gone. Reopened the saved article after restarting KOReader. |
 | Screen size | Tested the full demo flow at 1236 × 1648 on both builds and at 600 × 800 on 2026.07.1. |
 | Shortcuts and account features | The KOReader gesture action opened the app on both builds. Sample Substack responses exercised Home, incoming bookmarks, article downloads and outgoing save confirmation. No live account was used for these tests. |
@@ -40,7 +41,7 @@ These tests used a desktop emulator and automated taps. Archive checks do not es
 
 ## Install or update
 
-1. **[Download the install ZIP](https://github.com/amanattar/substack-kindle/releases/download/v0.3.0-alpha.4/substack-app-v0.3.0-alpha.4.zip)** on your computer. Choose `substack-app-v0.3.0-alpha.4.zip`. The files labeled **source** are for developers.
+1. **[Download the install ZIP](https://github.com/amanattar/substack-kindle/releases/download/v0.3.0-alpha.5/substack-app-v0.3.0-alpha.5.zip)** on your computer. Choose `substack-app-v0.3.0-alpha.5.zip`. The files labeled **source** are for developers.
 2. **Extract it** and open `koreader → plugins` inside the extracted folder. Find **`substackapp.koplugin`**.
 3. **Exit KOReader** completely and connect the Kindle by USB. Open the existing `koreader/plugins/` folder on the Kindle.
 4. **Copy just `substackapp.koplugin`** into that folder. For an update, move the previous copy of that one folder to your computer first. Keep the rest of `koreader/` intact, especially `settings/`.
@@ -123,7 +124,21 @@ If the session expires, repeat these steps with a fresh value. Existing download
 
 **Read an article.** Tap its headline or excerpt. KOReader opens a temporary EPUB with your normal font, spacing, margins, dictionary and highlighting controls. Tap **×**, use **Back**, or choose **Tools → Substack App → Back to feed** to return. In a Substack article the × takes priority over a top-left page gesture. Ordinary books keep their usual controls.
 
-**Read a Note.** Tap the text to expand it or a photo to enlarge it. Saved Notes open from the offline library. For a lighter feed, switch off **Feed images**. **Download images** controls images in article EPUBs separately.
+**Read a Note.** Tap the text to expand it. Saved Notes open from the offline library. For a lighter feed, switch off **Feed images**. **Download images** controls images in article EPUBs separately.
+
+### Browse a photo gallery
+
+Tap either thumbnail in a multi-photo Note to start there. A **+5** on the second thumbnail means five more photos follow it. The counter at the top shows your position.
+
+| Tap either thumbnail | First photo | After three swipes |
+| :---: | :---: | :---: |
+| [![A Note with two previews and a +5 badge](assets/screenshots/gallery-feed.png)](assets/screenshots/gallery-feed.png) | [![Photo 1 of 7 in KOReader](assets/screenshots/gallery-first.png)](assets/screenshots/gallery-first.png) | [![Photo 4 of 7 with the same gallery open](assets/screenshots/gallery-fourth.png)](assets/screenshots/gallery-fourth.png) |
+
+- **Swipe left** for the next photo or **right** for the previous one. You can also tap the right or left third of the screen.
+- **Tap the center** for KOReader’s zoom and rotation controls. When zoomed in, drag to pan and tap the edges to change photos.
+- **Tap ×** to return to the same spot in the feed. You can also swipe down the middle when the image fits the screen.
+
+The viewer loads one photo ahead on Wi-Fi. If a photo is unavailable, you can keep swiping. Save the Note before going offline to keep its supported photos in the saved EPUB.
 
 <details>
 <summary>Likes, replies, restacks and sharing</summary>
@@ -184,7 +199,7 @@ The app focuses on reading. It does not play podcasts or videos, handle chat, or
 
 **Uninstall** by exiting KOReader and removing just `koreader/plugins/substackapp.koplugin`. This leaves downloads and settings on the device. To disconnect both Substack plugins, remove the shared `koreader/settings/substack_cookie.txt`. Keep that file if you still use Substack Reader.
 
-**Share the [installation guide](https://github.com/amanattar/substack-kindle#install-or-update) or the [release ZIP](https://github.com/amanattar/substack-kindle/releases/download/v0.3.0-alpha.4/substack-app-v0.3.0-alpha.4.zip).** Each person should connect their own account. The app is designed for one account per device. Signing out leaves saved articles and cached lists readable. Before handing over a device, privately back up and remove the plugin’s `substackapp_` files and directories under `koreader/settings/`, the shared sign-in file and any remaining reading data you want to keep private.
+**Share the [installation guide](https://github.com/amanattar/substack-kindle#install-or-update) or the [release ZIP](https://github.com/amanattar/substack-kindle/releases/download/v0.3.0-alpha.5/substack-app-v0.3.0-alpha.5.zip).** Each person should connect their own account. The app is designed for one account per device. Signing out leaves saved articles and cached lists readable. Before handing over a device, privately back up and remove the plugin’s `substackapp_` files and directories under `koreader/settings/`, the shared sign-in file and any remaining reading data you want to keep private.
 
 ## Development
 

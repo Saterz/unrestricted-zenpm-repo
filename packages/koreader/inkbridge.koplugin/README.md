@@ -1,103 +1,59 @@
-# InkBridge+ / 墨桥+
+# 墨桥1.0; inkbridge 1.0
 
-面向 KOReader 的书籍调校与跨平台阅读进度同步插件。
+墨桥是 KOReader 的阅读进度同步与书库插件。你可以用自己的 WebDAV 目录在多台设备间续读，也可以与静读天下（Moon+ Reader）交换 EPUB、TXT 的阅读位置。
 
-InkBridge+（墨桥+）继承 InkBridge 的同步能力，以「墨」整理书籍和阅读界面，以「桥」连接不同设备的阅读位置。
+[图文使用指南](docs/使用指南.md) · [常见问题与恢复](docs/常见问题.md) · [隐私与卸载](PRIVACY.md) · [更新记录](CHANGELOG.md) · [验收结果](docs/验收记录.md)
 
-[下载最新版](https://github.com/9990ex/inkbridge.koplugin/releases/latest) · [0.3.30 图文指南](docs/v0.3.30-guide.md) · [完整使用说明](inkbridge.koplugin/README.md)
+**[下载墨桥 1.0 安装包（ZIP）](https://github.com/9990ex/inkbridge.koplugin/releases/download/v1.0/inkbridge.moon.koplugin-v1.0.zip)** · [发行说明与校验附件](https://github.com/9990ex/inkbridge.koplugin/releases/tag/v1.0) · [核对大小与 SHA-256](docs/发行检查.md#assets)
 
-![统一阅读记录卡片：来源、时间、章节与正文摘要](docs/images/v0.3.30/reading-records.png)
+从 0.3.x 升级时，插件目录、设置键和云端记录格式保持不变。
 
-新增的阅读记录页将本机阅读历史与同步记录管理放到一起；EPUB 元数据编辑器同时提供文件名编辑入口。更多实际界面和操作步骤见 [图文指南](docs/v0.3.30-guide.md)。
+| 阅读 | 书库 | 同步前位置对比 |
+|:---:|:---:|:---:|
+| <img src="docs/images/reading.png" width="240" alt="最近阅读与进度摘录"> | <img src="docs/images/library.png" width="240" alt="按目录浏览本地书库"> | <img src="docs/images/compare.png" width="240" alt="比对两台设备的进度后选择跳转、上传或取消"> |
 
-## 第一阶段目标
+截图来自隔离的桌面版 KOReader，使用合成书籍和示例进度。点击[图文指南](docs/使用指南.md)查看其余界面和操作步骤。
 
-- 在不同平台的 KOReader 设备之间同步当前阅读位置；
-- 以 WebDAV 作为首要云端传输方式；
-- 使用图书内容哈希识别同一本书，减少路径差异带来的问题；
-- 尽量保留 KOReader 的精确位置（xpointer），并提供百分比回退；
-- 支持手动同步与跳转确认；
-- 冲突时保护本地阅读进度，不静默覆盖用户数据。
+## 先选你要用的功能
 
-## 后续方向
+| 用途 | 入口 | 重要区别 |
+|---|---|---|
+| 在两台设备间接着读 | **桥 → 上传 / 下载** | 传递位置和短正文，需要两端各有同一份书。 |
+| 从静读天下接着读 | **桥 → 同步设置** | 支持 EPUB、TXT；先核对 `.po` 所在目录，TXT 还须选择手机或平板及缩进设置。 |
+| 管理和下载书籍 | **墨 → 首页 → 书库** | 本地书库可离线使用；WebDAV 书库可单独选目录，按需下载整本书。 |
+| 用手机传书 | **桥 → Web 后台** | 可信 Wi-Fi 下扫码，一次一本 TXT / EPUB，最多 32 MiB，每本在阅读器上确认。 |
+| 阅读和整理 | **墨 → 阅读显示 / 书籍重构** | 调整显示，或为文字类 EPUB 另存整理章节后的副本。 |
 
-- Moon+ Reader（静读天下）阅读进度互通；
-- Legado 等其他 Android 阅读器适配（只差一份真机进度文件样本）；
-- 不同阅读器位置格式之间的转换；
-- 更适合手机和平板的 KOReader 工作流。
+## 安装与升级
 
-> **Readest 明确不做**：它的 WebDAV 通道只认 EPUB CFI、不解析 KOReader 的 xpointer，
-> 接上去位置不会动还可能把对方拖回前面；它自带免费的 KOReader 同步通道。
-> 破译结论与逐条证据见 [`research/readest-webdav-format.md`](research/readest-webdav-format.md)。
+1. 完全退出 KOReader。升级前备份原插件目录、本机设置、单书阅读数据和进度快照。把旧插件移到 `plugins/` 之外。备份可能含明文密码，请单独保管。
+2. 使用本目录里的 `inkbridge.koplugin/`，或解压正式安装包 `inkbridge.moon.koplugin-v1.0.zip`。把整个插件目录放到 KOReader 的 `plugins/` 下，确认文件路径为 `plugins/inkbridge.koplugin/main.lua`。
+3. 重启 KOReader，在插件管理中确认显示「墨桥1.0; inkbridge 1.0」。顶栏有两个入口：**桥** 用来同步与传书，**墨** 用来管理书库、调整阅读显示与重构 EPUB。
 
-## 暂不计划
+在线检查、版本信息和安装包只来自 [GitHub Releases](https://github.com/9990ex/inkbridge.koplugin/releases)。从 **桥 → 插件更新 → 检查更新** 进入。选择安装后，插件会核对 GitHub 提供的 SHA-256、文件名、大小、包内路径和版本号。安装成功后重启 KOReader。手动包校验、目录结构与回退步骤见[安装与升级](docs/使用指南.md#install)。
 
-- 书籍文件同步；
-- 批注、笔记和高亮同步；
-- 阅读统计与社交功能；
-- 不必要的后台服务和复杂功能。
+## 第一次同步
 
-## 当前状态
+> 新装默认开启「上传时自动写入静读天下」。只想在 KOReader 之间续读，或想先只读试用手机进度，请在每台设备的 **桥 → 同步设置** 中先关掉它。
 
-**当前版本为 0.3.33-alpha**。阅读中的进度选择改为无图标纵向文字卡片，直接展示章节、时间、设备与两行原文选段，关闭或切书后停止补全。保留在线更新闪退修复；0.3.31 及更早版本需退出 KOReader 后手动覆盖插件目录升级。手动下载不同设备的墨桥记录时，先并排展示本机与远端位置、章节和两行正文摘要，并显示正文比较与跳转预估；用户可选择跳转、上传本机或取消。预览弹窗针对 420×720 窄屏优化，取消不会改变本机位置。顶栏前两项为平级的「桥、墨」：双向箭头表示跨设备同步，调节滑杆表示书籍调校。书籍详情统一提供「阅读记录」，本地／WebDAV、文件夹浏览、离线农历和真实章节选段均保留。
-0.3.0 是正式版基线；之后的小改动继续走 **`0.3.x-alpha`**（0.3.1-alpha、0.3.2-alpha…），
-不跳大版本号。
-上传、下载与跨设备跳转已在 Android 与 Kindle 设备上实测；具体覆盖范围和精度限制见插件说明。
+1. 在 KOReader 云存储中配置 WebDAV，进入 **桥 → 同步设置 → 墨桥同步目录**，选择服务器，长按目录选择项确认。建议两端设置不同的设备名称。
+2. 在两台设备上打开同一份书籍文件，并选用同一个同步目录。先在第一台上点 **桥 → 上传**，等待成功提示。
+3. 在第二台上点 **桥 → 下载**，核对设备、章节和正文预览，再确认跳转。进度同步不传输书籍文件。
 
-这是 0.x 版本：核心功能已真机验证，但仍在打磨，不代表稳定版本。使用前请先读插件自己的说明
-[`inkbridge.koplugin/README.md`](inkbridge.koplugin/README.md)。
+开书时默认联网核对，同一目标同一本书约 10 分钟内不会重复自动检查。正常关书且已联网时会尝试追加墨桥历史，不写回静读天下；离线关书没有补传队列，直接退出或重启也不会新建关书上传。换设备前建议手动上传并等到结果明确。
 
-### 安装
+## 使用前须知
 
-1. 到 [Releases](../../releases) 下载最新的 `inkbridge.moon.koplugin-v*-alpha.zip`；
-2. 解压得到 `inkbridge.koplugin/` 目录（**不要**只解压里面的文件）；
-3. 放进 KOReader 的 `plugins/` 目录：
-   - Kobo：`.adds/koreader/plugins/`
-   - Kindle：`koreader/plugins/`
-   - Android：`/sdcard/koreader/plugins/`
-4. 完整重启 KOReader，顶栏 **桥** 用于跨设备同步，旁边的 **墨** 用于书籍工具与首页。
+- **账号**：同步和书库的 WebDAV 配置含明文密码，保存在本机 `settings.reader.lua`。建议使用 HTTPS、专用账号或应用密码。Web 后台使用明文 HTTP，扫码者可能看到服务器地址、用户名和目录。Android 暂不支持作为 Web 后台接收端。
+- **定位**：分页模式显示含目标文字的一页。两端字号、段落设置和静读天下重存位置可能导致偏差，请对照正文。先用一本短书[验证静读天下双向同步](docs/使用指南.md#moon)。
+- **设备**：本版在 WSL 的 KOReader v2026.07.1 完成隔离验证，用户已反馈插件实测通过。设备与功能覆盖范围见[验收记录](docs/验收记录.md)。大 TXT、慢网络下的手动更新可能让界面暂时无响应；看板按小时刷新为实验选项，默认关闭。
+- **恢复**：云端历史自动清理关闭。需要减少记录或恢复误写进度时，请先留存当前副本，参阅[常见问题与恢复](docs/常见问题.md)。
 
-首次使用从 **桥 → 高级选项 → 存储选项 → 墨桥同步目录** 配置云同步
-（只配了一台服务器时会直接进目录浏览），并在里面**长按**「Long-press here to choose current folder」
-那一项来选定云端目录（KOReader 的标准交互）。
+## 源码与验证
 
-> 包内目录名**永远**是 `inkbridge.koplugin/`，只有压缩包的**文件名**带 `.moon.`
-> —— KOReader 靠目录名认插件，改名会让老用户升级时多出一个旧插件。
+- `inkbridge.koplugin/`：运行文件、图标、[快速说明](inkbridge.koplugin/README.md)与[第三方声明](inkbridge.koplugin/THIRD_PARTY_NOTICES.md)。版本号以 `_meta.lua` 为准。
+- `tests/`：在项目根目录用 LuaJIT 运行 `sh tests/run_all.sh`。27 组测试使用模拟的界面和网络接口，无需设备或个人账号。
+- 可选宿主验证：在 Linux 或 WSL 安装 Xvfb，将 `KOREADER_RUNTIME` 指向含 `luajit` 和 `reader.lua` 的 KOReader v2026.07.1 运行目录，再执行 `python3 -B tests/runtime_power.py`。脚本使用本地回环服务和隔离配置，日志保存在 `~/inkbridge-tests/` 下。
+- `tools/build_release.py`：使用 Python 3.10 及以上版本，在项目根目录运行 `python tools/build_release.py` 生成安装包、`.sha256` 和逐文件清单，输出到 `releases/`。加 `--check` 只校验已有包。
 
-### 参与开发
-
-见 [`DEVELOPMENT.md`](DEVELOPMENT.md)：如何跑回归测试（断言数见 `AGENTS.md`，不需要设备）、
-进度记录的定位原理，以及已知问题清单。
-
-## 设计原则
-
-- 小而专注；
-- 数据由用户自己掌控；
-- WebDAV 优先；
-- 失败不覆盖本地进度；
-- 兼容性和可恢复性优先；
-- 不把实验性功能包装成稳定功能。
-
-## 说明
-
-InkBridge 是独立项目，与 Syncery 没有官方隶属关系。早期设计会参考现有开源项目的经验，
-但不会把未完成的实验代码当作本项目的正式实现。
-
-## 开发方式
-
-**Powered by DeepSeek** —— 本项目的代码、回归测试与文档均在 DeepSeek 的辅助下完成。
-当前版本通过 18 组、1953 条回归断言（不需要设备即可运行，见 [`DEVELOPMENT.md`](DEVELOPMENT.md)），
-关键链路由真机验证。
-
-> DeepSeek 在这里是开发工具。本项目与 DeepSeek 官方没有任何隶属关系。
-
-## 名称
-
-**InkBridge+ / 墨桥+**：连接不同阅读设备，也连接不同阅读软件之间的阅读进度。
-
-## 许可证
-
-本项目以 [GNU General Public License v3.0](LICENSE) 授权。
-
-> 说明：InkBridge+ 是 KOReader 的插件，运行时会 `require` KOReader 自身的模块；
-> KOReader 本体以 AGPL-3.0 发布。
+更多验证步骤：[验收清单](docs/验收清单.md) · [发行检查与复核](docs/发行检查.md)。反馈问题请参考[脱敏反馈模板](docs/常见问题.md#feedback)。本项目采用 [GPL-3.0](LICENSE) 许可证。

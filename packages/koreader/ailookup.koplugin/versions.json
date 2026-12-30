@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"ailookup.koplugin.zip","url":"https://github.com/chandujr/ailookup.koplugin/releases/download/v1.0.0/ailookup.koplugin.zip","size":22117,"digest":"sha256:354565b913a7066ad1c2268c5a04b14f5b8ebd4bbf859d65d681cbfa90ea480f"}],"name":"v1.0.0"}]
+}

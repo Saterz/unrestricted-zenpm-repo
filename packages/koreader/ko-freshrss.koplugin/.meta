@@ -1,0 +1,23 @@
+# Ko Freshrss plugin for KOReader
+# https://github.com/xjrcode/ko-freshrss
+# zenpm:auto-scraped
+id=ko-freshrss
+name=Ko Freshrss
+version=1.0.0
+description=KOReader FresshRSS complement
+author=xjrcode
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/xjrcode/ko-freshrss
+stars=0
+updated_at=2026-12-30T16:08:31Z
+published_at=2026-12-30T13:46:08Z
+readme_url=packages/koreader/ko-freshrss.koplugin/README.md
+readme_hash=4a346f267a3f3f8be76da570351b4149f70bc204
+release_notes_url=packages/koreader/ko-freshrss.koplugin/RELEASE_NOTES.md
+release_notes_hash=db15db47913f47407e5890baae236932170db2d54ff929ee05fce72faaa76b06
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"kofreshrss.koplugin.zip","url":"https://github.com/xjrcode/ko-freshrss/releases/download/v1.0.0/kofreshrss.koplugin.zip","size":28448,"digest":"sha256:55828327ff134b0addae31e2e9522426237c739bb72704663905ee90bd2ed5cd"}],"name":"KO FreshRSS 1.0.0"}]
+source_type=release
+source_asset=kofreshrss.koplugin.zip
+size=28448

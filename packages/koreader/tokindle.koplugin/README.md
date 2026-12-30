@@ -1,5 +1,7 @@
 # toKindle Inbox for KOReader
 
+[![Downloads](https://img.shields.io/github/downloads/athrvk/tokindle.koplugin/total?label=downloads&color=black)](https://github.com/athrvk/tokindle.koplugin/releases)
+
 Send books from Calibre to KOReader, wirelessly and over the internet. This
 KOReader plugin receives books sent with **toKindle** (for example from
 Calibre's "Send to" menu) on a Kindle, Kobo, PocketBook or Android e-reader.

@@ -1,3 +1,25 @@
+# v1.6.3 · 2026-12-30
+
+
+Security update. Elzevir now checks the certificate of your server before sending anything to it.
+
+Sync right after updating. If it says the certificate cannot be verified, check the date of the e-reader. With a self-signed certificate, turn on "Accept an unverified certificate" in Elzevir settings → E-reader and account.
+
+The catalog opened by KOReader and reading progress sync are not affected by this check.
+
+
+SHA-256: `3ce157ee16a6134b3557d7258e99f5d373c041970d5f489762a5f87b56eaca62`
+
+# v1.6.2 · 2026-12-30
+
+
+The notes of a new version are now shown in French when KOReader is in French.
+
+Nothing else changes on the e-reader. With the Elzevir server 1.6.2, the site can be installed on a phone, and a new library gets a "Getting started" guide.
+
+
+SHA-256: `403b3cd90fd87aefe8cace1e36e863504df9e6a8de569a576a5720919006d084`
+
 # v1.6.1 · 2026-12-29
 
 
@@ -65,47 +87,3 @@ Icons in the settings window are now displayed properly in night mode.
 
 
 SHA-256: `c706fe1c3bd5bd021d77ac9a13585c706479c30e59d9c1a85890dca51c8f3418`
-
-# v1.5.0 · 2026-12-28
-
-
-All of Elzevir's settings are now in one full-screen window. KOReader's menu keeps three entries: "Sync now", "Send books to the server" and "Elzevir settings…". Your settings, gestures and backups are kept.
-
-Pair the e-reader with a code: it shows six characters, you type them in the Elzevir web app, and it gets an access of its own, which you can revoke. No password to type, and your other e-readers are not affected. This needs Elzevir server 1.5.0; address and password still work.
-
-"Sync now" shows its progress, then a summary: books received and left, unknown to Elzevir, fonts. A history keeps the last 20 syncs, and the settings home page points out a failed one.
-
-Status bars have a live preview and presets: "Minimal", "Full" and "My settings". A preset leaves margins, text size and gestures alone.
-
-New versions are announced in the settings, with one check a day at most, never turning Wi-Fi on. Nothing is installed without your consent, and your settings are backed up first. Both can be turned off.
-
-Also new: choice of the book folder, connection test, list of received and refused fonts, log viewer that hides passwords and keys, and the server's version. The list of backups shows the names and pins given in the web app.
-
-On PocketBook, an action that needs Wi-Fi no longer opens the system's list of networks: saved networks are tried silently, for 30 seconds at most. If none answers, a message says so and lets you choose a network yourself.
-
-Automatic sync tries refused credentials once a day at most, so that your network is not blocked. If the server does not answer, "Sync now" says so at once.
-
-
-SHA-256: `6e29006ce6a56781a5f4ac05fc6da5056a8e032b4ca3ac3c2a53a06a842a0a25`
-
-# v1.4.2 · 2026-12-27
-
-
-Read with your own fonts: upload them in Elzevir, Settings, E-reader, "Fonts", and the plugin installs them in KOReader after the books, at each sync. TrueType (.ttf) and OpenType (.otf), 10 MB each.
-
-They can be used without restarting: open a book and pick one in the font menu. A font deleted from Elzevir is removed from the e-reader too, and books that used it go back to your default font. "Sync now" then offers to restart KOReader; automatic sync never shows anything.
-
-Each font is first tried in a separate process, so that a damaged one cannot freeze KOReader. Only the fonts/elzevir folder is touched, never your other fonts nor a file you replaced there yourself.
-
-To turn it off: Elzevir menu, Sync, "Sync fonts". This needs Elzevir server 1.4.2.
-
-New status bars while reading, one at the top and one at the bottom, both off by default. Choose what each shows (title, chapter, author, time, Wi-Fi, battery, page, progress, pages or time left), on the left, in the center or on the right, with the margin and text size you like. Tap the top bar for the menu, the bottom bar for the reading settings or the next page, as you choose; long-press the bottom bar to skim through the book.
-
-They replace the former top bar: if you used it, you keep the title and time. KOReader's own bars are only hidden, and come back unchanged with "Back to KOReader's bars".
-
-Settings backups now include the status bars and the "Sync fonts" choice.
-
-The plugin now has the same version number as the server: there is no 1.3 or 1.4.0.
-
-
-SHA-256: `8a4a7583006ddfa01b1b054cbd2854d23f48c9a11899fd54f7fec6c8009bb111`

@@ -138,6 +138,22 @@ costs more, and the page points to that one bad night.
 
 ### "Is my battery wearing out?"
 
+Open **Advanced → Battery health** to see how much of its original capacity your battery can still hold.
+For example, 90% means a full charge holds about nine tenths of the design capacity. Your current charge
+level can still reach 100%. A dash means the device didn't supply a reading.
+
+Tap a month on the chart to see its median full capacity. The chart covers the current month and the previous
+five. Its scale starts at zero and shows the percentage of design capacity, or mAh if the device doesn't
+report design capacity. Small changes can reflect temperature or a new estimate from the battery controller. Hardware cycles come
+from that controller and can differ from the charging sessions Battery log has seen.
+
+<img src="screenshots/health.png" width="260" alt="Battery health with 90% capacity retained, 238 hardware cycles and six months of capacity estimates">
+
+**Live measurements** shows voltage, current, power and temperature where available. Choose **Refresh readings**
+for a new snapshot. **Device report** previews the battery path and raw readings you can save to
+`koreader/batterylog/batterylog-device.txt` when reporting a problem. Each save replaces the previous report.
+It leaves out serial numbers, book titles and activity history.
+
 **Advanced → Charge cycles** shows how long each charge lasted and estimates how long a full one would last.
 Tap a cycle for its chart. **Complete** means there are no gaps from unplugging to plugging in again.
 **Incomplete** marks gaps in a past cycle. **Current** is the one in progress.
@@ -244,13 +260,13 @@ Changes are welcome. Two rules: no repeating timers, and never let color be the 
 | File | What it does |
 |---|---|
 | `main.lua` | Handles KOReader's events and the menu |
-| `bl_collector.lua`, `bl_recorder.lua` | Read the device, and decide when to |
-| `bl_store.lua` | Keeps the records in SQLite, and defines the `intervals` view |
-| `bl_analysis.lua` | Calculates all the numbers |
-| `bl_dashboard.lua`, `bl_advanced.lua`, `bl_data.lua` | Build the pages |
-| `bl_history.lua`, `bl_codec.lua` | Compress and delete records |
-| `bl_page.lua`, `bl_draw.lua`, `bl_text.lua` | Lay out, draw and word them |
-| `bl_gettext.lua` | Keeps the text in English |
+| `batterylog/collector.lua`, `batterylog/recorder.lua` | Read the device, and decide when to |
+| `batterylog/store.lua` | Keeps the records in SQLite, and defines the `intervals` view |
+| `batterylog/analysis.lua` | Calculates all the numbers |
+| `batterylog/dashboard.lua`, `batterylog/advanced.lua`, `batterylog/data.lua` | Build the pages |
+| `batterylog/history.lua`, `batterylog/codec.lua` | Compress and delete records |
+| `batterylog/page.lua`, `batterylog/draw.lua`, `batterylog/text.lua` | Lay out, draw and word them |
+| `batterylog/gettext.lua` | Keeps the text in English |
 | `fonts/`, `icons/` | Make the pages look the same on every device |
 
 ## Credits

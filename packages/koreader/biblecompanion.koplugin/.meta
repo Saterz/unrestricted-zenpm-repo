@@ -1,0 +1,23 @@
+# Biblecompanion plugin for KOReader
+# https://github.com/JebinMatthew25/biblecompanion.koplugin
+# zenpm:auto-scraped
+id=biblecompanion
+name=Biblecompanion
+version=2.4.2
+description=
+author=JebinMatthew25
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/JebinMatthew25/biblecompanion.koplugin
+stars=0
+updated_at=2026-12-30T16:08:31Z
+published_at=2026-12-30T13:30:40Z
+readme_url=packages/koreader/biblecompanion.koplugin/README.md
+readme_hash=412b87a5454fa4abe9c9bef69fabaa5310fc07e7
+release_notes_url=packages/koreader/biblecompanion.koplugin/RELEASE_NOTES.md
+release_notes_hash=629521379f1f690c827ae8b5d577ad3cfdabc5d740bbe3468623f5a62b690c1e
+releases=[{"tag_name":"v2.4.2","assets":[{"name":"biblecompanion.koplugin.zip","url":"https://github.com/JebinMatthew25/biblecompanion.koplugin/releases/download/v2.4.2/biblecompanion.koplugin.zip","size":62580,"digest":"sha256:8dbe698dc6a7c34b057db73846a872ffeec3618f424bae8971aae335eec8cc60"}],"name":"v2.4.2"},{"tag_name":"v2.4","assets":[{"name":"biblecompanion.koplugin.zip","url":"https://github.com/JebinMatthew25/biblecompanion.koplugin/releases/download/v2.4/biblecompanion.koplugin.zip","size":60711,"digest":"sha256:a8ab4747c2862a5ded0b62571a1342025bcfdb76aa7bd20db1600d6e6282c26c"}],"name":"v2.4"},{"tag_name":"v2.3","assets":[{"name":"biblecompanion.koplugin.zip","url":"https://github.com/JebinMatthew25/biblecompanion.koplugin/releases/download/v2.3/biblecompanion.koplugin.zip","size":57878,"digest":"sha256:706ce3f6bd0b3914d645518dae2ac303636e31ad1c6403ec1e889a19eaa833dc"}],"name":"v2.3"},{"tag_name":"v2.2.1","assets":[{"name":"biblecompanion.koplugin.zip","url":"https://github.com/JebinMatthew25/biblecompanion.koplugin/releases/download/v2.2.1/biblecompanion.koplugin.zip","size":54608,"digest":"sha256:8dc65d4b2d9cb9bca65134a561746a1566758de59a237c34c823e6ac2f0adf08"}],"name":"v2.2.1"},{"tag_name":"v2.1","assets":[{"name":"biblecompanion.koplugin.zip","url":"https://github.com/JebinMatthew25/biblecompanion.koplugin/releases/download/v2.1/biblecompanion.koplugin.zip","size":54345,"digest":"sha256:25a88b3f043252ea4e4ffee4d80c202e992955fa11da44c75a7a3b27514c9780"}],"name":"v2.1"}]
+source_type=release
+source_asset=biblecompanion.koplugin.zip
+size=62580
