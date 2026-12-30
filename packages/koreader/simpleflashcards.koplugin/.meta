@@ -3,7 +3,7 @@
 # zenpm:auto-scraped
 id=simpleflashcards
 name=Simpleflashcards
-version=1.6.2
+version=1.6.6
 description=
 author=JebinMatthew25
 category=utility
@@ -11,13 +11,13 @@ platforms=koreader
 dependencies=
 source=https://github.com/JebinMatthew25/simpleflashcards.koplugin
 stars=0
-updated_at=2026-12-30T16:08:31Z
-published_at=2026-12-30T13:30:35Z
+updated_at=2026-12-30T21:45:56Z
+published_at=2026-12-30T18:36:01Z
 readme_url=packages/koreader/simpleflashcards.koplugin/README.md
 readme_hash=3afe5043ec96ea4fde4d0ad409e87f69987c4234
 release_notes_url=packages/koreader/simpleflashcards.koplugin/RELEASE_NOTES.md
-release_notes_hash=18c3ebb766599cb3b3b42262544b3a15b17c0f44416c7c9b2d574f62741116d3
-releases=[{"tag_name":"v1.6.2","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6.2/simpleflashcards.koplugin.zip","size":34344,"digest":"sha256:286f7fa1a900f9ed0bfd94bfa4276b755d01acac2f29990608a3af2ecfc93ae7"}],"name":"v1.6.2"},{"tag_name":"v1.6","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6/simpleflashcards.koplugin.zip","size":32941,"digest":"sha256:bdeb55e4cc592981cb290479b9b35f44729d8ab252bc0cb0804cc35994655b38"}],"name":"v1.6"},{"tag_name":"v1.5","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.5/simpleflashcards.koplugin.zip","size":31136,"digest":"sha256:abae03685f03c82e7e55fb9f56fe8cc16d70ffbdfeafee4388a77eb83815876b"}],"name":"v1.5"},{"tag_name":"v1.4","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.4/simpleflashcards.koplugin.zip","size":27589,"digest":"sha256:bba7dd7c76a0c37b45604ee39f592a49ae5833f7467c555fe80ce1cde3a18303"}],"name":"v1.4"},{"tag_name":"v1.3.1","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.3.1/simpleflashcards.koplugin.zip","size":26646,"digest":"sha256:72a18423c01f009f1f9ccdf558a55762646634cabbcadf9e922ac9b75c85a4df"}],"name":"v1.3.1"},{"tag_name":"v1.3","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.3/simpleflashcards.koplugin.zip","size":26435,"digest":"sha256:5e96c8295d3daec2651d5998559eb498e7a992c684463d4dc47294ec8853c643"}],"name":"v1.3"}]
+release_notes_hash=d7c4c41f5b0f104a2122a6d8bfb8a2aa14d23a7203484acbe34573bf092d06f7
+releases=[{"tag_name":"v1.6.6","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6.6/simpleflashcards.koplugin.zip","size":35620,"digest":"sha256:bffa24b7c6f4fb367a147d26d664d148eaa5344edd1676b93242db81426bba68"}],"name":"v1.6.6"},{"tag_name":"v1.6.5","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6.5/simpleflashcards.koplugin.zip","size":35628,"digest":"sha256:1d81b72b5367f7601e190f21324ed3c025e5040e37576b2dc19079f809b4e853"}],"name":"v1.6.5"},{"tag_name":"v1.6.4","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6.4/simpleflashcards.koplugin.zip","size":35145,"digest":"sha256:5833c8f66ed3c17d04cfd254e84831ce504bca67955327de02c052e36e20dd7f"}],"name":"v1.6.4"},{"tag_name":"v1.6.2","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6.2/simpleflashcards.koplugin.zip","size":34344,"digest":"sha256:286f7fa1a900f9ed0bfd94bfa4276b755d01acac2f29990608a3af2ecfc93ae7"}],"name":"v1.6.2"},{"tag_name":"v1.6","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.6/simpleflashcards.koplugin.zip","size":32941,"digest":"sha256:bdeb55e4cc592981cb290479b9b35f44729d8ab252bc0cb0804cc35994655b38"}],"name":"v1.6"},{"tag_name":"v1.5","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.5/simpleflashcards.koplugin.zip","size":31136,"digest":"sha256:abae03685f03c82e7e55fb9f56fe8cc16d70ffbdfeafee4388a77eb83815876b"}],"name":"v1.5"},{"tag_name":"v1.4","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.4/simpleflashcards.koplugin.zip","size":27589,"digest":"sha256:bba7dd7c76a0c37b45604ee39f592a49ae5833f7467c555fe80ce1cde3a18303"}],"name":"v1.4"},{"tag_name":"v1.3.1","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.3.1/simpleflashcards.koplugin.zip","size":26646,"digest":"sha256:72a18423c01f009f1f9ccdf558a55762646634cabbcadf9e922ac9b75c85a4df"}],"name":"v1.3.1"},{"tag_name":"v1.3","assets":[{"name":"simpleflashcards.koplugin.zip","url":"https://github.com/JebinMatthew25/simpleflashcards.koplugin/releases/download/v1.3/simpleflashcards.koplugin.zip","size":26435,"digest":"sha256:5e96c8295d3daec2651d5998559eb498e7a992c684463d4dc47294ec8853c643"}],"name":"v1.3"}]
 source_type=release
 source_asset=simpleflashcards.koplugin.zip
-size=34344
+size=35620

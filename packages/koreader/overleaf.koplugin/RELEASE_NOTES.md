@@ -1,3 +1,23 @@
+# v0.2.9 · 2026-12-30
+
+**Comments**
+
+- List comments opens at once right after comments were imported.
+- Comments that are not in your PDF are listed with their file and line, so you can find them on Overleaf.
+- The plugin now knows which files your PDF was made from. Comments in other files are no longer highlighted on similar text, and your notes no longer end up in an unused copy of a section. This starts with the next Update PDF.
+- The title of a comment's window is always one line.
+- Projects you can only read no longer offer Reply, Edit and Resolve.
+
+**Finding text**
+
+- Chinese and Japanese passages over several lines are found exactly.
+- Comments on formulas are found in papers that use unicode-math.
+
+**Fixed**
+
+- A suggested edit with an emoji is sent as a comment, as Overleaf cannot keep emoji in LaTeX files.
+- When Overleaf refuses to give the project's files, the plugin asks once more.
+
 # v0.2.8 · 2026-12-29
 
 Updating is recommended: this version fixes a case where a suggested edit could change the wrong word.
@@ -76,11 +96,3 @@ This version makes sending notes safer. Updating is recommended.
 - A new project's PDF never overwrites another file.
 - Notes are kept in an update when KOReader stores them by a file's contents ("hash").
 - Getting comments shows how many files have been read.
-
-# v0.2.4 · 2026-12-26
-
-- The windows for reading and writing comments are only as large as they need to be, so more of the page stays visible.
-- Getting comments has a Stop button, and stops at once.
-- "Main LaTeX file" lists Overleaf's own choice once, and choosing the file you already use no longer downloads the PDF again.
-- The project list says when it is offline.
-- Sending an empty reply closes the window.

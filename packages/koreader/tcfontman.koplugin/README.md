@@ -1,32 +1,66 @@
 <div align="center">
 
-# tcfontman.koplugin — 繁中字型管理
+# 繁中字型管理（tcfontman.koplugin）
 
-連 Wi-Fi 直接下載並管理 18 款免費繁中、簡轉繁與注音字型，跟原廠書櫃共用空間不佔兩份。
+**換一套字，像換一種紙張——連上 Wi-Fi，把字體書房裝進閱讀器。**
+
+不用接線、不用四處翻找下載連結，更不必重複佔掉雙倍空間。<br />
+免費開源繁中正文、免改書檔簡轉繁、國發會全字庫正字與親子注音字型，<br />
+**在閱讀器裡直接挑選、即時試讀、一鍵裝進書櫃。**
 
 [![Release](https://img.shields.io/github/v/release/aminztw/tcfontman.koplugin?label=Release&style=flat-square&color=2f363d)](https://github.com/aminztw/tcfontman.koplugin/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Kindle%20%7C%20Kobo%20%7C%20Android-586069?style=flat-square)](#快速安裝)
-[![License](https://img.shields.io/badge/License-MIT-586069?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-586069?style=flat-square)](LICENSE)
 
-[⬇️ 下載最新版](https://github.com/aminztw/tcfontman.koplugin/releases/latest/download/tcfontman.koplugin.zip) · [🚀 快速安裝](#快速安裝) · [⭐ 核心特色](#核心特色) · [📚 18 款字型清單](#fonts) · [❓ 常見問題](#常見問題) · [📝 更新紀錄](CHANGELOG.md) · [🛠️ 開發說明](DEVELOPMENT.md) · [🌐 English](#english)
+[⬇️ 下載最新版](https://github.com/aminztw/tcfontman.koplugin/releases/latest/download/tcfontman.koplugin.zip) · [🚀 快速安裝](#快速安裝) · [🧭 選字指南](#quick-pick) · [📚 收錄字型](#fonts) · [❓ 常見問題](#常見問題) · [📝 更新紀錄](CHANGELOG.md) · [🛠️ 開發說明](DEVELOPMENT.md) · [🌐 English](#english)
+
+<br />
+
+<img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/hero.png" width="880" alt="繁中字型管理實機畫面：主畫面大字卡片、白鷺楷即時試讀與全字庫正楷體 Ext-B 補字包" />
 
 </div>
 
 ---
 
-| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/home.png" width="240" alt="主畫面大字卡片" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/detail.png" width="240" alt="詳情頁即時試讀預覽" /> |
-| :---: | :---: |
-| **主畫面卡片**<br />大字卡片，6 吋螢幕一頁 3 張 | **詳情頁即時試讀**<br />裝完當場預覽（圖為白鷺楷簡轉繁） |
-| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/cns_extb.png" width="240" alt="全字庫正楷體與 Ext-B 補字包詳情頁" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/guide.png" width="240" alt="使用指南" /> |
-| **全字庫與 Ext-B 補字包**<br />CNS 11643 正楷預覽與一鍵補字 | **使用指南**<br />內建 4 頁圖解操作指引 |
+挑選字型本來是件享受的事，不該每次都得先用電腦找載點、解壓縮、接傳輸線、再把幾十 MB 的字檔塞進隱藏資料夾。**繁中字型管理**把免費開源字型整理成一座安靜清爽的字體選物店——外掛本身不夾帶任何字型檔，點安裝才直接從原作者 GitHub 或政府開放資料抓取並驗證完整度。
 
-<a id="核心特色"></a>
-## ⭐ 核心特色
+## 一、連 Wi-Fi 挑選、裝完當場試讀
 
-- **直接從官方來源下載**：外掛本身不夾帶字型，點安裝才從原作者 GitHub 抓檔並驗證完整度；下載前先檢查空間、點一下即可取消。
-- **8 款簡轉繁免改書檔**：套用後簡體書會自動顯示成繁體，部分也支援台灣慣用詞轉換。
-- **裝完當場試讀**：高對比大字卡片設計，在詳情頁就能直接用新字型預覽效果。
-- **不重複佔空間**：預設與 Kindle／Kobo 原廠書櫃共用字型資料夾，原本放過的同名字型也能納入管理。
+大字高對比卡片專為電子紙設計，6 吋螢幕一頁就能看清 3 款字型。點進詳情頁會清楚說明風格血統、搭配建議與授權來源；裝完不用先切回書裡，**當場就能用新字型試讀預覽**。
+
+| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/home.png" width="220" alt="主畫面大字卡片實機截圖" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/detail.png" width="220" alt="詳情頁即時試讀預覽實機截圖" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/guide.png" width="220" alt="內建使用指南實機截圖" /> |
+| :---: | :---: | :---: |
+| **大字分類卡片**<br />精選／簡轉繁／純繁體一鍵篩選 | **裝完當場試讀**<br />版本、大小與搭配建議一目了然 | **圖解使用指南**<br />第一次使用也能照著輕鬆上手 |
+
+## 二、六種閱讀氣質，實機書頁先看再裝
+
+同一段文字，換一套字就換了一種呼吸節奏。以下皆為 HyRead Gaze Pro XC 實機排版樣張——無論長篇小說、輕鬆散文、古籍正字或親子共讀，都能先看質感再決定裝哪一套：
+
+| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/font-genryu.png" width="230" alt="源流明體實機書頁樣張" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/font-bailukai.png" width="230" alt="白鷺楷實機書頁樣張" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/font-iansui.png" width="230" alt="芫荽實機書頁樣張" /> |
+| :---: | :---: | :---: |
+| **源流明體（Medium）**<br />台灣紙本明體，長篇繁體小說首選 | **白鷺楷（Medium）**<br />紮實溫潤楷書，支援簡轉繁 | **芫荽（Regular）**<br />台灣硬筆楷體，日常清爽耐讀 |
+| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/font-chenyu.png" width="230" alt="辰宇落雁體實機書頁樣張" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/font-twkai.png" width="230" alt="全字庫正楷體實機書頁樣張" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/font-bpmf.png" width="230" alt="字嗨注音標楷實機書頁樣張" /> |
+| **辰宇落雁體（v2.0）**<br />鋼筆手寫筆韻，適合散文與詩集 | **全字庫正楷體（TW-Kai）**<br />CNS 11643 官方正字與直排標點 | **字嗨注音標楷**<br />貼近課本標楷，親子共讀剛剛好 |
+
+## 三、簡體書免改檔自動轉繁，古籍罕字也能一鍵補齊
+
+遇到簡體電子書不必用電腦跑轉檔。套用簡轉繁字型後，書頁立刻轉成繁體中文：在已修復多字連寫排版問題的 **[KOReader TW](https://github.com/aminztw/koreader-tw)** 上，可放心選擇**台灣用語版（`-TW`）**自動轉換「軟體文件、滑鼠、影片、螢幕」等慣用詞；在原版 KOReader 上，詳情頁也貼心提供**穩定通用版（`-T`）**一鍵切換，不重疊、不缺字。
+
+讀古籍、佛典或族譜碰到缺字方塊？在 **全字庫正宋體／正楷體** 詳情頁一鍵加裝 **Ext-B 補字包**，會自動設為 KOReader 備援字型（`fallback_font`），不蓋掉主字型、也不會把字型選單塞亂。
+
+| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/s2t-before.png" width="220" alt="簡體原文顯示對比截圖" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/s2t-after.png" width="220" alt="套用白鷺楷台灣用語版後實機截圖" /> | <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/cns_extb.png" width="220" alt="全字庫正楷體與 Ext-B 補字包詳情頁截圖" /> |
+| :---: | :---: | :---: |
+| **轉換前：簡體原文**<br />無需修改原書檔案 | **轉換後：台式繁中**<br />白鷺楷 `-TW`（KOReader TW 實測） | **Ext-B 古籍罕字補字包**<br />自動掛載備援字型，不覆蓋主字檔 |
+
+## 四、共用原廠字型夾，設定清爽不佔兩份空間
+
+預設與 **Kindle／Kobo 原廠書櫃共用字型資料夾**，原本就放過的同名字型也能自動接管、不重複佔空間；在內建芫荽等字型的 **Android 裝置（如 HyRead）** 上，則能一鍵切到 KOReader 專用資料夾避開撞名。全新全螢幕卡片設定頁整合**自動彩墨／僅黑白**主題、下載鏡像加速與遠端字型清單更新，下載前後皆會檢查剩餘空間與 SHA-256 完整度。
+
+| <img src="https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/assets/screenshots/settings.png" width="240" alt="繁中字型管理全螢幕卡片式設定頁實機截圖" /> |
+| :---: |
+| **全螢幕卡片式設定頁**<br />安裝位置、彩墨主題、下載鏡像與遠端清單一目了然 |
+
+---
 
 <a id="快速安裝"></a>
 ## 🚀 快速安裝
@@ -43,7 +77,7 @@
    | **Kobo** | `.adds/koreader/plugins/tcfontman.koplugin/`（須顯示隱藏檔案） |
    | **Android** | `/sdcard/koreader/plugins/tcfontman.koplugin/` |
 
-3. 重新啟動 KOReader，打開 **工具 → 更多工具 → 繁中字型管理**（KOReader TW 為 **工具 → 繁中字型管理**），即可篩選分類、預覽與切換存放資料夾。
+3. 重新啟動 KOReader，打開 **工具 → 更多工具 → 繁中字型管理**（KOReader TW 為 **工具 → 繁中字型管理**），即可篩選分類、試讀預覽與管理字型資料夾。
 
 <a id="quick-pick"></a>
 ## 🧭 不知道怎麼挑？先看這裡
@@ -57,12 +91,12 @@
 | **親子共讀（附注音）** | **字嗨注音標楷**、**注音粉圓**、**888Bopomofo 注音**、**注音芫荽** | 課本楷體、輕量圓體與簡轉繁注音。 |
 
 <a id="fonts"></a>
-## 📚 收錄的 18 款免費字型
+## 📚 收錄的免費開源字型
 
-全部採用免費開源或政府開放資料授權（SIL OFL 1.1／IPA Font License 1.0／OGDL-TW-1.0），完整欄位見 [`fonts.json`](fonts.json)。
+全部採用免費開源或政府開放資料授權（SIL OFL 1.1／IPA Font License 1.0／OGDL-TW-1.0），完整欄位與校驗值見 [`fonts.json`](fonts.json)。
 
 <details>
-<summary><b>展開查看全部 18 款字型清單與大小</b></summary>
+<summary><b>展開查看完整收錄字型清單與大小（目前共 18 款，持續精選更新）</b></summary>
 
 ### 1. 簡轉繁（7 款正文／手寫＋下方 1 款注音，共 8 款）
 
@@ -117,7 +151,13 @@ Kindle 原生書櫃僅支援 AZW3 / KFX 自訂字型，舊版 MOBI 不支援；K
 <details>
 <summary>Android（HyRead Gaze Pro XC）裝芫荽提示撞名？</summary>
 
-HyRead 系統內建芫荽。到右上角 **設定** 切換為「KOReader 專用資料夾」即可避開衝突。
+HyRead 系統內建芫荽。到右上角 `☰` → **設定與進階工具** 切換為「KOReader 專用資料夾」即可避開衝突。
+</details>
+
+<details>
+<summary>簡轉繁字型選「台灣用語版」還是「穩定通用版」？</summary>
+
+在 **[KOReader TW](https://github.com/aminztw/koreader-tw)** 上建議選台灣用語版（`-TW`），多字詞連寫轉換完整且不重疊；在原版 KOReader 上若遇到重疊，可直接改選單字對應的穩定通用版（`-T`）。
 </details>
 
 <details>
@@ -135,24 +175,36 @@ HyRead 系統內建芫荽。到右上角 **設定** 切換為「KOReader 專用�
 <details>
 <summary>日後怎麼更新字型清單？</summary>
 
-更新外掛即可；也可在 **設定 → 更新遠端字型清單** 貼上：
+更新外掛即可；也可在 **設定與進階工具 → 遠端字型清單** 貼上：
 
 ```text
 https://raw.githubusercontent.com/aminztw/tcfontman.koplugin/main/fonts.json
 ```
 </details>
 
+## 🧭 KOReader TW 繁中閱讀外掛家族
+
+| 專案 | 特色 |
+| --- | --- |
+| **[KOReader TW](https://github.com/aminztw/koreader-tw)** | 繁中直排、彩機優化、預載以下四支外掛 |
+| **[開卷文獻庫](https://github.com/aminztw/kaijuan.koplugin)** | 連 Wi-Fi 逛台灣公開書庫與自家 OPDS，一鍵排成離線電子書 |
+| **[隨身辭典](https://github.com/aminztw/pocketdictionary.koplugin)** | 教育部四部辭典、直排萌典、繁簡互通與原生書櫃同步 |
+| **繁中字型管理**（本外掛） | 免費開源正文、簡轉繁、全字庫 Ext-B 與注音字型一鍵安裝 |
+| **[離線注音鍵盤](https://github.com/aminztw/bopomofo.koplugin)** | 17 萬筆詞庫大千注音、低閃爍局部更新與即時繁簡切換 |
+
 ## 🙏 致謝與授權
 
 - 感謝 [`huthief`](https://github.com/huthief/BailuKai)、[`ButTaiwan`](https://github.com/ButTaiwan/iansui)、[`ayaka14732`](https://github.com/ayaka14732/FanWunMing)、[`justfont`](https://github.com/justfont/open-huninn-font)、[`tbdavid2019`](https://github.com/tbdavid2019/fonts-TW)、[`lxgw`](https://github.com/lxgw/LxgwNeoZhiSong)、[`Chenyu-otf`](https://github.com/Chenyu-otf/chenyuluoyan_thin)、國家發展委員會（[`CNS 11643 全字庫`](https://data.gov.tw/dataset/5961)，OGDL-TW-1.0）與 KOReader 社群。
-- 外掛採 [`MIT License`](LICENSE)，各字型依原授權發行。紀錄見 [`CHANGELOG.md`](CHANGELOG.md)，架構見 [`DEVELOPMENT.md`](DEVELOPMENT.md)。
+- 外掛程式碼採 **GNU AGPLv3** 授權（[`LICENSE`](LICENSE)），各字型依其原始開源／開放資料授權發行。紀錄見 [`CHANGELOG.md`](CHANGELOG.md)，架構見 [`DEVELOPMENT.md`](DEVELOPMENT.md)。
 
 ---
 
 <a id="english"></a>
 ## 🌐 English
 
-**tcfontman.koplugin** downloads and manages 18 free open-source Traditional Chinese, S2T, and Bopomofo fonts over Wi-Fi on Kindle, Kobo, and Android—including GenRyuMin 2 TW and CNS 11643 TW-Sung / TW-Kai with optional Ext-B fallback packs—sharing native font folders to save space, with integrity checks and in-app previews.
+**tcfontman.koplugin** brings a curated Wi-Fi font library directly into KOReader on Kindle, Kobo, and Android. Browse free open-source Traditional Chinese serif/kai/handwriting faces, S2T (Simplified-to-Traditional) fonts, CNS 11643 official **TW-Sung / TW-Kai** with optional Ext-B fallback packs, and Bopomofo fonts—complete with SHA-256 verification, in-app reading previews, card-based settings with mirror &amp; remote catalog support, and shared native font folders that avoid duplicate storage.
 
+- **S2T compatibility**: On [KOReader TW](https://github.com/aminztw/koreader-tw), multi-char Taiwan-terminology (`-TW`) variants render cleanly without overlap; vanilla KOReader users can select the single-char `-T` variant right inside the detail view.
 - **Install**: Extract **[tcfontman.koplugin.zip](https://github.com/aminztw/tcfontman.koplugin/releases/latest/download/tcfontman.koplugin.zip)** into `plugins/`, restart, and open **Tools → More tools → 繁中字型管理** (pre-installed at **Tools → 繁中字型管理** in [KOReader TW](https://github.com/aminztw/koreader-tw)).
-- **Links**: [Latest release](https://github.com/aminztw/tcfontman.koplugin/releases/latest) · [Changelog](CHANGELOG.md) · [Development](DEVELOPMENT.md) · [`fonts.json`](fonts.json) · [MIT License](LICENSE)
+- **Links**: [Latest release](https://github.com/aminztw/tcfontman.koplugin/releases/latest) · [Changelog](CHANGELOG.md) · [Development](DEVELOPMENT.md) · [`fonts.json`](fonts.json) · [AGPL-3.0 License](LICENSE)
+- **Ecosystem**: Part of [KOReader TW](https://github.com/aminztw/koreader-tw) alongside [KaiJuan Library](https://github.com/aminztw/kaijuan.koplugin), [Pocket Dictionary](https://github.com/aminztw/pocketdictionary.koplugin), and [Offline Bopomofo](https://github.com/aminztw/bopomofo.koplugin).

@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.3.4","assets":[{"name":"audiofollow.koplugin.zip","url":"https://github.com/ratherDashing/bookfollow/releases/download/v0.3.4/audiofollow.koplugin.zip","size":9889,"digest":"sha256:8c7c734852a7a5edb0a44b6463daaa70ad87fbf53971fd4723661887276fa474"}],"name":"v0.3.4"},{"tag_name":"v0.3.3","assets":[{"name":"audiofollow.koplugin.zip","url":"https://github.com/ratherDashing/bookfollow/releases/download/v0.3.3/audiofollow.koplugin.zip","size":9045,"digest":"sha256:c7bf316f2064366fc47a684d51a5f3efe21e4fbfe1464b05e070a538f7841c2d"}],"name":"v0.3.3"}]
+}

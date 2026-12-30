@@ -10,7 +10,7 @@
 
 [![Release](https://img.shields.io/github/v/release/aminztw/kaijuan.koplugin?label=Release&style=flat-square&color=2f363d)](https://github.com/aminztw/kaijuan.koplugin/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Kindle%20%7C%20Kobo%20%7C%20Android-586069?style=flat-square)](#快速安裝)
-[![License](https://img.shields.io/badge/License-MIT-586069?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-586069?style=flat-square)](LICENSE)
 
 [⬇️ 下載最新版](https://github.com/aminztw/kaijuan.koplugin/releases/latest/download/kaijuan.koplugin.zip) · [🚀 快速安裝](#快速安裝) · [📚 支援書源](#支援書源) · [❓ 常見問題](#常見問題) · [📝 更新紀錄](CHANGELOG.md) · [🛠️ 開發說明](DEVELOPMENT.md) · [🌐 English](README.en.md)
 
@@ -156,9 +156,19 @@
   <em>好的書架不該需要教學——點開、挑一本、安靜地讀下去。</em>
 </p>
 
+## 🧭 KOReader TW 繁中閱讀外掛家族
+
+| 專案 | 特色 |
+| --- | --- |
+| **[KOReader TW](https://github.com/aminztw/koreader-tw)** | 繁中直排、彩機優化、預載以下四支外掛 |
+| **開卷文獻庫**（本外掛） | 連 Wi-Fi 逛台灣公開書庫與自家 OPDS，一鍵排成離線電子書 |
+| **[隨身辭典](https://github.com/aminztw/pocketdictionary.koplugin)** | 教育部四部辭典、直排萌典、繁簡互通與原生書櫃同步 |
+| **[繁中字型管理](https://github.com/aminztw/tcfontman.koplugin)** | 免費開源正文、簡轉繁、全字庫 Ext-B 與注音字型一鍵安裝 |
+| **[離線注音鍵盤](https://github.com/aminztw/bopomofo.koplugin)** | 17 萬筆詞庫大千注音、低閃爍局部更新與即時繁簡切換 |
+
 ## 🙏 致謝與授權
 
 - 中立 KOReader 客戶端——**不託管、重製或散布任何電子書本體**。GitHub 僅存放輕量開放資料索引（`data/datagov_index.json`、`data/openmuseum_index.json`、`data/cbeta_index.json`、`data/moj_law/`、`data/taipei_pub/`、`data/moex/`）與精簡文資分片（`data/boch/`）。各作品著作權皆屬原平臺、機關與上傳者。
 - 感謝 **data.gov.tw**、**臺北市資料大平臺（`data.taipei`）**、**文化部文資局（`data.boch.gov.tw`）**、**中研院開放博物館（`openmuseum.tw`）**、**全國法規資料庫（`law.moj.gov.tw`）**、**考選部考畢試題查詢平臺（`moex.gov.tw`）**、**CBETA（`DILA-edu/CBETA-txt`）**、**epub.tw**、**Wikimedia**、**Project Gutenberg**、**Internet Archive** 與 KOReader 社群。
-- 架構、測試與打包見 [`DEVELOPMENT.md`](DEVELOPMENT.md) · 更新紀錄見 [`CHANGELOG.md`](CHANGELOG.md) · 授權：[`MIT License`](LICENSE)。
+- 架構、測試與打包見 [`DEVELOPMENT.md`](DEVELOPMENT.md) · 更新紀錄見 [`CHANGELOG.md`](CHANGELOG.md) · 外掛程式碼採 **GNU AGPLv3** 授權（[`LICENSE`](LICENSE)）；`data/` 輕量索引與下載書檔依各書源原始授權（OGDL-TW-1.0、CC、公有領域、CBETA 等）分開適用。
 - <sub>命名小記：`kaijuan` 取自「開卷有益」，外掛介面顯示「開卷文獻庫」。</sub>

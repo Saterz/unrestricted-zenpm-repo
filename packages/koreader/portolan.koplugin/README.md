@@ -8,6 +8,10 @@ Every book is an island. The more pages, the more land. You sail in, cross it da
 
 A portolan is a sea chart of the Middle Ages, drawn by hand from what sailors had seen themselves.
 
+<img src="docs/libra-color.jpg" width="420" alt="Photo of an e-reader in a case with drawings of plants and animals. Its screen shows the sea chart of 2026 with ten books: islands with mountains, forests and palm trees, small red tents along the dotted lines, a whale, a sea serpent and a compass rose">
+
+*On a Kobo Libra Color. The photo and the books are from [jesst55](https://github.com/jesst55), with two switches on: the flag on finished books and the route from book to book.*
+
 **No KOReader? [Draw your chart in the browser](https://wesleysmyth.github.io/portolan.koplugin/)** from the export of Goodreads, StoryGraph, Libby, Hardcover, BookWyrm, LibraryThing or Openreads, or type your books. A Kobo works as it is, and Amazon sends you the reading history of your Kindle if you ask for it. Then the chart has your real reading days. There are guides for [Goodreads](https://wesleysmyth.github.io/portolan.koplugin/goodreads/), [StoryGraph](https://wesleysmyth.github.io/portolan.koplugin/storygraph/), [Kindle](https://wesleysmyth.github.io/portolan.koplugin/kindle/), [Kobo](https://wesleysmyth.github.io/portolan.koplugin/kobo/) and [Libby](https://wesleysmyth.github.io/portolan.koplugin/libby/). For an Xteink X4 or X3 with CrossPoint it makes [a sleep screen](https://wesleysmyth.github.io/portolan.koplugin/xteink/). A book gets the same island there and here.
 
 **Want to see your own chart before you install anything?** Open `koreader/settings/statistics.sqlite3` from your e-reader on the same page. It is read in your browser and not sent anywhere.
@@ -18,7 +22,7 @@ A portolan is a sea chart of the Middle Ages, drawn by hand from what sailors ha
 |---|---|
 | Island | A book. Its shape comes from title and author and never changes, so you will know it again next year |
 | Dotted line | Your way through the book |
-| Small tent, large tent | A day of reading, a week of reading, as many as fit on the line |
+| Small empty tent, large filled tent | A day of reading, a week of reading, as many as fit on the line. On a colour screen the large ones are red |
 | Cross | Finished |
 | Flag | This is how far you got |
 | Dashed coast | Not read yet |
@@ -29,9 +33,15 @@ A portolan is a sea chart of the Middle Ages, drawn by hand from what sailors ha
 
 There is one chart for each year, and a second sheet when a year has many books. Swipe to change the sheet, tap an island to see its book, tap the sea to save the picture and for everything else. A new year comes to the front with its third book.
 
+**Is there something on the chart that doesn't belong there,** such as your exported notes or a manual? Tap its island and choose **Take off the chart**. Nothing is deleted, and the other islands keep their shapes. To bring a book back, remove its tick in the menu under **Books taken off the chart**.
+
 The islands lie in the order in which you read the books. If you'd rather see them by author, switch on **Keep an author's books together** in the menu: then books by the same author are neighbours, and among them the books of a series. The book you read last still comes last.
 
 **Draw the route from book to book** adds a dotted line over the sea from each book to the next, in the order of reading. Such a chart takes longer to draw.
+
+**Put the flag on finished books** swaps two signs: a flag for every land you have conquered, and the cross marks the spot you have reached in the others.
+
+![Two islands of the sample chart, twice. Left, on a colour screen: the tents of the weeks are red, a flag marks how far Moby-Dick has been read, and a cross that Kidnapped is finished. Right, in grey and with the switch on: the same tents are dark, Moby-Dick has the cross and Kidnapped the flag](docs/signs.png)
 
 **Draw a symbol for each book's genre** puts one of these beside or below the name. Tap an island to read what its symbol means.
 
@@ -65,7 +75,7 @@ This works where KOReader has a sleep screen of its own: Kobo, Kindle (without a
 
 ## Compatibility
 
-**The first report from a real e-reader:** a reader on [r/koreader](https://www.reddit.com/r/koreader/comments/1yuw9bq/) says it works great so far on a Kobo Clara BW. I haven't tried it on a device myself. It is tested in the official KOReader v2026.07.1 for Linux, at the screen sizes of 6 and 7 inch readers. It is plain Lua and needs no network, so it should run wherever KOReader does. If you use it on a Kobo, Kindle, PocketBook or Android device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) how long the drawing takes and how it looks. A photo would help most, I don't have one of a real screen yet.
+**Reports from real e-readers:** it works great on a Kobo Clara BW, says a reader on [r/koreader](https://www.reddit.com/r/koreader/comments/1yuw9bq/), and on a Kobo Libra Color, says [another](https://github.com/wesleysmyth/portolan.koplugin/issues/1). I haven't tried it on a device myself. It is tested in the official KOReader v2026.07.1 for Linux, at the screen sizes of 6 and 7 inch readers. It is plain Lua and needs no network, so it should run wherever KOReader does. If you use it on a Kobo, Kindle, PocketBook or Android device, please [tell me](https://github.com/wesleysmyth/portolan.koplugin/issues/new?template=device.yml) how long the drawing takes and how it looks. A photo helps most, above all from a Kindle, a PocketBook or an Android reader: I have none of those yet.
 
 ## For developers
 
@@ -76,5 +86,7 @@ luajit test/run.lua
 ```
 
 `test/koreader/run.sh` installs the plugin in a real KOReader on a virtual screen and uses it like a reader would: it reads a book, taps islands, saves pictures, goes to sleep and compares the sleeping screen with the chart, point by point.
+
+The same pen draws GitHub accounts: [Here be repos](https://github.com/wesleysmyth/here-be-repos) turns your repositories into islands, for your profile page.
 
 Licence: [MIT](LICENSE)

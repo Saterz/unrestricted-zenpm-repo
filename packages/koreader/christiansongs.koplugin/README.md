@@ -79,6 +79,13 @@ The folder is shared by Simple Flashcards, Bible Companion and Christian Songs, 
 **Sync** syncs all three. Each keeps its own file there (`christiansongs-favourites.lua`). Changes are merged
 item by item: the newer edit wins, and what you delete on one device goes on the others.
 
+## Typing in Tanglish (optional)
+
+If you type with the **Ligature** swipe keyboard, a Tanglish word list made from the
+songs is in [`ligature-tanglish/`](ligature-tanglish/): download
+`ligature-tanglish.zip` from the latest release and unzip it into your `koreader`
+folder. The plugin works without it.
+
 ## Development
 
 ```

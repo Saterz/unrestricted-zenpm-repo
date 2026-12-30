@@ -1,19 +1,19 @@
-# v2.4.2 · 2026-12-30
+# v2.4.9 · 2026-12-30
 
-**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.4...v2.4.2
+**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.4.7...v2.4.9
 
-# v2.4 · 2026-12-30
+# v2.4.7 · 2026-12-30
 
-**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.3...v2.4
+**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.4.6...v2.4.7
 
-# v2.3 · 2026-12-30
+# v2.4.6 · 2026-12-30
 
-**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.2.1...v2.3
+**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.4.5...v2.4.6
 
-# v2.2.1 · 2026-12-30
+# v2.4.5 · 2026-12-30
 
-**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.1...v2.2.1
+**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.4.3...v2.4.5
 
-# v2.1 · 2026-12-30
+# v2.4.3 · 2026-12-30
 
-**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/commits/v2.1
+**Full Changelog**: https://github.com/JebinMatthew25/biblecompanion.koplugin/compare/v2.4.2...v2.4.3

@@ -47,6 +47,8 @@ You bring your own Bible: any EPUB Bible whose verse style one of `formats/` kno
   - Minimal Markdown: **bold**, *italic*, `# heading`, `- bullets` (indent to nest),
     `1.` lists, `> quotes`; line breaks and indentation stay as typed (family trees).
     The notes show it plainly (• bullets), the full reflection formatted.
+  - Open a reflection to **Edit** it, change its **Verses** (type "Joel 1:5"; another
+    book too) or **Delete** it.
   - **Reflections**, a page of its own (Bible Companion menu, the gesture *Bible:
     reflections*, or a SimpleUI quick action): search, **Export** (Markdown, in your
     home folder) and the view as chips: List, Expanded, By book.
@@ -83,6 +85,11 @@ A Bible is recognised by the way it marks its verses. Each style is one file in
 | `chapter_verse.lua` | `3:16 For God…` | Project Gutenberg KJV |
 | `numbered_paragraphs.lua` | `16. தேவன்…` with chapters as headings | BSI Tamil |
 | `ebible.lua` | verse ids like `JN3_16` | every Bible from [eBible.org](https://ebible.org): WEB, BSB, KJV, Tamil IRV and hundreds more |
+
+**Free Bibles that work:** the EPUB Bibles of [eBible.org](https://ebible.org/download.php)
+(tested: World English Bible, Berean Standard Bible, King James Version, Tamil Indian
+Revised Version; their others are made the same way). They are public domain or free
+to share.
 
 A Bible is noticed as soon as it opens. When a book's contents name the Bible's books
 but none of these finds its verses, Bible Companion says so once, instead of its

@@ -1,0 +1,23 @@
+# Jadeslip plugin for KOReader
+# https://github.com/Nayash03/jadeslip.koplugin
+# zenpm:auto-scraped
+id=jadeslip
+name=Jadeslip
+version=1.0.0
+description=Chapter-aware character glossary plugin for KOReader with dotted underlines and optional Gemini AI extraction.
+author=Nayash03
+category=reference
+platforms=koreader
+dependencies=
+source=https://github.com/Nayash03/jadeslip.koplugin
+stars=1
+updated_at=2026-12-30T21:45:56Z
+published_at=2026-12-30T19:56:35Z
+readme_url=packages/koreader/jadeslip.koplugin/README.md
+readme_hash=311622d022b17fd1277ac1b4afb0dca048966b8e
+release_notes_url=packages/koreader/jadeslip.koplugin/RELEASE_NOTES.md
+release_notes_hash=a5a86c58a74e63273a4dc0cc66acf41b8fff36fc897991fb76d79514d4b89a0c
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"jadeslip.koplugin-v1.0.0.zip","url":"https://github.com/Nayash03/jadeslip.koplugin/releases/download/v1.0.0/jadeslip.koplugin-v1.0.0.zip","size":23955,"digest":"sha256:7b1337bd1050a2ed471ff06414902a6f59d9935c17934eeda56b01a7f1e072a1"}],"name":"JadeSlip v1.0.0"}]
+source_type=release
+source_asset=jadeslip.koplugin-v1.0.0.zip
+size=23955

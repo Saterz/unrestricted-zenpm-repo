@@ -1,3 +1,52 @@
+# v2.0.14-beta1 · 2026-12-30
+
+Prévia de teste no Kindle. A estável continua em 2.0.3.
+
+- Fechamento dos painéis após o processamento do toque e proteção contra ações duplicadas.
+- Retorno de submenus apenas quando a estante de origem está ativa. Repintura ao alternar o tema.
+- Aba do gatinho temporariamente desativada para isolar interferências nos menus nativos. Acesso por Ferramentas → Miau Estante ou pelo menu superior da estante.
+- Diagnóstico opcional com registros locais de fechamento de painéis.
+
+A causa das saídas inesperadas do KOReader ainda está em investigação. Testes locais com Lua e Python passaram. Validação física pendente.
+
+Faça backup da pasta do plugin antes de instalar. No Storefront, selecione a prévia v2.0.14-beta1 e reinicie o KOReader. Para instalação manual, use Miau-Estante-2.0.14-beta1.zip e extraia miauestante.koplugin em koreader/plugins/.
+
+SHA-256 do ZIP: eaadcf2891d1ce03eb1f6ec8c2743be3f4f8ed5c175a795488e7ce64a7cda975
+
+Desenvolvido por: Clara Cavalcante.
+
+# v2.0.13-preview-integrada · 2026-12-30
+
+Nova beta de diagnóstico para teste no Kindle com KOReader. A versão estável 2.0.3 permanece disponível.
+
+- Menu superior → Memória do KOReader → Diagnóstico da estante: recurso desativado por padrão. Ative se houver fechamentos aleatórios e use normalmente. Após reabrir, consulte a sessão anterior guardada e o Último erro do KOReader.
+- Registra somente ações fixas da estante e horário local, como abertura, troca de páginas, menu, busca de livros e preparação de capas. Guarda até 32 ações em cada uma de duas sessões, com limite de gravação e escrita atômica. Não registra títulos, caminhos de livros, trechos ou dados de leitura. Nenhum dado é enviado, não há monitoramento contínuo nem alteração da leitura ou do cache. Desativar interrompe novas gravações; os registros anteriores permanecem no aparelho.
+- O diagnóstico pode ajudar a localizar a etapa em que houve um fechamento; não comprova a causa, e o último registro pode não identificar o erro exato. As demais funções da beta 2.0.12 foram preservadas.
+
+No Storefront, atualize o catálogo, abra Miau Estante → Versions / Versões, habilite pré-lançamentos e instale v2.0.13-preview-integrada. Faça backup antes e reinicie o KOReader. A indexação é periódica.
+
+Asset de instalação: Miau-Estante-2.0.13-preview-integrada.zip (314.827 bytes). Não use Source code. SHA-256: 60a872bf7c9f201c383478d8155d69e646e919787eb80956d86da0d3b0996825.
+
+49 grupos de testes locais focados passaram, incluindo persistência, privacidade, navegação, repintura e interrupção de gravação; 29 arquivos Lua válidos sintaticamente. Revisão independente concluída; teste físico do diagnóstico e identificação da causa do fechamento ainda pendentes.
+
+Desenvolvido por: Clara Cavalcante.
+
+# v2.0.12-preview-integrada · 2026-12-30
+
+Nova beta para teste no Kindle com KOReader. A versão estável 2.0.3 permanece disponível.
+
+- Enfeites: mantém Nana entre livros, Jardim de leitura e Noite estrelada e recupera os estilos originais Patinhas, Botânico e Ex-libris no submenu Estilos clássicos (Configurações da estante → Enfeites dos cartões). A opção Só gatinho clássico mostra o gatinho original ao lado de Continuar, sem enfeites nas outras duas páginas. Sem enfeites continua disponível. As preferências da beta 2.0.11 são preservadas.
+- Memória do KOReader → Último erro do KOReader: exibição local de um trecho limitado (até os 16 KiB finais) do crash.log, apenas sob demanda, com saneamento de texto e ocultação de caminhos absolutos/URLs quando identificados. Não envia dados, não grava novos logs, não encerra processos. O trecho pode conter informações pessoais ou erros antigos: revise antes de compartilhar e não envie todo o log sem verificar. A presença de um erro não comprova a causa de encerramento, e uma interrupção pode não deixar log.
+- Bateria, sorteio persistente, ranking de memória, QR, IA, fontes e navegação da beta anterior foram preservados.
+
+No Storefront, atualize o catálogo, abra Miau Estante → Versions / Versões, habilite pré-lançamentos e instale v2.0.12-preview-integrada. Faça backup antes e reinicie o KOReader. A indexação é periódica.
+
+Asset de instalação: Miau-Estante-2.0.12-preview-integrada.zip (310.391 bytes). Não use Source code. SHA-256: 425b57abf6688ca1bf833683970e0f4b123a2fd45c4daf1f6058c5171bbce331.
+
+Testes locais focados e revisão independente concluídos: 49 grupos, mais 96 combinações de estilo clássico/cartão/tema/tamanho. Reteste físico do menu, estilos e leitura do log no Kindle pendente.
+
+Desenvolvido por: Clara Cavalcante.
+
 # v2.0.11-preview-integrada · 2026-12-30
 
 Nova beta para teste no Kindle com KOReader. A versão estável 2.0.3 permanece disponível.
@@ -31,54 +80,5 @@ No Storefront, atualize o catálogo, abra Miau Estante → Versions / Versões, 
 Asset de instalação: Miau-Estante-2.0.10-preview-integrada.zip (281.723 bytes). Não use Source code. SHA-256: 8f42d7bc20ef89c0509261480f0ca22a210d9d93f55376ba1f948fe5053a6695.
 
 Testes locais focados passaram: tema, Voltar, resize, agrupamento da bateria, transição dos enfeites e limpeza de recursos; sete casos de monitor e liberação manual de memória. Revisão independente concluída. Reteste físico no Kindle pendente; se houver novo fechamento, o log do KOReader será útil para diagnosticar a causa.
-
-Desenvolvido por: Clara Cavalcante.
-
-# v2.0.9-preview-integrada · 2026-12-30
-
-Nova beta para teste no Kindle com KOReader. A versão estável 2.0.3 permanece disponível.
-
-- Quicksand nos títulos da estante e Nunito Regular/Bold nos textos da interface do plugin. Fontes locais com licença OFL; se não puderem ser carregadas, a interface usa a fonte nativa. Não altera as fontes dos livros ou os menus globais do KOReader.
-- Ícones Phosphor Regular (MIT) em Início, Estante, Miauboxd, busca, menu e bateria. A marca Miau e os enfeites Patinhas, Botânico e Ex-libris foram preservados.
-- Bateria junto ao relógio, usando a porcentagem e o estado de carregamento do dispositivo. Atualização ao abrir a estante, retornar ao Início e retomar o dispositivo, sem novo temporizador. Se o valor estiver indisponível ou não couber de modo legível, só o relógio aparece.
-- Preserva a geometria dos cartões, fileiras de livros e botões, Vocabulary Builder, destaques locais, compartilhamento por QR, ocultação de lombadas e IA.
-
-No Storefront, atualize o catálogo, abra Miau Estante → Versions / Versões, habilite pré-lançamentos e instale v2.0.9-preview-integrada. Faça backup antes e reinicie o KOReader. A indexação é periódica; a beta pode demorar a aparecer.
-
-Asset de instalação: Miau-Estante-2.0.9-preview-integrada.zip (277.173 bytes). Não use Source code. SHA-256: 4d3c39e017ae1a27a6fb2da3ca799fc70e85b0a9000e5c9e885ed6f0dfabb464.
-
-15 suítes, 145 verificações locais, incluindo métricas das fontes reais, fixtures do layout e da bateria, e revisão independente. Renderização e leitura da bateria no Kindle físico ainda precisam ser testadas. Nenhum dado pessoal foi usado.
-
-Desenvolvido por: Clara Cavalcante.
-
-# v2.0.8-preview-integrada · 2026-12-30
-
-Nova beta para teste no Kindle com KOReader. A versão estável 2.0.3 permanece disponível.
-
-- Três estilos de enfeites para Palavras favoritas e Destaque aleatório: Patinhas, Botânico e Ex-libris. Em Configurações da estante → Enfeites dos cartões, escolha seu estilo ou Sem enfeites (padrão para quem atualiza). A preferência vale para os dois cartões.
-- Ornamentos vetoriais em preto e branco, discretos, com adaptação ao modo claro/escuro. Se textos ou fonte ampliada precisarem de mais espaço, os enfeites desaparecem automaticamente. Não há alteração na área dos cartões, fileiras de livros ou botões.
-- Preserva Vocabulary Builder, destaques locais, compartilhamento por QR, ocultação de lombadas e IA. Não adiciona Nana ou vasos atrás dos livros.
-
-No Storefront, atualize o catálogo, abra Miau Estante → Versions / Versões, habilite pré-lançamentos e instale v2.0.8-preview-integrada. Faça backup antes e reinicie o KOReader. A indexação é periódica, a beta pode demorar a aparecer.
-
-Asset de instalação: Miau-Estante-2.0.8-preview-integrada.zip (106.727 bytes). Não use Source code. SHA-256: 0fe53d4485767bf97136d8915d2ac5acca38e4dbeb82eb903db0dd13e1f6d015.
-
-13 suítes sintéticas, 131 verificações, passaram e tiveram revisão independente. A aparência real dos SVGs e-ink no Kindle ainda precisa de teste físico. Nenhum dado pessoal foi usado.
-
-Desenvolvido por: Clara Cavalcante.
-
-# v2.0.7-preview-integrada · 2026-12-30
-
-Nova beta para teste no Kindle com KOReader. A versão estável 2.0.3 permanece disponível.
-
-- Páginas 2 e 3 do Início: Palavras favoritas e Destaque aleatório têm a mesma área completa do cartão do livro atual. As fileiras de livros abaixo mantêm a posição, a quantidade e a ordem ao paginar.
-- A busca pelos destaques prioriza o livro atual ou mais recente e percorre a biblioteca local em amostras rotativas. Renova a escolha ao entrar, acordar o Kindle com a página aberta, retornar à página ou tocar Outro. A busca respeita limites locais; se não houver alternativa na amostra, um destaque poderá se repetir. Não há leitura executável dos arquivos de anotações nem envio automático.
-- Ler inteiro e Compartilhar mantêm o trecho original e os metadados nativos disponíveis. Vocabulary Builder, QR, ocultação de lombadas e IA foram preservados. Nenhuma decoração nova.
-
-No Storefront, atualize o catálogo, abra Miau Estante → Versions / Versões, habilite pré-lançamentos e instale v2.0.7-preview-integrada. Faça backup antes e reinicie o KOReader. A indexação é periódica; a beta pode não aparecer imediatamente.
-
-Asset de instalação: Miau-Estante-2.0.7-preview-integrada.zip (100.781 bytes). Não use Source code. SHA-256: 428d14f5ebc7d3f67673383e24164233ef0810590026f4f8c41c18e3f956c565.
-
-12 suítes sintéticas passaram, 122 verificações, com revisão independente. Reteste físico do novo cartão e dos destaques no Kindle ainda pendente; nenhuma anotação pessoal foi lida.
 
 Desenvolvido por: Clara Cavalcante.

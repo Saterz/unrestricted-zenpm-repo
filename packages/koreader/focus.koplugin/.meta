@@ -1,0 +1,23 @@
+# Focus plugin for KOReader
+# https://github.com/hundredpinbowling/focus.koplugin
+# zenpm:auto-scraped
+id=focus
+name=Focus
+version=1.0.0
+description=A KOReader plugin that keeps you on the page for a chosen number of minutes
+author=hundredpinbowling
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/hundredpinbowling/focus.koplugin
+stars=0
+updated_at=2026-12-30T21:45:56Z
+published_at=2026-12-30T20:06:13Z
+readme_url=packages/koreader/focus.koplugin/README.md
+readme_hash=40816fee236c518acb562a5f1c8a48eece562133
+release_notes_url=packages/koreader/focus.koplugin/RELEASE_NOTES.md
+release_notes_hash=5074b88403998bc2ef2c7f0ebb4417935e8fcc77dec787af35c0d5492eb86cc5
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"focus.koplugin.zip","url":"https://github.com/hundredpinbowling/focus.koplugin/releases/download/v1.0.0/focus.koplugin.zip","size":21750,"digest":"sha256:c5fca5e1f41d06fb0f48a032096a233c73d2cb2f668964603eed92c596aacdee"}],"name":"Focus 1.0.0"}]
+source_type=release
+source_asset=focus.koplugin.zip
+size=21750

@@ -1,0 +1,18 @@
+# Inkui plugin for KOReader
+# https://github.com/arduinodude456/inkui.koplugin
+# zenpm:auto-scraped
+id=inkui
+name=Inkui
+version=source
+description=UI Plugin. Focuses on Kobo Color readers. Android- like UI. Install Apps, Games, and read books with DReader. Customize your homescreen as far as you want. Features: Bookshelf, Homescreen, UI Anima...
+author=arduinodude456
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/arduinodude456/inkui.koplugin
+stars=0
+updated_at=2026-12-30T21:45:56Z
+readme_url=packages/koreader/inkui.koplugin/README.md
+readme_hash=10545bd50253f6e2949b20c29a9bc4a2c4c4b7a5
+source_type=source
+source_url=https://codeload.github.com/arduinodude456/inkui.koplugin/zip/refs/heads/main

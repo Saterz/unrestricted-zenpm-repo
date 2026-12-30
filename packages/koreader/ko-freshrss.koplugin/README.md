@@ -11,7 +11,7 @@ jailbroken Kindle.
 <sub>Photographs: NASA Earth Observatory; NASA; X-ray NASA/CXC/SAO and ESA/XMM-Newton, infrared ESA/Webb, NASA, CSA, T. Megeath, M. Zamani, processing L. Frattare (Orion A); ESA/Webb, NASA, CSA, P. Zeidler, E. Sabbi, A. Nota (NGC 602).</sub>
 
 On an Android e-reader, phone or tablet you can also use
-[AndNewsWire](https://github.com/xjrcode/AndNewsWire), an app with an e-ink theme
+[FreshInk](https://github.com/xjrcode/freshink), an app made for e-ink
 that syncs with the same FreshRSS account.
 
 ## Install

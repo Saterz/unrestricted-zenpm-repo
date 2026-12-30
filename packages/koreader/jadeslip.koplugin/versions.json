@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"jadeslip.koplugin-v1.0.0.zip","url":"https://github.com/Nayash03/jadeslip.koplugin/releases/download/v1.0.0/jadeslip.koplugin-v1.0.0.zip","size":23955,"digest":"sha256:7b1337bd1050a2ed471ff06414902a6f59d9935c17934eeda56b01a7f1e072a1"}],"name":"JadeSlip v1.0.0"}]
+}
