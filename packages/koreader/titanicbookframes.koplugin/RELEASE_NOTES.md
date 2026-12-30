@@ -1,3 +1,12 @@
+# v2.5.2 · 2026-12-30
+
+changelog:
+•Frame Refresh feature improvements with latest Bookends release.
+•Status Bar Clearance margins improvements.
+
+
+##If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated!
+
 # v2.5.1 · 2026-12-29
 
 If you enjoy my work, please consider supporting the project by donating, sharing it with others, or giving it a star on GitHub. Every bit of support is greatly appreciated! 
@@ -64,7 +73,3 @@ A similar crash when long-pressing a folder with only sub-folders is fixed too.
 • Multiple folders: tick any mix of folders and Favorites under Random or rotating frame.
 • New frame on each page: added to the same menu.
 • Status bar margins: each frame now remembers its own, and presets restore them. Frames you haven't adjusted start from your old setting.
-
-# v2.2 · 2026-12-28
-
-Bug fixes

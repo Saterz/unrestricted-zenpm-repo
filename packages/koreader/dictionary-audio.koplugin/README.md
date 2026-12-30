@@ -1,4 +1,10 @@
-[Current release notes and update guidance](RELEASE_NOTES.md)
+<!-- plugin-news -->
+## What’s new in v0.4.2
+
+Version 0.4.2 adds marketplace metadata and update tracking. It includes 0.4.1's Spanish playback fix: clips are decoded from bounded temporary files on Android rather than seeking within large audio packs.
+
+[Changelog](CHANGELOG.md) · [Release details](https://github.com/seshakiran/dictionary-audio.koplugin/releases/tag/v0.4.2) · [Setup and update notes](RELEASE_NOTES.md)
+<!-- /plugin-news -->
 
 # Offline Dictionary Audio for KOReader
 

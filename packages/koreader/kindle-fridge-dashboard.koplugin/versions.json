@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.0.0","assets":[{"name":"fridge.koplugin.zip","url":"https://github.com/Vishakadatta/kindle-fridge-dashboard/releases/download/v1.0.0/fridge.koplugin.zip","size":980643,"digest":"sha256:effb0f58258dbbe0499497af5adca7607ae002c3468d577ed9bf6d711a681d26"}],"name":"v1.0.0"}]
+}

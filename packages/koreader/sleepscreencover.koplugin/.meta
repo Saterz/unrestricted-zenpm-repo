@@ -1,0 +1,23 @@
+# Sleepscreencover plugin for KOReader
+# https://github.com/KevinCamacho/sleepscreencover.koplugin
+# zenpm:auto-scraped
+id=sleepscreencover
+name=Sleepscreencover
+version=1.1.0
+description=KOReader plugin: use any image inside a book as its sleep screen cover
+author=KevinCamacho
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/KevinCamacho/sleepscreencover.koplugin
+stars=0
+updated_at=2026-12-30T07:33:12Z
+published_at=2026-12-30T02:26:24Z
+readme_url=packages/koreader/sleepscreencover.koplugin/README.md
+readme_hash=8a72401087b3653fedea1387e114255191d60006
+release_notes_url=packages/koreader/sleepscreencover.koplugin/RELEASE_NOTES.md
+release_notes_hash=489f1e1687f70f45eaeac3dc0578083bbc71ea6f22dc060b05bb2b22a7f28a3d
+releases=[{"tag_name":"v1.1.0","assets":[{"name":"sleepscreencover.koplugin.zip","url":"https://github.com/KevinCamacho/sleepscreencover.koplugin/releases/download/v1.1.0/sleepscreencover.koplugin.zip","size":20909,"digest":"sha256:4df608f37aac7cecfafd9c1fd92162da6b7acf27575ae5d83c26b40daa6d2103"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"sleepscreencover.koplugin.zip","url":"https://github.com/KevinCamacho/sleepscreencover.koplugin/releases/download/v1.0.0/sleepscreencover.koplugin.zip","size":20717,"digest":"sha256:3bb6a61a2fe0bd874a198b57020012e231737ccd6a68c3bc79b34b239e135d03"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=sleepscreencover.koplugin.zip
+size=20909

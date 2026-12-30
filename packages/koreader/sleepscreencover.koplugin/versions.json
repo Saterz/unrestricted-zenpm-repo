@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0","assets":[{"name":"sleepscreencover.koplugin.zip","url":"https://github.com/KevinCamacho/sleepscreencover.koplugin/releases/download/v1.1.0/sleepscreencover.koplugin.zip","size":20909,"digest":"sha256:4df608f37aac7cecfafd9c1fd92162da6b7acf27575ae5d83c26b40daa6d2103"}],"name":"v1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"sleepscreencover.koplugin.zip","url":"https://github.com/KevinCamacho/sleepscreencover.koplugin/releases/download/v1.0.0/sleepscreencover.koplugin.zip","size":20717,"digest":"sha256:3bb6a61a2fe0bd874a198b57020012e231737ccd6a68c3bc79b34b239e135d03"}],"name":"v1.0.0"}]
+}

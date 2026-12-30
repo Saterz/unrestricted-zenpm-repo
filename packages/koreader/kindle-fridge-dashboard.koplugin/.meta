@@ -1,0 +1,23 @@
+# Kindle Fridge Dashboard plugin for KOReader
+# https://github.com/Vishakadatta/kindle-fridge-dashboard
+# zenpm:auto-scraped
+id=kindle-fridge-dashboard
+name=Kindle Fridge Dashboard
+version=1.0.0
+description=Turn an old Kindle into an e-ink fridge display: weather, Pokémon of the day, grocery list with Todoist sync, and your week. A KOReader plugin.
+author=Vishakadatta
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/Vishakadatta/kindle-fridge-dashboard
+stars=0
+updated_at=2026-12-30T07:33:12Z
+published_at=2026-12-30T02:07:42Z
+readme_url=packages/koreader/kindle-fridge-dashboard.koplugin/README.md
+readme_hash=fded3f34e697faf63081c614e9498367760b3c16
+release_notes_url=packages/koreader/kindle-fridge-dashboard.koplugin/RELEASE_NOTES.md
+release_notes_hash=0a7f5a45da86eb53bd4430173eb81552bdbb879a8cf694f790e9066884262319
+releases=[{"tag_name":"v1.0.0","assets":[{"name":"fridge.koplugin.zip","url":"https://github.com/Vishakadatta/kindle-fridge-dashboard/releases/download/v1.0.0/fridge.koplugin.zip","size":980643,"digest":"sha256:effb0f58258dbbe0499497af5adca7607ae002c3468d577ed9bf6d711a681d26"}],"name":"v1.0.0"}]
+source_type=release
+source_asset=fridge.koplugin.zip
+size=980643
