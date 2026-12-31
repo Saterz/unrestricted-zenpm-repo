@@ -1,23 +1,23 @@
-# Ko Freshrss plugin for KOReader
-# https://github.com/xjrcode/ko-freshrss
+# Ko Freshink plugin for KOReader
+# https://github.com/xjrcode/ko-freshink
 # zenpm:auto-scraped
 id=ko-freshrss
-name=Ko Freshrss
-version=1.0.0
+name=Ko Freshink
+version=1.1.1
 description=KOReader FresshRSS complement
 author=xjrcode
 category=utility
 platforms=koreader
 dependencies=
-source=https://github.com/xjrcode/ko-freshrss
+source=https://github.com/xjrcode/ko-freshink
 stars=0
-updated_at=2026-12-30T21:45:56Z
-published_at=2026-12-30T13:46:08Z
+updated_at=2026-12-31T18:22:08Z
+published_at=2026-12-31T18:01:09Z
 readme_url=packages/koreader/ko-freshrss.koplugin/README.md
-readme_hash=1b667a5cb5a2020b017c9dd8bb0cda77a5f76205
+readme_hash=763112009c2b1dbdb92f7c0500896179cda8a4a2
 release_notes_url=packages/koreader/ko-freshrss.koplugin/RELEASE_NOTES.md
-release_notes_hash=db15db47913f47407e5890baae236932170db2d54ff929ee05fce72faaa76b06
-releases=[{"tag_name":"v1.0.0","assets":[{"name":"kofreshrss.koplugin.zip","url":"https://github.com/xjrcode/ko-freshrss/releases/download/v1.0.0/kofreshrss.koplugin.zip","size":28448,"digest":"sha256:55828327ff134b0addae31e2e9522426237c739bb72704663905ee90bd2ed5cd"}],"name":"KO FreshRSS 1.0.0"}]
+release_notes_hash=0d48436e481dea5703d3a1ad947c8959b30871a65d56328d93113bb2e8f4d379
+releases=[{"tag_name":"v1.1.1","assets":[{"name":"kofreshrss.koplugin.zip","url":"https://github.com/xjrcode/ko-freshink/releases/download/v1.1.1/kofreshrss.koplugin.zip","size":28990,"digest":"sha256:df266eb330e00cfd5273105973c77c0c0814e1f8c673cbb3026b0bcbc19ea07c"}],"name":"KO FreshInk 1.1.1"},{"tag_name":"v1.1.0","assets":[{"name":"kofreshrss.koplugin.zip","url":"https://github.com/xjrcode/ko-freshink/releases/download/v1.1.0/kofreshrss.koplugin.zip","size":28983,"digest":"sha256:5e46be66908a91fd3f0abc0da923e13343aa501dfa9f5aad0a59d6e17c6d9e35"}],"name":"KO FreshRSS 1.1.0"},{"tag_name":"v1.0.0","assets":[{"name":"kofreshrss.koplugin.zip","url":"https://github.com/xjrcode/ko-freshink/releases/download/v1.0.0/kofreshrss.koplugin.zip","size":28448,"digest":"sha256:55828327ff134b0addae31e2e9522426237c739bb72704663905ee90bd2ed5cd"}],"name":"KO FreshRSS 1.0.0"}]
 source_type=release
 source_asset=kofreshrss.koplugin.zip
-size=28448
+size=28990

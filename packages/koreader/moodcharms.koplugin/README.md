@@ -20,21 +20,51 @@ Bookmark charms for [KOReader](https://github.com/koreader/koreader). Pick a cha
 
 ![A charm on the page in color, black and white, and dark mode](screenshots/reading.png)
 
-## 68 charms
-Dragons, swords, snowflakes, a husky with blue eyes, a barn owl, jeweled hearts, a very good high heel. Each book keeps its own charm and chain, or you can use one for everything, or get a surprise with every new book. There's also **My current book**, a tiny copy of the cover you're reading.
+## 70 charms
+Dragons, swords, snowflakes, a husky with blue eyes, a baby highland cow, jeweled hearts, a very good high heel. Each book keeps its own charm and chain, or you can use one for everything, or get a surprise with every new book. There's also **My current book**, a tiny copy of the cover you're reading.
 
-![All the charms in color and in black and white](screenshots/charms.png)
+![The charms in color and in black and white](screenshots/charms.png)
+
+| Kind | Charms |
+| --- | --- |
+| **Sky and weather** | Moon, sun, cloud, snowflake, star, planet, rainbow, flame |
+| **Hearts and jewels** | Heart, emerald heart, ruby heart, diamond heart, ruby cherries |
+| **Flowers** | Rose, carnation |
+| **Animals** | Dragon, cat, dog, husky, elephant, highland cow, snake, bluebird, barn owl, crow |
+| **Fantasy** | Sword, shield, magic wand, magic hat, Merlin's beard, coin bag, ornate mirror |
+| **Just for fun** | High heel, wine bottle, hot chocolate, off-roader, traffic light, smartphone, folding phone |
+| **Books and reading** | Open book, hardcover, e-reader, color e-reader, notebook, sticky note, highlighter, backpack |
+
+The other 23 are theme charms, listed below.
 
 ## Chains and theme charms
 Plain thread, leather cord, rope, beads, pearls or ornate jewels. The beads and jewels come in six colors or mixed.
 
-There are 18 theme charms made to go with MoodyShelf's 13 themes, like yarn and knitting needles for Knit & Crochet, or a snowy owl for The Wizard's Tower. Everyone can use them. If you have MoodyShelf, turn on **Match my MoodyShelf theme** and your charm and chain change whenever your theme does. If a theme has a few charms, your books share them out. Tap your favorite to use it for all of them.
+There are 23 theme charms made to go with MoodyShelf's themes. Everyone can use them, with or without MoodyShelf: tap **Theme charms** on the charm page. If you have MoodyShelf, turn on **Match my MoodyShelf theme** and your charm and chain change whenever your theme does. If a theme has a few charms, your books share them out. Tap your favorite to use it for all of them.
 
 ![Choosing a chain, and the theme charms](screenshots/chains-and-themes.png)
 
+| MoodyShelf theme | Its charms |
+| --- | --- |
+| Slow Jams | Bamboo hoops, hair grease, cassette tape |
+| Black Lace | Dusting powder, lace fan |
+| Knit & Crochet | Knitting needles, crochet hook, yarn ball, yarn skein |
+| The Wizard's Tower | Sealed letter, snowy owl, broom rider |
+| Medieval Dragon | Castle |
+| Coquette | Bow |
+| Night Owl | Owl |
+| Academic | Pencil |
+| Cottagecore | Snail |
+| Dark Romance | Candle |
+| Antique Rose | Teacup |
+| Plain Paper | Newspaper |
+| The Receipt | Receipt |
+| Case File | Magnifying glass |
+| The Brigand's Map | Treasure map |
+
 ## Install on a Kobo
-1. Download the zip from [Releases](../../releases) and unzip it. You'll get a folder called `moodcharms.koplugin`.
-2. Connect your Kobo and copy that folder into `.adds/koreader/plugins/`. The `.adds` folder is hidden; on a Mac press Cmd+Shift+. to see it.
+1. Download the zip from [Releases](../../releases) and unzip it (on Windows, right-click it and choose **Extract All**). Inside is a folder called `moodcharms.koplugin`.
+2. Connect your Kobo and copy that folder into `.adds/koreader/plugins/`. Copy the `moodcharms.koplugin` folder itself, not the folder around it.
 3. Eject your Kobo and restart KOReader.
 4. Open a book, then go to **Tools > More tools > Mood Charms**.
 
@@ -43,6 +73,17 @@ There are 18 theme charms made to go with MoodyShelf's 13 themes, like yarn and 
 For charms on your library covers, KOReader's Cover Browser plugin has to be on.
 
 I made this for my Kobo Libra Colour. Other devices that run KOReader are untested, so let me know how it goes.
+
+### Can't see the `.adds` folder?
+It's a hidden folder. Here's how to show it:
+
+- **Windows 11:** open your Kobo in File Explorer, then click **View > Show > Hidden items**.
+- **Windows 10:** open your Kobo in File Explorer, click the **View** tab at the top, and check **Hidden items**.
+- **Mac:** open your Kobo in Finder and press **Cmd + Shift + .** (the period key).
+
+Still not there on Windows? Click the address bar at the top of the window, type your Kobo's drive letter followed by `:\.adds` (like `E:\.adds`), and press Enter.
+
+If there's really no `.adds` folder, KOReader isn't installed on your Kobo yet. [Install KOReader](https://github.com/koreader/koreader/wiki/Installation-on-Kobo-devices) first.
 
 ## How to use it
 | I want to... | Do this |

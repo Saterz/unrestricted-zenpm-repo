@@ -1,8 +1,11 @@
-# KO FreshRSS
+# KO FreshInk
 
 A KOReader plugin that reads FreshRSS articles offline and syncs read and
 favorite states. It works on any touch device that runs KOReader, including a
 jailbroken Kindle.
+
+It was called KO FreshRSS. It is an independent project, not part of FreshRSS. The
+folder is still `kofreshrss.koplugin`, so updates keep your settings and articles.
 
 | Small photographs | Large photographs | Article | Options |
 | :---: | :---: | :---: | :---: |
@@ -24,16 +27,16 @@ installs the plugin on the device and offers each new version.
 1. Open **ZenPM → Sources** and add a repository with this address:
 
    ```
-   https://raw.githubusercontent.com/xjrcode/ko-freshrss/main/
+   https://raw.githubusercontent.com/xjrcode/ko-freshink/main/
    ```
 
-2. Refresh the sources, find **KO FreshRSS** and install it.
+2. Refresh the sources, find **KO FreshInk** and install it.
 3. Restart KOReader.
 
 From a terminal on the device:
 
 ```sh
-zenpm repo add ko-freshrss https://raw.githubusercontent.com/xjrcode/ko-freshrss/main/
+zenpm repo add ko-freshrss https://raw.githubusercontent.com/xjrcode/ko-freshink/main/
 zenpm repo refresh
 zenpm install kofreshrss
 ```
@@ -49,10 +52,14 @@ On a Kindle connected by USB that folder is `koreader/plugins`.
 
 ## Connect
 
-Open **Tools → KO FreshRSS → Connect to FreshRSS** and enter the HTTPS address,
+Open **Tools → KO FreshInk → Connect to FreshRSS** and enter the server address,
 the username and the API password set in FreshRSS. The password is never saved.
 The session token is kept only if you accept, and it is stored **unencrypted**,
 because KOReader has no protected storage.
+
+Use HTTPS if you can. A server at an `http://` address also works, after a warning:
+the password and the session travel unencrypted, so do it only on a network you trust.
+Photographs and original pages still need HTTPS.
 
 If typing the password on the device is a problem, sign in from the computer.
 Connect the device by USB and run `python3 connect.py`. It sends the same
@@ -60,7 +67,7 @@ request as the plugin, reports what FreshRSS answers, and stores the unencrypted
 session token on the device. The password is not saved or shown. Without
 a device connected it only checks the credentials.
 
-To open the list with a gesture, assign **General → KO FreshRSS** in
+To open the list with a gesture, assign **General → KO FreshInk** in
 **Taps and gestures**.
 
 ## Use

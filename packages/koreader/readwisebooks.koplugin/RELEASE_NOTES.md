@@ -1,3 +1,11 @@
+# v0.2.27 · 2026-12-31
+
+- Enable **Readwise Books > Check Readwise reading position** to compare the
+  open book with its linked Readwise Books position. This is off by default
+  and works with automatic uploads off.
+- Choose **Go** or **Stay here** when the positions differ. Accepted jumps
+  split reading sessions so skipped pages add no reading progress.
+
 # v0.2.26 · 2026-12-17
 
 - Show estimated pending session counts for each sync history range.
@@ -29,11 +37,3 @@
   separate upload deadlines. The Readwise token is never sent to file storage.
 - Check saved uploads before retrying and require confirmation before starting
   a fresh upload. File uploads leave existing reading history intact.
-
-# v0.2.22 · 2026-12-02
-
-- Release ZIPs now use the lowercase name `readwisebooks-X.Y.Z.zip` and contain
-  the `readwisebooks.koplugin` folder. The KOReader menu still says Readwise Books.
-- When upgrading from `ReadwiseBooks.koplugin`, close KOReader and move the old
-  folder out of `plugins/` before extracting the new ZIP. Keep
-  `settings/readwisebooks.lua` and its backup to preserve your sync history.

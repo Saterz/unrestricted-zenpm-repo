@@ -96,6 +96,8 @@ each one cost. Tap **Unusual** or the **More than usual** count to see just the 
 On MediaTek Kobos, the battery gauge may update a few seconds after waking. If the gauge barely moved during
 sleep and jumps by at least 2 mAh within five seconds of waking, Battery log can count the change with
 sleep. This estimate also applies to older records. Smaller changes stay where they were recorded.
+**Suspended** shows how much of the time the processor was really stopped, normally over 90%. If the device was kept
+running for a good part of a sleep, the list says so. Devices that don't measure this leave it out.
 The sleep details show CPU time to help identify busy processes. CPU time cannot tell you the exact battery use of a process.
 
 ### "How much does the light cost? And Wi-Fi?"
@@ -130,7 +132,7 @@ Choose **Charge** in **Level**. The chart starts when you last plugged the devic
 you unplugged it and what it has used since. Once it has used 20%, you also see how long a full charge would last.
 The arrow goes back to earlier charges.
 
-<img src="screenshots/level-charge.png" width="260" alt="Plugged in 20:05 at 13%, unplugged 21:25. 24 hours since then, used 20%; a full charge lasts 5.1 days">
+<img src="screenshots/level-charge.png" width="260" alt="Plugged in 20:05 at 13%, unplugged 21:25. 24 hours since then, used 20%; a full charge lasts 5 days">
 
 ### "Did that update make it worse?"
 
@@ -142,16 +144,19 @@ costs more, and the page points to that one bad night.
 
 ### "Is my battery wearing out?"
 
-Open **Advanced → Battery health** to see how much of its original capacity your battery can still hold.
+Open **Advanced → Battery health** to see how much of its original capacity the battery chip thinks it can still hold.
 For example, 90% means a full charge holds about nine tenths of the design capacity. Your current charge
 level can still reach 100%. A dash means the device didn't supply a reading.
 
 Tap a month on the chart to see its median full capacity. The chart covers the current month and the previous
 five. Its scale starts at zero and shows the percentage of design capacity, or mAh if the device doesn't
-report design capacity. Small changes can reflect temperature or a new estimate from the battery controller. Hardware cycles come
-from that controller and can differ from the charging sessions Battery log has seen.
+report design capacity. Small changes can reflect temperature or a new estimate from the battery chip. The cycles are the
+chip's count too, and can differ from the charging sessions Battery log has seen.
 
-<img src="screenshots/health.png" width="260" alt="Battery health with 90% capacity retained, 238 hardware cycles and six months of capacity estimates">
+The chip can lose its history, for example if the battery runs flat. An old battery then looks new. The page says so
+when the estimate is close to 100% and the count is very low, which is also what a new battery shows.
+
+<img src="screenshots/health.png" width="260" alt="Battery health with a chip estimate of 90%, 238 cycles and six months of capacity estimates">
 
 **Live measurements** shows voltage, current, power and temperature where available. Choose **Refresh readings**
 for a new snapshot. **Autostandby** shows whether KOReader can put the reader into a low-power state
@@ -172,18 +177,20 @@ To compare battery use per hour of reading, open **Advanced → Reading drain ov
 30 days. Use the arrows to see six earlier periods. A brighter light or a change in reading habits can also
 raise the rate, so a rise alone doesn't show battery wear.
 
-### Which plugins are busy while I read?
+### Which plugins and patches are busy while I read?
 
-Turn on **Advanced → Plugin activity → Measure plugins** and read as usual. It is off at first because it adds a
-little work to every plugin call. You can leave it on for months: it keeps one small total per plugin and day.
+Turn on **Advanced → Plugins and patches → Measure plugins and patches** and read as usual. It is off at first
+because timing calls adds a little work. You can leave it on for months.
 
-The page ranks plugins by the processor time they used per hour of reading, over a week, a month or a year.
-**Everything else** covers the rest: the library, opening and closing books, going to sleep and waking up. Tap a
-plugin to see how it changed over time. A day without measurement has a dashed line.
+The page ranks plugins and patches together by processor time per hour of reading over a week, a month or a year.
+**Everything else** shows totals for the library, opening and closing books, going to sleep and waking up.
+Tap a row to see the trend and call counts. A dashed line marks a day without measurement.
 
-A share of 30% means the plugin used 30% of the processor time of all measured plugins, not 30% of your battery.
-On the Kobo Libra Colour, the page adds a rough battery limit, worked out from processor time only. A plugin can
-use far more by keeping Wi-Fi on or updating the screen. KOReader itself and patches aren't measured.
+**PATCH** marks scheduled callbacks defined in a patch file. Startup code and methods a patch replaces are
+not tracked separately, so a patch without scheduled callbacks won't appear.
+
+A share of 30% means 30% of the CPU time counted on this page. On the Kobo Libra Colour, the page adds a rough
+battery limit based on CPU time alone. Keeping Wi-Fi on or updating the screen can use far more.
 
 ### "I have my own question"
 
@@ -201,7 +208,7 @@ To work on a computer instead, choose **Advanced → Save CSV files**. It writes
 how far the battery fell.
 
 **Before you share these files,** know what is in them: when you used your device and when it slept, its model, the
-processes that ran, the plugins you measured, and, if you enable **Include recorded book titles**, any titles still in the log.
+processes that ran, the plugins and patch filenames you measured, and, if you enable **Include recorded book titles**, any titles still in the log.
 The switch starts off each time you open the export page. Each save replaces the same four files. Deleting the log leaves exports in place.
 
 ## Settings
@@ -210,10 +217,11 @@ Open **Battery log → Advanced → Settings**:
 
 | Setting | Default | |
 |---|---|---|
+| Large text | off | Larger labels, details and controls. Also available under **Tools → Battery log** before opening the log |
 | Keep recording | on | If you turn it off, you keep what is already recorded |
 | Check every | 2 min | Only while you use the device |
 | Background processes | on | Needed to find the cause of a bad night, but the most work for the device |
-| Measure plugins | off | On the **Plugin activity** page. Adds a little work to every plugin call |
+| Measure plugins and patches | off | On the **Plugins and patches** page. Times plugin calls and scheduled patch callbacks |
 | Book titles | off | Lets you compare books in Explore. Turning it off keeps the titles already recorded |
 | Remove recorded book titles | | Clears the titles in the log. Damaged copies and exports stay unchanged |
 
@@ -251,7 +259,7 @@ itself uses. While the device sleeps, the plugin does nothing.
 
 That figure is worked out, not measured directly: the plugin's processor time on a Kobo Libra Colour, times the
 battery used per second of processor time in an hour's test on that device. It leaves out storage writes and the
-extra work of **Measure plugins**. Other devices may differ.
+extra work of **Measure plugins and patches**. Other devices may differ.
 
 Battery log never wakes the device. It records changes
 such as opening a book, plugging in the charger, adjusting the light, going to sleep or waking up.
@@ -301,7 +309,7 @@ Changes are welcome. Two rules: no repeating timers, and never let color be the 
 ## Credits
 
 **The UI is heavily inspired by [Kobalt](https://github.com/nicoverbruggen/kobalt)**, Nico Verbruggen's e-book
-reader for e-ink. The serif figures, spaced capitals, shaded bands and black selections all follow its example.
+reader for e-ink. The serif figures, monospaced capitals, shaded bands and black selections all follow its example.
 Thank you! The plugin uses none of Kobalt's code, and its author isn't involved.
 
 The fonts are [Instrument Serif](https://github.com/Instrument/instrument-serif) and

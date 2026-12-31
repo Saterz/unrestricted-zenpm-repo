@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.6","assets":[{"name":"bluetoothaudio-koplugin-experimental-v0.6.zip","url":"https://github.com/josiahdunn97/kindle-bluetooth-audio/releases/download/v0.6/bluetoothaudio-koplugin-experimental-v0.6.zip","size":47482459,"digest":"sha256:852333834dbf345245191b0c95f6d0dea0f5cd9316a876d3f2bdd2615fb1ad61"}],"name":"v0.6-alpha","prerelease":true}]
+}

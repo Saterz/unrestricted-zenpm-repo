@@ -1,3 +1,9 @@
+# v1.2.3 · 2026-12-31
+
+- CREngine (AZW3) comic support: spread stitching, direct pixel enhancement, page-turn pairing for pure-comic AZW3 documents
+- Fix PDF pinch-spread white screen (restore doc:drawPage fallback drawing)
+- Fix portrait-not-fullscreen after two rotations (zooming.rotation unit confusion)
+
 # v1.2.2 · 2026-12-31
 
 ## v1.2.2 版本说明
@@ -38,23 +44,3 @@ Faster portrait/landscape rotation: coalesce full refresh, suppress rotation toa
 
 ### English
 Fixes top-swipe system menu conflict when `activate_menu="swipe"`, merges rotation toggle, single-page submenu layout, keep-menu-open reading order toggle. Extract into koreader/plugins/ and restart KOReader.
-
-# v1.0.0 · 2026-12-29
-
-## 漫画助手 v1.0.0
-
-- 实时自动灰度（黑场校正，KCC autolevel + 暗部 8% 分位兜底），强度可调
-- 实时锐化（3x3 十字 unsharp，10 挡 50%–500%，默认 200%），C + NEON 原生加速并自动回落 Lua
-- 增强页直接缓存进 KOReader DocCache，翻回已读页免重算
-- 右侧上/下拉旋转、横屏双指缩放记忆、横屏单指拖动、屏幕下方 1/5 下拉（或慢拖）全刷
-- 捏合转横屏跨页拼接：逐像素扫描裁白边无缝合并，可选「从右往左（日漫）/从左往右」阅读顺序
-- 主菜单「工具 → 漫画助手」左侧复选框为总开关
-
-### 安装
-下载 `comicassistant.koplugin-v1.0.0.zip`，解压到 `koreader/plugins/`（zip 内已含 comicassistant.koplugin 目录），重启 KOReader。
-
-### 兼容
-KOReader v2026.07.2，Kobo Daylight (186) 实测；预编译 armv7_hardfp / armv7_softfp / x86_64 三套 ABI 原生库，自动选择。纯运行时实现，不修改系统文件。
-
-### English
-KOReader manga assistant: real-time auto gray + sharpening (C/NEON), enhanced-page DocCache cache, rotation/zoom/drag gestures, margin-cropped cross-page stitching with RTL/LTR reading order. Extract the zip into koreader/plugins/ and restart KOReader.

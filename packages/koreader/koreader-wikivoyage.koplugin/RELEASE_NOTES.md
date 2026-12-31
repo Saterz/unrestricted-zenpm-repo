@@ -1,30 +1,25 @@
-# v0.4.1 · 2026-12-31
+# v0.7.1 · 2026-12-31
 
-- Fix: photos of the later sections of a big page (Do, Eat, ...) were missing because a page was limited to its first 10 photos; the limit is now 40 distinct photos per page and 400 per book.
+- Links that leave the book are easy to tell from internal ones: another website is plain text followed by a small globe that is the link; another Wikivoyage page that is not in the book keeps its text as the link, with a dashed underline; internal links stay underlined. A link whose text is an address (https://..., www....) stays as it was.
 
-# v0.4.0 · 2026-12-31
+# v0.7.0 · 2026-12-31
 
-- Fix: a second download from the same page view, or going back to a page after a download, failed with "attempt to index local 'html'" and could take KOReader down. Errors in menu actions are now caught and shown instead of crashing KOReader.
-- After a download with failures you get a dialog: Retry now (fetches only what is missing, nothing is downloaded twice), Open anyway, Keep or Delete; the reason (for example rate limit, HTTP 429) is shown. A build error can be retried the same way.
-- Photos fall back to the size the page itself shows when the 500 px thumbnail is refused, and the plugin waits longer when Wikimedia says "too many requests".
-- The progress bar never moves backwards (with photos the pages are the first half) and has a Cancel button.
-- Bigger cover title; the "Related pages" group is no longer listed on the cover (it keeps its place in the table of contents).
+- Travel topics linked from a page (Pickpockets, Common scams, Holocaust remembrance, ...) form their own group, kept off the cover.
+- The recommended book now includes the topics for every kind of page except a topic, and the parent pages (region, then country; not super-regions or continents) for a city, region or district. Kraków: 50 pages.
+- The table of contents lists pages only (under their group), not the sections of each page.
 
-# v0.3.0 · 2026-12-31
+# v0.6.0 · 2026-12-31
 
-- A progress dialog with one bar for the whole download (pages, photos, cover and build) and a cancel cross.
-- New cover: the lead photo as square as possible, a big title, the groups of the book as lines and "Wikivoyage"; drawn independent of the screen density.
-- Book title "Wikivoyage <page>", series "Wikivoyage", a sentence as description (what is included, download date in KOReader's language), real plurals.
-- A last page "About this book" with how the book was made, the licenses, page histories (authors) and photo credits.
-- Grouped table of contents (the page, parts, around, region, other) listing only the main sections of each page.
-- Layout: more space above headings, photos at 80% of the text width and narrowed just enough for their caption to stay on the page, justified text, unindented first paragraphs, no "X redirects here" hints.
-- The "Go next" destinations and the rest of the parent region can be added to a download.
+- Districts that are not subpages are found through the guide hierarchy (Riga: Vecrīga, Riga Centrs, ...).
+- The parts of the parts (Manhattan's districts under New York City) are offered once, with Skip / Add within the limit / Add all.
+- All limits (pages per download, photos per page, photos per book) are off until you set them; with a limit you can still choose "all" at the prompt.
+- The page with its parts is the first save option, and a "Recommended" entry knows the kind of page (city, region, country) from the English Wikivoyage's categories: a city with everything around it, a region or country with its parts, a continent, district or topic on its own.
 
-# v0.2.0 · 2026-12-31
+# v0.5.1 · 2026-12-31
 
-- Search Wikivoyage or browse by continent, open a page and save it as an EPUB.
-- Save a page alone, with its subpages (districts), with the destinations of its "Go next" section, with the rest of its parent region, or with a hand-picked set; everything goes into one book so the links between the pages work offline.
-- Links to pages that are not in the book get an "Open in Wikivoyage" button.
-- Books get a generated cover (lead photo, title, page count) and a grouped table of contents (page, parts, around, region, other); only the main sections of each page are listed.
-- Optional photos at 80% of the text width; justified text; first paragraphs unindented; disambiguation hatnotes ("X redirects here") removed.
-- Languages: any Wikivoyage language; "Go next" destinations for English, German and Spanish.
+- A selection with more pages than the page limit is no longer cut silently: a dialog offers only the first N, all of them, or cancel. The setting is called "Pages per download" and sits next to the photo limits on the start screen.
+
+# v0.5.0 · 2026-12-31
+
+- Photo limits are settings (photos per page and per book, on the start screen when photos are on). When they would leave photos out, the download asks once: only the first N or all of them. Photos left out are reported.
+- The cover follows the screen's shape (3:4 screens get a 600x800 cover); the setting "Cover shape" switches back to the classic 2:3.

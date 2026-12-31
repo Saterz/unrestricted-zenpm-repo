@@ -10,10 +10,9 @@
 </p>
 
 <p align="center">
-  <img alt="Version 0.6.0" src="https://img.shields.io/badge/version-0.6.0-informational">
-  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-orange">
+  <img alt="Status: alpha" src="https://img.shields.io/badge/status-alpha-orange">
   <img alt="KOReader 2026.07+" src="https://img.shields.io/badge/KOReader-2026.07%2B-blue">
-  <img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-green">
+  <img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0--or--later-green">
   <img alt="Languages: 44" src="https://img.shields.io/badge/languages-44-lightgrey">
 </p>
 
@@ -27,17 +26,25 @@
 <details>
 <summary>More screenshots</summary>
 <p align="center">
+  <img src="docs/screenshots/widget-picker.png" width="24%" alt="Choosing a Home widget">
   <img src="docs/screenshots/series.png" width="24%" alt="A series opened in the Library">
   <img src="docs/screenshots/collections.png" width="24%" alt="Collections, with automatic collections by author">
   <img src="docs/screenshots/history.png" width="24%" alt="History">
-  <img src="docs/screenshots/calendar.png" width="24%" alt="Reading calendar">
-  <img src="docs/screenshots/recap.png" width="24%" alt="Monthly recap">
   <img src="docs/screenshots/book-sheet.png" width="24%" alt="Book sheet (long-press a book)">
+  <img src="docs/screenshots/calendar.png" width="24%" alt="Reading calendar">
+  <img src="docs/screenshots/day.png" width="24%" alt="Timeline of one day">
+  <img src="docs/screenshots/recap.png" width="24%" alt="Monthly recap">
+  <img src="docs/screenshots/reader-menu.png" width="24%" alt="Reader bottom menu">
+  <img src="docs/screenshots/contents.png" width="24%" alt="Table of contents">
+  <img src="docs/screenshots/page-browser.png" width="24%" alt="Page browser">
   <img src="docs/screenshots/menu.png" width="24%" alt="Aire's settings in the file browser menu">
 </p>
 </details>
 
-<sub>Screenshots taken on a Kindle Paperwhite with public-domain books from <a href="https://standardebooks.org">Standard Ebooks</a> and sample reading statistics.</sub>
+<sub>Real screens at Kindle Paperwhite resolution, with public-domain books from <a href="https://standardebooks.org">Standard Ebooks</a> and sample reading statistics.</sub>
+
+> [!WARNING]
+> **Aire is in alpha.** It works and is used daily on a Kindle Paperwhite 6, but it has not been tried on other devices yet, and things may still change before 1.0. If something breaks, see [Troubleshooting](#troubleshooting) and please [report it](#reporting-bugs).
 
 ---
 
@@ -49,6 +56,7 @@
 - [Updating and uninstalling](#updating-and-uninstalling)
 - [Integration with official KOReader plugins](#integration-with-official-koreader-plugins)
 - [Compatibility with patches and other plugins](#compatibility-with-patches-and-other-plugins)
+- [Troubleshooting](#troubleshooting)
 - [Settings and data](#settings-and-data)
 - [Known limitations](#known-limitations)
 - [Reporting bugs](#reporting-bugs)
@@ -61,43 +69,66 @@
 
 ## Features
 
-- **Home screen**
-  - Top bar with clock, status indicators (memory, Wi-Fi, frontlight, battery) and a power menu (sleep, power off, reboot, restart, exit).
-  - Optional large clock and date.
-  - **Currently reading** card: cover, title, author, series, progress, optional synopsis; tap to resume, hold for book information.
-  - **Home widgets** in a 4-column grid (next in series, previous/random/recent book, quote of the day, today and streak, finished books, Wi-Fi, frontlight, warmth, night mode, battery, storage, reading timer, SSH, shortcuts…). Each widget can be large or small, inverted, and have tap and hold swapped.
-- **Own views** (bottom dock)
-  - **Library**: cover grid of your home folder with filters (All, Reading, New, Finished), smart/title/author/recent sorting, and series grouped as cover mosaics.
-  - **Collections**: KOReader collections as mosaics, collection management, and optional automatic collections by author or genre.
-  - **History**: recently read books with status filters and quick removal.
-  - **Stats**: today, streak, last 7 days, current book, monthly calendar heatmap, finished books, and a monthly/annual **Recap**.
-- **Bottom dock**: Library · Collections · Home · History · Stats. Long-press **Home** to switch between Aire and KOReader's classic file browser.
-- **KOReader-wide restyling**: rounded dialogs, bottom sheets for option menus and pickers, dot pagination, SVG checkmarks, capsule progress bars, a cleaner top menu and reader bottom menu, and a book/series action sheet on long-press.
-- **Redesigned KOReader screens**: book information, table of contents, bookmarks, search results, book map, page browser, image viewer, book status, folder shortcuts, and screens of official plugins (see [below](#integration-with-official-koreader-plugins)).
-- **Bundled icons and translations**: its own `aire.*` SVG icons and 44 languages, with proper plural forms.
+### Home
+
+- **Currently reading** card: cover, title, author, series, progress and optional synopsis. Tap to resume, hold for its information.
+- **Widgets** in a 4-column grid, small or large, grouped by what they do:
+  - *My reading*: today and streak, daily or yearly goal, time left, calendar, quote, word of the day, read timer.
+  - *Books*: started books, next in series, previous, on hold, random, recent, favorites, finished.
+  - *Device*: frontlight, warmth, Wi-Fi, night mode, battery, storage, screen refresh, screenshot, SSH.
+  - *Find and open*: file search, dictionary, Wikipedia, bookmarks, folder shortcuts, cloud storage and OPDS catalogs.
+- **Presets** to start from, optional large clock, and a top bar with status icons and a power menu.
+
+### Your books
+
+- **Library**: cover grid of your home folder. Filter by status, sort by title, author or recent, and see each series as one group.
+- **Collections**: KOReader's collections, plus optional automatic ones by author, genre or language.
+- **History**: recently read books, with the same filters.
+- **Hold any book** to change its status, add it to a collection or open its information.
+
+### Your reading
+
+- **Stats**: today, streak, last 7 days, started and finished books, goals.
+- **Calendar** by days or by books, with a timeline of each day.
+- **Recap** of any month, any year, or all time.
+
+### The rest of KOReader
+
+- **One style everywhere**: rounded dialogs, bottom sheets, dots instead of page numbers, a cleaner top menu and reader menu, and an on-screen keyboard to match.
+- **Redesigned screens**: book information, table of contents, bookmarks, search, dictionary, book map, page browser, image viewer, book status, Wi-Fi networks and the screens of [several official plugins](#integration-with-official-koreader-plugins).
+- **Portrait and landscape**, and **44 languages**.
+
+The bottom **dock** takes you to Library, Collections, Home, History and Stats. Hold **Home** to switch between Aire and KOReader's own file browser.
 
 ## Requirements
 
 | Requirement | Details |
 |---|---|
 | KOReader | **2026.07 or newer**. Developed and tested on 2026.07.2. Older versions may work but are not supported. |
-| Device | Any touch-screen device supported by KOReader. Developed and tested on a **Kindle Paperwhite 6**, portrait orientation. |
+| Device | Any touch-screen device supported by KOReader. Used daily on a **Kindle Paperwhite 6**; other devices have not been tried yet. |
 | CoverBrowser plugin (official) | **Recommended.** Aire reads book metadata and covers from CoverBrowser's cache. Without it, views still work but show titles from file names and no covers. |
 | Statistics plugin (official) | **Recommended.** Needed for the Stats tab, the Recap, the calendar, reading times and the "today/streak" widgets. Without it, those parts show an empty state. |
 | Other official plugins | Optional: Reading timer, SSH, Vocabulary builder and Battery statistics enable the matching widgets and restyled screens. |
 
-Aire has **no external dependencies**: it only uses KOReader's own modules and needs no network access.
+Aire has **no external dependencies**: it only uses KOReader's own modules. It works offline; the network is only used to check for and download Aire updates.
 
 ## Installation
 
-1. Download the latest release (or clone this repository) and make sure the folder is named **`aire.koplugin`**.
+1. Download Aire from the [releases page](https://github.com/pau00x/aire.koplugin/releases) and unzip it. (Not the green *Code* button: that copy has the source files, not a ready package.) Every release has two downloads of the same plugin:
+
+   | Download | For | Contents |
+   |---|---|---|
+   | **`aire-<version>.zip`** | Everyone | Aire |
+   | `aire_dev-<version>.zip` | Development and testing | Aire plus `dev/`: automatic tests, galleries and sample data |
+
+   Both contain a folder named **`aire.koplugin`**, use the same settings and update to their own kind. Install one or the other, not both.
 2. Copy it into KOReader's `plugins/` folder:
    ```text
    koreader/
    └── plugins/
        └── aire.koplugin/
    ```
-   Only `_meta.lua`, `main.lua`, `menu.lua`, `core/`, `ui/`, `views/`, `styles/`, `icons/` and the compiled translations (`l10n/*/aire.mo`) are needed on the device. Release zips contain just that. When working from a clone, `python scripts/kindle_copy.py` makes a clean copy for the device.
+   On a Kindle connected by USB, `koreader/` is at the top level of the drive.
 3. Restart KOReader.
 4. If Aire is not active, enable it in **Tools → More tools → Plugin management**.
 
@@ -105,7 +136,9 @@ Aire's options are at the top of the first tab of the file browser menu: **Home 
 
 ## Updating and uninstalling
 
-- **Update**: delete the old `aire.koplugin` folder from the device first, then copy the new one. Copying over the old folder can leave renamed or removed files behind.
+- **Update from the device**: **Update Aire** in the top menu, below KOReader's own update entry. A weekly check runs when Wi-Fi is already on; it can be turned off.
+- **Alpha and beta versions**: if you have one installed, the next ones are offered too. With a stable version they are not, unless you turn on **Include beta versions** in the same menu.
+- **Update by hand, or switch between the normal and development downloads**: delete the old `aire.koplugin` folder from the device first, then copy the new one. Copying over the old folder can leave renamed or removed files behind.
 - **Uninstall**: disable Aire in Plugin management and restart, or delete the `aire.koplugin` folder. Settings are kept in `settings.reader.lua` under the key `aire`; remove that entry to reset them.
 
 Disabling Aire restores KOReader's original screens after a restart. While Aire is enabled, long-pressing **Home** only switches between Aire's home screen and the classic file browser; the KOReader-wide restyling stays active.
@@ -118,10 +151,10 @@ Aire does not modify any official plugin files. It adapts some of their screens 
 |---|---|---|
 | **CoverBrowser** | Reads metadata and covers for Library, Collections, History and widgets. Removes CoverBrowser's own indicators in the file browser and applies a 3- or 4-column grid. | No covers; titles from file names. |
 | **Statistics** | Stats tab, Recap, calendar heatmap, reading times in book information. Restyles **Reading progress** and the **Calendar**. Deleting stats from Aire's Stats tab writes to `statistics.sqlite3`. | Stats tab and related widgets show an empty state. |
-| **Vocabulary builder** | Restyled review screen ("next review" card and a clean list). | Not applicable. |
-| **Reading timer** | "Reading timer" widget (start/stop). | Widget not offered. |
+| **Vocabulary builder** | Restyled review screen and the "Word of the day" widget. | Widget not offered. |
+| **Reading timer** | "Read timer" widget (start/stop). | Widget not offered. |
 | **SSH** | "SSH" widget (toggle server, port). | Widget not offered. |
-| **Battery statistics** | Holding the battery widget opens it. | Hold does nothing. |
+| **Battery and system statistics** | Shown in cards. Holding the battery widget opens the battery one. | Hold does nothing. |
 
 ## Compatibility with patches and other plugins
 
@@ -132,23 +165,30 @@ Aire replaces the file browser's home view and restyles much of KOReader, so som
 
 Aire tells you what it disabled and offers to restart. Patches that do not overlap are left alone and are listed as new the first time they appear.
 
+## Troubleshooting
+
+- **KOReader does not start, or a screen fails**: connect the device to a computer, move `aire.koplugin` out of `koreader/plugins/` and start KOReader again. Your books and settings are not affected.
+- **No covers or titles**: enable the CoverBrowser plugin. Covers appear as KOReader reads each book.
+- **Empty Stats**: enable the Statistics plugin. It only counts what you read while it is on.
+- **A Home cell is empty**: its widget belongs to a plugin that is disabled. Enable the plugin or choose another widget.
+
 ## Settings and data
 
 - All settings live in `settings.reader.lua` under `aire`. Nothing is written to your books or their `.sdr` folders.
 - Aire reads CoverBrowser's cache, KOReader's history and collections, and `statistics.sqlite3`. It only writes to them when you ask it to (remove from history or a collection, change a book's status, delete statistics).
-- Aire makes **no network connections** and collects no data.
+- Aire only connects to GitHub, to check for updates (weekly, only if Wi-Fi is already on; it can be turned off) and to download them when you ask. It collects no data.
 
 ## Known limitations
 
-- **Beta.** Tested on a single device (Kindle Paperwhite 6, portrait). Landscape, small screens and other devices may show layout issues.
-- **Translations** other than Spanish were machine-generated using KOReader's own terminology. Corrections from native speakers are very welcome.
+- **Alpha.** Tested on one device (Kindle Paperwhite 6) and on the desktop version of KOReader at the same resolution. Small screens and other devices may show layout issues.
+- **Translations** other than Spanish and Catalan were machine-generated using KOReader's own terminology. Corrections from native speakers are very welcome.
 - Aire hooks into KOReader internals. A future KOReader version can break parts of it; the affected part logs a warning and the rest keeps working.
 
 ## Reporting bugs
 
 Please open an issue with the **Bug report** template. A good report includes:
 
-1. **Aire version** and **KOReader version**. Aire writes its version to `crash.log` at startup (`Aire version 0.2.0`); KOReader's is in Help → About.
+1. **Aire version** and **KOReader version**. Aire writes its version to `crash.log` at startup (`Aire version 1.0.0-alpha`); KOReader's is in Help → About.
 2. **Device**, model and **orientation**.
 3. **KOReader language**.
 4. **Steps to reproduce**: what you tapped, ideally starting from a fresh start.
@@ -216,23 +256,24 @@ aire.koplugin/
 ├── ui/                # Shared UI primitives: theme, screen metrics, bottom sheets, card lists, full-screen pages
 ├── views/             # Aire's own screens: home, topbar, dock, explorer, power (power sheet),
 │                      #   update_sheet (OTA UI), booksheet (hold sheets),
-│                      #   grid/ (Library, Collections, History: init, data, cells, LRU covers, library cache, thumbnails),
-│                      #   stats/ (Stats, Recap: init, data, charts),
+│                      #   grid/ (Library, Collections, History: init, data, cells, actions, covers, thumbnails),
+│                      #   stats/ (Stats, Calendar, Recap, goals, charts),
 │                      #   widgets/ (Home widgets: init, parts, catalog, picker/presets)
 ├── styles/            # Restyling of KOReader screens grouped by area:
-│                      #   reader/ (toc, bookmark, search, skim, highlight, footer, bookmap, pagebrowser),
-│                      #   filemanager/ (bookinfo, bookstatus, collections, covers, shortcuts, sortwidget, imageviewer),
-│                      #   plugins/ (calendar, gestures, readerprogress, statspages, vocabbuilder),
+│                      #   reader/ (toc, bookmark, search, skim, highlight, dictionary, footer, bookmap, pagebrowser),
+│                      #   filemanager/ (bookinfo/, bookstatus, collections, covers, plusmenu, shortcuts, sortwidget, imageviewer),
+│                      #   plugins/ (calendar, devicestats, gestures, readerprogress, statspages, vocabbuilder),
 │                      #   ui/ (KOReader-wide dialogs, menus, sheets… loaded in order by ui/init.lua)
 ├── icons/             # Bundled SVG icons (aire.*) and their licenses (icons/LICENSE.md)
 ├── l10n/              # Gettext translation catalogs (.pot and .po sources, compiled .mo)
-├── scripts/           # Maintenance scripts (l10n.py, lualint.py, kindle_copy.py)
+├── scripts/           # Maintenance scripts (l10n.py, lualint.py, kindle_copy.py, kindle.py, pc.py)
+├── dev/               # Tests, galleries and sample data (only in the development download)
 └── docs/              # Logo and screenshots for this README (not needed on the device)
 ```
 
 ## License
 
-Aire is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**, the same license as KOReader. See [LICENSE](LICENSE).
+Aire is licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)**, the same license as KOReader. See [LICENSE](LICENSE).
 
 Most icons are based on [Lucide](https://lucide.dev) (ISC License); see [icons/LICENSE.md](icons/LICENSE.md).
 

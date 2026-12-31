@@ -1,3 +1,14 @@
+# v7.34.2 · 2026-12-31
+
+- **Wi-Fi that Repouso turned on goes off by itself**, about 20 seconds after the last download or as soon as you lock the Kindle. The Wi-Fi you turned on stays as you left it.
+- **The panel no longer redraws a screen that did not change:** Week, Tasks, Notes and News refresh only what moved.
+- **Desk clock:** with the battery saver on and unplugged, the Kindle locks as usual.
+- **The Battery window tells where it went:** panel open, locked and other use, with the Wi-Fi and the light that are on now.
+- **When the Kindle itself restarts**, the log says when and the Battery window counts it.
+
+**To update:** Repouso › Updates and help › Check for updates, then restart KOReader.
+**To install:** download `repouso.koplugin-7.34.2.zip`, unzip it and copy the `repouso.koplugin` folder to `koreader/plugins/`.
+
 # v7.31.2 · 2026-12-25
 
 - **Games:** in More, the shortcut to the last game you opened no longer looks like a second Games button. A game plugin that calls itself only "Games" now shows its own name, there and in the list.

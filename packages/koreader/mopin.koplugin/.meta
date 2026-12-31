@@ -1,0 +1,23 @@
+# Mopin plugin for KOReader
+# https://github.com/EkkoTi/mopin.koplugin
+# zenpm:auto-scraped
+id=mopin
+name=Mopin
+version=source
+description=墨拼 MoPin · KOReader 离线中文拼音输入法，支持连拼、双行候选和小说专属词库。基于 Pinyin IME 改造。
+author=EkkoTi
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/EkkoTi/mopin.koplugin
+stars=0
+updated_at=2026-12-31T18:22:08Z
+prerelease_version=0.1.1
+prerelease_published_at=2026-12-31T18:05:20Z
+readme_url=packages/koreader/mopin.koplugin/README.md
+readme_hash=0c9fca6ea48314579af86c570a44a9d1b7b00532
+prerelease_notes_url=packages/koreader/mopin.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=5872df9ed2cf4d107642e49c9b75fcdea13f7856323057f9b7974b452507ffe2
+releases=[{"tag_name":"v0.1.1","assets":[{"name":"MoPin-0.1.1.zip","url":"https://github.com/EkkoTi/mopin.koplugin/releases/download/v0.1.1/MoPin-0.1.1.zip","size":62871335,"digest":"sha256:6f3129ee6f3f3823b7eea24f501e6d0649ac2cd114cf455d52c5aee4a417d6ac"}],"name":"墨拼 MoPin v0.1.1 试用版","prerelease":true},{"tag_name":"v0.1.0","assets":[{"name":"MoPin-0.1.0.zip","url":"https://github.com/EkkoTi/mopin.koplugin/releases/download/v0.1.0/MoPin-0.1.0.zip","size":62871123,"digest":"sha256:bcefd4747e5bc813e51a2fd575677d12cade45460b3d7e197253442c48435836"}],"name":"墨拼 MoPin v0.1.0 试用版","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/EkkoTi/mopin.koplugin/zip/refs/heads/main

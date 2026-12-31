@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.1.1","assets":[{"name":"MoPin-0.1.1.zip","url":"https://github.com/EkkoTi/mopin.koplugin/releases/download/v0.1.1/MoPin-0.1.1.zip","size":62871335,"digest":"sha256:6f3129ee6f3f3823b7eea24f501e6d0649ac2cd114cf455d52c5aee4a417d6ac"}],"name":"墨拼 MoPin v0.1.1 试用版","prerelease":true},{"tag_name":"v0.1.0","assets":[{"name":"MoPin-0.1.0.zip","url":"https://github.com/EkkoTi/mopin.koplugin/releases/download/v0.1.0/MoPin-0.1.0.zip","size":62871123,"digest":"sha256:bcefd4747e5bc813e51a2fd575677d12cade45460b3d7e197253442c48435836"}],"name":"墨拼 MoPin v0.1.0 试用版","prerelease":true}]
+}

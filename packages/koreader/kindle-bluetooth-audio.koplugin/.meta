@@ -1,0 +1,23 @@
+# Kindle Bluetooth Audio plugin for KOReader
+# https://github.com/josiahdunn97/kindle-bluetooth-audio
+# zenpm:auto-scraped
+id=kindle-bluetooth-audio
+name=Kindle Bluetooth Audio
+version=source
+description=Alternative Kindle Bluetooth stack using Bumble and BlueZ
+author=josiahdunn97
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/josiahdunn97/kindle-bluetooth-audio
+stars=0
+updated_at=2026-12-31T18:22:08Z
+prerelease_version=0.6
+prerelease_published_at=2026-12-31T14:46:45Z
+readme_url=packages/koreader/kindle-bluetooth-audio.koplugin/README.md
+readme_hash=a9c0b0f5d1a7558ba6447deaa35a4371e0ccee95
+prerelease_notes_url=packages/koreader/kindle-bluetooth-audio.koplugin/PRERELEASE_NOTES.md
+prerelease_notes_hash=740e3895fb70cc6b4dfc2b39b66755f503e6dc1bcd249e8d0d6e0dc6dae52e12
+releases=[{"tag_name":"v0.6","assets":[{"name":"bluetoothaudio-koplugin-experimental-v0.6.zip","url":"https://github.com/josiahdunn97/kindle-bluetooth-audio/releases/download/v0.6/bluetoothaudio-koplugin-experimental-v0.6.zip","size":47482459,"digest":"sha256:852333834dbf345245191b0c95f6d0dea0f5cd9316a876d3f2bdd2615fb1ad61"}],"name":"v0.6-alpha","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/josiahdunn97/kindle-bluetooth-audio/zip/refs/heads/main
