@@ -1,7 +1,19 @@
-# v0.3.4 · 2026-12-30
+# v1.0.5 · 2026-12-31
 
-Plugin 0.3.4: connecting to the server no longer blocks KOReader. Service: listens on Audiobookshelf's live socket, so the reverse-proxy tap is now optional.
+**Full Changelog**: https://github.com/ratherDashing/bookfollow/compare/v1.0.4...v1.0.5
 
-# v0.3.3 · 2026-12-30
+# v1.0.4 · 2026-12-31
 
-First public release. KOReader plugin audiofollow.koplugin 0.3.3 and the bookfollow service. See the README for install steps.
+**Full Changelog**: https://github.com/ratherDashing/bookfollow/compare/v1.0.3...v1.0.4
+
+# v1.0.3 · 2026-12-31
+
+**Full Changelog**: https://github.com/ratherDashing/bookfollow/compare/v1.0.2...v1.0.3
+
+# v1.0.2 · 2026-12-31
+
+**Full Changelog**: https://github.com/ratherDashing/bookfollow/compare/v1.0.1...v1.0.2
+
+# v1.0.1 · 2026-12-31
+
+**Full Changelog**: https://github.com/ratherDashing/bookfollow/compare/v1.0.0...v1.0.1

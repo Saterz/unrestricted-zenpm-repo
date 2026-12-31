@@ -1,3 +1,17 @@
+# v1.15.0 · 2026-12-30
+
+**A folder for each location, and emails in a readable size.**
+
+**Folders:** downloads now go into `Inbox`, `Later`, `Shortlist` and `Archive` inside the download folder (and `Feed`, for unfinished EPUBs there). When a document changes location, its file moves too, with your position, highlights, cover, images, history and collections. If it's open, it moves after you close it.
+
+**Emails:** many emails set their text in pixels, which is tiny on an e-reader and ignores KOReader's font size. Their main text now follows your font size, with headings and small print in proportion.
+
+**After updating, run Sync now once:** it sorts the files you already have into the folders and fixes the emails, without downloading them again. Your positions and highlights are kept.
+
+Also fixed: an unread document that moved to another synced location was deleted and downloaded again. Now its file just moves.
+
+To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
+
 # v1.14.0 · 2026-12-29
 
 **Add web links to Reader while you read.**
@@ -56,18 +70,5 @@ To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin
 - **Sync now** asks once, on each device. After that, new ones are sent when you close the book, around sleep, and at **Sync now**. You can change it in **Settings › Books**.
 - They're added to the book's file in your Readwise account if it has one. Otherwise, or if the passage isn't found there, they go in as normal highlights under the book's title.
 - Highlights you delete in KOReader aren't deleted in Readwise.
-
-To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or copy both `.koplugin` folders from the zip into `koreader/plugins/`.
-
-# v1.10.0 · 2026-12-25
-
-**The EPUB you're reading can now be uploaded to Readwise automatically**, without tapping Sync now.
-
-- It's uploaded in the background once you've read for about a minute with Wi-Fi on, or right after you close the book. A short message tells you when it's done.
-- It asks first, once per device, even if you already agreed to uploading with **Sync now**. You can change it in **Readwise Books › Settings**.
-- The same books as before are left out: copy-protected EPUBs, files over 100 MB, books that are finished, on hold or not synced, EPUBs that came from Readwise, and books that already have a file there.
-- An upload that breaks off (say, because the device went to sleep) is tried again later, and no longer counts as one of the two tries.
-
-It doesn't turn Wi-Fi on, and on a new device it starts after your first **Sync now** in Readwise Books.
 
 To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or copy both `.koplugin` folders from the zip into `koreader/plugins/`.

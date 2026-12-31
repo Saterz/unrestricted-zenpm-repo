@@ -1,0 +1,23 @@
+# Koreader Wikivoyage plugin for KOReader
+# https://github.com/pqne/koreader-wikivoyage
+# zenpm:auto-scraped
+id=koreader-wikivoyage
+name=Koreader Wikivoyage
+version=0.3.0
+description=KOReader plugin: browse Wikivoyage and save travel guides, with their linked pages, as one EPUB
+author=pqne
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/pqne/koreader-wikivoyage
+stars=2
+updated_at=2026-12-31T02:05:39Z
+published_at=2026-12-31T01:56:55Z
+readme_url=packages/koreader/koreader-wikivoyage.koplugin/README.md
+readme_hash=4a430fc89d4b011fa988ec1347ed50d5ea0b1fac
+release_notes_url=packages/koreader/koreader-wikivoyage.koplugin/RELEASE_NOTES.md
+release_notes_hash=ddbd57e958207d5bb84551f99619a573e7e2e73fdba08170c5b9dcf01b804726
+releases=[{"tag_name":"v0.3.0","assets":[{"name":"wikivoyage.koplugin-0.3.0.zip","url":"https://github.com/pqne/koreader-wikivoyage/releases/download/v0.3.0/wikivoyage.koplugin-0.3.0.zip","size":28046,"digest":"sha256:92a6ac55ed26e7fa9ef590f8ee01cd10ea1e3e89855d0c11f77465f357a35c4b"}],"name":"v0.3.0"},{"tag_name":"v0.2.0","assets":[{"name":"wikivoyage.koplugin-0.2.0.zip","url":"https://github.com/pqne/koreader-wikivoyage/releases/download/v0.2.0/wikivoyage.koplugin-0.2.0.zip","size":23359,"digest":"sha256:a02e30205661fde6203b3b2b994de5554150ae12d5ca48e327858aa4279b8d83"}],"name":"v0.2.0"}]
+source_type=release
+source_asset=wikivoyage.koplugin-0.3.0.zip
+size=28046

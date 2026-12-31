@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v0.4.0","assets":[{"name":"motioncues.koplugin-v0.4.0.zip","url":"https://github.com/BrendonKeo/motioncues.koplugin/releases/download/v0.4.0/motioncues.koplugin-v0.4.0.zip","size":14871,"digest":"sha256:0b585bb4926748c37c4310f9ee3d703388a65a8fc09ccaf3b506b343e3ee59df"}],"name":"Motion Cues v0.4.0"}]
+}

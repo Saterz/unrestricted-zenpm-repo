@@ -1,3 +1,11 @@
+# v1.2.2 · 2026-12-31
+
+Pre-apply rotation zoom before native setZoom: one setZoom/recalculate per rotation instead of two; fewer setDirty calls, same single full refresh.
+
+# v1.2.1 · 2026-12-31
+
+Faster portrait/landscape rotation: coalesce full refresh, suppress rotation toast, and skip auto-bbox scanning in manual zoom mode.
+
 # v1.2.0 · 2026-12-30
 
 长条漫自动检测分屏（白缝 DP + NEON 行墨量扫描 + 分段缓存/预取）、自动灰度与锐化默认开启（灰度默认 60%）、fastpage/抖动兼容、186 横屏拖动与末页提示修复。
