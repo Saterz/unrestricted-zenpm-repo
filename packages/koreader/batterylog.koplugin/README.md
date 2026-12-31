@@ -93,12 +93,16 @@ The battery lost 16% instead of about 1%. Once you have opened that sleep, the w
 
 **Asleep** lists the past year's sleeps of an hour or more, except while charging. Sort it by date or by how much
 each one cost. Tap **Unusual** or the **More than usual** count to see just the outliers.
+On MediaTek Kobos, the battery gauge may update a few seconds after waking. If the gauge barely moved during
+sleep and jumps by at least 2 mAh within five seconds of waking, Battery log can count the change with
+sleep. This estimate also applies to older records. Smaller changes stay where they were recorded.
 The sleep details show CPU time to help identify busy processes. CPU time cannot tell you the exact battery use of a process.
 
 ### "How much does the light cost? And Wi-Fi?"
 
 **Causes** estimates what the light or Wi-Fi adds over the last 60 days of reading. The activity and period
 controls apply to the bars below the tip. Tap a light level to compare Wi-Fi on and off at that brightness.
+**Light and Wi-Fi together** shows every combination at once.
 In the second chart, Wi-Fi use coincided with a rise from 3.1% to 4.6% per hour.
 
 <p>
@@ -150,7 +154,11 @@ from that controller and can differ from the charging sessions Battery log has s
 <img src="screenshots/health.png" width="260" alt="Battery health with 90% capacity retained, 238 hardware cycles and six months of capacity estimates">
 
 **Live measurements** shows voltage, current, power and temperature where available. Choose **Refresh readings**
-for a new snapshot. **Device report** previews the battery path and raw readings you can save to
+for a new snapshot. **Autostandby** shows whether KOReader can put the reader into a low-power state
+between taps. **Unsupported** means KOReader lacks this feature on the device. **Disabled** means it is
+switched off. **Enabled** means it is configured, though Wi-Fi can still prevent standby.
+
+**Device report** previews the battery path and raw readings you can save to
 `koreader/batterylog/batterylog-device.txt` when reporting a problem. Each save replaces the previous report.
 It leaves out serial numbers, book titles and activity history.
 
@@ -160,27 +168,41 @@ Tap a cycle for its chart. **Complete** means there are no gaps from unplugging 
 
 <img src="screenshots/cycles.png" width="260" alt="Charge history with current, complete and incomplete cycles and full-charge estimates">
 
-To compare battery use per hour of reading, open **Overview → ⋯ → Reading drain over time**. Each point covers
+To compare battery use per hour of reading, open **Advanced → Reading drain over time**. Each point covers
 30 days. Use the arrows to see six earlier periods. A brighter light or a change in reading habits can also
 raise the rate, so a rise alone doesn't show battery wear.
+
+### Which plugins are busy while I read?
+
+Turn on **Advanced → Plugin activity → Measure plugins** and read as usual. It is off at first because it adds a
+little work to every plugin call. You can leave it on for months: it keeps one small total per plugin and day.
+
+The page ranks plugins by the processor time they used per hour of reading, over a week, a month or a year.
+**Everything else** covers the rest: the library, opening and closing books, going to sleep and waking up. Tap a
+plugin to see how it changed over time. A day without measurement has a dashed line.
+
+A share of 30% means the plugin used 30% of the processor time of all measured plugins, not 30% of your battery.
+On the Kobo Libra Colour, the page adds a rough battery limit, worked out from processor time only. A plugin can
+use far more by keeping Wi-Fi on or updating the screen. KOReader itself and patches aren't measured.
 
 ### "I have my own question"
 
 **Advanced → Explore** lets you ask it. Group your records by one or two things, such as light, Wi-Fi, book
 format or hour of the day, and hold others constant. Tap a bar to look inside it; the arrow at the top goes back.
+The **⋯** menu can group by the screen in use for you.
 
 Do PDFs use more battery than EPUBs? Group by book format. Then hold *Screen in use* at reading, and hold the
 light and Wi-Fi at one value each. If a bar is only an outline, it has too little data to trust.
 
 <img src="screenshots/explore.png" width="260" alt="Explore: drain by light and Wi-Fi together, with error margins">
 
-To work on a computer instead, choose **Advanced → Save CSV files**. It writes three CSV files to
+To work on a computer instead, choose **Advanced → Save CSV files**. It writes four CSV files to
 `koreader/batterylog/`. Start with `intervals.csv`: each row is a stretch of time, what the device was doing, and
 how far the battery fell.
 
 **Before you share these files,** know what is in them: when you used your device and when it slept, its model, the
-processes that ran, and, if you enable **Include recorded book titles**, any titles still in the log.
-The switch starts off each time you open the export page. Each save replaces the same three files. Deleting the log leaves exports in place.
+processes that ran, the plugins you measured, and, if you enable **Include recorded book titles**, any titles still in the log.
+The switch starts off each time you open the export page. Each save replaces the same four files. Deleting the log leaves exports in place.
 
 ## Settings
 
@@ -191,6 +213,7 @@ Open **Battery log → Advanced → Settings**:
 | Keep recording | on | If you turn it off, you keep what is already recorded |
 | Check every | 2 min | Only while you use the device |
 | Background processes | on | Needed to find the cause of a bad night, but the most work for the device |
+| Measure plugins | off | On the **Plugin activity** page. Adds a little work to every plugin call |
 | Book titles | off | Lets you compare books in Explore. Turning it off keeps the titles already recorded |
 | Remove recorded book titles | | Clears the titles in the log. Damaged copies and exports stay unchanged |
 
@@ -223,10 +246,16 @@ can reflect both. Tap it to compare light levels.
 
 ### Does recording drain the battery?
 
-I haven't measured the overhead on a device yet. Battery log never wakes the device. It records changes
+Very little. My rough estimate is under 0.01% of the battery per hour of reading, less than 1% of what reading
+itself uses. While the device sleeps, the plugin does nothing.
+
+That figure is worked out, not measured directly: the plugin's processor time on a Kobo Libra Colour, times the
+battery used per second of processor time in an hour's test on that device. It leaves out storage writes and the
+extra work of **Measure plugins**. Other devices may differ.
+
+Battery log never wakes the device. It records changes
 such as opening a book, plugging in the charger, adjusting the light, going to sleep or waking up.
 By default, a tap or button press also triggers a reading if the last one was over two minutes ago.
-While the device sleeps, the plugin does nothing.
 
 ### How much space does it use?
 

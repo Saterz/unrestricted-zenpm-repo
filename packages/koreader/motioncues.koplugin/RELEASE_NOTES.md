@@ -1,3 +1,28 @@
+# v0.5.0 · 2026-12-31
+
+## Motion Cues v0.5.0
+
+In this release, I focused on simplifying the settings interface, improving navigation, and making Motion Cues easier to access while reading.
+
+### What's new
+
+- Redesigned quick-settings window with integrated advanced settings.
+- Adjustable sliders for refresh rate, dot size, and sensitivity.
+- Changed the default refresh rate to 4 Hz to balance responsiveness and battery consumption.
+- Added customizable KOReader gestures to toggle Motion Cues and open quick settings.
+- Integrated all settings in one window.
+- Improved navigation with prominent back and close buttons.
+- 
+### Installation and updates
+
+Install or update through KOReader Storefront, or download the attached ZIP and extract the plugin folder into `.adds/koreader/plugins/`.
+
+Existing preferences are preserved when upgrading from v0.4.0.
+
+### Development disclosure
+
+I developed this plugin with AI assistance and personally tested and verified this release on Kobo hardware.
+
 # v0.4.0 · 2026-12-31
 
 ## Motion Cues v0.4.0

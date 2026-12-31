@@ -1,3 +1,13 @@
+# v1.13.2 · 2026-12-31
+
+**Less battery used while your TRMNL server is away.** After four failed checks in a row, the clock leaves about 3 hours between them instead of trying (and trying again) every hour. As soon as one works, or you tap **Sync** and it works, it goes on as planned. So after a longer time away, your screen can take up to about 3 hours to come back by itself.
+
+**Honest battery figures.** The clock uses about 4 % a day, or about 5 % with TRMNL checks, measured over two weeks on a Paperwhite 5. The help text and v1.13.0's notes said 3 %, which was too low.
+
+Tested on a PC with a simulated Kindle, not yet on a real one.
+
+Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
+
 # v1.13.1 · 2026-12-29
 
 **Switching the plugin off in Plugin management now works right away.** A running clock closes, none starts by itself any more, and the power button is KOReader's again. Before, that took a restart of KOReader.
@@ -43,17 +53,3 @@ Install: unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` 
 - Without the line nothing changes, and `upright_key` works as before.
 
 **Not yet tried on a Kindle or on trmnl.com.** It passes the tests and was checked in the KOReader emulator.
-
-# v1.10.0 · 2026-12-15
-
-**Upright screens** (Kindle only)
-- Stand the Kindle upright and your TRMNL screen and the book cover follow: the clock sits on top (or at the bottom) instead of at the side.
-- The server needs a second entry for the upright screen, with its own key. The account file takes it as `upright_key`; without it, upright behaves as before. The README shows how to set it up.
-- The clock keeps one picture and one saved cover page for each way up, and fetches only the one it needs.
-
-**2x2 grids**
-- The clock's box can now be a half or a quarter of the screen, so TRMNL's 2x2 layout works with the clock in any quarter, sideways or upright.
-- The box must be at least 40 % of the screen each way and not more than about 2.3 times as long as wide. Other shapes still show the plain clock.
-- The date line now fits a low box.
-
-Tested on a Kindle Paperwhite Signature Edition (11th gen) with KOReader v2026.07.1 and a self-hosted TRMNL server (LaraPaper). trmnl.com itself hasn't been tried yet.

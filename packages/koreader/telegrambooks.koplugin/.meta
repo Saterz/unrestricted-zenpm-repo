@@ -1,0 +1,18 @@
+# Telegrambooks plugin for KOReader
+# https://github.com/Chame1eon90/telegrambooks.koplugin
+# zenpm:auto-scraped
+id=telegrambooks
+name=Telegrambooks
+version=source
+description=
+author=Chame1eon90
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/Chame1eon90/telegrambooks.koplugin
+stars=0
+updated_at=2026-12-31T10:03:13Z
+readme_url=packages/koreader/telegrambooks.koplugin/README.md
+readme_hash=6206e2fbf9ad6882e35e8254234b300db4aed36d
+source_type=source
+source_url=https://codeload.github.com/Chame1eon90/telegrambooks.koplugin/zip/refs/heads/main

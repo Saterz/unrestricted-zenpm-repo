@@ -11,19 +11,21 @@ A clean, modern **KOReader** plugin (appears in KOReader's menus as **Book Mood 
 
 > **Zero-Setup & Privacy:** **Tier 1** works out of the box with no accounts or internet required. **Tier 2** (Hardcover) and **Tier 3** (Bring Your Own AI key) are completely optional, never modify or upload your EPUB files (only title & author are queried), and cache all results locally for offline browsing.
 
-## Screenshots
+## Visual Tour
 
-| Browse by Genre | Browse by Pace | Browse by Collections |
-| :---: | :---: | :---: |
-| ![Genres](screenshots/genres.png) | ![Pace](screenshots/pace.png) | ![Collections](screenshots/collections.png) |
+![BookGauge Feature Slideshow](screenshots/showcase/bookgauge_tour.webp)
 
-| Tier 1: Zero-Setup | Tier 2: Hardcover Community | Tier 3: Full AI Experience |
-| :---: | :---: | :---: |
-| ![Tier 1](screenshots/tier1_books.png) | ![Tier 2](screenshots/tier2_books.png) | ![Tier 3](screenshots/tier3_books.png) |
+<details>
+<summary><strong>View all 6 slides individually (full resolution)</strong></summary>
 
-| Hold-to-Preview & Collections | Optional Bookshelf Plugin (Coexists Cleanly) |
-| :---: | :---: |
-| ![Hold Preview](screenshots/hold_preview.png) | ![Bookshelf Coexistence](screenshots/bookshelf_coexistence.png) |
+1. ![Hero Overview](screenshots/showcase/slide_01_hero.png)
+2. ![Auto-Sorting Every Way](screenshots/showcase/slide_02_auto_sorting.png)
+3. ![Filter, Mood Picker & Surprise Me](screenshots/showcase/slide_03_mood_picker_surprise.png)
+4. ![Compare All 3 Tiers](screenshots/showcase/slide_04_three_tiers_same_books.png)
+5. ![Native Collections & Compatibility](screenshots/showcase/slide_05_collections_and_compat.png)
+6. ![Fast on E-Ink & 60-Second Install](screenshots/showcase/slide_06_scale_and_install.png)
+
+</details>
 
 ---
 
@@ -31,8 +33,8 @@ A clean, modern **KOReader** plugin (appears in KOReader's menus as **Book Mood 
 
 * **Modern Borderless E-Ink UI:** Clean 2-column cover-strip grids for categories and full-width hairline-separated book rows (3 per page) with zero text clipping or cover-overlay clutter.
 * **Dynamic Categorization & Customizable Tabs:** 1-tap top bar to browse by **Genres** (or **Collections** / **Topics**), **Series** (ordered `#1 → #2 → #3`), **Effort to Read** (`1/5–5/5`), **Pace**, **Authors**, **Length**, or **Currently Reading & Recent**. Pick your preferred tabs in **Tools → Book Mood Browser → Customize Tabs**; extra tabs automatically tuck into a **`More ▾`** menu so nothing clips on smaller screens.
-* **Series Badges & Hold-to-Preview:** Every book card shows inline `[Series #N]` and `✓ Read` badges across all 3 tiers. Long-press any book row for full details, **View Series (N)**, **Add / Remove Collection** (shared with native KOReader, SimpleUI, and Bookshelf), or **Open Book**. Create or delete collections from **Tools → Book Mood Browser → Manage Collections**.
-* **Unread Filter & Easy Paging:** Toggle `All` / `Unread ✓` in the footer, tap `Page X / Y` to jump directly to any page, or turn pages with swipes and hardware page buttons.
+* **Series Badges & Hold-to-Preview:** Every book card shows inline `[Series #N]` and `✓ Read` badges across all 3 modes. Long-press any book row for full details, **View Series (N)**, **Collections** (shared with native KOReader, SimpleUI, and Bookshelf), **Re-Sync Book**, or **Open Book**. Create or delete collections from **Tools → Book Mood Browser → Manage Collections**.
+* **Unified Filter & Easy Paging:** Tap `Filter` (`Filter ✓` when unread-only is active) for the combined **Filter & Discover** popup (Hide Finished toggle + live-count `Status`, `Genre`, `Effort`, `Pace`, and `Length` selection popups + **Surprise Me!**), switch Grid/List with `Layout`, tap `X / Y` to jump to any page, or turn pages with swipes and hardware buttons. Extra footer buttons automatically tuck into **`⋯`** on smaller screens so nothing clips.
 * **Smart Automatic & On-Demand Wi-Fi Sync:**
   * When Wi-Fi is already connected, **Auto-Sync New Books (When Online)** silently enriches up to 3 new books per open in the background.
   * When offline with unsynced books, BookGauge shows a 1-time **Enable Wi-Fi & Sync** prompt and a `Sync (N)` pill in the main footer.
@@ -40,6 +42,7 @@ A clean, modern **KOReader** plugin (appears in KOReader's menus as **Book Mood 
 * **Works With Any KOReader UI:**
   * **Stock KOReader:** Opens from **Top Menu → Tools → Book Mood Browser**, or bind **Book Mood Browser** in **Gesture Manager**.
   * **SimpleUI *(optional plugin)*:** Automatically registers a **Moods** Quick Action so you can pin it to your Bottom Bar or Quick Actions with 1 tap (no file patching).
+  * **ZenOS *(optional plugin)*:** Includes a zero-patch **Use as ZenOS Library Button** toggle in **Tools → Book Mood Browser** so tapping ZenOS's Library tab opens BookGauge directly.
   * **Bookshelf *(optional plugin)*:** Bookshelf doesn't have a separate "Library" button (its wooden shelf *is* the home screen). Open BookGauge from Bookshelf's bottom-left **`☰` Start Menu → Tools → Book Mood Browser**, or pin **Book Mood Browser** in **Bookshelf Settings → Start menu** / **KOReader Gesture Manager**.
 
 ---
@@ -71,22 +74,22 @@ A clean, modern **KOReader** plugin (appears in KOReader's menus as **Book Mood 
 
 ### Installation & Settings Screenshots
 
-| Tools Menu Entry | Grouping (`Genre Source`) | Configure Tokens (Tier 2 & 3) | Detected Credentials Status |
+| Tools Menu Entry | Grouping (`Genre Source`) | Configure API Keys | Detected Credentials Status |
 | :---: | :---: | :---: | :---: |
-| ![Tools Menu](screenshots/install_tools_menu.png) | ![Genre Source](screenshots/settings_genre_source.png) | ![Configure Tokens](screenshots/settings_tokens.png) | ![Credentials Status](screenshots/credentials_status.png) |
+| ![Tools Menu](screenshots/install_tools_menu.png) | ![Genre Source](screenshots/settings_genre_source.png) | ![Configure API Keys](screenshots/settings_tokens.png) | ![Credentials Status](screenshots/credentials_status.png) |
 
 ---
 
 ## Grouping Your Library (`Genre Source`)
 
-You **do not** need to manually organize folders or set up genres to use BookGauge. By default, BookGauge automatically builds **Genres & Sub-Genres** for every tier:
-* **Automatic — Book Tags & Synced Genres** *(default — zero setup)*: Builds Genres (and Sub-Genres automatically when a genre has ≥6 books) from your active tier's data: EPUB/Calibre subject tags & BISAC paths (Tier 1), Hardcover community genres (Tier 2), or AI-classified `genre` + `subgenre` (Tier 3). Works out of the box on flat folders and Calibre `Author/Book` libraries.
-* **Folders** *(optional)*: Mirrors your existing `Genre/Sub-Genre/` folder tree if you already organize files that way.
-* **Collections** *(optional)*: Uses your existing KOReader / SimpleUI / Bookshelf collections (`ReadCollection`) as the first tab (**Collections**). Falls back to **Genres** automatically if all collections are empty.
+You **do not** need to manually organize folders or set up genres to use BookGauge. By default, BookGauge automatically builds **Genres & Sub-Genres** for every metadata mode:
+* **Automatic (Book Tags & Synced Genres)** *(default — zero setup)*: Builds Genres (and Sub-Genres automatically when a genre has ≥6 books) from your active mode's data: EPUB/Calibre subject tags & BISAC paths (Standard), Hardcover community genres (Hardcover), or AI-classified `genre` + `subgenre` (AI-Enriched). Works out of the box on flat folders and Calibre `Author/Book` libraries.
+* **Folders (Genre / Sub-Genre folders)** *(optional)*: Mirrors your existing `Genre/Sub-Genre/` folder tree if you already organize files that way.
+* **Collections (SimpleUI / Bookshelf / KOReader)** *(optional)*: Uses your existing KOReader / SimpleUI / Bookshelf collections (`ReadCollection`) as the first tab (**Collections**). Falls back to **Genres** automatically if all collections are empty.
 
 ---
 
-## Setting Up Tier 2 & Tier 3 (Optional Tokens & Wi-Fi Sync)
+## Setting Up Optional API Keys & Wi-Fi Sync (Hardcover & AI)
 
 ### Already Using Hardcover, Bookshelf, or AI Assistant Plugins? (Zero Re-Entry)
 > **Why isn't there a single KOReader "API Keys" screen?** KOReader itself has no built-in API key manager, so there is no official core location for tokens. Instead, the KOReader plugin ecosystem uses two de-facto standard plugin configs — plus a single shared `api_keys.lua` file — and **BookGauge automatically discovers all of them** so you don't have to paste keys into every plugin separately.
@@ -97,22 +100,27 @@ You **do not** need to manually organize folders or set up genres to use BookGau
 3. **Existing Hardcover plugins:** `plugins/hardcoverapp.koplugin/hardcover_config.lua` *(the same config reused by **Bookshelf** and **Rebind**)* or `settings/hardcoversync.lua`
 4. **Existing AI Assistant plugin:** `plugins/assistant.koplugin/configuration.lua` or `settings/assistant.lua` *(if multiple AI providers have keys configured there, you can override which one BookGauge uses via **Set AI Provider & Key** or `api_keys.lua`)*
 
-Tap **Tools → Book Mood Browser → Configure Tokens (Tier 2 & 3) → Detected Credentials Status** to verify your keys and `Library Root`, then run **Sync Metadata over Wi-Fi**.
+Tap **Tools → Book Mood Browser → Configure API Keys → Detected Credentials Status** to verify your keys and `Library Root`, then run **Sync Metadata over Wi-Fi**.
 
-### Manual Setup: Tier 2 (Hardcover Community — Free)
+### Manual Setup: Hardcover Community (Free)
 1. Create or sign in to a free account at [**Hardcover.app**](https://hardcover.app/).
 2. Open [**Hardcover API Settings**](https://hardcover.app/account/api) and copy your personal API token.
-3. In KOReader, open **Top Menu → Tools → Book Mood Browser → Configure Tokens (Tier 2 & 3) → Set Hardcover Token (Tier 2)** and paste your token *(or put it in `koreader/settings/api_keys.lua`)*.
+3. In KOReader, open **Top Menu → Tools → Book Mood Browser → Configure API Keys → Set Hardcover Token** and paste your token *(or put it in `koreader/settings/api_keys.lua`)*.
 4. Run **Sync Metadata over Wi-Fi** to fetch community-voted **Pace** and **Mood** tags.
 
-### Manual Setup: Tier 3 (Full AI Experience — Bring Your Own API Key)
+### Manual Setup: AI-Enriched (Bring Your Own API Key)
 1. Get an API key from your preferred provider:
    * **Google Gemini (free API tier available — recommended):** [**Google AI Studio — Get API Key**](https://aistudio.google.com/app/apikey)
    * **OpenAI:** [**OpenAI Platform — API Keys**](https://platform.openai.com/api-keys) *(requires API billing credits, separate from ChatGPT Plus)*
    * **Anthropic Claude:** [**Anthropic Console — API Keys**](https://console.anthropic.com/settings/keys) *(requires API billing credits, separate from Claude.ai Pro/Max)*
    * **Ollama (local / self-hosted, free):** [**Ollama**](https://ollama.com/) *(set `ai_provider = "ollama"` and `base_url` in `koreader/settings/api_keys.lua`)*
-2. In KOReader, open **Top Menu → Tools → Book Mood Browser → Configure Tokens (Tier 2 & 3) → Set AI Provider & Key (Tier 3)**, enter your provider (`gemini`, `openai`, or `claude`) and key, and leave **Model (optional)** blank to use the provider default (`gemini-4-hydrogen`, `gpt-5.4-nano`, or `claude-haiku-5-5`, with automatic fallback if a model ID is retired).
-3. Tap **Detected Credentials Status** to confirm `Active Tier: T3: Full AI`, then run **Sync Metadata over Wi-Fi** *(caches `Genre`, `Sub-Genre`, `Effort to Read`, `Themes`, and spoiler-free `Mood` locally without modifying EPUB files)*.
+2. In KOReader, open **Top Menu → Tools → Book Mood Browser → Configure API Keys → Set AI Provider & Key**, enter your provider (`gemini`, `openai`, or `claude`) and key, and leave **Model (optional)** blank to use the provider default (`gemini-4-hydrogen`, `gpt-5.4-nano`, or `claude-haiku-5-5`, with automatic fallback if a model ID is retired).
+3. Tap **Detected Credentials Status** to confirm `Metadata Mode: AI-Enriched`, then run **Sync Metadata over Wi-Fi** *(caches `Genre`, `Sub-Genre`, `Effort to Read`, `Themes`, and spoiler-free `Mood` locally without modifying EPUB files)*.
+
+### Privacy & Token Storage
+* **Plain-text local storage (KOReader standard):** Like built-in and community KOReader plugins (`cloudstorage`, `wallabag`, `assistant`, `hardcoverapp`), API keys entered in-app are saved locally in `koreader/settings/bookgauge.lua` (e-readers do not provide an OS keychain to LuaJIT).
+* **Transport & logging safety:** All external requests use verified TLS (`https`), only book **title & author** are sent (never your EPUB files), keys are never written to `crash.log` or shown in error dialogs, and external `api_keys.lua` files are loaded in a sandboxed Lua environment that rejects bytecode.
+* **Best practice:** Use a dedicated, spend-capped API key (e.g., $5/month limit) for cloud AI providers, or run **Ollama** locally with zero API key needed.
 
 ---
 

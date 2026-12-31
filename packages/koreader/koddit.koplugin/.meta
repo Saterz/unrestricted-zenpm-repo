@@ -1,0 +1,23 @@
+# Koddit plugin for KOReader
+# https://github.com/Krall1q1/koddit.koplugin
+# zenpm:auto-scraped
+id=koddit
+name=Koddit
+version=16
+description=Koddit ıs an reddit client has a an reddit app look a like ui and other thins for koreader (tested on kindle ppw 5 2021)
+author=Krall1q1
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/Krall1q1/koddit.koplugin
+stars=0
+updated_at=2026-12-31T10:03:13Z
+published_at=2026-12-09T11:26:48Z
+readme_url=packages/koreader/koddit.koplugin/README.md
+readme_hash=09e03bd105695aa7be232e0bc4a296ea2ca75d55
+release_notes_url=packages/koreader/koddit.koplugin/RELEASE_NOTES.md
+release_notes_hash=b2b6f3d0f4222c0e497cc332de7d107d9a030a689600cf63206c1f267923478a
+releases=[{"tag_name":"v16","assets":[{"name":"koddit.zip","url":"https://github.com/Krall1q1/koddit.koplugin/releases/download/v16/koddit.zip","size":34019,"digest":"sha256:131f1874323430c028c6b86668c3d83cf8059d3182123381e8f9c290264b236a"}],"name":"koddit"},{"tag_name":"final","assets":[{"name":"koddit.zip","url":"https://github.com/Krall1q1/koddit.koplugin/releases/download/final/koddit.zip","size":31286,"digest":"sha256:e96947be4f748c469e7a61d81dc373a5c86bc72c604e0dfd88f3d0fb5cd1b3c4"}],"name":"v15"}]
+source_type=release
+source_asset=koddit.zip
+size=34019

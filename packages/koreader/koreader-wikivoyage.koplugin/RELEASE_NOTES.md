@@ -1,3 +1,15 @@
+# v0.4.1 · 2026-12-31
+
+- Fix: photos of the later sections of a big page (Do, Eat, ...) were missing because a page was limited to its first 10 photos; the limit is now 40 distinct photos per page and 400 per book.
+
+# v0.4.0 · 2026-12-31
+
+- Fix: a second download from the same page view, or going back to a page after a download, failed with "attempt to index local 'html'" and could take KOReader down. Errors in menu actions are now caught and shown instead of crashing KOReader.
+- After a download with failures you get a dialog: Retry now (fetches only what is missing, nothing is downloaded twice), Open anyway, Keep or Delete; the reason (for example rate limit, HTTP 429) is shown. A build error can be retried the same way.
+- Photos fall back to the size the page itself shows when the 500 px thumbnail is refused, and the plugin waits longer when Wikimedia says "too many requests".
+- The progress bar never moves backwards (with photos the pages are the first half) and has a Cancel button.
+- Bigger cover title; the "Related pages" group is no longer listed on the cover (it keeps its place in the table of contents).
+
 # v0.3.0 · 2026-12-31
 
 - A progress dialog with one bar for the whole download (pages, photos, cover and build) and a cancel cross.

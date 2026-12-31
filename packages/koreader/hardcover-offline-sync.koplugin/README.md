@@ -4,7 +4,7 @@ A KOReader plugin that keeps your reading history on the device and sends it to 
 
 It is built for e-readers that stay offline most of the time. On PocketBook, for example, KOReader cannot turn Wi-Fi on by itself, so plugins that send progress on every page turn quietly lose it. This plugin reads KOReader's own statistics instead and sends each reading day with its real date.
 
-Status: 0.4.1. It is in use on a PocketBook 634; other devices have not been tested yet. Reports from Kobo, Kindle and Android users are welcome.
+Status: 0.4.3. It is in use on a PocketBook 634; other devices have not been tested yet. Reports from Kobo, Kindle and Android users are welcome.
 
 ## Who it is for
 
@@ -65,7 +65,7 @@ The plugin can live next to the original hardcoverapp.koplugin: it has its own m
 
 1. While you read, KOReader records page turns in its statistics database; the plugin writes nothing on page turns.
 2. When you close a book or the reader goes to sleep, the plugin turns those statistics into reading days and adds them to its local journal, next to your status, date and rating changes. A day that does not reach a new page of the Hardcover edition is marked as such right away. Tools → Hardcover → Sync now shows what the next sync will send before it starts.
-3. When Wi-Fi connects, when you open a book or wake the reader with Wi-Fi on, or when you tap Sync now, it asks whether to send the unsent reading. It also asks when a finished book closes. «Not now» keeps it and the reminder quiet until tomorrow.
+3. When Wi-Fi connects, when you open a book or wake the reader with Wi-Fi on, or when you tap Sync now, it asks whether to send the unsent reading. It also asks when a finished book closes. «Not now» keeps it and the reminder quiet for a week (Settings → Ask again after «Not now»). After the first sync only books you have already been through are sent; new ones wait in the wizard.
 4. Records go out book by book in order, about one request per second, each with its original date. Hardcover already having the same or newer data means the record is skipped, not duplicated.
 5. Anything that fails stays in the journal and goes with the next sync; books that need a decision from you appear in Needs attention.
 
@@ -74,6 +74,8 @@ The plugin can live next to the original hardcoverapp.koplugin: it has its own m
 What goes to Hardcover: the book and edition you linked, status, start and finish dates, ratings, quotes and notes you add through the plugin, and progress per reading day (page number in the Hardcover edition and the date). Reads are created with the visibility you choose in Settings → Visibility on Hardcover. To find matches, the plugin also sends ISBNs and titles of your books to Hardcover search.
 
 What stays on the device: KOReader statistics, file names and paths, the journal (`koreader/settings/hardcoveroffline.sqlite3`) and the sign-in (`koreader/settings/hardcoveroffline_settings.lua`). The plugin talks only to Hardcover; there is no analytics or other server.
+
+KOReader v2026.07.1, the version the plugin is made for, does not check the server's certificate on HTTPS requests. Someone who controls the Wi-Fi network could pose as Hardcover and read the sign-in and what is sent, so sign in and sync on a network you trust. KOReader's development version has the check; the plugin will get it with the update.
 
 The debug journal (`koreader/settings/hardcoveroffline.log`, at most 1 MB) records event names, internal ids, counts, dates, durations, states and error codes. Titles, authors, quotes, tokens and file paths are stripped before writing. It does include Hardcover book and edition ids, which identify books in the public catalog, so look through it before posting it publicly. It is on by default in 0.x builds; turn it off in Settings → Debug journal. Settings → Export debug journal copies it to `koreader/hardcoveroffline-debug.log`, where a USB connection finds it.
 

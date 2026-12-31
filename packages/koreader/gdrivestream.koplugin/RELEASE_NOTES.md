@@ -1,3 +1,34 @@
+# v1.20.0 · 2026-12-31
+
+## What's New in v1.20.0
+
+### Mochy-Inspired Motion Physics
+- **Interactive Now Playing Sheet:** 1:1 vertical drag dismissal driven by `Animatable` + velocity tracking, bending `SheetGrabber` curve during drag, and gentle depth scaling of the workspace beneath.
+- **Breathing Cover & Squircle Play Control:** Cover art scales calmly between `0.89x` (paused) and `1.0x` (playing) over a slow-drifting dual radial `AmbientBackdropWash`; the center Play/Pause button morphs organically between circle and squircle (`22 dp` radius); skipping tracks slides artwork directionally; subtle GPU-only `pressDetent` feedback on interactive controls.
+- **Animated Equalizer & Floating Mini-Player:** Live animated equalizer bars on playing tracks and the elevated Floating Pill Mini-Player with spring-backed horizontal/vertical swipe gestures.
+
+### Anti-AI Tonal UI Rewrite (Android App & Phone PWA)
+- **Borderless Tonal Elevation:** Replaced nested card-on-card outlines and heavy `1 dp` strokes with pure Material 3 surface contrast (`0.75 dp` hairlines retained only for true-black `AMOLED`).
+- **Real Book Proportions & Typography:** Portrait `2:3` book cover art on synced ebooks and library document items alongside `1:1` covers for audiobooks, plus `tabular-nums` clocks so playback timestamps never jitter.
+- **System-Native Grouped Controls:** Left-aligned editorial Welcome screen, subtle dot-separated single-line list metadata without badge stacks, plain slash-separated `/` Library breadcrumbs, borderless pill search bars, unified segmented tabs, and Pixel-style grouped Settings panels.
+
+> **Note:** GitHub Actions is building and attaching `GDriveStream-Audio.apk`, `gdrivestream.koplugin.zip`, and `GDriveStream-release.zip` to this release automatically.
+
+# v1.19.0 · 2026-12-31
+
+## What's New in v1.19.0
+
+### Android App (`GDriveStream-Audio.apk`, v18)
+- **Adaptive Themes & Cover Ambient Glow:** Choose **System**, **Dark**, **AMOLED** (true black), or **Light** under Settings → Appearance, paired with cover-extracted ambient color washes and dynamic edge-to-edge system bar icons.
+- **Minimal Top Bar, 3 Bottom Tabs & Floating Pill Mini-Player:** Dedicated **Home**, **Library**, and **Books** tabs with a compact connection status dot, plus a hover-style **Floating Pill Mini-Player** supporting tap-to-open, horizontal swipe to skip tracks, and swipe-down to pause & dismiss.
+- **Full-Screen Now Playing Sheet:** Centered `232 dp` hero artwork with ambient gradient backdrop, double-tap left/right edges to skip, large centered transport controls, modal drawers for **Tracks / Chapters / Notes**, and a **Sleep Timer sheet** with `+5 min` extend & optional accelerometer **Shake-to-Extend**.
+- **Home *Jump Back In* Hero & Library Upgrades:** Unified hero resume card on Home; `PullToRefreshBox`, **List / 2-column Cover Grid** toggle, clickable multi-level breadcrumb chips, filter/sort pills, and accessible 48 dp controls in Library.
+- **Books & Notes Tab + Quote Cards:** Dedicated top-level **Books** workspace with **Read Queue / All / With Notes** filters and full-screen `HighlightsSheet` supporting chapter grouping, search, `.md` export, and **Share Quote Card PNG** generation.
+- **Streamlined Welcome Screen:** Crisp vector brand logos for Google, Dropbox, OneDrive, and WebDAV alongside a prominent **Scan Kindle QR Code** pairing card.
+
+### Phone PWA (`docs/index.html` & Kindle `phone_player.html`)
+- Matching **System / Dark / AMOLED / Light** theme switcher, cover ambient color extraction, 184 px hero art with double-tap side skipping, Floating Pill Mini-Player above bottom navigation, modal Sleep Timer (`+5 min` extend), Home **Jump Back In** hero card, Library **2-column Cover Grid**, Sort toggle, clickable breadcrumbs, Refresh, and Quote Card copy/share buttons.
+
 # v1.18.0 · 2026-12-22
 
 ## What's New in v1.18.0
@@ -57,57 +88,3 @@ Built on top of upstream v1.16.0 (`foliate` browser reader, Material 3 tokens, `
 - **Queue Management & Speed:** Playlist queue reordering (`PlaylistOrder` + `Audio:moveTrack`), speed presets, smart rewind, bookmarks with notes and markdown export.
 - **KOReader Polish:** Unified dialogs, menu hold actions, 4-px spacing design tokens, and robust error handling.
 - **Automated Testing:** 39 rigorous LuaJIT tests + Android unit tests + Compose emulator smoke test suite.
-
-# v1.14.0 · 2026-12-07
-
-## KOReader polish: player icons and wallpaper sleep screen
-
-### Now Playing buttons use Material icons
-- Every Now Playing button now shows its vendored Material Design icon (the decided icon source in `gdrivestream.koplugin/icons/`) beside its label: skip previous/next, ±skip-seconds, Bluetooth, volume/speed, sleep timer, tracks, chapters, bookmarks, stop and settings.
-- Play/Pause uses white glyphs on the inverted black button and swaps with playback state; Volume/Speed likewise swaps between the volume and speed icons.
-- If an icon or the SVG renderer is unavailable, buttons fall back to the previous plain-text labels — a button is never blank.
-
-### Audio sleep screen shows the default KOReader wallpaper
-- The sleep screen now sits over KOReader's default wallpaper: your configured screensaver image (book cover, custom image, or random/cycled folder), falling back to KOReader's bundled `resources/koreader.png` exactly like upstream.
-- All features are retained unchanged: corner unlock sequence (1 → 2 → 3 → 4), Power-button unlock, backlight shutoff/restore, magnetic-cover (hall sensor) pause, keep-awake, swipe to seek ±skip, and two-finger tap to pause/resume — with the status text in a readable white box over the wallpaper.
-- Cover art still shows on the Now Playing screen.
-
-### Install
-- **KOReader:** download `gdrivestream.koplugin.zip` below (or the full `GDriveStream-release.zip`).
-- **Android:** download `GDriveStream-Audio.apk` below (version 1.14.0, rebuilt by CI for this release).
-
-**Full changelog:** https://github.com/vyasvihaanv-cyber/gdrivestream.koplugin/compare/v1.13.0...v1.14.0
-
-# v1.13.0 · 2026-12-07
-
-## Read and listen, on any device
-
-GDriveStream now has a full browser ebook reader alongside the audiobook player. The same PWA works on a desktop browser, phone, tablet, and the Kindle's built-in LAN page — no native reader app required.
-
-### Browser ebook reader
-- **Formats:** EPUB, PDF, MOBI/AZW3, FB2 and CBZ via the vendored [Foliate JS](https://github.com/johnfactotum/foliate-js) engine; TXT, Markdown and sanitised HTML via built-in readers.
-- **Reading UI:** table of contents, paginated or scrolled flow, dark / light / sepia themes, text size, line spacing and justification.
-- **Navigation:** keyboard shortcuts (`←`/`→`, `PageUp`/`PageDown`, `t` for contents, `Esc` to close), draggable progress bar and tap zones.
-- **Continue Reading:** the new **Read** tab lists books in progress; the Library gains **All / Books / Audio** filters.
-- **CBR:** detected with a clear message to convert to CBZ (browsers cannot unpack RAR).
-
-### Two-way reading-position sync
-- Position is written to the same `gdrivestream_progress_<fileId>.json` app-data snapshot the Kindle plugin already uses.
-- When the newest snapshot comes from the web reader, KOReader ignores stale crengine xpointers and jumps to that percentage after opening the book.
-- Reading on the Kindle keeps its native position authoritative; the browser resumes from it next time.
-
-### Kindle LAN page
-- The phone companion server now serves the vendored reader engine, PWA icons, manifest, service worker and privacy page without requiring the PIN, so the LAN and hosted readers share one codebase.
-
-### Material 3 / design polish
-- **PWA:** design tokens, larger touch targets, `:focus-visible` rings, motion with `prefers-reduced-motion`, accessible list rows and navigation, live-region toast, loading/empty/error states with retry.
-- **Android:** Material 3 typography, shapes and light/dark colour schemes; fixed the Settings "Advanced" panel collapsing while typing.
-- **KOReader:** Material SVG icon system with text fallback, restyled sleep screen, version bump to 1.13.0.
-- Added `DESIGN.md` as the shared design spec and `docs/vendor/README.md` for asset attribution.
-
-### Install
-- **Android:** download `GDriveStream-Audio.apk` below.
-- **KOReader:** use `gdrivestream.koplugin.zip` (or the full `GDriveStream-release.zip`).
-- **Browser / desktop:** deploy `docs/` to Cloudflare Pages, or open the GitHub Pages site; pair by QR or API key.
-
-**Full changelog:** https://github.com/vyasvihaanv-cyber/gdrivestream.koplugin/compare/v1.11.0...v1.13.0

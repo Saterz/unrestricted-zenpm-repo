@@ -1,3 +1,29 @@
+# v2.1.0 · 2026-12-31
+
+## What's New in AeraOS v2.1.0
+
+This release separates the **frontend** and **backend** completely:
+- **100% custom AeraOS frontend** (`ui/*`, `core/theme.lua`, `core/refresh.lua`) restored and wired directly to Zen UI's headless services — **zero** Zen UI frontend widgets, icons, images, locales, or UI monkeypatches remain in `paperos.koplugin/`.
+- **Zen UI headless backend engine** retained from [xZenLabs/zen-os](https://github.com/xZenLabs/zen-os) (GPL-3.0):
+  - **Config & Lifecycle:** `config/manager.lua` synced with `plugin.settings` (`incognito_mode`, `lockdown_mode`, `zen_lock_root`, lighting schedules), `common/battery_stats.lua`, `common/memory_policy.lua` (`releaseForReader` & home cache budget), `common/shutdown.lua`, `common/restart.lua`, and 10 headless platform guards in `modules/global/` (`kindle_*`, `kobo_bluetooth_fix`, `night_mode_schedule`, `warmth_schedule`, `brightness_schedule`, `incognito_mode`, `cloud_storage_home`).
+  - **Library, Stats & Quotes:** `common/book_status.lua`, `common/db_library.lua`, `common/db_stats.lua`, `common/db_bookinfo.lua`, `common/tbr_index.lua`, `common/history_index.lua`, `common/book_walker.lua`, `common/title_sort.lua`, `common/author_sort.lua`, `common/paths.lua`, `common/cover_decode_cache.lua`, and the 593-quote corpus in `modules/quotes/`.
+  - **Hardware & Plugins:** `common/wifi_state.lua`, `modules/menu/bluetooth/bluetooth.lua` + platform adapters, `modules/menu/app_launcher/plugin_scan.lua`, `modules/menu/app_launcher/menu_host.lua` (routes plugin submenus directly into AeraOS `plugin_detail`), and `modules/reader/toc_tree.lua`.
+- **Preserved AeraOS v1.2.3–v1.2.5 behaviors:** 200 MB RAM cover cache freeing, responsive landscape layouts, full-screen refresh on every menu open/close/change, and synced `simulator/index.html` (`AeraOS v2.1.0` + `Backend Engine: Zen UI Core`).
+
+## Direct Downloads
+- **Ready-to-install bundle (plugin + README + LICENSE):** [AeraOS-release.zip](https://github.com/vyasvihaanv-cyber/Paperos/raw/main/dist/AeraOS-release.zip)
+- **Plugin folder only:** [paperos.koplugin.zip](https://github.com/vyasvihaanv-cyber/Paperos/raw/main/dist/paperos.koplugin.zip)
+
+See [README.md](https://github.com/vyasvihaanv-cyber/Paperos/blob/main/README.md) for full installation instructions.
+
+## Verification
+- `110` Lua files compiled cleanly under Lua 5.1 with `0` non-pcall missing internal requires
+- All 12 integration test suites passed (`ALL LUA INTEGRATION TESTS PASSED`)
+- `simulator/index.html` JS syntax verified (`JS syntax OK`)
+
+## License & Attribution
+Distributed under **GPL-3.0** (`LICENSE.md`). Headless backend modules derived from [xZenLabs/zen-os](https://github.com/xZenLabs/zen-os).
+
 # v2.0.0 · 2026-12-01
 
 ### Downloads & Installation
@@ -42,7 +68,3 @@
 # v1.2.3 · 2026-12-01
 
 Fixed Settings menu crash and optimized memory for 200MB RAM e-readers: pre-scaled thumbnail cache with C-heap BlitBuffer freeing, zero-allocation WallpaperCanvas, lazy plugin discovery, pcall error-recovery shell, and closed directory descriptors.
-
-# v1.2.2 · 2026-12-01
-
-Fixed screen rotation not refreshing UI: broadcasts SetRotationMode & ScreenResize, resizes all AeraOS shell/drawer/modal widgets, and triggers full e-ink refresh (all/full).

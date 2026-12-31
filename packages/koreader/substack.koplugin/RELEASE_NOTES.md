@@ -1,3 +1,57 @@
+# v3.0 · 2026-12-31
+
+The plugin is now an app: full-screen, calm, and designed for e-ink. This release brings together everything since v2.5.
+
+### New: a full-screen app
+
+<img width="2960" height="1005" alt="screenshots" src="https://github.com/user-attachments/assets/099ca9cf-189c-45b0-badf-168fedec483e" />
+
+* Five tabs: Inbox, Latest, Today, Following and Library, with covers, publication logos and reading progress
+* Everything else is under ≡: Article look, Settings, Account and Tools
+* Hold an article for more choices, swipe to turn pages, swipe down to close
+* Prefer the old lists? Turn on Settings → App → Plain lists
+
+### New: Today
+
+* A small daily edition: up to four unread articles that fit in about 20 minutes, on one screen
+* When you've read them, it says so and stops
+* Hold an article to swap it for another, or hold one in the Inbox to add it
+* Change the length under Settings → Reading
+
+### New: article pages
+
+* Redesigned typography for headlines, quotes, captions, footnotes and comments
+* Pictures are sized to sit in the text
+* Articles have their own font, size and margins, separate from your books. Change the text while reading and every other article follows
+* Articles you've already saved get the new design when you next open them. Your place and highlights stay
+
+### New: drawings and a garden
+
+* An article without a picture gets its own drawing, made from its title
+* Each article you finish this year grows a plant in Library. Tap the garden for My reading
+
+### Fixed
+
+* Auto-download can be turned back on for a publication
+* Publications no longer show their web address in place of their name
+* Latest shows when it was really last updated, even if one publication can't be reached
+
+### Changed
+
+* Substack is now directly under Tools in KOReader's top menu (it was under More tools)
+* The app opens on Today. To start on the Inbox instead: Settings → App
+
+### Install / update
+
+1. Download `substack.koplugin-v3.0.zip` below and unzip it
+2. Replace `koreader/plugins/substack.koplugin` on your device with the new folder (the whole folder: it now has an `icons` folder inside)
+3. Restart KOReader
+4. Open Tools → Substack and tap Sync. The first sync takes longer, because it also fetches logos and covers
+
+Your sign-in, publications, saved articles and reading positions carry over.
+
+Tested on a jailbroken Kindle Paperwhite (10th generation) only. If a screen looks wrong on your device, please open an issue with a photo.
+
 # v2.5 · 2026-11-18
 
 ## What's new in v2.5

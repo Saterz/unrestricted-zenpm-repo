@@ -1,0 +1,16 @@
+# Readtodraw plugin for KOReader
+# https://github.com/R13B0T/-readtodraw.koplugin
+# zenpm:auto-scraped
+id=readtodraw
+name=Readtodraw
+version=source
+description=koreader-plugin
+author=R13B0T
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/R13B0T/-readtodraw.koplugin
+stars=0
+updated_at=2026-12-31T10:03:13Z
+source_type=source
+source_url=https://codeload.github.com/R13B0T/-readtodraw.koplugin/zip/refs/heads/main
