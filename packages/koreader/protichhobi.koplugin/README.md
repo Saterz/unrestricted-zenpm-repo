@@ -4,7 +4,7 @@
 [![Release](https://img.shields.io/badge/release-v0.2.0-222222)](https://github.com/musavvirahmed/protichhobi.koplugin/releases/tag/v0.2.0)
 [![License](https://img.shields.io/badge/license-AGPL--3.0--only-555555)](LICENSE)
 
-Browse Google Photos offline in KOReader. Protichhobi syncs **one shared album at a time**. Choose a limit of 5 or 10 photos. No Google sign-in or extra server needed.
+Browse Google Photos offline in [KOReader](https://github.com/koreader/koreader). Protichhobi syncs **one shared album at a time**. Choose a limit of 5 or 10 photos. No Google sign-in or extra server needed.
 
 **[Download the v0.2.0 ZIP](https://github.com/musavvirahmed/protichhobi.koplugin/releases/download/v0.2.0/protichhobi-v0.2.0.zip)** · [Install or upgrade](docs/installation.md) · [Troubleshooting](docs/troubleshooting.md) · [Changelog](CHANGELOG.md)
 

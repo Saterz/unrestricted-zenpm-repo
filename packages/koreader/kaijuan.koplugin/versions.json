@@ -1,3 +1,3 @@
 {
-  "releases": [{"tag_name":"v1.8.0","assets":[{"name":"kaijuan.koplugin.zip","url":"https://github.com/aminztw/kaijuan.koplugin/releases/download/v1.8.0/kaijuan.koplugin.zip","size":338657,"digest":"sha256:7190dd7629f8bfc4107983ebc8db41f78e0f715fa88bfb15a4bd338ceee500cf"}],"name":"v1.8.0"}]
+  "releases": [{"tag_name":"v1.8.2","assets":[{"name":"kaijuan.koplugin.zip","url":"https://github.com/aminztw/kaijuan.koplugin/releases/download/v1.8.2/kaijuan.koplugin.zip","size":343528,"digest":"sha256:32d58bbff249d4c8079ee168920090b3ea159779ad255831ba5f1b4a6baf5da2"}],"name":"kaijuan.koplugin v1.8.2"}]
 }

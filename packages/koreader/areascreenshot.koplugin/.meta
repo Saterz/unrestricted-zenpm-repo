@@ -1,0 +1,18 @@
+# Areascreenshot plugin for KOReader
+# https://github.com/mostafa-sala7/areascreenshot.koplugin
+# zenpm:auto-scraped
+id=areascreenshot
+name=Areascreenshot
+version=source
+description=KOReader plugin to capture a selected area of the screen as a PNG and send it to your Telegram bot.
+author=mostafa-sala7
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/mostafa-sala7/areascreenshot.koplugin
+stars=0
+updated_at=2027-01-01T21:32:44Z
+readme_url=packages/koreader/areascreenshot.koplugin/README.md
+readme_hash=9220c89cd5d7cec9475258cf5a174d400454e317
+source_type=source
+source_url=https://codeload.github.com/mostafa-sala7/areascreenshot.koplugin/zip/refs/heads/main

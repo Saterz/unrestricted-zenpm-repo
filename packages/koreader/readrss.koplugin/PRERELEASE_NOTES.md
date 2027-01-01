@@ -1,3 +1,14 @@
+# v1.0.7-test.3 · 2027-01-01
+
+## Private RSSHub instance configuration (pre-release)
+
+- Separate instance address and optional path access key; edit saved instances, keep the default selection and local reachability settings, and test the connection manually.
+- Mask configured path keys in the instance list, refresh details and shared diagnostic reports.
+- Limit concurrent private HTTPS refreshes to two, then one after a connection reset. Try a bounded TLS 1.2 reconnect on transient resets, without retrying HTTP errors.
+- Retain the 15-day configurable cache, image caching and subscription consistency improvements. No cache reset required.
+
+44 unit/data checks, 53 simulated integration checks and 75 Lua syntax checks passed. Physical BOOX network verification is pending.
+
 # v1.0.7-test.2 · 2026-12-29
 
 ## Cache write safety (pre-release)
@@ -46,20 +57,3 @@ SHA-256: `b11f57346ca66c76a9a4a73fd63a22f0ad3c0329eae6fbbf783ede9afafd8b03`
 - 退出订阅管理、设置和刷新结果回到 ReadRSS 原弹窗。
 
 70 Lua files checked; 31 unit and 49 simulated integration checks passed. BOOX real-device verification pending. Install by replacing the plugin directory while retaining the readrss data directory. Stable v1.0.4 remains unchanged.
-
-# v1.0.5-test.3 · 2026-12-26
-
-## Changes
-- Bounded feed timeouts: 12-second socket wait, 25-second transfer budget, 32-second worker limit. No automatic public-instance checks.
-- Local availability override replaces Wi-Fi-name binding; existing addresses and data remain.
-- Detailed refresh results and explicit diagnostic sharing/copy/save.
-- Local RSSHub parameter history, editable reuse, and clearing; no credentials or cloud sync.
-
-## 中文
-- 优化新闻请求等待，只保留本地实例可达自动切换；不可达回到所选默认实例。
-- 刷新结果新增实际实例、返回/有效/新增新闻数及诊断报告分享。
-- 常用参数仅保存在 KOReader 本机，添加订阅后可复用。
-
-69 Lua files checked; 31 unit and 46 simulated integration checks passed. BOOX real-device test pending.
-
-Close KOReader, replace only the plugin folder with the ZIP, and preserve the readrss data directory. This is a pre-release; stable v1.0.4 remains unchanged.

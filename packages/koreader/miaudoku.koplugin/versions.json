@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"v1.1.0-alpha","assets":[{"name":"miaudoku.koplugin.zip","url":"https://github.com/zoirethl/miaudoku/releases/download/v1.1.0-alpha/miaudoku.koplugin.zip","size":2229985,"digest":"sha256:99f46f525c86a667b98e6bfbdef5152471f0300cc06ae4c9ceff96f493827404"}],"name":"MiauDoku v1.1.0-alpha","prerelease":true}]
+}

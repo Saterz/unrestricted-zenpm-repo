@@ -1,0 +1,19 @@
+# Miaudoku plugin for KOReader
+# https://github.com/zoirethl/miaudoku
+# zenpm:auto-scraped
+id=miaudoku
+name=Miaudoku
+version=source
+description=MiauDoku 🐱 Alpha: logic puzzle for KOReader — one cat per row, column and coloured region. 440 puzzles, daily puzzle, secret medals.
+author=zoirethl
+category=games
+platforms=koreader
+dependencies=
+source=https://github.com/zoirethl/miaudoku
+stars=0
+updated_at=2027-01-01T21:32:44Z
+readme_url=packages/koreader/miaudoku.koplugin/README.md
+readme_hash=5e86570bbd8fed1b251cc928224c568c7137f701
+releases=[{"tag_name":"v1.1.0-alpha","assets":[{"name":"miaudoku.koplugin.zip","url":"https://github.com/zoirethl/miaudoku/releases/download/v1.1.0-alpha/miaudoku.koplugin.zip","size":2229985,"digest":"sha256:99f46f525c86a667b98e6bfbdef5152471f0300cc06ae4c9ceff96f493827404"}],"name":"MiauDoku v1.1.0-alpha","prerelease":true}]
+source_type=source
+source_url=https://codeload.github.com/zoirethl/miaudoku/zip/refs/heads/main

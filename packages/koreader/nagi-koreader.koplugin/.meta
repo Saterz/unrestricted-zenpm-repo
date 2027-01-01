@@ -1,0 +1,23 @@
+# Nagi Koreader plugin for KOReader
+# https://github.com/someshfengde/nagi-koreader
+# zenpm:auto-scraped
+id=nagi-koreader
+name=Nagi Koreader
+version=3.5.0
+description=A Kindle dashboard for KOReader with a bookshelf, reading timer, weekly stats, battery trends and three power modes.
+author=someshfengde
+category=theme
+platforms=koreader
+dependencies=
+source=https://github.com/someshfengde/nagi-koreader
+stars=0
+updated_at=2027-01-01T21:32:44Z
+published_at=2027-01-01T17:44:58Z
+readme_url=packages/koreader/nagi-koreader.koplugin/README.md
+readme_hash=22c85fb3e0bf18a5ed2c252ecce3d3a764a155a9
+release_notes_url=packages/koreader/nagi-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=2d679ad1a9cd05a6baf135c5d6db08866717e4bd0d87b1190d0ba6ab848b55bf
+releases=[{"tag_name":"v3.5.0","assets":[{"name":"nagi.koplugin.zip","url":"https://github.com/someshfengde/nagi-koreader/releases/download/v3.5.0/nagi.koplugin.zip","size":19235,"digest":"sha256:35fd068e9c9a1ceb0dd2074b138306e113670af4f37c92775b312594383c1c5b"}],"name":"Nagi 3.5 · Faster standalone dashboard"},{"tag_name":"v3.4.0","assets":[{"name":"nagi.koplugin.zip","url":"https://github.com/someshfengde/nagi-koreader/releases/download/v3.4.0/nagi.koplugin.zip","size":17944,"digest":"sha256:6dad0edcff83c4f690214dce26903438974c9fc090723edd2355393301d2bcff"}],"name":"Nagi 3.4 · Power modes"},{"tag_name":"v3.3.0","assets":[{"name":"nagi.koplugin.zip","url":"https://github.com/someshfengde/nagi-koreader/releases/download/v3.3.0/nagi.koplugin.zip","size":16822,"digest":"sha256:094d02c73fdf8db5662a064a13c84be15fa773db01f3c082df466783f520aca3"}],"name":"Nagi 3.3 · Portrait and landscape"},{"tag_name":"v3.2.0","assets":[{"name":"nagi.koplugin.zip","url":"https://github.com/someshfengde/nagi-koreader/releases/download/v3.2.0/nagi.koplugin.zip","size":16300,"digest":"sha256:9226effc9ecc13624f51fc651dece878b6eaf528f0307b890c555ffaf1f9836e"}],"name":"Nagi 3.2 · Weekly reading trends"},{"tag_name":"v3.1.0","assets":[{"name":"nagi.koplugin.zip","url":"https://github.com/someshfengde/nagi-koreader/releases/download/v3.1.0/nagi.koplugin.zip","size":16207,"digest":"sha256:8a3577b60ed727bf100e5626d019215965bba5832b0f6413cf98a17bbfae4fb0"}],"name":"Nagi 3.1 for KOReader"}]
+source_type=release
+source_asset=nagi.koplugin.zip
+size=19235

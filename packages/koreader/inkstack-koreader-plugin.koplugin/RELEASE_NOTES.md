@@ -1,3 +1,21 @@
+# v0.1.8 · 2027-01-01
+
+- 修复 Kavita 书源下云端未更新却持续提示「有更新」的问题：移除 kbfingerprint.lua 对 OPDS <updated> 的自动比对（Kavita 每次拉取都会返回当前时间）；升级后立即生效，无需清理本地数据。
+- WebDAV 的 ETag / 精确字节数 / 服务端修改时间与 Kavita / OPDS 大小标签检测保持不变。
+
+# v0.1.7 · 2027-01-01
+
+墨栈 InkStack v0.1.7
+
+本次更新：
+- 跨平台 WebDAV 阅读统计同步 v1 与设备管理：支持多设备时长/打卡汇总与移除设备。
+- 顶部下滑唤出 KOReader 菜单栏：书架页标题栏与工具栏区域下滑即可呼出，并在左上角 ☰ 菜单增加「KOReader 菜单…」保底入口；已在墨栈页点顶栏图标仅关闭菜单，不重复叠页。
+- 删除本地保留 .sdr 与云端文件更新检测：删除本地书保留阅读进度/书签/高亮；下载完成记录服务端指纹与本地 partialMD5，在线列表提示「更新 / 有更新」，点开已下载且远端有变化的书提供「更新并打开 / 打开旧版 / 取消」。
+- 下载取消响应与弹窗残留修复：输入队列循环排空 + 30ms 高频轮询（含插件自更新），消除点击「取消」卡顿及取消后进度框像素残留。
+- 退出残留修复：点根页 × →「退出 KOReader」统一走退出守卫并兜底清理窗口栈，不再偶发停留在卷册页。
+- 细节与体验优化：修复高分辨率设备书架底部横向滚动条黑线；系列列表不再把 Kavita 估算页数作为副信息显示；工具栏「在线搜索 / 本地过滤」胶囊默认关闭；应用内更新说明改为分行短要点。
+- 单调版本码：自 v0.1.7 起稳定版与 Nightly 共用单调递增时间码（version_code=526751），Nightly 用户可直接收到升级提示切回稳定版。
+
 # v0.1.6 · 2026-12-24
 
 墨栈 InkStack v0.1.6
@@ -16,11 +34,3 @@
 # v0.1.4 · 2026-12-18
 
 **Full Changelog**: https://github.com/imyounge/inkstack-koreader-plugin/compare/v0.1.3...v0.1.4
-
-# v0.1.3 · 2026-12-18
-
-**Full Changelog**: https://github.com/imyounge/inkstack-koreader-plugin/compare/v0.1.2...v0.1.3
-
-# v0.1.2 · 2026-12-18
-
-**Full Changelog**: https://github.com/imyounge/inkstack-koreader-plugin/compare/v0.1.1...v0.1.2

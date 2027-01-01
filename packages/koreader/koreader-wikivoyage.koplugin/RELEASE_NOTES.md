@@ -1,3 +1,22 @@
+# v0.13.0 · 2027-01-01
+
+- Photo size setting on the start screen: S (330 px), M (500 px, the size until now), L (960 px), XL (1280 px) or fit this screen (the default: the size that suits the device, e.g. 960 px on a 300 dpi Kindle). Larger photos make larger books (about 230 KB per photo at 960 px instead of 70 KB at 500 px).
+- A refresh asks when the guide's photo size differs from the current one; with the current size the photos are downloaded again.
+- A plugin update no longer rebuilds every saved guide on its next refresh: only updates that change how books are made do.
+
+# v0.12.0 · 2027-01-01
+
+- A refresh leaves a guide that did not change as it is ("Kraków: up to date"): no rebuild, the file is not written again.
+- A refresh uses the settings the guide was made with (photos, limits, cover shape). When they differ from the current ones it asks, listing only the differences, whether to keep the book's settings or use the current ones.
+- Links to another name of a page in the book (a redirect, such as "Krakow" on the Kazimierz page) lead to that page instead of the internet.
+
+# v0.11.0 · 2027-01-01
+
+- Refresh saved guides: "Refresh this guide" on the start screen while a guide is open, "Refresh saved guides…" otherwise. A refresh makes the same book a new download with the same choice would make (new districts come in), but downloads only pages and photos that are new or changed; after a plugin update it brings the new features. Books keep what they need for this inside the EPUB; guides saved with earlier versions must be saved once more.
+- Phrasebooks: the phrasebooks of the page's country (from the Talk section of the country page, the main language first) form their own group, included in the recommended book.
+- The About page shows when each page was last edited, and its page names lead to the pages in the book.
+- The first page and the About page say how to update the guide.
+
 # v0.10.1 · 2027-01-01
 
 - Links to a place that does not exist in a page (the wiki has some, e.g. "clip joints" in Common scams) no longer end in "Invalid or external link": within a page they are plain text, into another page of the book they go to the start of that page.
@@ -12,25 +31,3 @@
 - The download's page counter counts the page itself, like the menu (Page 2 / 49 … 49 / 49).
 - Fixes: closing a question during the download (tap outside, Back) no longer leaves it waiting forever; the photo-limit question names only the limits that are set (no more "inf"); districts of districts that are redirects are counted once; the cover is drawn in KOReader's cache folder and the unfinished EPUB is a hidden file that is removed on failure; opening a page needs one request less; "Open in Wikivoyage" from a link keeps the language.
 - Internals: the grouping rules are a module of their own and unit tested in CI, the download runs in four steps, duplicated code removed, a script for the translation files (scripts/l10n.lua).
-
-# v0.9.0 · 2027-01-01
-
-- Translations: the plugin's texts are available in German, Spanish, French, Italian, Polish, Portuguese and Dutch (KOReader's interface language; first drafts, corrections welcome).
-- The "Go next" section is found in all eight offered editions (English, German, Spanish, French, Italian, Polish, Portuguese, Dutch).
-- The cover is a photo, not a map: the page image is used only if it is a photo, else the first photo of the page.
-- Cover groups: Districts (city), Places (region), Regions (country), Countries (continent) instead of "Parts of X"; "More in X" for the rest of the region.
-- Two titles that lead to one page (a redirect and its target) are offered and counted once (Kraków: 49 pages, not 50).
-
-# v0.8.1 · 2026-12-31
-
-- Every external link has a dashed underline on its text (also on the About page); the globe is gone. Internal links keep the solid underline, and "How to read this book" explains the two looks.
-- The progress bar no longer waits when the total is corrected (the real number of photos, the timing of the first photos): it keeps its place and the rest of the bar stands for the remaining work.
-
-# v0.8.0 · 2026-12-31
-
-- Climate charts are plain tables (months, highest and lowest temperature, precipitation, snow) instead of a jumble of numbers; the imperial copy is left out.
-- Travel topics are split: practical advice (Pickpockets, Common scams, Tipping) stays "Travel topics"; history, itineraries and themes (Via Baltica, Russian Empire, Cold War Europe) form "Further reading". Both are in the recommended book, but not on the cover.
-- The group of the "Go next" destinations is called "Go next"; the parent regions are not listed on the cover.
-- The parts of a page are sub-entries of the page in the table of contents (no "Parts of X" heading); the index page lists the same structure and has no explanatory text.
-- A first page, "How to read this book", names the Wikivoyage edition and the save date and explains the three link looks.
-- The progress bar counts units of work, times the first photos against the pages to fit the device, never moves back and leaves 1% for the cover and the EPUB.
