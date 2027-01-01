@@ -1,3 +1,16 @@
+# v0.2.10 · 2027-01-01
+
+**Comments**
+
+- List comments and Import Overleaf comments to PDF leave out comments in files that your PDF was not made from, such as a section that is commented out.
+- When a highlight is only approximate, the comment's window shows the exact words the comment is on. In PDFs you already have, import the comments again to see this.
+
+**Sending notes**
+
+- Faster: the plugin now looks up on the reader where a note belongs in the LaTeX source, instead of asking Overleaf for each note. This starts with the next Update PDF.
+- The project is no longer compiled again to place a note.
+- For PDFs you have not updated since this version: once Overleaf has discarded the version your PDF is from, a note is placed by its words alone. If these are not found, it is not sent, and the plugin says so.
+
 # v0.2.9 · 2026-12-30
 
 **Comments**
@@ -73,26 +86,3 @@ Mostly a clean-up of the code.
 - Overleaf is first in the Tools menu, unless you have put it somewhere yourself.
 - In projects you can only read, such as those from a sharing link, highlights and notes work as in any other book. "Export notes" is gone: KOReader can write highlights into the PDF or export them itself, see the README.
 - When only a part of the login cookie was copied, the plugin says so.
-
-# v0.2.5 · 2026-12-26
-
-This version makes sending notes safer. Updating is recommended.
-
-**Security**
-- The plugin now checks that it is really talking to Overleaf before it sends your login cookie. This needs the right date and time on your device.
-- Text from your paper is no longer written to KOReader's log.
-
-**Sending notes**
-- Suggested edits change the right word when it occurs several times nearby.
-- Comments and replies are no longer sent twice when the connection is slow or drops.
-- When Overleaf refuses a change, you are told, and the note stays on your device.
-- One note that cannot be placed no longer stops the others from being sent. You are told which note it is and why.
-- If a comment was changed on Overleaf too, you are asked before it is replaced.
-- Splitting a paragraph in a suggested edit works.
-- "Suggest edit" also opens on Wi-Fi without internet.
-
-**PDFs**
-- PDFs you move or rename in KOReader stay connected to their project.
-- A new project's PDF never overwrites another file.
-- Notes are kept in an update when KOReader stores them by a file's contents ("hash").
-- Getting comments shows how many files have been read.

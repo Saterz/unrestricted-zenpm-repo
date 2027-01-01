@@ -75,7 +75,13 @@ To open the list with a gesture, assign **General → KO FreshInk** in
 - Swipe or press the page buttons to turn the list. Each page holds whole
   stories, and the ones you leave behind are marked as read. The option
   **Mark as read when turning the page** turns this off.
-- Tap a story to read it, or hold it to change its state or fetch the original page.
+- Tap a story to read it, or hold it to change its state or get its full text.
+- Many feeds only send the first lines. **Full text**, below the article, fetches its
+  page, keeps only the article and saves it for offline reading. **Feed text** goes back.
+  On sites that link to others, it follows the link to the original story.
+  It does not work on every site: some block it or need JavaScript or a subscription.
+- The icons above an article switch between the full text and the feed text, open the
+  original page, add it to the favorites, and mark it as unread and go back to the list.
 - Tap the title to choose a feed or folder. The menu on the left has the options.
 - To go back to the same place in the list, tap the top left corner of any page,
   where the first page shows **‹ Back to the list**, or page back from the first page.
@@ -84,12 +90,23 @@ To open the list with a gesture, assign **General → KO FreshInk** in
   Changes made offline are sent the next time. Read stories outside the 200 newest are
   removed from the device unless they are favorites.
 
-The interface is in English, Spanish and Catalan. It follows the language of
-KOReader unless you choose another in **Language**.
+## Options
+
+They are in the menu on the left of the list, and most of them also in **Tools → KO FreshInk**.
+
+| Option | What it does | At first |
+| --- | --- | --- |
+| **Excerpt lines** | Lines of text under each title, from none to 4. | 2 |
+| **Photographs in the list** | Hides them or shows them small or large. | Hidden |
+| **Mark as read when turning the page** | Marks the stories you leave behind in the list. | On |
+| **Download images when opening** | Puts the images in the article. | Off |
+| **Open articles with the full text** | Gets the whole article from its page each time you open a story. The text of the feed opens if there is nothing more or no connection. | Off |
+| **Feed logo in the articles** | Shows the logo of the feed beside its name and the date. | Off |
+| **Language** | English, Spanish or Catalan. | Same as KOReader |
+| **Save the session unencrypted** | Keeps you signed in. Only in **Tools → KO FreshInk**. | You choose when connecting |
 
 Articles are converted to EPUB, so KOReader fonts, margins and dictionaries apply.
-Images are off by default. **Photographs in the list** shows small or large
-photographs in the list. They are downloaded from their original sites when
+The photographs in the list are downloaded from their original sites when
 syncing, for up to 100 unread or favorite stories each time.
 
 Local feeds, OPML and buttons-only devices are not supported.

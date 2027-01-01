@@ -3,18 +3,18 @@
 # zenpm:auto-scraped
 id=newsstand
 name=Newsstand
-version=1.0
+version=1.1
 description=A modified version of QuickRSS developed by qewer33
 author=benchiiiiii
 category=utility
 platforms=koreader
 dependencies=
 source=https://github.com/benchiiiiii/newsstand.koplugin
-stars=0
-updated_at=2026-12-31T18:22:08Z
-published_at=2026-12-31T17:35:33Z
+stars=1
+updated_at=2026-12-31T23:58:12Z
+published_at=2026-12-31T22:59:02Z
 release_notes_url=packages/koreader/newsstand.koplugin/RELEASE_NOTES.md
-release_notes_hash=fd9bc744f2835917673457352ad78347be8b899a0c733ae1d9984fd6c6a1d320
-releases=[{"tag_name":"v1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/benchiiiiii/newsstand.koplugin/zipball/v1.0"}],"name":"Newsstand v1.0"}]
+release_notes_hash=fadeecf8460f45946a69335fdab1b1d920d35f1fe5d7ce9e9ce598ebffe11715
+releases=[{"tag_name":"v1.1","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/benchiiiiii/newsstand.koplugin/zipball/v1.1"}],"name":"Release 1.1"},{"tag_name":"v1.0","assets":[{"name":"source-code.zip","url":"https://api.github.com/repos/benchiiiiii/newsstand.koplugin/zipball/v1.0"}],"name":"Newsstand v1.0"}]
 source_type=source
 source_url=https://codeload.github.com/benchiiiiii/newsstand.koplugin/zip/refs/heads/main

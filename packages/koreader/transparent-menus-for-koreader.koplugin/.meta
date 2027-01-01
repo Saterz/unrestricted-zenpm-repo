@@ -1,0 +1,23 @@
+# Transparent Menus For Koreader plugin for KOReader
+# https://github.com/jopidovba-a11y/Transparent-menus-for-koreader
+# zenpm:auto-scraped
+id=transparent-menus-for-koreader
+name=Transparent Menus For Koreader
+version=1.0
+description=Transparency for koreader's menus
+author=jopidovba-a11y
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/jopidovba-a11y/Transparent-menus-for-koreader
+stars=1
+updated_at=2026-12-31T23:58:12Z
+published_at=2026-12-31T01:10:54Z
+readme_url=packages/koreader/transparent-menus-for-koreader.koplugin/README.md
+readme_hash=4b7c9dc28e4de1b87f781729d1173191afbfde00
+release_notes_url=packages/koreader/transparent-menus-for-koreader.koplugin/RELEASE_NOTES.md
+release_notes_hash=e80b8aef1173f8faf39bd7d3afcc330fec447bfd6ef530e6b703f3c5d09ab18d
+releases=[{"tag_name":"v1.0","assets":[{"name":"transparentmenus_v1.0.zip","url":"https://github.com/jopidovba-a11y/Transparent-menus-for-koreader/releases/download/v1.0/transparentmenus_v1.0.zip","size":8017,"digest":"sha256:a46bcb4fa60af80a974604682645b9184085ed99779e54e4284d190bf8dfe522"}],"name":"v1.0"}]
+source_type=release
+source_asset=transparentmenus_v1.0.zip
+size=8017

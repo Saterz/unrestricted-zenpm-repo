@@ -1,3 +1,7 @@
+# v0.9.14 · 2026-12-31
+
+Unzip into KOReader's plugins folder. Instructions: https://humanbookproject.com/install
+
 # v0.9.13 · 2026-12-29
 
 Unzip into KOReader's plugins folder. Instructions: https://humanbookproject.com/install
@@ -11,9 +15,5 @@ Unzip into KOReader's plugins folder. Instructions: https://humanbookproject.com
 Unzip into KOReader's plugins folder. Instructions: https://humanbookproject.com/install
 
 # v0.9.10 · 2026-12-20
-
-Unzip into KOReader's plugins folder. Instructions: https://humanbookproject.com/install
-
-# v0.9.9 · 2026-12-20
 
 Unzip into KOReader's plugins folder. Instructions: https://humanbookproject.com/install

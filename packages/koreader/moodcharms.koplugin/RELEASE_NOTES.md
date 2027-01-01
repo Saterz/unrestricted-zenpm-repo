@@ -1,3 +1,16 @@
+# v3.4 · 2026-12-31
+
+Happy New Year! 2 new charms, 2 new themes to match, and a better guide.
+
+- Black Lace: dusting powder and lace fan
+- Slow Jams: bamboo hoops, hair grease and the cassette now match this theme. They moved to the Theme charms page
+- The README now lists every charm and which MoodyShelf theme it goes with
+- New help for finding the hidden .adds folder on Windows and Mac
+
+Theme matching for Black Lace and Slow Jams needs the newest MoodyShelf. Everyone can use the charms.
+
+To update, replace the moodcharms.koplugin folder and restart KOReader. Your charms and settings stay.
+
 # v3.3 · 2026-12-29
 
 21 new charms, two new chains, and every book now keeps its own look.

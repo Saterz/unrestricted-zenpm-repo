@@ -1,3 +1,49 @@
+# v1.16.2 · 2026-12-31
+
+**Switching devices partway through a book now works for short stretches of reading too.**
+
+- Turning one page is enough for your position to be sent to Reader. Before, it took about three pages without a sleep in between.
+- After waking, the plugin keeps looking for a newer position for a minute or two if Wi-Fi drops. Before, it gave up after one failed try.
+- It asks from about one page further on. If Readwise Books has a newer position than Reader, you're offered that one.
+- The newer position is kept until you tap **Go** or **Stay here**, also when an older one was waiting to be sent. Tapping outside the question no longer counts as an answer.
+- **Go** aims for the page you were reading, not the one after it. If your devices show different amounts of text per page, it can still be one to three pages off, because Readwise stores only a percentage.
+- Each check is written to KOReader's log, without titles, to make problems easier to find.
+
+Install it on every device you read on.
+
+To update: **Tools > Readwise > Check for updates**, then restart KOReader. If you're updating from 1.15.0 or earlier, restart it twice. On Android, close and reopen it instead. To install over USB, copy `readwise.koplugin` and `bookstoreadwise.koplugin` from the zip into `koreader/plugins/`. The zip's `readwisebooks.koplugin` is only there for the updater in older versions.
+
+# v1.16.1 · 2026-12-31
+
+**Fixes your place in a long book going back when you switch devices.**
+
+- The plugins now ask whether to go to a newer position when it's more than about two pages away. Before, they ignored anything under 2% of the book, which can be a whole chapter. Short documents keep the 2% limit.
+- Leaving a page or two open on one device no longer replaces a position further on from another device. That reading time is sent with your next reading of the book on that device.
+- Books to Readwise recognises books downloaded by Readwise Reader wherever they're stored, and leaves their Reader position to that plugin.
+
+Install it on every device you read on: a device with an older version can still put an old position back.
+
+To update: **Tools > Readwise > Check for updates**, then restart KOReader. If you're updating from 1.15.0 or earlier, restart it twice. On Android, close and reopen it instead. To install over USB, copy `readwise.koplugin` and `bookstoreadwise.koplugin` from the zip into `koreader/plugins/`. The zip's `readwisebooks.koplugin` is only there for the updater in older versions.
+
+# v1.16.0 · 2026-12-31
+
+**Readwise Books is now called Books to Readwise, covers show reading times, and each EPUB is kept once.**
+
+**New name:** the plugin's folder is now `bookstoreadwise.koplugin`, so plugin stores no longer mix it up with another plugin that had the same folder name. Your settings, matches and the record of what was sent are kept. After this update, KOReader asks for **one more restart** to finish the change.
+
+**Reading time:** article covers show a badge like "8 min". Covers you already have get it at the next sync.
+
+**One copy of each EPUB:** a book that's already on the device isn't downloaded again. A sync removes an extra copy only if the plugin downloaded it, you never opened it, and there's another copy. For the rest, **Readwise > Duplicate EPUBs** lets you choose.
+
+**Fixes for books:**
+- **Match books** no longer crashes KOReader when a book isn't matched or isn't synced.
+- Volumes of a series are told apart. Earlier matches aren't changed, so check your series in **Match books**.
+- Two devices that share reading statistics no longer send the same session twice.
+- If Readwise refuses a session, the others are still sent.
+- Reading dated in the future, because of a wrong clock, waits instead of blocking later reading.
+
+To update: **Tools > Readwise > Check for updates**, then restart KOReader twice. On Android, close and reopen it each time. To install over USB, copy `readwise.koplugin` and `bookstoreadwise.koplugin` from the zip into `koreader/plugins/`. The zip's `readwisebooks.koplugin` is only there for the updater in older versions.
+
 # v1.15.0 · 2026-12-30
 
 **A folder for each location, and emails in a readable size.**
@@ -25,50 +71,3 @@ Offline, links are kept on the device and sent at the next sync. The buttons app
 A link that's already in Reader isn't added twice, but Reader moves it to your default location again. Shortlisted articles that this device knows about stay in the Shortlist.
 
 To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
-
-# v1.13.0 · 2026-12-29
-
-**Custom collections: combine tags and locations, like everything tagged both "tech" and "news" in your Shortlist.**
-
-Under **Settings › Articles › KOReader collections › Custom collections** (just **Settings › KOReader collections** if you only have the Reader plugin):
-- **New: choose tags and location**: tick the tags, choose a location, and tap **Create collection**.
-- **New: type a query**: uses the syntax of Readwise's filtered views, such as `(tag:tech OR tag:ai) AND location:shortlist`.
-- Or put one `name = query` per line in a text file named `readwise_collections.txt` and copy it to the device, handy for more than one device.
-
-Collections show up as "Readwise · " and your name, and are updated after every sync and every archive or move. They hold only documents downloaded to the device, and appear once there's at least one.
-
-Supported terms: `tag`, `location`, `type`, `title`, `author`, `domain`, `words`, `progress` and `has:tags`, with `AND`, `OR` and parentheses. Others, such as dates, are refused with a message. Your saved views in Readwise can't be copied automatically, because the API doesn't show them. See the README for details.
-
-To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
-
-# v1.12.0 · 2026-12-29
-
-**Get the EPUBs you haven't finished from your Readwise account, wherever they are.**
-
-New setting, off by default: **Settings › Articles › Download unfinished EPUBs from any location** (just **Settings** if you only have the Reader plugin). When it's on, each sync that includes articles also downloads EPUBs you haven't started or are still reading, including ones uploaded in Readwise Books, even from locations you don't sync.
-- Left out: archived books, books read to the end, and books on your Finished or Did not finish shelf in Readwise Books.
-- The newest ones are downloaded, up to your **Documents per location** setting.
-- A book you've started opens at your position in Readwise.
-- They stay on the device until you archive them.
-- A few uploads can't be downloaded this way, because Readwise provides no file for them.
-
-Also: a book whose original is on the device isn't downloaded again if the plugin found it in Readwise already, not only if it uploaded it.
-
-To update: **Tools › Readwise › Check for updates**, or copy both `.koplugin` folders from the zip into `koreader/plugins/`. On Android, close and reopen KOReader afterwards.
-
-# v1.11.0 · 2026-12-27
-
-**One menu and one sync, and highlights from your EPUBs.**
-
-**Menu:** if you have both plugins, they're now together under **Tools › Readwise**.
-- **Sync now** syncs books, then articles, and shows one summary. If one fails, the other still goes on.
-- **Sync articles only** and **Sync books only** do just one.
-- Settings are split into **Articles** and **Books**.
-- The gesture "Readwise: sync now" now syncs both. "Readwise: sync articles only" is new, and the Books gesture is now called "Readwise: sync books only".
-
-**Highlights:** highlights and notes you make in your own EPUBs can be sent to Readwise.
-- **Sync now** asks once, on each device. After that, new ones are sent when you close the book, around sleep, and at **Sync now**. You can change it in **Settings › Books**.
-- They're added to the book's file in your Readwise account if it has one. Otherwise, or if the passage isn't found there, they go in as normal highlights under the book's title.
-- Highlights you delete in KOReader aren't deleted in Readwise.
-
-To update: **Tools › Readwise Reader › Check for updates** (from v1.8.0), or copy both `.koplugin` folders from the zip into `koreader/plugins/`.

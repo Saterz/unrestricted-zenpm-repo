@@ -169,7 +169,7 @@ the source without track changes.
 Tap a comment on the PDF to see its thread, reply or resolve it. This works for
 your own sent comments and for those of others.
 
-- **Comments → List comments** shows all open comments as they are on Overleaf
+- **Comments → List comments** shows the open comments as they are on Overleaf
   now, and can take you to their pages. Those whose words are not in your PDF are
   at the top, with their file and line. At the end are those on text that has
   been deleted on Overleaf.
@@ -210,7 +210,8 @@ and Import Overleaf comments to PDF.
 
 The PDF and the LaTeX source read differently, so for each note:
 
-1. Overleaf's SyncTeX tells which file and line the highlight came from.
+1. SyncTeX, which is downloaded with the PDF, tells which file and line the highlight
+   came from.
 2. The plugin searches the current source for the highlighted words, allowing for
    line breaks, ligatures, hyphenation and LaTeX commands. Citations, references,
    formulas and your own macros may stand for any words. The words around the
@@ -220,6 +221,11 @@ The PDF and the LaTeX source read differently, so for each note:
 
 The search uses the source as it is now, so notes also land correctly when others
 have changed the file since your PDF was made.
+
+LaTeX lists the files it reads, so the plugin knows which `.tex` files your PDF was
+made from. It ignores the others, such as an old copy of a section: your passages are
+not looked for there, and comments there are not listed. Files newer than the PDF do
+count.
 
 Importing works the other way around: the plugin searches the PDF for the
 commented words, and asks Overleaf only about those it does not find. Then the
@@ -233,6 +239,7 @@ KOReader:
 - `ol/client.lua`: HTTP endpoints (login check, project list, compile, download, SyncTeX, comments)
 - `ol/realtime.lua`: Overleaf's real-time channel (socket.io 0.9 over HTTP long-polling), used to read and change source text
 - `ol/anchor.lua`: finds PDF text in the LaTeX source
+- `ol/synctex.lua`: which source line a point of the PDF comes from
 - `ol/feedback.lua`: turns notes into comments and edits
 - `ol/comments.lua`: loads existing comments and finds them in the PDF
 - `ol/browser.lua`: how to copy the login cookie in each browser
