@@ -1,3 +1,20 @@
+# v2.0.1 · 2027-01-01
+
+## 漫画助手 v2.0.1
+
+### 新增：兼容漫画格式（comicbridge/）
+- **AZW/AZW3/EPUB/MOBI 纯图漫画用 PDF/CBZ 引擎打开**：图片提取为缓存 CBZ 交给 MuPDF，对比度、白色阈值、去水印等分页文档操作全部可用
+- **支持出版方 KF8 混排书**：按全书文字密度判定漫画；目录、版权、推荐语等文字页用 crengine 排版成图片页插回原位置；NCX 章节目录映射到页码，KOReader 目录可正常跳转
+- 缓存保存于 `cache/comicassistant/bridge`，删书后自动清理；Kindle 上优先写内核 vfat 视图（`/mnt/base-us`）提速
+- 长按「打开方式」可对单本书强制转换
+
+### 菜单调整
+- 手势选项收进「漫画手势选项」子菜单
+- 新增「分屏系数设定」：最小分屏系数 25-75%（默认 50%）、最大分屏系数 100-300%（默认 125%）
+
+### 安装
+下载 zip 解压到 `koreader/plugins/`（保持 `comicassistant.koplugin/` 目录名）
+
 # v1.2.3 · 2026-12-31
 
 - CREngine (AZW3) comic support: spread stitching, direct pixel enhancement, page-turn pairing for pure-comic AZW3 documents
@@ -29,18 +46,3 @@ Faster portrait/landscape rotation: coalesce full refresh, suppress rotation toa
 # v1.2.0 · 2026-12-30
 
 长条漫自动检测分屏（白缝 DP + NEON 行墨量扫描 + 分段缓存/预取）、自动灰度与锐化默认开启（灰度默认 60%）、fastpage/抖动兼容、186 横屏拖动与末页提示修复。
-
-# v1.1.0 · 2026-12-29
-
-## 漫画助手 v1.1.0
-
-- 修复 `activate_menu="swipe"`（顶部下滑呼出系统菜单）与插件全屏拖动手势的冲突：新增最高优先级 `comicassistant_menu_swipe` zone 直接调用原生 `ReaderMenu:onSwipeShowMenu`，并在 `onDragPan`/`onDragSwipe` 共用系统热区放行
-- 菜单整理：实时自动灰度强度/实时锐化强度紧随各自开关；右侧上/下拉合并为「右侧上/下拉：旋转屏幕」；子菜单设 `max_per_page=12` 全部一页显示
-- 阅读顺序菜单点击后保持打开（`keep_menu_open`）
-- 保留 v1.0.0 全部功能：实时灰度+锐化（C/NEON）、增强页 DocCache 缓存、去白边跨页拼接、右旋/缩放/拖动/底部下拉全刷
-
-### 安装
-下载 `comicassistant.koplugin-v1.1.0.zip`，解压到 `koreader/plugins/`（zip 内已含 comicassistant.koplugin 目录，不含说明图片），重启 KOReader。
-
-### English
-Fixes top-swipe system menu conflict when `activate_menu="swipe"`, merges rotation toggle, single-page submenu layout, keep-menu-open reading order toggle. Extract into koreader/plugins/ and restart KOReader.

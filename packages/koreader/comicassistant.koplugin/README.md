@@ -6,6 +6,7 @@ KOReader 漫画阅读辅助插件，纯运行时实现，不修改系统文件�
 
 ## 功能
 
+- **兼容漫画格式**：AZW / AZW3 / EPUB / MOBI 的纯图漫画打开时自动提取图片转成缓存 CBZ，用 KOReader 的 PDF/CBZ 引擎（MuPDF）渲染——对比度、白色阈值、去水印、重排等分页文档的操作全部可用，拼页、分屏、画质增强也直接生效，不再受文字排版引擎留白/分页的局限。出版方漫画里夹带的文字页（目录、版权页、前情提要等）不会丢：AZW/AZW3 会把这些文字段用 KOReader 自带的 crengine 排成图片页，插回原来的位置，字号、字体跟随你的文字书设置。文字书自动回落原来的引擎；首次打开需转换（耗时与文件大小成正比，缓存在 `koreader/cache/comicassistant/bridge`，约为原书大小），之后秒开。默认开启，可在菜单关闭；对单本书要强制转换或排除，用文件浏览器的「打开方式」选择「漫画助手：兼容漫画」或原引擎。
 - **长条漫自动检测分屏**：打开长条漫画（超高竖图、韩漫条漫）时自动检测，按白缝与行墨量动态规划切成整屏分段，翻页依次显示各段，不修改原文件；支持按书记忆、重新检测、末页提示，并预取下一段与 NEON 墨量扫描加速。
 - **实时自动灰度（黑场校正）**：按 KCC autolevel 算法逐页实时计算黑点（暗部众数与暗部 8% 分位取较大者），把发灰墨色拉成纯黑，默认开启、强度默认 60%（100% 为完整黑场校正；数值设置较大可能会加剧残影）。
 - **实时锐化（线条增强）**：3×3 十字 unsharp，10 挡 50%–500%，默认开启 200%，C + NEON 原生加速，失败自动回落纯 Lua；墨水屏上 150–250% 通常较合适。
@@ -36,7 +37,7 @@ Kobo Daylight (186) 实机效果对比（同一页 p72，左：关闭插件的�
 
 ## 兼容性
 
-在 KOReader v2026.07.2 / Kobo Daylight (186, i.MX6 Cortex-A9, 8bpp) 实测。仅对 8bit 灰度 framebuffer 和分页文档（CBZ/PDF 等）生效，EPUB 等流式文档与彩色屏自动跳过。
+在 KOReader v2026.07.2 / Kobo Daylight (186, i.MX6 Cortex-A9, 8bpp) 实测。画质增强、手势与分屏仅对 8bit 灰度 framebuffer 和分页文档（CBZ/PDF 等）生效，流式文档与彩色屏自动跳过；「兼容漫画格式」则把 AZW/AZW3/EPUB/MOBI 纯图漫画转成 CBZ 后交给分页引擎，所以同样享受这些功能。KF8 提取依赖 KOReader 自带的 libarchive（读写 zip）与 MuPDF，混排书的文字页用自带的 crengine 与 LodePNG，无额外依赖。
 
 ## 从源码构建原生库
 
@@ -47,9 +48,17 @@ bash build_native.sh
 自检：
 
 ```bash
-luajit test_comicassistant.lua
+luajit test_comicassistant.lua   # 桩环境，纯逻辑
 ```
+
+「兼容漫画格式」自检需要真实的 KOReader 运行环境（模拟器或设备的 luajit，含 libarchive/MuPDF）：
+
+```bash
+cd <koreader 目录> && ./luajit <插件目录>/test_comicbridge.lua <fixtures 目录> <插件目录> <comic.epub 页数>
+```
+
+fixtures 目录需含 `comic.epub`（纯图漫画）、`novel.epub`（文字书）、`comic.azw3`、`comic.mobi`、`novel.azw3`、`novel.mobi`（可用 kindling-cli 从 `pages/001.jpg…` 生成）。
 
 ## 许可
 
-AGPL-3.0
+AGPL-3.0。`comicbridge/kf8extractor.lua` 取自 [Darthagnon/azwreader-koreader](https://github.com/Darthagnon/azwreader-koreader)（GPL-3.0-or-later），改动处均以 `comicassistant patch` 注释标出。

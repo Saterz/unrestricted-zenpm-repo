@@ -1,4 +1,4 @@
-# v1.5.5 · 2026-12-30
+# v1.5.10 · 2027-01-01
 
 ## Pocket Dictionary — 隨身辭典（Standalone Offline Dictionary Plugin for KOReader）
 
@@ -40,7 +40,7 @@
 
 教育部字典內文著作權屬中華民國教育部所有，採創用CC 姓名標示－禁止改作 臺灣3.0版（CC BY-ND 3.0 TW）釋出；各字典附完整官方使用說明。詳細版本、授權與來源請見 `DICTIONARY_CREDITS.md`。
 
-# v1.5.4 · 2026-12-30
+# v1.5.9 · 2027-01-01
 
 ## Pocket Dictionary — 隨身辭典（Standalone Offline Dictionary Plugin for KOReader）
 
@@ -82,7 +82,7 @@
 
 教育部字典內文著作權屬中華民國教育部所有，採創用CC 姓名標示－禁止改作 臺灣3.0版（CC BY-ND 3.0 TW）釋出；各字典附完整官方使用說明。詳細版本、授權與來源請見 `DICTIONARY_CREDITS.md`。
 
-# v1.5.3 · 2026-12-30
+# v1.5.8 · 2027-01-01
 
 ## Pocket Dictionary — 隨身辭典（Standalone Offline Dictionary Plugin for KOReader）
 
@@ -124,7 +124,7 @@
 
 教育部字典內文著作權屬中華民國教育部所有，採創用CC 姓名標示－禁止改作 臺灣3.0版（CC BY-ND 3.0 TW）釋出；各字典附完整官方使用說明。詳細版本、授權與來源請見 `DICTIONARY_CREDITS.md`。
 
-# v1.5.2 · 2026-12-30
+# v1.5.7 · 2027-01-01
 
 ## Pocket Dictionary — 隨身辭典（Standalone Offline Dictionary Plugin for KOReader）
 
@@ -166,7 +166,7 @@
 
 教育部字典內文著作權屬中華民國教育部所有，採創用CC 姓名標示－禁止改作 臺灣3.0版（CC BY-ND 3.0 TW）釋出；各字典附完整官方使用說明。詳細版本、授權與來源請見 `DICTIONARY_CREDITS.md`。
 
-# v1.5.1 · 2026-12-29
+# v1.5.6 · 2027-01-01
 
 ## Pocket Dictionary — 隨身辭典（Standalone Offline Dictionary Plugin for KOReader）
 

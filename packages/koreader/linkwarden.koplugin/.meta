@@ -1,0 +1,23 @@
+# Linkwarden plugin for KOReader
+# https://github.com/agentoprimus/linkwarden.koplugin
+# zenpm:auto-scraped
+id=linkwarden
+name=Linkwarden
+version=0.1.0
+description=KOReader plugin: read the articles you saved in Linkwarden on your e-reader, as EPUB with pictures
+author=agentoprimus
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/agentoprimus/linkwarden.koplugin
+stars=0
+updated_at=2027-01-01T14:20:47Z
+published_at=2027-01-01T07:22:59Z
+readme_url=packages/koreader/linkwarden.koplugin/README.md
+readme_hash=96f05e15c48b16c71bef867f57bf3d93e74dfb11
+release_notes_url=packages/koreader/linkwarden.koplugin/RELEASE_NOTES.md
+release_notes_hash=5a90e541c057d592772e1423b08bce15e2891f47cd72595bbba8d44946bb0579
+releases=[{"tag_name":"0.1.0","assets":[{"name":"linkwarden.koplugin.zip","url":"https://github.com/agentoprimus/linkwarden.koplugin/releases/download/0.1.0/linkwarden.koplugin.zip","size":32902,"digest":"sha256:2b72cbf07d2d029f7346a3d2e594fbd60b8cdefb0b72267996499fa86888496c"}],"name":"0.1.0"}]
+source_type=release
+source_asset=linkwarden.koplugin.zip
+size=32902

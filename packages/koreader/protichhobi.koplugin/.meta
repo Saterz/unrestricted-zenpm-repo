@@ -1,0 +1,23 @@
+# Protichhobi plugin for KOReader
+# https://github.com/musavvirahmed/protichhobi.koplugin
+# zenpm:auto-scraped
+id=protichhobi
+name=Protichhobi
+version=0.2.0
+description=A KOReader plugin that turns your Kindle into an e-ink photo frame. Sync a shared Google Photos album and browse offline with four rendering styles.
+author=musavvirahmed
+category=media
+platforms=koreader
+dependencies=
+source=https://github.com/musavvirahmed/protichhobi.koplugin
+stars=0
+updated_at=2027-01-01T14:20:47Z
+published_at=2027-01-01T12:57:08Z
+readme_url=packages/koreader/protichhobi.koplugin/README.md
+readme_hash=aba72f66388e412824362396cb838c558953aecb
+release_notes_url=packages/koreader/protichhobi.koplugin/RELEASE_NOTES.md
+release_notes_hash=11ad5a2709403d65aed892901c2e3d7eddb4aafd90e4bc846475c7757a260ceb
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"protichhobi-v0.2.0.zip","url":"https://github.com/musavvirahmed/protichhobi.koplugin/releases/download/v0.2.0/protichhobi-v0.2.0.zip","size":30443,"digest":"sha256:073ab88459203ecfc6f57e106eb93db3bf387fd94a73385a8071c666044e3a1f"}],"name":"Protichhobi 0.2.0"},{"tag_name":"v0.1.1","assets":[{"name":"protichhobi-v0.1.1.zip","url":"https://github.com/musavvirahmed/protichhobi.koplugin/releases/download/v0.1.1/protichhobi-v0.1.1.zip","size":17467,"digest":"sha256:5f2dcb9a2489f8c50a1efbca5aa0829f18d894defd617c78198067ac257b94e9"}],"name":"Protichhobi 0.1.1"},{"tag_name":"v0.1.0","assets":[{"name":"protichhobi-v0.1.0.zip","url":"https://github.com/musavvirahmed/protichhobi.koplugin/releases/download/v0.1.0/protichhobi-v0.1.0.zip","size":17373,"digest":"sha256:1003a0af04e721f23c716a2a6e8edfad48bd32d718abff48445f5f707a97d2d6"}],"name":"Protichhobi 0.1.0"},{"tag_name":"v0.1.0-alpha.2","assets":[{"name":"protichhobi-v0.1.0-alpha.2.zip","url":"https://github.com/musavvirahmed/protichhobi.koplugin/releases/download/v0.1.0-alpha.2/protichhobi-v0.1.0-alpha.2.zip","size":17304,"digest":"sha256:8e2f7b2cdebd8317b8143ac0e984c0947856643c45291660e8c6559b6bf5f892"}],"name":"Protichhobi 0.1.0-alpha.2","prerelease":true},{"tag_name":"v0.1.0-alpha.1","assets":[{"name":"protichhobi-v0.1.0-alpha.1.zip","url":"https://github.com/musavvirahmed/protichhobi.koplugin/releases/download/v0.1.0-alpha.1/protichhobi-v0.1.0-alpha.1.zip","size":15573,"digest":"sha256:895ef36a2a376b4ea58dc465c758d7043269947c51084e64ed11311cb11ffbcd"}],"name":"Protichhobi 0.1.0-alpha.1","prerelease":true}]
+source_type=release
+source_asset=protichhobi-v0.2.0.zip
+size=30443

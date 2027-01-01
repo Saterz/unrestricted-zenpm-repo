@@ -1,0 +1,3 @@
+{
+  "releases": [{"tag_name":"0.1.0","assets":[{"name":"linkwarden.koplugin.zip","url":"https://github.com/agentoprimus/linkwarden.koplugin/releases/download/0.1.0/linkwarden.koplugin.zip","size":32902,"digest":"sha256:2b72cbf07d2d029f7346a3d2e594fbd60b8cdefb0b72267996499fa86888496c"}],"name":"0.1.0"}]
+}

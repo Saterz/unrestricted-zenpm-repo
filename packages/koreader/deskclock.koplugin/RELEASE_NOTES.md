@@ -1,3 +1,42 @@
+# v1.15.0 · 2027-01-01
+
+**A Kindle that stands upright can now get its own TRMNL screen from the menu.** Open *TRMNL › Advanced › Upright screen*. The clock connects a second device on the same server, and from then on it asks for that one whenever it stands upright, and for the first one on its side. Until now this needed a hand-edited account file.
+
+- **The clock decides which way up.** Nothing has to be switched on the server when you turn the Kindle.
+- **On the server,** set the new device to draw upright (taller than wide) and give it its screens. On trmnl.com a second device needs its own licence; the one-device way (`"turn": 0`) still works there.
+- **Tap the item again to remove it.** The device stays on the server.
+
+**A day list from an old server no longer fails in silence.** If you connect the clock to a different server and your Plugin ID pointed at the old one, the clock drops it and tells you to set it again, instead of saying at every check that the list didn't come. The same server written differently (http or https, capitals) keeps it.
+
+**Testing:** checked with the plugin's tests and in the KOReader emulator (the menu and its messages). Connecting an upright screen has not yet been tried on a Kindle or against a real server; if your server refuses the second device, please open an issue.
+
+Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
+
+# v1.14.0 · 2027-01-01
+
+**Any clock face can now show the battery,** drawn to match that face: hand-drawn on Handwritten, ten squares on Day Grid, chalk on Chalkboard. Turn it on with *Look › Show the battery*. It is off by default and works on every device. ([#9](https://github.com/athrvk/deskclock.koplugin/issues/9))
+
+![Every face with the battery](https://raw.githubusercontent.com/athrvk/deskclock.koplugin/v1.14.0/docs/faces-battery.png)
+
+- **It follows your font.** Pick another font, and the battery takes its size and line weight from it.
+- **A lightning bolt means it is charging.**
+
+**Better on other Kindles,** thanks to @minhnpham ([#10](https://github.com/athrvk/deskclock.koplugin/pull/10)):
+- **Deep sleep works where the wake-up alarm starts switched off,** as on the Kindle 8th gen. There the clock stayed awake at about 24 mA; with the fix it measured about 3 to 4 mA.
+- **The battery is found on other models,** so the battery log and the low-battery rules work there too.
+
+**Testing:** the two Kindle fixes were tested by @minhnpham on a Kindle 8th gen (firmware 5.13.3). The battery on the faces was checked in the KOReader emulator, not yet on a Kindle.
+
+Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
+
+# v1.13.3 · 2027-01-01
+
+**Your TRMNL server can now see which version of the clock you run.** The clock tells the server its version when it connects and each time it asks for a picture, so the device page shows it (on Terminus, "Firmware Version") instead of "None". Nothing else changes.
+
+Tested on a PC against Terminus 0.91 and LaraPaper 0.51, not yet on a real Kindle and not on trmnl.com.
+
+Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
+
 # v1.13.2 · 2026-12-31
 
 **Less battery used while your TRMNL server is away.** After four failed checks in a row, the clock leaves about 3 hours between them instead of trying (and trying again) every hour. As soon as one works, or you tap **Sync** and it works, it goes on as planned. So after a longer time away, your screen can take up to about 3 hours to come back by itself.
@@ -15,41 +54,3 @@ Install: update from Storefront or the AppStore plugin, or unzip into `koreader/
 Tested on a PC with a simulated Kindle, not yet on a real one.
 
 Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
-
-# v1.13.0 · 2026-12-19
-
-**Use as lock screen** now covers the power button on Kindle. Press power and the desk clock shows instead of the screensaver, and it keeps the time updated. Press power again to go straight back to your page.
-
-- **It works at any moment:** right after it appears, after a tap, or minutes later.
-- **The cover still gives a full sleep.** Open it and you're back on your page.
-- **Chargers and Qi stands don't close it.** Placing the Kindle on a stand lets the clock sleep on.
-- **Reminders and timers:** a waiting reminder shows on the first press, and a running timer keeps the clock open.
-- **Battery:** about 3 % a day while the clock shows. With *Deep sleep between minutes* off, the power button gives KOReader's normal sleep instead.
-
-Install: unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
-
-# v1.12.0 · 2026-12-17
-
-**The date and AM/PM are readable from your desk**
-- On most faces the date and AM/PM were 2–3 mm tall, and smaller still in landscape. Now they are 1.5–2× bigger, solid black, and the same size both ways up.
-- AM/PM sits next to the time instead of at the end of the date line.
-- Things that read wrong are fixed:
-  - Poster now says "MINUTES PAST NINE · PM".
-  - Quiet's 12 o'clock is one bar, not "II".
-  - Calligraphy's stray dots are gone.
-  - Lanky's date is one stack.
-- Typewriter shows a big current time. Classic is bigger in landscape. The timer reads "FOCUS · PAUSED".
-- Every face got a pass. [See all faces](https://github.com/athrvk/deskclock.koplugin/blob/main/docs/faces.md).
-
-**Funhouse is removed:** it was too slow to draw. 24 faces now. If Funhouse was your face, the clock picks another.
-
-**Not yet tried on a Kindle.** It passes the tests and every minute of 3 days on every face, and it was checked in the KOReader emulator.
-
-# v1.11.0 · 2026-12-17
-
-**One server entry, sideways or upright** (optional)
-- Before, an upright screen needed a second entry on the server. Now one entry can do both: add `"turn": 0` to `deskclock-account.json`.
-- The server must draw without rotation: on trmnl.com a `byod_custom` device with a custom size, elsewhere a device model with rotation 0. When you turn the Kindle, change that size on the server (an assistant can do it). The setup page has the steps.
-- Without the line nothing changes, and `upright_key` works as before.
-
-**Not yet tried on a Kindle or on trmnl.com.** It passes the tests and was checked in the KOReader emulator.

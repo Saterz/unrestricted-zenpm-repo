@@ -1,3 +1,7 @@
+# v0.10.1 · 2027-01-01
+
+- Links to a place that does not exist in a page (the wiki has some, e.g. "clip joints" in Common scams) no longer end in "Invalid or external link": within a page they are plain text, into another page of the book they go to the start of that page.
+
 # v0.10.0 · 2027-01-01
 
 - Every edition now knows the kind of page (city, region, country, ...) through its English article: "Recommended for a city", "Districts" on the cover, the parent region and country pages and the travel topics also work in German, Spanish, French, Italian, Polish, Portuguese and Dutch.
@@ -30,7 +34,3 @@
 - The parts of a page are sub-entries of the page in the table of contents (no "Parts of X" heading); the index page lists the same structure and has no explanatory text.
 - A first page, "How to read this book", names the Wikivoyage edition and the save date and explains the three link looks.
 - The progress bar counts units of work, times the first photos against the pages to fit the device, never moves back and leaves 1% for the cover and the EPUB.
-
-# v0.7.1 · 2026-12-31
-
-- Links that leave the book are easy to tell from internal ones: another website is plain text followed by a small globe that is the link; another Wikivoyage page that is not in the book keeps its text as the link, with a dashed underline; internal links stay underlined. A link whose text is an address (https://..., www....) stays as it was.
