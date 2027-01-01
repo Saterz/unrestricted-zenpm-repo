@@ -12,6 +12,7 @@ Open [the homepage](https://tindle.tgoyal.me) and use the whole system in your b
 
 - **Today:** the month in a look you choose, with your to-dos and habits. One tap away, the whole month with everything in it. Home can open either, or the library.
 - **Library:** your books drawn as a bookcase, with tags. Manga stand as boxes, covers or numbered spines, and open as a list, covers or numbers.
+- **Artifacts:** a web page you made, with or without Claude, becomes pages for the Kindle. Your website runs it once, presses every button, and links the pages the way the buttons did, so tabs, steps and quizzes still work when you tap them. A long one, like a course with a page for every lesson, becomes a book with chapters.
 - **In a book:** the time in the corner, a line with the title, page and battery if you like, and a reading bar with single pages, chapters and the light. Text, bookmarks and the rest are under More. Only one chapter stays in memory.
 - **Manga:** hold a page to look closer, with a small map of the page in the corner you choose. The next chapter is there without a loading note. Pages made for the screen are shown dot for dot, and thin letters can be made crisp or bold.
 - **Habits:** two weeks of boxes to tick, or a year of small squares. Some habits, like reading, tick themselves.
@@ -19,7 +20,7 @@ Open [the homepage](https://tindle.tgoyal.me) and use the whole system in your b
 - **Puzzles:** Sudoku, Campsite, Day and night, Five letters and Pairs. Made on the Kindle, with hints that explain themselves, and a new one each day.
 - **Focus, Music, Claude:** a focus timer, buttons for Spotify playing somewhere else, and how much of your Claude plan is used. Any extra page can be moved or switched off.
 - **System:** the right time even where time zones changed, a battery estimate that says what it is made of, memory, and what takes up storage. KOReader's extras that Tindle OS doesn't need stay switched off, and one switch brings them back.
-- **Looks:** two on the Kindle and eleven more on the website: a tear-off pad, a stamp album, a vending machine, a line of sheet music and others. Also sleep screens that never show your to-dos, wallpapers full of doodles with somebody hiding in them, and a desk clock.
+- **Looks:** two on the Kindle and eleven more on the website: a tear-off pad, a stamp album, a vending machine, a line of sheet music and others. Also sleep screens that never show your to-dos, wallpapers full of doodles with somebody hiding in them, pages of pen drawings to copy from, and a desk clock.
 - **Updates over Wi-Fi:** if a new version can't start, the last one that worked comes back.
 
 ## What you need
@@ -62,6 +63,7 @@ This is one person's Kindle, shared as it is. Take the parts you like and build 
 | Puzzles that are made on the Kindle and explain their hints | `app/puzzle.lua`, `app/camp.lua`, `app/twins.lua`, `app/sudoku.lua` |
 | Books and settings over Wi-Fi, with the certificate checked | `app/link.lua`, `app/sync.lua` and `website/src/` |
 | The next manga chapter without waiting | `app/room.lua` |
+| Web pages with buttons, turned into a PDF with links | `website/src/press.js` and `website/src/page.js` |
 | Real KOReader on your computer, to break things there first | `dev/kindle.sh` |
 
 The licence asks one thing of you: if you share your version, share its code too.
@@ -77,10 +79,10 @@ The licence asks one thing of you: if you share your version, share its code too
 | `website/pack.mjs` | Packs the Kindle app into the Worker and gives it a version number. |
 | `looks/` | Extra calendar looks. One travels to the Kindle only when you choose it. |
 | `extras/` | A small program for a Mac that sends your Claude Code usage to your own site. |
-| `dev/` | Tools for running and testing without a Kindle. `dev/doodles.mjs` turns icons into doodles. |
+| `dev/` | Tools for running and testing without a Kindle. `dev/doodles.mjs` turns icons into doodles, `dev/pen.py` collects the pen drawings. |
 | `wrangler.jsonc`, `package.json` | Only for the button above. |
 
-Nothing here uses outside libraries. Wrangler, Cloudflare's command line tool, is its only development dependency.
+Nothing here uses outside libraries. Wrangler, Cloudflare's command line tool, is its only development dependency. An artifact may bring its own: a React one loads React, Babel and Tailwind from public servers while Cloudflare's browser runs it.
 
 ## Developing
 
@@ -119,6 +121,6 @@ Either of the last two can lock you out of the jailbreak. Updating KOReader is f
 
 Tindle OS is licensed under [AGPL-3.0](LICENSE), because it is a plugin for KOReader, which is AGPL-3.0.
 
-The fonts are Kaisei Tokumin and Zen Kaku Gothic New, both under the SIL Open Font License. Their licences are in `tindle.koplugin/app/fonts/`. The small drawings in the doodles, the stamps and the snacks are made from [Matita](https://github.com/matita-dev/icons) (MIT, see `website/public/doodle-set.js` and `looks/MATITA.txt`). The books shown in the demo are out of copyright.
+The fonts are Kaisei Tokumin and Zen Kaku Gothic New, both under the SIL Open Font License. Their licences are in `tindle.koplugin/app/fonts/`. The small drawings in the doodles, the stamps and the snacks are made from [Matita](https://github.com/matita-dev/icons) (MIT, see `website/public/doodle-set.js` and `looks/MATITA.txt`). The pen drawings are [Open Doodles](https://www.opendoodles.com) and [Open Peeps](https://www.openpeeps.com) by Pablo Stanley (CC0), and sketches from [How Do Humans Sketch Objects?](https://archive.cg.tu-berlin.de/?p=42) by Mathias Eitz, James Hays and Marc Alexa, SIGGRAPH 2012 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), picked, smoothed and inked again. The books shown in the demo are out of copyright.
 
 Kindle is a trademark of Amazon. This project has nothing to do with Amazon or the KOReader team.

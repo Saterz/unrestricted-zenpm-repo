@@ -1,3 +1,18 @@
+# v2.4.0 · 2027-01-01
+
+## v2.4.0 (2027-01-01): Show active banner settings and add card alignment
+*   **Active settings.** Message style and Card color show their current selections in Banner style. The reset entries show the configured defaults, and a selected font with a duplicate filename keeps its folder label.
+*   **Card alignment.** Choose Left, Center, or Right for the card over the cover. Left is the default, and Full width always spans the screen. Sleep and preview use the same selection.
+
+# v2.3.1 · 2027-01-01
+
+## v2.3.1 (2027-01-01): Fix banner colors, preview dismissal, and layout bounds
+*   **Card color.** Light, Dark, and Follow KOReader night mode now display as selected. Default still uses KOReader's usual Night Mode inversion of the file-configured colors.
+*   **Preview banner.** Tap or press a key to dismiss a preview even if real sleep uses an exit gesture. If a cover exclusion hides the message, the menu stays open and the preview explains where to check the setting.
+*   **Card bounds.** Multiline blocks share their height budget. When space is tight, the card can omit the footer or highlight. If the card cannot fit, KOReader shows the stock banner.
+*   **Highlight text and fonts.** Footer substitutions preserve token-like metadata and handle empty fields. Each book's first highlight draw can pick any eligible quote. Invalid font sizes use their defaults, and menu strings use KOReader's gettext.
+*   **Tests and docs.** Shared the preview and sleep prerequisites and shadow calculations, covered the live reader and disabled options, and updated the setup instructions and roadmap.
+
 # v2.3.0 · 2026-12-23
 
 ## v2.3.0 (2026-12-22): Add live banner preview and dark-card night-mode polarity
@@ -18,18 +33,3 @@
 *   **Internal refactor: `UIManager:show` decomposed into focused helpers.** Pass-through guards (`shouldInterceptScreensaver`), sidecar resolution (`resolveSidecar`), dimensions (`resolveDimensions`), font loading (`resolveFonts`), highlight selection (`selectHighlight`), highlight widget assembly (`buildHighlightWidget`), card wrapping (`wrapInStyledCard`), and palette calculation (`resolveCardColors`) now take explicit parameters. Module-level `Sidecar` and `ui_instance` upvalues have been removed so closed reader/file-manager instances are not pinned in memory after wake.
 *   **Cleanup: dead v2.1.0 style flags and unused harness stubs removed.** Dropped the always-true `style.frame` flag, the unread `style.cap_padding` flag, and the redundant load-time `shadow_enabled` capture in `STYLE_DEFS` (`style.shadow` is now a static capability boolean combined once with `B_SETT.shadow_enabled`). Removed unused `inputcontainer`/`widgetcontainer` stubs in `test/harness.lua` and added delegation assertions on `readermenu_calls` and `fm_calls` (117 checks).
 *   **Docs cleanup: pruned stale internal records.** Removed `project.done` and pre-implementation `RESEARCH_STYLES.md` from the repository root (preserved in git history), collapsed the completed 2026-09-14 audit log in `roadmap.md` to a concise summary pointing to `patchnotes.md` (dropping dead `audit-final/` and retired `CLAUDE.md` pointers), and kept the on-device visual pass as an open checklist item.
-
-# v2.1.5 · 2026-12-22
-
-## v2.1.5 (2026-12-22): Fix sidecar writes, footer attribution, font fallbacks, and layout bugs
-*   **Fixed: sleep screen no longer writes or purges sidecar metadata.** `UIManager:show` previously called `Sidecar:flush()` on every suspend, churning flash storage, rotating `.old` backups, and risking orphan `.sdr` directories for empty or unopened `lastfile` paths. Displaying the sleep banner is now strictly read-only, prefers the live `ui_instance.doc_settings` when the current book is open in Reader, and skips `BookList.getDocSettings` when `lastfile` is empty or unopened.
-*   **Fixed: highlight footer attribution now matches the displayed quote.** `parseFooterText` previously indexed the unfiltered `annotations` list with the filtered `highlights_list` index, pulling date, time, page, and chapter from earlier bookmarks or excluded highlight styles. It now reads the selected highlight table directly, validates calendar dates without `os.time` / `LC_TIME` fragility, and falls back cleanly to `"N/A"` when a date is invalid or a month translation is empty.
-*   **Fixed: Outlined style renders a visible 5 px border under default settings.** When `B_SETT.border_color` matches `B_SETT.background` (white on white by default, or black on black), `outlined` now automatically picks the contrasting border color while leaving `B_SETT` and the other four styles unchanged.
-*   **Fixed: banner sizing follows live screen dimensions.** `Screen:getWidth()` and `Screen:getHeight()` are now queried on every intercepted sleep-screen draw instead of cached at patch load, so portrait/landscape rotation and window resizes keep `full_width`, `pill`, and width caps accurate.
-*   **Fixed: short multiline titles and highlights preserve line breaks.** `buildTextField` now upgrades strings containing `\n` to `TextBoxWidget` instead of handing them to single-line `TextWidget`, and footer long-word width expansion measures the full attribution prefix including its trailing space.
-*   **Fixed: missing NotoSerif fallbacks end at `cfont` instead of `nil`.** `getFontFace` now falls back to `"cfont"` when menu, config, and role fallback fonts all fail to load, and `resolveFontPath` recognizes all seven KOReader font extensions (`ttf`, `ttc`, `cff`, `otf`, `otc`, `woff`, `woff2`) case-insensitively.
-*   For developers: `test/harness.lua` stubs now assert non-nil `TextWidget`/`TextBoxWidget` faces, enforce known aliases/paths in `ui/font`, track `sidecar:flush()` calls, mirror `util.splitToArray` empty-segment handling, and expand coverage to 111 checks across Lua 5.4 and LuaJIT. Publishing `v2.1.5` also restores GitHub `Latest` to the newest shipped release.
-
-# v2.0.2-vir.1 · 2026-11-11
-
-v2.0.2-vir.1: first prettified release (floating-card design + font wiring) built on zenixlabs' upstream v2.0.2

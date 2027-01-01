@@ -12,7 +12,7 @@ In this release, I focused on simplifying the settings interface, improving navi
 - Added customizable KOReader gestures to toggle Motion Cues and open quick settings.
 - Integrated all settings in one window.
 - Improved navigation with prominent back and close buttons.
-- 
+
 ### Installation and updates
 
 Install or update through KOReader Storefront, or download the attached ZIP and extract the plugin folder into `.adds/koreader/plugins/`.
