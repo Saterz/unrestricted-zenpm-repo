@@ -1,0 +1,23 @@
+# Parity plugin for KOReader
+# https://github.com/benfwalla/parity
+# zenpm:auto-scraped
+id=parity
+name=Parity
+version=0.2.0
+description=Bluetooth-powered eBook Syncing for KOReader and iPhone. Turn pages and continue reading without Wi-Fi.
+author=benfwalla
+category=utility
+platforms=koreader
+dependencies=
+source=https://github.com/benfwalla/parity
+stars=0
+updated_at=2027-01-02T02:23:11Z
+published_at=2027-01-02T00:30:58Z
+readme_url=packages/koreader/parity.koplugin/README.md
+readme_hash=dc08764f7e5e9cc1b793ac2ba7ebf0d04c73506c
+release_notes_url=packages/koreader/parity.koplugin/RELEASE_NOTES.md
+release_notes_hash=a23a2ae881ace923a5abc0757004f28a510303f34e7fd87b425a102a98f5be59
+releases=[{"tag_name":"v0.2.0","assets":[{"name":"parity-koreader.zip","url":"https://github.com/benfwalla/parity/releases/download/v0.2.0/parity-koreader.zip","size":1563524,"digest":"sha256:d7706eb49ffe0f4b321fbbfeb068162dba49c9b6e7b7d189722632aa72d76387"}],"name":"Parity for KOReader 0.2.0"}]
+source_type=release
+source_asset=parity-koreader.zip
+size=1563524

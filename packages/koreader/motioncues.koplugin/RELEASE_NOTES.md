@@ -1,3 +1,27 @@
+# v0.6.0 · 2027-01-01
+
+In this release, I focused on improving motion visualization, reducing unnecessary display updates, and optimizing battery efficiency while maintaining the simplicity of Motion Cues.
+
+### What's new
+
+- Introduced Dynamic Mode as the default cue pattern, with dots that move, resize, appear, and disappear in response to motion.
+- Dynamic Mode staggers dots during horizontal movement and aligns them during vertical movement.
+- Retained the original cue pattern as Simple Mode.
+- Added a Keep in Margins setting for both modes, allowing dots to move beyond book margins for greater visual freedom.
+- Optimized sensor polling during stationary periods to reduce unnecessary processing.
+- Improved targeted display refreshes to minimize unnecessary screen updates and power consumption.
+- Added the version number to the settings window.
+
+### Installation and updates
+
+Install or update through KOReader Storefront, or download the attached ZIP and extract the plugin folder into `.adds/koreader/plugins/`.
+
+Existing preferences are preserved when upgrading from v0.5.0.
+
+### Development disclosure
+
+I developed this plugin with AI assistance and personally tested and verified this release on Kobo hardware.
+
 # v0.5.0 · 2026-12-31
 
 ## Motion Cues v0.5.0

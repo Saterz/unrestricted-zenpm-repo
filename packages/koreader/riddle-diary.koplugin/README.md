@@ -101,7 +101,8 @@ sh tests/run.sh
 ```
 
 Runs every `tests/*_spec.lua` with `luajit` on the computer, without a device; the last line is
-`N specs, OK` or the list of failed specs.
+`N specs, OK` or the list of failed specs. Specs run in parallel, half the CPU cores at a time by default;
+`TEST_JOBS=8 sh tests/run.sh` sets the number. The output is printed at the end, in name order.
 
 ## Privacy: what leaves the device
 

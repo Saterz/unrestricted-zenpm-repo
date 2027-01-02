@@ -1,3 +1,14 @@
+# v1.0.7-test.4 · 2027-01-02
+
+Diagnostic pre-release for BOOX / KOReader connection resets.
+
+- Record sanitized per-feed TCP connection, TLS handshake, HTTP transfer, retry timing and worker concurrency in the existing shared diagnostic report.
+- Record UTC timestamps and bounded worker-timeout diagnostics. No access keys, request bodies or sensitive headers are logged by the new trace; no automatic uploads.
+- Install, refresh, then open Refresh Results → Share diagnostic report.
+- 45 unit/data checks and 54 simulated integration checks passed; 77 Lua files syntax-checked. Physical-device verification is pending.
+
+Stable release v1.0.6 remains unchanged.
+
 # v1.0.7-test.3 · 2027-01-01
 
 ## Private RSSHub instance configuration (pre-release)
@@ -43,17 +54,3 @@ SHA-256: `b11f57346ca66c76a9a4a73fd63a22f0ad3c0329eae6fbbf783ede9afafd8b03`
 - 70 Lua files checked; 31 unit and 49 simulated integration checks passed. Physical BOOX verification pending.
 
 完全退出 KOReader 后覆盖插件目录，保留现有 readrss 数据目录。
-
-# v1.0.5-test.4 · 2026-12-26
-
-## Changes
-- First-use parameter configuration for supported RSSHub routes; save or reuse non-secret values locally before adding a subscription.
-- Restore official server configuration requirements, optional/required variables, setup descriptions and browser dependencies; offline metadata covers legacy catalogs. Credentials remain on the RSSHub server.
-- Closing subscriptions, settings or refresh results returns to the dismissible ReadRSS menu.
-
-## 中文
-- B 站 UID 等常用参数第一次进入也可直接设置，仍仅保存于 KOReader 本机。
-- 恢复官方服务端配置要求和方式，不在插件里存储 Cookie 等凭据。
-- 退出订阅管理、设置和刷新结果回到 ReadRSS 原弹窗。
-
-70 Lua files checked; 31 unit and 49 simulated integration checks passed. BOOX real-device verification pending. Install by replacing the plugin directory while retaining the readrss data directory. Stable v1.0.4 remains unchanged.
