@@ -1,13 +1,58 @@
 # ReadRSS
 
+## New in v1.0.7 (stable)
+
+- Optional **ReadRSS HTTP/3** companion for Android arm64 (Android 10+): the KOReader plugin stays lightweight. Download and install the companion APK once, in addition to updating the plugin ZIP. If BOOX automatically freezes new apps, unfreeze this helper in App Management.
+- For a selected custom HTTPS RSSHub, ReadRSS automatically uses the authenticated local companion, with traditional HTTPS as a bounded fallback. Local HTTP instances keep their existing priority. No VPN, global proxy, background notification, or recurring manual action is required. HTTP/3 itself depends on network/server support.
+- The companion binds only to loopback, authenticates requests with an ephemeral token obtained through Android Binder, restricts each session to the selected hostname, validates HTTPS certificates against system CA roots, and does not upload diagnostics. Maximum two concurrent fetches and 8 MiB per response.
+- Verified on BOOX Leaf5 (Android 13) with Clash off: final candidate remote refresh 19/19 in 28 seconds, every response via HTTP/3; automatic local refresh 19/19 in 18 seconds.
+
+[Download v1.0.7 and optional Android arm64 companion](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.7)
+
+## New in v1.0.7-test.6 (pre-release)
+
+- Revert the experimental Turbo compatibility fallback from test.5: physical BOOX testing showed a hostname-verification incompatibility and long delays. Restore the test.4 network path and keep its diagnostic report. No security verification is disabled. The original network handshake issue remains under investigation.
+
+## New in v1.0.7-test.4 (pre-release)
+
+For device-side investigation only. Refresh feeds and share the diagnostic report with sanitized TCP/TLS/HTTP timings and worker concurrency. No automatic upload. 45 unit/data and 54 simulated integration checks passed; physical device investigation pending.
+
 An independent, e-ink-friendly RSS reader for KOReader, based on [QuickRSS](https://github.com/qewer33/quickrss.koplugin). Designed for reading news on devices such as BOOX.
 
 [Full Chinese documentation](https://github.com/maxivia/ReadRSS/blob/main/README.zh-CN.md)
 
+
+## New in v1.0.7-test.3 (pre-release)
+
+- Edit custom RSSHub addresses and optional path access keys separately; keep the default instance and local reachability rules on edits. Keys are masked in settings and diagnostic reports.
+- Private HTTPS instance refresh starts with two concurrent requests and reduces to one after a reset. A bounded TLS 1.2 retry handles transient resets without retrying HTTP errors.
+- Add a manual instance connection check. Retains prior retention, caching, and subscription behavior.
+- 44 unit/data checks and 53 simulated integration checks passed; physical BOOX network testing is pending.
+
+## v1.0.7-test.2 (previous pre-release)
+
+- One rolling article retention window, default 15 days (Settings → Cache management, adjustable from 1 to 365 days). Uses publication date, or first fetch time for undated/invalid dates. No per-feed article-count cap. Starred articles are exempt. The feed server still determines available history; this is local retention, not backfill.
+- Reuse disk-cached covers and inline images across sessions. Preserve original HTML image URLs, resolve lazy/relative image sources, repair corrupt cache files, and download each missing image separately with a bounded deadline. A failed image does not block the rest; tapping an unloaded image retries just that URL.
+- Checked atomic index replacement and copy-on-write article bodies prevent cleanup when open, write, flush, close, rename or supported sync operations fail. Recover a valid legacy index backup; refuse to overwrite an unreadable index.
+- Remove expired article bodies and orphaned media after saving the index; keep favorite/shared media and existing memory/pixel limits. A short grace period protects in-flight downloads.
+
+75 Lua files syntax-checked; 39 unit and 52 simulated integration checks passed. Physical BOOX testing is pending. Back up the local ReadRSS data before first use if older non-starred articles matter.
+
 ## Downloads
 
-- [Stable v1.0.6](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.6)
-- [Stable ZIP](https://github.com/maxivia/ReadRSS/releases/download/v1.0.6/readrss.koplugin-v1.0.6.zip)
+- [Pre-release v1.0.7-test.6](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.7-test.6)
+- [Test ZIP v1.0.7-test.6](https://github.com/maxivia/ReadRSS/releases/download/v1.0.7-test.6/readrss.koplugin-v1.0.7-test.6.zip)
+
+- [Pre-release v1.0.7-test.4](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.7-test.4)
+- [Test ZIP v1.0.7-test.4](https://github.com/maxivia/ReadRSS/releases/download/v1.0.7-test.4/readrss.koplugin-v1.0.7-test.4.zip)
+
+- [Pre-release v1.0.7-test.3](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.7-test.3)
+- [Test ZIP v1.0.7-test.3](https://github.com/maxivia/ReadRSS/releases/download/v1.0.7-test.3/readrss.koplugin-v1.0.7-test.3.zip)
+- [Previous pre-release v1.0.7-test.2](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.7-test.2)
+- [Test ZIP](https://github.com/maxivia/ReadRSS/releases/download/v1.0.7-test.2/readrss.koplugin-v1.0.7-test.2.zip)
+
+- [Previous stable v1.0.6](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.6)
+- [Previous stable ZIP](https://github.com/maxivia/ReadRSS/releases/download/v1.0.6/readrss.koplugin-v1.0.6.zip)
 - [Previous stable v1.0.5](https://github.com/maxivia/ReadRSS/releases/tag/v1.0.5)
 
 ## Features

@@ -1,3 +1,28 @@
+# v1.16.0 · 2027-01-02
+
+**New face: Classic Big,** for reading the clock from across the room. It is Classic with the time as wide as the screen allows and the date twice the size. Made by @minhnpham ([#11](https://github.com/athrvk/deskclock.koplugin/pull/11)), thank you!
+
+![Classic, and Classic Big beside it](https://raw.githubusercontent.com/athrvk/deskclock.koplugin/v1.16.0/docs/classic-big.png)
+
+- **Where to find it:** right after Classic, in the face menu under *Digits* or with `‹ face ›` on the clock.
+- **In your day's plan,** its name is `classic-big`.
+- **The other 24 faces are unchanged.**
+
+**Testing:** @minhnpham tried the face on a Kindle 8th gen (firmware 5.13.3). This release was checked with the plugin's tests and in the KOReader emulator, not yet on a Kindle.
+
+Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
+
+# v1.15.1 · 2027-01-02
+
+**Syncing by hand no longer uses up the day's 24 checks.** The limit is there to save battery, and now it covers only the checks the clock makes by itself. Tap **Sync** as often as you like: the planned checks still come.
+
+- **Sync also works after the 24 are used up.** Before, the button disappeared until the next day. The strip now says *next check tomorrow*, and you can still sync by hand.
+- **The other limits are the same:** one check a day below 15 % battery, without the Sync button on the clock, and none by itself during Quiet at night.
+
+**Testing:** checked with the plugin's tests on a PC, not yet on a Kindle.
+
+Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
+
 # v1.15.0 · 2027-01-01
 
 **A Kindle that stands upright can now get its own TRMNL screen from the menu.** Open *TRMNL › Advanced › Upright screen*. The clock connects a second device on the same server, and from then on it asks for that one whenever it stands upright, and for the first one on its side. Until now this needed a hand-edited account file.
@@ -34,23 +59,5 @@ Install: update from Storefront or the AppStore plugin, or unzip into `koreader/
 **Your TRMNL server can now see which version of the clock you run.** The clock tells the server its version when it connects and each time it asks for a picture, so the device page shows it (on Terminus, "Firmware Version") instead of "None". Nothing else changes.
 
 Tested on a PC against Terminus 0.91 and LaraPaper 0.51, not yet on a real Kindle and not on trmnl.com.
-
-Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
-
-# v1.13.2 · 2026-12-31
-
-**Less battery used while your TRMNL server is away.** After four failed checks in a row, the clock leaves about 3 hours between them instead of trying (and trying again) every hour. As soon as one works, or you tap **Sync** and it works, it goes on as planned. So after a longer time away, your screen can take up to about 3 hours to come back by itself.
-
-**Honest battery figures.** The clock uses about 4 % a day, or about 5 % with TRMNL checks, measured over two weeks on a Paperwhite 5. The help text and v1.13.0's notes said 3 %, which was too low.
-
-Tested on a PC with a simulated Kindle, not yet on a real one.
-
-Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.
-
-# v1.13.1 · 2026-12-29
-
-**Switching the plugin off in Plugin management now works right away.** A running clock closes, none starts by itself any more, and the power button is KOReader's again. Before, that took a restart of KOReader.
-
-Tested on a PC with a simulated Kindle, not yet on a real one.
 
 Install: update from Storefront or the AppStore plugin, or unzip into `koreader/plugins/`, replacing the old `deskclock.koplugin` folder, and restart KOReader.

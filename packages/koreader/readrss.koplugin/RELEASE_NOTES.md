@@ -1,3 +1,27 @@
+# v1.0.7 · 2027-01-02
+
+## 正式版 / Stable release
+
+基于已通过文石 Leaf5 真机验证的 test.7，仅更新正式版本号与发布说明。
+
+### 更新内容
+- 新增可选 Android arm64 HTTP/3 网络助手，私有 HTTPS RSSHub 自动使用 HTTP/3，必要时回退普通 HTTPS；无需开启全局代理。
+- 本地 RSSHub 可达时优先使用；自定义实例支持独立填写地址与可选密钥，支持编辑及连接检测。
+- 默认保留 15 天文章，可在设置中调整；图片本地缓存、缺失图片独立重试；订阅和收藏数据保留。
+- 优化网络日志，密钥脱敏，限制并发和内存占用。
+
+### 验证
+- BOOX Leaf5 / Android 13，关闭 Clash：公网 HTTP/3 19/19，28 秒；内网自动选择 19/19，18 秒。
+- test.7 自动化检查 100 项通过；正式版 ZIP 已与候选包逐项核对，功能代码无改动。
+
+### 安装
+- `readrss.koplugin-v1.0.7.zip`：更新 KOReader 插件，保留现有 ReadRSS 数据。
+- `readrss-http3-arm64-v1.0.7.apk`：可选 Android 10+ ARM64 助手，和 test.7 已验证的 APK 完全相同，已安装者无需重装。若文石自动冻结新应用，请在应用管理中解除此助手冻结。
+
+HTTP/3 仍取决于当前网络和服务器是否支持。
+
+English: This stable release promotes the verified test.7 candidate without functional changes. It includes optional authenticated Android HTTP/3 transport, local RSSHub priority, editable custom instances with optional masked keys, configurable retention, persistent image caching, and diagnostic improvements. The companion is byte-identical to test.7.
+
 # v1.0.6 · 2026-12-27
 
 ## Subscription consistency / 订阅一致性修复
@@ -56,22 +80,3 @@ SHA256: `0f4d5e2d96849f0f7225b208b440f12f6c7e62f9961bcb3ba4e5fe925553dad3`
 退出 KOReader，替换 plugins/readrss.koplugin 文件夹；保留 koreader/readrss 数据目录。已通过 48 个 Lua 文件语法检查、单元测试和完整模拟回归；不同设备的触摸、渲染行为仍可能有所差异。
 
 基于 QuickRSS 的 MIT 开源代码，保留原许可。
-
-# v1.0.2 · 2026-12-25
-
-## 独立数据目录与内存优化 / Memory efficiency
-
-- 独立 `koreader/readrss/` 数据目录，不自动访问或修改原 QuickRSS 数据。首次升级必须手动复制需要的数据。
-- 正文按篇存入 `readrss/bodies/`，列表使用轻量索引，按需加载当前正文，保留订阅及收藏，不新增篇数限制。
-- 封面只解码一次，图片先检查像素尺寸和当前内存；超预算图片使用单图预览或原图链接。
-- 内存紧张时自动降低后台并发至 1–2，正常最多 3；重型图片任务串行。
-- 重新排版先释放旧 HTML 控件，退出阅读器释放正文及缓冲；本地启动日志和关于页内存诊断。
-- 独立 SimpleUI 操作，原 QuickRSS 未启用时兼容旧操作 ID。
-
-### 迁移（务必先退出 KOReader）
-将旧 `quickrss/` 中的 `feeds.opml`、`settings.lua` 复制到 `readrss/`。如需历史和收藏，再复制 `cache.lua`、`cache.lua.old`（若有）和 `images/`。不要删除旧文件，也不要复制 workers。用本包 `readrss.koplugin` 替换插件目录。旧缓存首次转换可能稍慢。
-
-### 验证
-30 个 Lua 文件语法检查、63 源刷新模拟、缓存迁移与读取、图片头检查、内存调度等测试通过；300 篇模拟文章的 Lua 堆从约 11.7 MiB 降到 0.9 MiB（不是设备整体内存）。尚需 BOOX 真机测试，不能保证避免所有 Android 系统强杀。
-
-English: Independent data directory, disk-backed article bodies, adaptive concurrency, bounded image decoding and explicit widget cleanup. Manually migrate your data while KOReader is closed.

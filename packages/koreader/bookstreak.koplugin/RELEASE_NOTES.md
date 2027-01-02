@@ -1,3 +1,7 @@
+# plugin-v1.0.7 · 2027-01-02
+
+See [CHANGELOG.md](https://github.com/trunghaiy/bookstreak.koplugin/blob/main/CHANGELOG.md) for details.
+
 # plugin-v1.0.6 · 2026-12-27
 
 See [CHANGELOG.md](https://github.com/trunghaiy/bookstreak.koplugin/blob/main/CHANGELOG.md) for details.
@@ -11,9 +15,5 @@ See [CHANGELOG.md](https://github.com/trunghaiy/bookstreak.koplugin/blob/main/CH
 See [CHANGELOG.md](https://github.com/trunghaiy/bookstreak.koplugin/blob/main/CHANGELOG.md) for details.
 
 # plugin-v1.0.3 · 2026-10-08
-
-See [CHANGELOG.md](https://github.com/trunghaiy/bookstreak.koplugin/blob/main/CHANGELOG.md) for details.
-
-# plugin-v1.0.2 · 2026-09-06
 
 See [CHANGELOG.md](https://github.com/trunghaiy/bookstreak.koplugin/blob/main/CHANGELOG.md) for details.

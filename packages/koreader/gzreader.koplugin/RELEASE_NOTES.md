@@ -1,3 +1,35 @@
+# v2027.01.01 · 2027-01-02
+
+- Choose a width for each writing tool. Pencil shading responds to the angle and pressure of the pen. On Scribe Colorsoft, successful Live colour updates keep the pen ready between strokes and avoid a flashing rectangle after a pause.
+- Tap the active pen or highlighter and choose Custom colour. Use the wheel and brightness slider or enter a hex code. Both menus keep the last five custom colours, and the pen and highlighter remember their own selections.
+- Sweep the eraser across stickers, text boxes, shapes and ink. One Undo brings back everything removed in that pass.
+- Use Upload books under Customization → Paper on the hub, then download the pack in Notes → Draw → + Packs. Choose a cover to start a new copy with the original page links. Reopen the saved note to continue writing or colouring.
+- Choose Pack tags on the hub or set tags under one page or book. You can give colouring books #coloring, leave planners with #planner or choose No tags. Existing notes keep their tags.
+- Open Customization → Daily paper to adjust delivery, feeds, story selection and AI settings. Preview a draft for the household, then save or discard your changes.
+- Share a grid in Co-op Crossword, race to solve each clue first or challenge friends on separate copies. In Meowdoku, find one cat in each row, column and coloured region without letting any two touch.
+- Crazy Eights, Go Fish and Rummy use traditional playing cards. Generate a theme for Last Card or Property Sets and find it under Customization → Card themes on the hub.
+- The Last Card Rally table shows opponents and the direction of play. Tap the pile to draw and open Rules to see the card effects. Property Sets deeds show district colours and bank values, and Rent shows what each rival owes.
+- Use Users → Guest profiles to remove a guest and revoke their links. Members can remove their own guests. Managers can remove any guest.
+- Large narrated books prepare timings and audio in the background. Hide the progress message and open the audiobook later. GZreader checks free space before preparing a copy and keeps the original if a copy fails.
+- BookOrbit can file January sessions in the previous year’s last week. Reading Wrapped now includes those sessions in the new year while keeping December’s reading in the old one.
+- Automatic game invitation checks outside Games wait for book and audiobook downloads to finish. The sleep timer also makes fewer calls to the Kindle’s power service during downloads and playback.
+- Diagnostics now pair each freeze report with its recovery. If GZreader exits before it recovers, the report says so.
+- The README, wiki and website show current screens and menus. Use the new examples to find features on your reader and on the hub.
+
+Changes since v2026.12.23.
+
+### Download
+
+Already on GZreader: Settings → Updates (Kindles without Wi‑Fi: the sync page). To install: https://github.com/9retirement6irk/GZreader/wiki/Installing
+
+- `gzreader-kindle-legacy-2027.01.01.zip`: Kindle 2, DX, Kindle Keyboard
+- `gzreader-kindle-2027.01.01.zip`: Kindle 4, Kindle Touch
+- `gzreader-kindlepw2-2027.01.01.zip`: touch Kindles on firmware 5.6.1 – 5.16.2
+- `gzreader-kindlehf-2027.01.01.zip`: touch Kindles on firmware 5.16.3 and later
+- `gzreader-kobo-2027.01.01.zip`: Kobos (test build: unzip onto the Kobo's drive; NickelMenu or KFMon starts it)
+- `gzreader-nook-1st-edition-2027.01.01.zip`: Nook 1st Edition (test build)
+- `gzreader-nook-2027.01.01.zip`: Nook Simple Touch (test build)
+
 # v2026.12.23 · 2026-12-23
 
 - The widget board uses your first name from the device hub, even offline. The clock updates when you return from a book. You can add Calculator to the quick panel, and the top bar now shows more updates and connection messages.
@@ -120,33 +152,3 @@ Already on GZreader: Settings → Updates (Kindles without Wi‑Fi: the sync pag
 - `gzreader-kobo-2026.12.03.zip`: Kobos (test build: unzip onto the Kobo's drive; NickelMenu or KFMon starts it)
 - `gzreader-nook-1st-edition-2026.12.03.zip`: Nook 1st Edition (test build)
 - `gzreader-nook-2026.12.03.zip`: Nook Simple Touch (test build)
-
-# v2026.12.02 · 2026-12-03
-
-- Quick panel → View → Desk on the Home tab makes Home a desk you tap your way around: the book you're reading, the daily paper with a story, a pen tray (Write, Draw, Journal), a flip clock and an AA battery cell, your latest sticky notes and the pad of all your notes, the calendar, the game board, the recipe box, the house as it is now, a shelf of the books you read lately and the Catalog's drawers. While Home is a desk the tab bar and the status bar are hidden, and every other page has an X at the top right that brings you back. Hold the desk to choose what's on it.
-- On touch Kindles a journal entry opens in a window like the paper and sticker windows: how you felt, what you did, goals, where you are and the weather, and the prompt with Another. Write about it opens a page of its own on wide-ruled lines with a margin; Draw about it opens the drawing screen on the whole screen, on wide-ruled paper with a margin.
-- The Paper window's groups are smaller (Goals, Reviews, Lists; Habits, Body; Budget, Saving, Debt), the six papers you used last come first under Recent, checklists sit in Lists and Cornell and two-column pages in Lines, and isometric grid, dots and maths squares are in Paper. Playful planner pages have a sparkle, the Washi week page is gone, and a planner opens straight on its pages. Paper packs (with sub-packs, each pack its own tab) download from the window's + Packs tab.
-- Stickers are chosen in a window with three built-in packs (Whimsy, Neon dream, Planner) and more to download from its + Packs tab. Drag to size a sticker instead of choosing from a list, and Kid Pix's categories drop down; Kid Pix shows only when your Memos has it.
-- Turning to a page on the same paper is quicker, fast ink is always on with the pen, Erase page moved into ⋮ beside a new Delete page, and Quick note goes straight to a sticky note to write on with a pen. The pen pal sees the page's paper and writes its answers on the ruled lines. Immich photos are picked in a window with albums in a dropdown.
-- Settings → Sleep and wallpaper → Home background opens a window of your own wallpapers and downloadable wallpaper packs; from a browser, the setup page can send your own wallpaper to the Kindle.
-- The calendar can show your notes on the days they were written and your Immich photos on the days they were taken (both optional, in the calendar's settings). On colour Kindles today is red and weekends and events are tinted.
-- On colour Kindles book spines take their cover's colour on wooden shelves, reading stats are in red ink, sticky notes are in a pad's colours, and the House tab shows locks, doors and lit rooms in colour.
-- Text is bigger on the game board and in every game, and a game opened from a menu no longer shows only a strip of itself. In the word search, circle a word with the pen; in a quiz, circle an answer or fill in its bubble, and the red pen crosses out and circles as you watch.
-- The device hub gets pages to edit the sticker, paper and wallpaper packs your Kindles download (sub-packs inside sub-packs, folding sections, names typed in place, planner books, Put back for a page left out, a Games pack with hangman) and can arrange GZreader's own papers. It can back a Kindle up every day or week and restore the backup onto another, shows each Kindle's storage, memory, firmware and last warning, and can ask a Kindle to install an update, restart or take its sign-ins again. Mosaic can be played with someone on your hub, and online games follow changes made on the hub's Games page.
-- The setup guide shows every tab on one page as tiles with icons, and the quick panel tour waits for the QR code screen to close. The setup page in a browser can send your own backgrounds, stickers and wallpaper to the Kindle and fetch paper, sticker and wallpaper packs.
-- The Catalog says Connect your book server until one is set up, magazines read on other devices look like magazines on Home, and a recipe's card shows its picture.
-- The English dictionary and the shelf ornaments are downloads now, so GZreader itself is smaller. Notes and books no longer wait for the daily paper to download, and an empty AI answer is asked for again instead of showing "no answer".
-
-Changes since v2026.11.30.
-
-### Download
-
-Already on GZreader: Settings → Updates (Kindles without Wi‑Fi: the sync page). To install: https://github.com/9retirement6irk/GZreader/wiki/Installing
-
-- `gzreader-kindle-legacy-2026.12.02.zip`: Kindle 2, DX, Kindle Keyboard
-- `gzreader-kindle-2026.12.02.zip`: Kindle 4, Kindle Touch
-- `gzreader-kindlepw2-2026.12.02.zip`: touch Kindles on firmware 5.6.1 – 5.16.2
-- `gzreader-kindlehf-2026.12.02.zip`: touch Kindles on firmware 5.16.3 and later
-- `gzreader-kobo-2026.12.02.zip`: Kobos (test build: unzip onto the Kobo's drive; NickelMenu or KFMon starts it)
-- `gzreader-nook-1st-edition-2026.12.02.zip`: Nook 1st Edition (test build)
-- `gzreader-nook-2026.12.02.zip`: Nook Simple Touch (test build)

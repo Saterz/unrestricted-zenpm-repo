@@ -12,7 +12,7 @@
 
 **Install it right on your e-reader** with [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) or the [App Store plugin](https://github.com/omer-faruq/appstore.koplugin): search for "pageturn". Or [download it](https://github.com/athrvk/pageturn.koplugin/releases/latest), unzip it, and copy the folder to `koreader/plugins/`. Then restart KOReader.
 
-> **This plugin is new,** and so far it has been tried on seven devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft, a Kobo Aura Edition 2 and a Kobo Libra Colour. Folding a corner has been tried only on the first of these, and page-turn buttons, books read from right to left, PDFs and comics only in KOReader on a PC. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
+> **This plugin is new,** and so far it has been tried on eight devices: a Kindle Paperwhite Signature Edition (11th generation) and, by readers on Reddit, a Kindle Paperwhite (1st generation), a Kindle Paperwhite 3 (7th generation), a Kindle Paperwhite (12th generation), a Kindle Colorsoft, a Kobo Aura Edition 2, a Kobo Libra Colour and a PocketBook Era. Folding a corner has been tried only on the first of these, page-turn buttons only on the PocketBook Era, and books read from right to left, PDFs and comics only in KOReader on a PC. If you use another one, please [say how it goes](https://github.com/athrvk/pageturn.koplugin/issues).
 
 ## See it move
 
@@ -73,7 +73,7 @@ The less black there is on the moving page, the less grey it can leave behind on
 - **Books read from right to left.** If you switched on **Invert page turn taps and swipes** for the book, or KOReader's own language runs that way, you drag to the right to go on, and the page folds to the right.
 - **PDFs and comics, one page at a time.** KOReader opens them in continuous view: in the bottom menu, set **View mode** to **page**. The page must fit the width of the screen. Pictures turn into fine black dots while the page moves, and get their greys or colours back when it lands; its back stays plain, on **High** too. If KOReader hasn't drawn the other page yet, as with big scans or after a jump, it turns that page itself. Reflowed text and zoomed-in pages stay with KOReader too.
 - **Page-turn buttons too.** The page then takes about half a second longer to arrive. Press quickly, or hold the button, and pages turn at once as before. To switch it off, open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**, **Also with page-turn buttons**.
-- **E-readers that can tell when their screen is done.** KOReader knows how to ask that on most Kindles and on many Kobo, PocketBook and other e-ink devices. If yours can't, the menu says so.
+- **E-readers that can tell when their screen is done.** KOReader knows how to ask that on most Kindles and on many Kobo and other e-ink devices. If yours can't, the menu says so. PocketBooks work too: there the plugin gives every picture a fixed moment of its own.
 
 In continuous view pages move the way they did before. The same goes if you switched off swiping in KOReader, or gave swipes another job, such as going back.
 
@@ -91,6 +91,7 @@ If something goes wrong, or your device is too slow for it, the plugin steps asi
 - **On Kobos with a colour screen** the page moves in slower, stronger steps, because old letters stayed visible after quicker ones. In dark mode that isn't enough, so there the screen also blinks after every turn, unless **Full refresh rate** is on **Never** or **Avoid mandatory black flashes in UI** is on. If you still see old letters then, set **Clean-up** to **Blink**. A reader tried this on a Libra Colour.
 - **Old letters still visible after a turn?** In **Page turn like paper**, open **Old letters still visible?** and choose **Firm** for slower, stronger steps, or **Blink** for a full refresh after every turn.
 - **Grey traces on an older screen?** Try a lower [page turn detail](#choose-how-much-is-drawn).
+- **Languages:** the menu follows KOReader's language: English, Chinese (simplified), Dutch, French, German, Italian, Polish, Portuguese (Brazil), Russian, Spanish and Turkish. The translations were made with AI and no native speaker has checked them yet. If something sounds wrong, tell me or send a fix: each language is one file in [`l10n`](l10n), which [Poedit](https://poedit.net) can open.
 - **Battery:** moving pictures cost a little more than a plain page turn. How much has not been measured yet.
 - **To switch it off:** open a book, then **Taps and gestures**, **Page turns**, **Page turn like paper**, and untick **Turn pages like paper**. The switch only shows while a book is open.
 

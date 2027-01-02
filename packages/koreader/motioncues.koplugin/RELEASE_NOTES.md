@@ -1,4 +1,31 @@
+# v0.6.1 · 2027-01-02
+
+This minor update addresses issues introduced in v0.6.0 and improves overall stability.
+
+### What's changed
+
+- Fixed inconsistencies in Dynamic Mode's dot movement, spacing, and reappearance.
+- Adjusted dot sizes across both Dynamic and Simple modes for improved visibility.
+- Added a Wi-Fi activation prompt when switching to phone-based motion sensing.
+- Removed simulated movement due to reported KOReader crashes.
+
+### Installation and updates
+
+Install or update through KOReader Storefront, or download the attached ZIP and extract the plugin folder into `.adds/koreader/plugins/`.
+
+Existing preferences are preserved. I recommend updating from v0.6.0.
+
+### Development disclosure
+
+I developed this plugin with AI assistance and personally tested and verified this release on Kobo hardware.
+
 # v0.6.0 · 2027-01-01
+
+## Deprecated release
+
+This version has been superseded by v0.6.1. Due to issues with Dynamic Mode behavior and potential KOReader crashes when using simulated movement, I have removed the installation ZIP.
+
+_I recommend installing v0.6.1 or later. This release remains available for historical reference._
 
 In this release, I focused on improving motion visualization, reducing unnecessary display updates, and optimizing battery efficiency while maintaining the simplicity of Motion Cues.
 

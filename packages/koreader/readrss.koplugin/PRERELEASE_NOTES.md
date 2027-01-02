@@ -1,3 +1,39 @@
+# v1.0.7-test.7 · 2027-01-02
+
+## Optional Android HTTP/3 transport
+- Install the normal KOReader plugin ZIP. For Android 10+ arm64 devices, optionally install the separate signed HTTP/3 companion APK once. If BOOX freezes newly installed apps, enable the companion in App Management and launch it once. ReadRSS then uses it automatically.
+- Private custom HTTPS RSSHub requests prefer HTTP/3 and fall back to the original bounded HTTPS path when the companion or QUIC is unavailable. Local HTTP instance priority remains unchanged.
+- The helper uses a loopback-only, per-host authenticated session, system certificate validation, a two-request concurrency limit, and bounded 8 MiB responses. No global proxy/VPN or automatic diagnostic upload is required.
+
+## Validation
+- Physical BOOX Leaf5, Android 13, proxy off: 19/19 remote subscriptions refreshed through HTTP/3 in 28 s; 0 TLS resets. Automatic LAN instance: 19/19 in 18 s.
+- 100 automated unit/data and simulated integration checks passed; 79 Lua files syntax-checked.
+- Plugin ZIP: 680 KB. Optional arm64 APK: 3.26 MB. Installed helper PSS during the final refresh was approximately 26 MB; active native processes approximately 8 MB RSS each.
+
+This is a pre-release. HTTP/3 availability still depends on the target server and network. The stable release remains unchanged.
+
+# v1.0.7-test.6 · 2027-01-02
+
+Rollback pre-release based on test.4.
+
+- Remove the experimental Turbo fallback introduced in test.5. BOOX field reports showed long delays and incompatible hostname verification.
+- Restore test.4 request behavior and retain sanitized TCP/TLS/HTTP diagnostic logs. Subscription and cache handling are unchanged.
+- This addresses the performance regression, not the original HTTPS handshake resets.
+- 45 unit/data checks and 54 simulated integration checks passed; 77 Lua files syntax-checked.
+
+Stable v1.0.6 is unchanged.
+
+# v1.0.7-test.5 · 2027-01-02
+
+Experimental compatibility pre-release for private HTTPS RSSHub instances.
+
+- When the original two TLS attempts are reset, try the KOReader Turbo HTTP backend within the existing request deadline.
+- Enforce TLS 1.2+, CA verification and hostname validation before sending the request; no insecure downgrade, automatic redirect, or bypass of explicit application proxies.
+- Preserve the phase diagnostic report, subscriptions, cache, and ordinary feed behavior.
+- 47 unit/data checks and 54 simulated integration checks passed; 79 Lua files syntax-checked. BOOX physical-device testing remains necessary.
+
+Stable v1.0.6 is unchanged.
+
 # v1.0.7-test.4 · 2027-01-02
 
 Diagnostic pre-release for BOOX / KOReader connection resets.
@@ -19,38 +55,3 @@ Stable release v1.0.6 remains unchanged.
 - Retain the 15-day configurable cache, image caching and subscription consistency improvements. No cache reset required.
 
 44 unit/data checks, 53 simulated integration checks and 75 Lua syntax checks passed. Physical BOOX network verification is pending.
-
-# v1.0.7-test.2 · 2026-12-29
-
-## Cache write safety (pre-release)
-
-- Check temporary index writes, flush, close, supported file/directory sync and atomic replacement before removing older bodies or images.
-- Keep previous body revisions until a new index commits; preserve favorites and shared media, recover a valid legacy backup, and refuse to overwrite an unreadable cache.
-- Retains test.1 image caching and adjustable 15-day retention. No subscription reset or cache clearing required.
-
-75 Lua files syntax checked; 39 unit and 52 simulated integration checks passed. Physical BOOX testing remains pending. Back up existing ReadRSS data before updating. Stable v1.0.6 is unchanged.
-
-SHA-256: `dd07982666afc75a74f47444d3df1b1f0700b2fa950d90eacbd64cbe33a1deac`
-
-# v1.0.7-test.1 · 2026-12-28
-
-## Image cache and retention
-- Reuse covers and inline images from local disk, with independent background downloads and targeted image retries.
-- Default rolling retention: 15 days, configurable in Settings → Cache management. No per-source article cap; favorites remain exempt.
-- Clean expired article bodies and unreferenced images after a successful index save. Preserve memory and pixel safety limits.
-- 73 Lua files checked; 36 unit and 52 simulated integration checks passed. BOOX hardware testing pending.
-
-Back up local ReadRSS data first if older non-starred articles matter. This is a pre-release; stable v1.0.6 remains unchanged.
-
-SHA-256: `b11f57346ca66c76a9a4a73fd63a22f0ad3c0329eae6fbbf783ede9afafd8b03`
-
-# v1.0.5-test.5 · 2026-12-26
-
-## 主菜单层级修复 / Menu stack fix
-
-- 保留原 ReadRSS 弹窗：退出刷新结果、订阅管理和设置直接回到原菜单，点击弹窗外才关闭。
-- 取消刷新范围选择返回原菜单；实际开始刷新或重试才关闭。
-- No changes to subscriptions, network, caches or reading layout.
-- 70 Lua files checked; 31 unit and 49 simulated integration checks passed. Physical BOOX verification pending.
-
-完全退出 KOReader 后覆盖插件目录，保留现有 readrss 数据目录。

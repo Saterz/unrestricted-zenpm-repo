@@ -1,0 +1,18 @@
+# Infodock plugin for KOReader
+# https://github.com/aadityasahoo24/infodock.koplugin
+# zenpm:auto-scraped
+id=infodock
+name=Infodock
+version=source
+description=A landscape dashboard for KOReader: clock, weather, calendar, sun and moon, landscapes and paintings, and world news
+author=aadityasahoo24
+category=productivity
+platforms=koreader
+dependencies=
+source=https://github.com/aadityasahoo24/infodock.koplugin
+stars=1
+updated_at=2027-01-02T09:49:25Z
+readme_url=packages/koreader/infodock.koplugin/README.md
+readme_hash=f02887716ad434936e5729c68a1745f528784522
+source_type=source
+source_url=https://codeload.github.com/aadityasahoo24/infodock.koplugin/zip/refs/heads/main

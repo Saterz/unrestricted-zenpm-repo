@@ -4,14 +4,14 @@
 id=saforums
 name=Saforums
 version=0.7.0
-description=KOReader plugin for the Something Awful Forums: browse forums and bookmarks with unread counts, continue threads at the first unread post, and read posts as clean e-ink cards. Read-only lurker client.
+description=KOReader plugin for the Something Awful Forums: browse forums and bookmarks with unread counts, continue at the first unread post, and read posts as clean e-ink cards. Reading-focused client.
 author=VirInvictus
 category=media
 platforms=koreader
 dependencies=
 source=https://github.com/VirInvictus/saforums.koplugin
 stars=1
-updated_at=2027-01-01T05:44:44Z
+updated_at=2027-01-02T09:49:25Z
 published_at=2027-01-01T06:06:06Z
 readme_url=packages/koreader/saforums.koplugin/README.md
 readme_hash=417c02489542eaf7fb1a0f6cb4d949e1f7e7e388
